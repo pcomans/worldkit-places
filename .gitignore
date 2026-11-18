@@ -1,0 +1,54 @@
+# Downloaded data: each place keeps it in data/, fetched again from its sources.
+*/data/
+cache/
+*.osm
+*.pbf
+*.osm.bz2
+*.las
+*.laz
+ept-data/
+ept-meta/
+ept-hierarchy/
+tile-metadata/
+*.tif
+*.tiff
+*.vrt
+*.pdf
+
+# Built worlds and scratch: build output, the build's work and staging
+# folders, Godot's caches and exports, logs.
+build/
+*.work/
+.godot/
+export/
+node_modules/
+*.log
+*.pid
+*.bak
+*.bak-*
+*.part
+
+# Pictures, video and tracks: none belong here (the world tree refuses images too).
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.webp
+*.heic
+*.heif
+*.avif
+*.mp4
+*.mov
+*.avi
+*.gpx
+*.kml
+*.kmz
+
+# Machine and editor files, keys.
+.DS_Store
+Thumbs.db
+.env
+.env.*
+*.pem
+*.key
