@@ -57,15 +57,19 @@ must be in the place's `data/` folder first.
 ## Getting the downloaded data again
 
 The harness's fetch tool reads the recipe and fetches the place's
-OpenStreetMap extract (from Geofabrik) and USGS 3DEP elevation into the
-place's `data/` folder, and writes `sources.json`, `ATTRIBUTION.md` and
-`catalog.json` beside the recipe:
+OpenStreetMap extract (from Geofabrik), its USGS 3DEP elevation and, with
+`--ept`, the survey's lidar point cloud into the place's `data/` folder,
+and writes `sources.json`, `ATTRIBUTION.md` and `catalog.json` beside the
+recipe:
 
 ```sh
 node tools/fetch_place.mjs <places checkout>/<place>/place.json --geofabrik <region> --dry-run
+node tools/fetch_place.mjs <places checkout>/<place>/place.json --geofabrik <region> \
+  --download --max-bytes <limit> [--ept <URL of the survey's ept.json>] [--cache <folder>]
 ```
 
-For now only `--dry-run` runs: real downloads wait for the owner's approval
-of each place (`docs/FETCH.md` in the harness). Each place's own README says
-what its data is, where it came from and anything the fetch tool cannot yet
-get, such as a lidar point cloud.
+Nothing is downloaded without `--download` and a byte limit for that run
+(`docs/FETCH.md` in the harness). A place's `data/` may be a link to a
+folder elsewhere; Git ignores it either way. Each place's own README says
+what its data is, where it came from and anything the fetch tool cannot
+get.

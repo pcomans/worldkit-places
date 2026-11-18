@@ -1,0 +1,82 @@
+{
+  "harness": "98fe9b7c6030ed7681d73f5fd6bcbd06427c2927",
+  "osm": {
+    "downloaded_at": "2026-11-18T20:09:45.119Z",
+    "extract_command": "osmium extract --polygon data/clip.geojson --strategy smart --set-bounds --overwrite --output data/sf-transit-center.osm.pbf <cache>/north-america_us_california_norcal-latest.osm.pbf",
+    "from_cache": true,
+    "md5": "7ed38d98ef8b5527397fe185d612eb54",
+    "md5_url": "https://download.geofabrik.de/north-america/us/california/norcal-261117.osm.pbf.md5",
+    "provider": "geofabrik",
+    "region_bytes": 656319485,
+    "replication_timestamp": "2026-11-17T21:24:30Z",
+    "resolved_url": "https://download.geofabrik.de/north-america/us/california/norcal-261117.osm.pbf",
+    "url": "https://download.geofabrik.de/north-america/us/california/norcal-latest.osm.pbf"
+  },
+  "place_id": "sf-transit-center",
+  "point_cloud": {
+    "area_bbox": [-122.401062666,37.781720882,-122.386433602,37.7932822],
+    "area_parts": {
+      "buildings": [-122.40028300399953,37.7821911004013,-122.38737759929015,37.79266279760089],
+      "decks": [-122.39849193695632,37.78235650881337,-122.38731383037624,37.7904014978341],
+      "terrain": [-122.401062666,37.781720882,-122.386433602,37.7932822]
+    },
+    "bytes": 1177789245,
+    "ept_box": [-13625623.969,4548636.019,-13623995.469,4550264.538],
+    "ept_url": "https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json",
+    "fetched_at": "2026-11-18T21:03:34.203Z",
+    "folder": "data/point-cloud",
+    "hierarchy_files": 40,
+    "nodes": 6304,
+    "nodes_sha256": "cad75d25278f216f196ece873cb982b1f09d96ae646a5955531992dc4a413fcd",
+    "points": 236614687,
+    "provider": "usgs-3dep-ept",
+    "srs": {
+      "horizontal": "3857",
+      "vertical": null
+    }
+  },
+  "terrain": {
+    "bands": [
+      {
+        "bbox": [-122.401062666,37.787766544,-122.386433602,37.7932822],
+        "first_row": 0,
+        "size": [3257,1228]
+      },
+      {
+        "bbox": [-122.401062666,37.78225538,-122.386433602,37.787771036],
+        "first_row": 1227,
+        "size": [3257,1228]
+      },
+      {
+        "bbox": [-122.401062666,37.781720882,-122.386433602,37.782259871],
+        "first_row": 2454,
+        "size": [3257,120]
+      }
+    ],
+    "bbox": [-122.401062666,37.781720882,-122.386433602,37.7932822],
+    "bytes": 35789442,
+    "pixel_deg": 0.000004491576420597607,
+    "provider": "usgs-3dep",
+    "requested_at": "2026-11-18T21:01:15.793Z",
+    "seams": [
+      {
+        "band": 1,
+        "compared": 3257,
+        "max_difference_m": 0.0002,
+        "missing_mismatch": 0
+      },
+      {
+        "band": 2,
+        "compared": 3257,
+        "max_difference_m": 0.0001,
+        "missing_mismatch": 0
+      }
+    ],
+    "size": [3257,2574],
+    "survey": {
+      "acquisition_date": "2023-04-20",
+      "name": "CA_SanFrancisco_B23"
+    },
+    "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=-122.401062666,37.781720882,-122.386433602,37.7932822&bboxSR=4326&imageSR=4326&size=3257,2574&format=tiff&pixelType=F32&noDataInterpretation=esriNoDataMatchAny&interpolation=RSP_BilinearInterpolation&compression=None&f=image"
+  }
+}

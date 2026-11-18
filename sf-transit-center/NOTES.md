@@ -1,0 +1,122 @@
+# Transit center and Rincon Hill: what the first builds found
+
+Round 1, 2026-11-18, harness `phase3a/second-place` (98fe9b7), rules
+unchanged: no limit tuned, no accept, decision or piece filed. World
+coordinates are `x, z` (east, south) in metres from the place's origin.
+Pictures (not in Git) are in `world-harness-data/second-place/shots/`
+(`lidar/` and `map-only/`); builds in `.../second-place/builds/`.
+
+## The two builds
+
+Both `build-slice.mjs --grade`, 20 cells, 193 tile files, about 360 s and
+3.3 to 3.5 GB peak each on an M1 Pro.
+
+| | map only | with the point cloud |
+|---|---|---|
+| roofs | 401 buildings: 316 from a `height` tag, 27 from `building:levels` × 3 m, 58 the 6 m default guess | 401 measured; 24 drawn with the survey's height (15 replacing the default guess, 7 differing from the map by over 1 m, 2 stepped); 377 keep the map's (325 because the measurement is not trusted, 45 agree within 1 m, 5 stepped, 2 newer than the survey); 42 still the 6 m guess |
+| decks (36 structure ways) | 27 a guess, 9 not drawn, 24 unsupported | 25 measured, 1 a guess, 1 on the ground, 9 not drawn, 25 unsupported |
+| drive check (28 bridges) | 0 pass, 19 fail, 9 not drawn | 1 pass, 17 fail, 10 not drawn |
+| the build fails on | 29 reasons | 30 reasons |
+| ground check | levels 0 and 1: 2 open edges, 1 T-junction | the same |
+| buildings lifted (never buried) | 23 of 401 | 23 of 401 |
+
+Failing reasons (both builds): 5 roads moved past the 2 m limit (up to
+3.8 m), 10 `ground_moved_too_far` (up to 4.5 m), 5 (map only) or 6
+retaining walls whose ground is moved past the limit (up to 5.6 m), 3
+tunnel mouths (two of them First and Fremont Streets under the terminal),
+3 `road_under_structure` (no open ground), the gate on the shipped roads
+(181 grade-change readings and 16 crossfall readings over the place's
+limits; 4 readings past the drivable bounds, on w27772070 and w468201421,
+grade change 1.135 against 0.3), and the ground check.
+
+Roof trust flags over the 401 measured buildings: overhang 315, stepped
+199, two levels 184, low roof 11, few points 2, low coverage 3, mostly
+ground 3, tiny outline 3. The survey's ground against the terrain: median
+−0.002 m, 5th to 95th percentile −0.10 to +0.10 m; the EPT copy's GPS times
+are undated, so the flight day was not checked.
+
+## What looks or drives wrong, worst first
+
+Each with a picture and the cause as far as it is known; a cause marked
+*guess* is not confirmed.
+
+1. **The bus ramp and the terminal's bus deck are not drawn at all.**
+   Every `highway=busway` way draws nothing (classify.mjs has no class
+   for it): the 9 bridge ways of the ramp from the terminal over Howard and
+   Folsom to the bridge, and the terminal's elevated bus lanes. The survey
+   measures a built deck at nearly every station of them. The drive check
+   lists them as "not drawn: highway=busway is drawn as nothing" and then
+   says "the map says it is not finished", which is false (that text is
+   meant for `highway=construction`). Pictures: `lidar/busramp-top.png`,
+   `lidar/overview-se.png`. Not one of the study's 14 spots.
+2. **Streets run into the terminal's wall.** The terminal (w542375290,
+   `building=transportation`, 30 m, `layer=-1`) is drawn as one solid box
+   from the ground, but First and Fremont Streets and the bus lanes pass
+   under it (`tunnel=building_passage`). The build treats them as tunnels:
+   "the tunnel is not drawn, the ground road ends square at its mouth"
+   (tunnel_mouth w175507524 and w619378862, failing the build), and the
+   box stands across the road, so a car meets a wall.
+   Pictures: `lidar/first-st-under-terminal.png`, `lidar/terminal-top.png`.
+   Cause: one box a building, to the ground (study spot 6); a building
+   over a passage is not modelled.
+3. **The roof measurements are mostly thrown away.** 325 of 401 roofs are
+   "not trusted", 315 of them flagged as overhung: in dense downtown a
+   tower's walls, setbacks and neighbours put returns more than 5 m over a
+   cell's lowest. The trust rules were fitted on the first place (low
+   buildings, few towers). The tallest (w431972186) keeps the map's 326 m
+   (its crown); the survey reads its roof at about 280 m and its top at
+   293 m over the ground. Pictures: `lidar/overview-se.png`,
+   `lidar/tallest-se.png`. Study spot 4.
+4. **Stacked and crossing ramps collide.** The drive check's commonest
+   failures are slabs running through each other (`through`, 8 bridges)
+   and steps onto a deck (13): the I-80 approach, its ramps and the
+   streets beside them stack two and three levels. Without the survey the
+   guessed decks also stand in jagged spikes where they meet
+   (`map-only/overview-se.png`, centre). Pictures:
+   `lidar/freeway-ramps-top.png`, `lidar/freeway-ramps-se.png`,
+   `lidar/motorway-drop.png` (the high approach deck ends in mid air,
+   upper left). Study spot 5 (stacked decks are not separated).
+5. **Steep streets, walls and grading limits.** The place's default
+   grading (`grade_change` 0.1) fails 181 readings, and the fit cuts the
+   ground up to 5.6 m beside retaining walls (Saint Francis Place,
+   w8919206, beside wall w1105933679; a service road w1116462967 beside
+   wall w1116462968). Green earth cliffs stand at the end of Saint Francis
+   Place. The steepest streets on the survey: Saint Francis Place 17.8 %,
+   First Street's service lane 17.8 %, Rincon Street 15.6 %. Pictures:
+   `lidar/steep-stfrancis.png`, `lidar/steep-rincon.png`. Study spot 7
+   (*guess*: the steep-city setting of 0.2 to 0.25 would remove much of it;
+   not tried, it is the owner's call).
+6. **A crack in the ground mesh.** Levels 0 and 1 have 2 open edges and
+   a T-junction on a quarter line at world (−451.6, 139.1), across a road
+   in cell 849VQJP2. Picture: `lidar/tjunction-top.png` (the few bright
+   specks in the middle). Cause unknown (*guess*: the quarters on either
+   side of the line disagree on one vertex of a road's edge).
+7. **The far levels stopped the build.** A block (x2, x4) of the far
+   levels reaches cells beyond the place, where an inland place without a
+   water level has no height; a street running on into them stopped the
+   build. Fixed in the harness (98fe9b7, far-mesh.mjs). Study spot 8 (one
+   sea level assumed everywhere).
+8. **Not checked, flagged:** the game's water plane and reset height come
+   from `water_level`, 0 when a place gives none; this place's terrain
+   goes down to −8 m (under buildings near world 292, −213, not visible
+   in the pictures). The tower of 326 m is above the 200 m shadow pancake
+   (study spot 13); its shadow was not inspected.
+
+## The study's 14 hard-wired spots
+
+Bit: 4 (roof constants), 5 (stacked decks), 6 (one box a building), 7
+(grading defaults), 8 (no water level: the far levels stopped), 11 (the
+fetch: the export limit was wrong, `-latest` redirects, no point-cloud
+step; all fixed), 12 (a new world tree and word list were needed; done).
+Did not bite here: 1 (metres), 2 (WKT present), 3 (datum checks passed),
+9 (the catalog date was the flight day), 10 (one survey for both).
+Not checked: 13 (shadows), 14 (projection, NAD83 read as WGS84).
+
+## Downloads
+
+All through the harness's fetch tool except a few probes of the export
+limit with curl (about 130 MB, same request with smaller sizes):
+the Geofabrik region file once (656 MB), the terrain four times (about
+36 MB each with its index; once the export failed whole, once a band
+failed), the EPT nodes once (1.18 GB). About 2.1 GB in all, under the
+3 GB limit.
