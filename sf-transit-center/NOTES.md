@@ -13,7 +13,7 @@ Both `build-slice.mjs --grade`, 20 cells, 193 tile files, about 360 s and
 
 | | map only | with the point cloud |
 |---|---|---|
-| roofs | 401 buildings: 316 from a `height` tag, 27 from `building:levels` × 3 m, 58 the 6 m default guess | 401 measured; 24 drawn with the survey's height (15 replacing the default guess, 7 differing from the map by over 1 m, 2 stepped); 377 keep the map's (325 because the measurement is not trusted, 45 agree within 1 m, 5 stepped, 2 newer than the survey); 42 still the 6 m guess |
+| roofs | 401 buildings: 316 from a `height` tag, 27 from `building:levels` × 3 m, 58 the 6 m default guess | 401 measured; 24 drawn with the survey's height (15 replacing the default guess, 8 differing from the map by over 1 m, 1 a stepped roof with no height in the map); 377 keep the map's (325 because the measurement is not trusted, 45 agree within 1 m, 5 stepped, 2 newer than the survey); 42 still the 6 m guess |
 | decks (36 structure ways) | 27 a guess, 9 not drawn, 24 unsupported | 25 measured, 1 a guess, 1 on the ground, 9 not drawn, 25 unsupported |
 | drive check (28 bridges) | 0 pass, 19 fail, 9 not drawn | 1 pass, 17 fail, 10 not drawn |
 | the build fails on | 29 reasons | 30 reasons |
@@ -64,10 +64,20 @@ Each with a picture and the cause as far as it is known; a cause marked
    tower's walls, setbacks and neighbours put returns more than 5 m over a
    cell's lowest. The trust rules were fitted on the first place (low
    buildings, few towers). The tallest (w431972186) keeps the map's 326 m
-   (its crown); the survey reads its roof at about 280 m and its top at
-   293 m over the ground. Pictures: `lidar/overview-se.png`,
+   (its crown); the survey reads its roof at 279.9 m and its top at
+   293.0 m. Those are over the outline's lowest ground (4.8 m above sea
+   level; derive-heights.mjs subtracts it from each return before the
+   median), not above sea level. Pictures: `lidar/overview-se.png`,
    `lidar/tallest-se.png`. Study spot 4.
-4. **Stacked and crossing ramps collide.** The drive check's commonest
+4. **Survey roofs that cut towers down.** Two of the 8 buildings drawn at
+   the survey's height because it differs from the map's by over 1 m lose
+   most of their height: w260318171, tagged 93 m, drawn at 16.8 m (its
+   top 18.2 m), and w288716389, tagged 40 m, drawn at 10.5 m (top 10.6 m).
+   Both pass every trust rule. Unexplained: the outline may be a podium
+   under a tower mapped as another outline, or the tower may be newer
+   than the survey (2023-04-20); neither is checked. Not changed: the rule
+   stands this round.
+5. **Stacked and crossing ramps collide.** The drive check's commonest
    failures are slabs running through each other (`through`, 8 bridges)
    and steps onto a deck (13): the I-80 approach, its ramps and the
    streets beside them stack two and three levels. Without the survey the
@@ -76,7 +86,19 @@ Each with a picture and the cause as far as it is known; a cause marked
    `lidar/freeway-ramps-top.png`, `lidar/freeway-ramps-se.png`,
    `lidar/motorway-drop.png` (the high approach deck ends in mid air,
    upper left). Study spot 5 (stacked decks are not separated).
-5. **Steep streets, walls and grading limits.** The place's default
+6. **The freeway floats, cut off at the box's edge.** The bridge's
+   approach deck runs out over the place's edge high in the air and stops
+   there, with nothing under it and no ground beyond: the place is cut
+   to its box and the deck is drawn only inside it. Pictures:
+   `lidar/motorway-drop.png` (upper left), `lidar/overview-se.png` (right
+   edge). Not one of the study's 14 spots.
+7. **An inland place in open sea.** Every overview shows the place as an
+   island in sea to the horizon: the place gives no `water_level_m`, the
+   game draws its water plane at 0 m (`water_level` 0 when none is given)
+   and nothing of the city beyond the box. Pictures:
+   `lidar/overview-se.png`, `map-only/overview-se.png`,
+   `lidar/motorway-drop.png`. Study spot 8 (one sea level assumed).
+8. **Steep streets, walls and grading limits.** The place's default
    grading (`grade_change` 0.1) fails 181 readings, and the fit cuts the
    ground up to 5.6 m beside retaining walls (Saint Francis Place,
    w8919206, beside wall w1105933679; a service road w1116462967 beside
@@ -86,26 +108,28 @@ Each with a picture and the cause as far as it is known; a cause marked
    `lidar/steep-stfrancis.png`, `lidar/steep-rincon.png`. Study spot 7
    (*guess*: the steep-city setting of 0.2 to 0.25 would remove much of it;
    not tried, it is the owner's call).
-6. **A crack in the ground mesh.** Levels 0 and 1 have 2 open edges and
+9. **A crack in the ground mesh.** Levels 0 and 1 have 2 open edges and
    a T-junction on a quarter line at world (−451.6, 139.1), across a road
    in cell 849VQJP2. Picture: `lidar/tjunction-top.png` (the few bright
    specks in the middle). Cause unknown (*guess*: the quarters on either
    side of the line disagree on one vertex of a road's edge).
-7. **The far levels stopped the build.** A block (x2, x4) of the far
+10. **The far levels stopped the build.** A block (x2, x4) of the far
    levels reaches cells beyond the place, where an inland place without a
    water level has no height; a street running on into them stopped the
-   build. Fixed in the harness (98fe9b7, far-mesh.mjs). Study spot 8 (one
-   sea level assumed everywhere).
-8. **Not checked, flagged:** the game's water plane and reset height come
-   from `water_level`, 0 when a place gives none; this place's terrain
-   goes down to −8 m (under buildings near world 292, −213, not visible
-   in the pictures). The tower of 326 m is above the 200 m shadow pancake
-   (study spot 13); its shadow was not inspected.
+   build. Fixed in the harness (98fe9b7, far-mesh.mjs; after review
+   limited to boundaries of the pad cells alone, which gives the same
+   tiles). Study spot 8 (one sea level assumed everywhere).
+11. **Not checked, flagged:** the game also resets a fallen player or car
+   at `water_level` − 3 m, and this place's terrain goes down to −8 m
+   (under buildings near world 292, −213); whether anything there falls
+   below the reset was not tried. The tower of 326 m is above the 200 m
+   shadow pancake (study spot 13); its shadow was not inspected.
 
 ## The study's 14 hard-wired spots
 
 Bit: 4 (roof constants), 5 (stacked decks), 6 (one box a building), 7
-(grading defaults), 8 (no water level: the far levels stopped), 11 (the
+(grading defaults), 8 (no water level: the far levels stopped, and the
+place stands in open sea), 11 (the
 fetch: the export limit was wrong, `-latest` redirects, no point-cloud
 step; all fixed), 12 (a new world tree and word list were needed; done).
 Did not bite here: 1 (metres), 2 (WKT present), 3 (datum checks passed),
