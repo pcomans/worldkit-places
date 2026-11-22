@@ -1,34 +1,35 @@
 {
-  "harness": "98fe9b7c6030ed7681d73f5fd6bcbd06427c2927",
+  "harness": "7fcd83d9a5ad7e25f83fb1da90431d4ed8a8eb3c",
   "osm": {
     "downloaded_at": "2026-11-18T20:09:45.119Z",
-    "extract_command": "osmium extract --polygon data/clip.geojson --strategy smart --set-bounds --overwrite --output data/sf-transit-center.osm.pbf <cache>/north-america_us_california_norcal-latest.osm.pbf",
+    "extract_command": "osmium extract --polygon data/clip.geojson --strategy smart --set-bounds --overwrite --output data/sf-transit-center.osm.pbf <cache>/norcal-261117.osm.pbf",
     "from_cache": true,
     "md5": "7ed38d98ef8b5527397fe185d612eb54",
-    "md5_url": "https://download.geofabrik.de/north-america/us/california/norcal-261117.osm.pbf.md5",
+    "md5_url": "https://download.geofabrik.de/north-america/us/california/norcal/norcal-261117.osm.pbf.md5",
     "provider": "geofabrik",
     "region_bytes": 656319485,
     "replication_timestamp": "2026-11-17T21:24:30Z",
-    "resolved_url": "https://download.geofabrik.de/north-america/us/california/norcal-261117.osm.pbf",
-    "url": "https://download.geofabrik.de/north-america/us/california/norcal-latest.osm.pbf"
+    "resolved_url": "https://download.geofabrik.de/north-america/us/california/norcal/norcal-261117.osm.pbf",
+    "url": "https://download.geofabrik.de/north-america/us/california/norcal/norcal-latest.osm.pbf"
   },
   "place_id": "sf-transit-center",
   "point_cloud": {
-    "area_bbox": [-122.401062666,37.781720882,-122.386433602,37.7932822],
+    "area_bbox": [-122.401062666,37.779421195,-122.386433602,37.7932822],
     "area_parts": {
-      "buildings": [-122.40028300399953,37.7821911004013,-122.38737759929015,37.79266279760089],
-      "decks": [-122.39849193695632,37.78235650881337,-122.38731383037624,37.7904014978341],
-      "terrain": [-122.401062666,37.781720882,-122.386433602,37.7932822]
+      "buildings": [-122.40028300399953,37.779827498141486,-122.38737759929015,37.79266279760089],
+      "decks": [-122.40004125470973,37.77984793090307,-122.38731383037624,37.7904014978341],
+      "terrain": [-122.401062666,37.779421195,-122.386433602,37.7932822]
     },
-    "bytes": 1177789245,
-    "ept_box": [-13625623.969,4548636.019,-13623995.469,4550264.538],
+    "bytes": 1312997518,
+    "credit": "U.S. Geological Survey, 3D Elevation Program (3DEP): the survey's classified lidar points, from the Entwine Point Tiles copy on the USGS 3DEP public bucket (AWS Open Data). USGS data is in the public domain; please credit \"U.S. Geological Survey, 3D Elevation Program (3DEP)\" and the survey.",
+    "ept_box": [-13625623.969,4548312.117,-13623995.469,4550264.538],
     "ept_url": "https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json",
-    "fetched_at": "2026-11-18T21:03:34.203Z",
+    "fetched_at": "2026-11-21T18:53:04.686Z",
     "folder": "data/point-cloud",
-    "hierarchy_files": 40,
-    "nodes": 6304,
-    "nodes_sha256": "cad75d25278f216f196ece873cb982b1f09d96ae646a5955531992dc4a413fcd",
-    "points": 236614687,
+    "hierarchy_files": 46,
+    "nodes": 7008,
+    "nodes_sha256": "0b7b786d36c1112150746ab22ab6b8756e43c5a341e8fa6d44bc35e1570aa99b",
+    "points": 265774421,
     "provider": "usgs-3dep-ept",
     "srs": {
       "horizontal": "3857",
@@ -48,16 +49,16 @@
         "size": [3257,1228]
       },
       {
-        "bbox": [-122.401062666,37.781720882,-122.386433602,37.782259871],
+        "bbox": [-122.401062666,37.779421195,-122.386433602,37.782259871],
         "first_row": 2454,
-        "size": [3257,120]
+        "size": [3257,632]
       }
     ],
-    "bbox": [-122.401062666,37.781720882,-122.386433602,37.7932822],
-    "bytes": 35789442,
+    "bbox": [-122.401062666,37.779421195,-122.386433602,37.7932822],
+    "bytes": 42606018,
     "pixel_deg": 0.000004491576420597607,
     "provider": "usgs-3dep",
-    "requested_at": "2026-11-18T21:01:15.793Z",
+    "requested_at": "2026-11-21T18:49:12.686Z",
     "seams": [
       {
         "band": 1,
@@ -72,11 +73,11 @@
         "missing_mismatch": 0
       }
     ],
-    "size": [3257,2574],
+    "size": [3257,3086],
     "survey": {
       "acquisition_date": "2023-04-20",
       "name": "CA_SanFrancisco_B23"
     },
-    "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=-122.401062666,37.781720882,-122.386433602,37.7932822&bboxSR=4326&imageSR=4326&size=3257,2574&format=tiff&pixelType=F32&noDataInterpretation=esriNoDataMatchAny&interpolation=RSP_BilinearInterpolation&compression=None&f=image"
+    "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=-122.401062666,37.779421195,-122.386433602,37.7932822&bboxSR=4326&imageSR=4326&size=3257,3086&format=tiff&pixelType=F32&noDataInterpretation=esriNoDataMatchAny&interpolation=RSP_BilinearInterpolation&compression=None&f=image"
   }
 }

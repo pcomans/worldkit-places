@@ -23,9 +23,6 @@ Elevation Program". The exact request and its date are in sources.json.
 
 ## Lidar point cloud
 
-U.S. Geological Survey, 3D Elevation Program (3DEP): the survey's
-classified lidar points, from the Entwine Point Tiles copy on the USGS 3DEP
-public bucket (AWS Open Data), https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json. USGS data is in the
-public domain; please credit "U.S. Geological Survey, 3D Elevation Program
-(3DEP)" and the survey. The nodes fetched, their area and the date are in
-sources.json.
+U.S. Geological Survey, 3D Elevation Program (3DEP): the survey's classified lidar points, from the Entwine Point Tiles copy on the USGS 3DEP public bucket (AWS Open Data). USGS data is in the public domain; please credit "U.S. Geological Survey, 3D Elevation Program (3DEP)" and the survey.
+Copy fetched: https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json. The nodes fetched, their area and the
+date are in sources.json.

@@ -144,3 +144,85 @@ the Geofabrik region file once (656 MB), the terrain four times (about
 36 MB each with its index; once the export failed whole, once a band
 failed), the EPT nodes once (1.18 GB). About 2.1 GB in all, under the
 3 GB limit.
+
+## The south row added (2026-11-21)
+
+Owner-approved ("Grow both", 2026-11-21): the place grows by its south
+row, `849VQJJ2+` to `849VQJJ6+` (lat 37.7800 to 37.7825), to 5 × 5 cells,
+so that one aligned 4 × 4 block, `849VQJJ2-x4` (rows J, M, P, Q; columns
+2 to 5: the terminal, the bus ramp and all five deck cells), is whole for
+the world test, which repeats such a block. Only `clip_polygon`'s south
+edge moved (37.7825 to 37.78); origin and spawn are unchanged.
+
+Fetched and built with harness branch `fix/fetch-pin-and-sea-cell` at
+7fcd83d (not `main`): its fetch takes the map snapshot `sources.json`
+records by its MD5, where `main` follows Geofabrik's "-latest" (a newer
+snapshot) and no longer finds the region under the path recorded here
+(Geofabrik moved it into a `norcal/` folder; the region is now named by
+its index id, `norcal`).
+
+- **Download** (measured): a dry run first, its total about 179,194,737
+  bytes (the terrain counted by its pixels, plus the indexes and
+  checksums read); the download, capped at 190,000,000 bytes, brought
+  181,570,291. The same map snapshot (`norcal-261117.osm.pbf`, MD5
+  7ed38d98…, 2026-11-17T21:24:30Z, from the cache, nothing downloaded for
+  it), the same survey (`CA_SanFrancisco_B23`, the terrain export locked to
+  its 1 raster) and the same EPT copy. The terrain, exported again whole:
+  3257 × 3086 px, 42.6 MB, three bands, seams 0.2 and 0.1 mm. The point
+  cloud: 704 new EPT nodes (135.2 MB); 7008 nodes, 265.8 M points in all.
+- **Catalog**: 401 → 617 buildings; every earlier unit unchanged.
+- **Derive steps** (`derive-heights.mjs`, `derive-decks.mjs`, same
+  harness): 617 buildings measured. Every earlier per-cell roof
+  measurement is unchanged (only each file's run-wide checks and digest
+  changed); the squares holding buildings across cells kept every earlier
+  entry and gained the new ones. Decks: 42 structure ways (36 before); the
+  ways crossing the old south edge gained stations south of it (every
+  earlier station kept), 5 gained a different `beyond`, 6 ways are new
+  (w1417055809, w1417055815, w31609103, w394443187, w510583844, w8915062).
+- **The car's start**: the build's default start cell is the middle of its
+  sorted cell list, which moved from `849VQJQ2` to `849VQJP4` with the new
+  cells. The build was run with `--start=849VQJQ2` (README, Building it).
+  Not a fault fixed here: noted for the harness.
+
+### The build, before and after
+
+`build-slice.mjs --grade --start=849VQJQ2`, harness 7fcd83d. Before: the
+same harness on the 5 × 4 place (its tiles byte-identical with `main`'s,
+run times aside).
+
+| | 5 × 4 (before) | 5 × 5 (after) |
+|---|---|---|
+| cells, tiles | 20, 193 | 25, 238 |
+| the build fails on | 32 reasons | 33 reasons |
+| todo.json failing items | 26 | 27 |
+| unsolved: bridge_end | 16 | 19 |
+| unsolved: retaining_wall | 28 | 31 |
+| unsolved: road_under_structure | 43 | 55 |
+| unsolved: road_moved_too_far, ground_moved_too_far, tunnel_mouth | 7, 10, 21 | 7, 10, 21 |
+| drive check (bridges) | 28: 1 pass, 25 fail, 2 not drawn | 33: 1 pass, 30 fail, 2 not drawn |
+| buildings lifted (never buried) | 23 | 26 |
+| ground check, levels 0 and 1 | 2 open edges, 1 T-junction | the same, the same spot (world −451.6, 139.1, cell 849VQJP2) |
+| complete aligned 4 × 4 blocks | none (`849VQJJ2-x4` 12 of 16) | `849VQJJ2-x4`, 16 of 16 cells, every level |
+
+New failing items:
+
+- `road_moved_too_far:w111550911`: its centre line moves 3.282 m off the
+  ground the fit reads, at world 148.3, 898.9, at the new south edge.
+- `road_under_structure:w1378950381:w617730080` (cell `849VQJJ3`): graded
+  on its own grade for 4.5 m under the ramp w617730080, the survey there
+  not read.
+
+Gone: `road_moved_too_far:w8920077` (3.827 m at world −86.3, 644.0): the
+ground south of the old edge is now the place's.
+
+New unsolved items (not failing): bridge ends of w1417055809,
+w1417055815, w31609103 and the I-80 approach w8915062; road-under-structure
+stretches under w28825281, w394443187, w510583844, w8915062 and
+w617730080; retaining walls w1316953355, w1316953358 (a suspected wall
+under a hedge) and w386661654. The bridge end of w8921938 is no longer
+listed. None of these is fixed; no per-place correction was added.
+
+The world tree's generated lists (`open.json`, `summary.json`) in this
+folder are from the first builds; the next build with the tree rewrites
+them. Pictures: none taken for this round; the owner looks at the grown
+place.
