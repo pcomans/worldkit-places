@@ -814,3 +814,77 @@ whole as `pieces.bak-2026-11-14-world-tree/`; these notes' backup is
   user photospheres inside the tunnel, Aug 2019) disagree.
 - The build writes `open.json`/`open.md` for every cell it builds and
   `summary.json`/`summary.md` for 849VRJ, 849V and the root into the tree.
+
+## Sea cell 849VRJCC (2026-11-23, worldkit aefaa89)
+
+`place.json` lists one sea cell, `"sea_cells": ["849VRJCC"]` (harness
+docs/PLACE.md, `sea_cells`). Why: the cell is open water south-west of
+Treasure Island with no land in it, so no outline covers it and it was not
+built; it is the one cell missing from the 4 × 4 block 849VRJCC-x4, and
+listing it makes that block whole (owner, 2026-11-22). The build makes it
+the water at the place's level (−1.08 m) and nothing else, at every level.
+
+**The map extract was cut again, offline.** A place with sea cells needs
+`data/clip.geojson` beside `place.json`: the polygon the extract was cut to
+(the outline and the sea cell) and the extract's SHA-256 (`extract_sha256`).
+The extract this place had (`4cf17ab6…c2c1`, `sources/osm-and-terrain.md`)
+was a box cut and has no such record. The map snapshot cannot be fetched
+again: it is an OSM API map call of 2026-08-28, and the API serves today's
+map. So the extract was cut again from the snapshot kept on disk
+(`treasure-island/data/osm/treasure-island-2026-08-27.osm`, SHA-256
+`3b6f6af31a1c82de3fa51fcbc02fe7e3723fdb629c948ae6523ef46c157b4549`, the
+recorded `3b6f6af3…4549`), with the harness's own fetch functions at
+aefaa89 (`clipGeoJson` and `osmPlan`'s `osmium extract --polygon
+data/clip.geojson --strategy smart --set-bounds`, then the record rewritten
+with the extract's SHA-256, as the fetch does), without the network. The
+new extract is SHA-256
+`3b19b3182607d43140a20666eb20a33efe7179bb2ebaa5824409bb076dbec943`
+(280,890 bytes); the record's `extract_sha256` is the same. Against the
+box cut it holds nothing new or changed; it lacks 364 objects (292 nodes,
+68 ways, 4 relations) outside the outline and the sea cell: marina and
+Coast Guard piers and their private gangways, the ferry terminal's
+pontoon, ferry route and footways off the gangway, the Bay Bridge's tower
+footprints and cable-stayed deck pieces off Yerba Buena Island, the three
+rock islets, a breakwater, the Transbay Tube outline, and one private
+service road (w484287787).
+
+**Measured effect of the re-cut on the place's edges** (the place built
+with and without the sea cell at harness aefaa89, tile by tile; only the
+re-cut changes these, the sea cell is far from both):
+
+- The private service road w484287787 lies just outside the outline; its
+  drawn width reached in. It is gone: 12 triangles fewer (road 8 → 2,
+  terrain 8 → 2) in 849VRJCP-se at levels 0 and 1 and in 849VRJCP at
+  level 2, at x 627.2–628.0, z 330.3–332.0; the coarse tiles 849VRJCP-x2
+  (level 3) and 849VRJCJ-x4 (level 4) lose 2 triangles each there.
+- The ferry gangway w1036802527 (a 6 m guessed deck at the place's edge,
+  849VRJ8H+M3) lost the ways it met outside the place (the terminal's
+  pontoon and its footways). Its inner end, joined to w1222514694, stays at
+  4.068 m; its outer end at x −132.83, z 786.70 moved from 3.762 m (sloped
+  towards the ways outside) to 4.068 m (level), 1.794 m over the ground
+  instead of 1.488 m; its steepest grade 0.076 → 0.025. The tiles that
+  carry the deck change only in it: 849VRJ8H-nw (levels 0, 1), 849VRJ8H
+  (2), 849VRJ8G-x2 (3), 849VRJ6C-x4 (4).
+- Eleven deck records `not drawn: it lies outside the place` (the marina
+  gangways w1222505181 and w1222523119 to w1222523126, the Coast Guard's
+  w864132645 and w864132649) are no longer listed: those ways are not in
+  the extract. Nothing drawn changes with them.
+
+The sea cell's own tiles (849VRJCC-ne/-nw/-se/-sw at levels 0 and 1,
+849VRJCC at level 2) are new and hold only the water at −1.08 m; the
+coarse tiles that contain it (849VRJCC-x2 at level 3, 849VRJCC-x4 at
+level 4) change only in their water triangles. No other tile changes; the
+neighbouring cells 849VRJCF and 849VRJFC are byte for byte the same. The
+build fails on the same 6 known items as without the sea cell. The survey
+count `no_data_outside_outline` is 124,965 vertices in 16 cells (122,185
+in 15 without): 849VRJCC's margin beyond the block, 4,460, is counted
+under it, and 849VRJFC's drops from 10,676 to 8,996 (its margin inside the
+sea cell is known sea, not counted).
+
+On this machine the extract, `clip.geojson` and the terrain are in
+`world-harness-data/first-place-sea-cell/data/` (this folder's `data` is a
+link to it, as Git ignores `data/`); the box-cut extract stays in
+`world-harness-data/ybi/`. The world tree's generated lists were not
+rewritten in Git: a build at aefaa89 rewrites every one of them (harness
+changes since they were written, besides the sea cell's new cell
+849V/RJ/CC), which is left for its own change.

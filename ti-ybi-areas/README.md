@@ -24,12 +24,19 @@ folder's `place.json`.
 
 ## The data it needs
 
-Put these in `data/` before a build (sizes and SHA-256 in
+Put these in `data/` before a build (the terrain's size and SHA-256 in
 `sources/osm-and-terrain.md`):
 
 - `data/ti-ybi-2026-08-27.osm.pbf`: an OpenStreetMap extract of a frozen
   snapshot taken on 2026-08-28 (map call of the OSM API), not a Geofabrik
-  file.
+  file. Since the sea cell (NOTES.md, Sea cell 849VRJCC) it is the extract
+  cut to the outline and the sea cell, SHA-256
+  `3b19b3182607d43140a20666eb20a33efe7179bb2ebaa5824409bb076dbec943`
+  (280,890 bytes), not the box cut `sources/osm-and-terrain.md` lists
+  (`4cf17ab6…c2c1`).
+- `data/clip.geojson`: the polygon that extract was cut to and its SHA-256
+  (`extract_sha256`), which the build reads for a place with sea cells
+  (harness `docs/PLACE.md`, `sea_cells`). It is written with the extract.
 - `data/ti-ybi-usgs-3dep-1m-2023.tif`: USGS 3DEP 1 m elevation of the
   2023 survey `CA_SanFrancisco_B23`, a mosaic of two exports on one pixel
   grid.
@@ -65,6 +72,8 @@ The harness cannot fetch this place's data yet:
   lock it to the same survey.
 - It fetches no point cloud.
 
-Until then, copy the two data files from a machine that has them, check
-them against the SHA-256 in `sources/osm-and-terrain.md`, and get the
-point cloud by the steps in `sources/lidar.md`.
+Until then, copy the data files from a machine that has them, check
+them against the SHA-256 above and in `sources/osm-and-terrain.md`, and get
+the point cloud by the steps in `sources/lidar.md`. The extract and its
+`clip.geojson` can also be cut again offline from the frozen snapshot (NOTES.md,
+Sea cell 849VRJCC); the snapshot itself cannot be fetched again.
