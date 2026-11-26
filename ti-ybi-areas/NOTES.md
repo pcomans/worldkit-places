@@ -938,3 +938,42 @@ Not rebuilt: the place and its demo stages are built again only when the
 harness branch lands (world/sea-cells: `sea_area`); a build of this place
 at the harness's main refuses this file (`sea_area` is a field it does not
 know), and the harness branch refuses the old file (`sea_cells`).
+
+## Rebuilt on the new map (2026-11-26, worldkit f7c2199)
+
+The whole place built once on the extract `ti-ybi-norcal-261117.osm.pbf`
+with its sea area, after the derive steps were run again on it (the 2023
+point cloud on disk, nothing downloaded). Against the build on the old map
+(demo-2's last stage, harness left-column at an earlier commit); evidence
+and tools in world-harness-data/world-test-plan/rebuild-first/, the faults
+by kind and cell in world-harness-data/scale-plan/issues/first-place-261117.md.
+
+- Derived inputs: 303 roofs (2 new: w1562993807, w1562993808; 3 measured
+  again for a new outline: w34313520, w291189013, w1473253276; 298 the
+  same, byte for byte); 32 deck records (2 new, the footways w1562993841
+  and w1562993844, which the survey shows on the ground; 30 the same).
+- Cells: 61 full, as before; the sea area finds 849VRJCC sea (0 shore,
+  land, undecided, touched or refused).
+- Buildings 301 → 303 drawn. The 2 new service buildings on Yerba Buena's
+  east shore (849VRJ7R+F6, +C6) are drawn at the default 6 m: the survey
+  reads roofs of 2.1 and 1.3 m there but at two levels, not trusted.
+  w1249412093 (849VRJ9H+R6) is now drawn 18 m tall from its new
+  `building:levels=6`, while the survey measures 5.0 m (not trusted:
+  5.5 % overhung): a map conflict to look at.
+- Roads and paths: 656 → 708 ways classified, 289 → 304 graded. Spots 84 →
+  86: new `ground_moved_too_far:w1557792788` (a service road added on the
+  south of Treasure Island, 2.171 m, fails the build),
+  `road_under_structure:w1562993809:w1000067342` (0.053 m),
+  `retaining_wall:w1562993806` (0 m); `retaining_wall:w1252737759` gone
+  (its fence re-drawn); `w8920387` split, its two spots now under
+  w1562993797 at the same sizes.
+- Build checks: 6 reasons as before, but not the same six:
+  `ground_moved_too_far:w1557792788` new; `retaining_wall:w1370667344`
+  gone (3.665 → 0.511 m: the road w1055870064 beside it re-drawn).
+- Decks and the drive check: the same 20 measured, 2 guessed, 9 not
+  drawn; the same 6 pass and 8 fail with the same criteria; 2 more not
+  drawn (the new footways, on the ground). The re-tagged outline
+  w1000066948 (`man_made=bridge` → `bridge=yes`) is no longer read as a
+  bridge outline; no way or wall depended on it, so nothing drawn changes.
+- The piece yb-east-portal and the decision tunnel_mouth.w50691047.end
+  apply as before (same numbers; no stale decision).
