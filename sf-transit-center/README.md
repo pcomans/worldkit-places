@@ -12,13 +12,19 @@ a new place: see `NOTES.md`.
 ## The box
 
 Whole 8-digit plus-code cells, from `849VQJJ2+` (south-west) to
-`849VQJR6+` (north-east): 5 cells across, 5 up, lon −122.4000 to
-−122.3875, lat 37.7800 to 37.7925. The owner's rough box (lon −122.3985
+`849VQJW5+` (north-east): 5 cells across, 7 up, less the north-east
+corner cell `849VQJW6+` (34 cells), lon −122.4000 to −122.3875, lat
+37.7800 to 37.7975. The two north rows, `849VQJV2+` to `849VQJW6+` (the
+Ferry Building, the Embarcadero and its piers), were added on 2026-11-26
+(owner's request: the Ferry Building's surroundings, connected to
+downtown); `849VQJW6+` is left out because the 2023 survey has no data in
+its north-east part (open bay at the survey's edge: the build refuses it,
+`NOTES.md`, 2026-11-26). The owner's rough box (lon −122.3985
 to −122.3885, lat 37.784 to 37.791) was grown outward to whole cells with
 the fetch tool's `--snap-to-cells` (5 × 4 cells, 2026-11-18), then by its
 south row, `849VQJJ2+` to `849VQJJ6+` (2026-11-21, `NOTES.md`), so that
 the aligned 4 × 4 block `849VQJJ2-x4` (rows J to Q, columns 2 to 5) is
-whole. The origin and spawn stayed where they were. The terminal building
+whole. The origin and spawn stayed where they were (the origin also in 2026-11-26's growth). The terminal building
 (w542375290, `building=transportation`, lon −122.39879 to −122.39495, lat
 37.7876 to 37.79063) and the bus ramp's elevated part to the bridge (lat
 37.7832 to 37.7877) lie inside, and since 2026-11-21 so does the bus-ramp
@@ -81,7 +87,14 @@ south row was added: without it the build takes the middle of its sorted
 cell list, which moved to `849VQJP4` with the five new cells (`NOTES.md`,
 2026-11-21).
 
+To play the build (a place folder, natively; the game's own loader,
+game/README.md):
+
+```sh
+<Godot> --path game -- --slice=<output-dir>
+```
+
 The build writes every tile and then fails on its own checks (29 reasons
 map only, 30 with the measurements in the first builds; 33 for the 5 × 5
-place on 2026-11-21, `NOTES.md`): no accepts or decisions were filed, by
+place on 2026-11-21; 36 for the 34 cells on 2026-11-26, `NOTES.md`): no accepts or decisions were filed, by
 design.

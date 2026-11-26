@@ -1,5 +1,5 @@
 {
-  "harness": "7fcd83d9a5ad7e25f83fb1da90431d4ed8a8eb3c",
+  "harness": "f7c2199c4e7725a863ec914030fc9101435d34a3",
   "osm": {
     "downloaded_at": "2026-11-18T20:09:45.119Z",
     "extract_command": "osmium extract --polygon data/clip.geojson --strategy smart --set-bounds --overwrite --output data/sf-transit-center.osm.pbf <cache>/norcal-261117.osm.pbf",
@@ -14,22 +14,22 @@
   },
   "place_id": "sf-transit-center",
   "point_cloud": {
-    "area_bbox": [-122.401062666,37.779421195,-122.386433602,37.7932822],
+    "area_bbox": [-122.401144185,37.779356772,-122.386353424,37.7982708],
     "area_parts": {
-      "buildings": [-122.40028300399953,37.779827498141486,-122.38737759929015,37.79266279760089],
-      "decks": [-122.40004125470973,37.77984793090307,-122.38731383037624,37.7904014978341],
-      "terrain": [-122.401062666,37.779421195,-122.386433602,37.7932822]
+      "buildings": [-122.40034049790846,37.779827498141486,-122.38737759929015,37.798173701357534],
+      "decks": [-122.40014011397132,37.77984793090307,-122.38731383037624,37.79759760827937],
+      "terrain": [-122.401144185,37.779356772,-122.386353424,37.7982708]
     },
-    "bytes": 1312997518,
+    "bytes": 1621872974,
     "credit": "U.S. Geological Survey, 3D Elevation Program (3DEP): the survey's classified lidar points, from the Entwine Point Tiles copy on the USGS 3DEP public bucket (AWS Open Data). USGS data is in the public domain; please credit \"U.S. Geological Survey, 3D Elevation Program (3DEP)\" and the survey.",
-    "ept_box": [-13625623.969,4548312.117,-13623995.469,4550264.538],
+    "ept_box": [-13625633.043,4548303.044,-13623986.543,4550967.307],
     "ept_url": "https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json",
-    "fetched_at": "2026-11-21T18:53:04.686Z",
+    "fetched_at": "2026-11-26T17:34:36.043Z",
     "folder": "data/point-cloud",
-    "hierarchy_files": 46,
-    "nodes": 7008,
-    "nodes_sha256": "0b7b786d36c1112150746ab22ab6b8756e43c5a341e8fa6d44bc35e1570aa99b",
-    "points": 265774421,
+    "hierarchy_files": 57,
+    "nodes": 8785,
+    "nodes_sha256": "e7c3948593f37e5f3bfbfed979c571db13d44d8190c34e26b168fde3bea7b0f8",
+    "points": 331277018,
     "provider": "usgs-3dep-ept",
     "srs": {
       "horizontal": "3857",
@@ -37,47 +37,79 @@
     }
   },
   "terrain": {
-    "bands": [
+    "area": {
+      "beyond_chunks_m": {
+        "east": 0,
+        "north": 36.2,
+        "south": 0,
+        "west": 0
+      },
+      "chunks_alone": {
+        "pieces": 4,
+        "size": [3293,4138]
+      },
+      "parts": {
+        "buildings": [-579.796,-854.099,560.609,1188.191],
+        "cells": [-549.841,-834.896,549.841,1113.195],
+        "chunks": [-640,-896,640,1152]
+      }
+    },
+    "bbox": [-122.401144185,37.779356772,-122.386353424,37.7982708],
+    "bytes": 60762664,
+    "pieces": [
       {
-        "bbox": [-122.401062666,37.787766544,-122.386433602,37.7932822],
+        "bbox": [-122.401144185,37.793536678,-122.386353424,37.7982708],
+        "first_column": 0,
         "first_row": 0,
-        "size": [3257,1228]
+        "size": [3293,1054]
       },
       {
-        "bbox": [-122.401062666,37.78225538,-122.386433602,37.787771036],
-        "first_row": 1227,
-        "size": [3257,1228]
+        "bbox": [-122.401144185,37.788807048,-122.386353424,37.79354117],
+        "first_column": 0,
+        "first_row": 1053,
+        "size": [3293,1054]
       },
       {
-        "bbox": [-122.401062666,37.779421195,-122.386433602,37.782259871],
-        "first_row": 2454,
-        "size": [3257,632]
+        "bbox": [-122.401144185,37.784077419,-122.386353424,37.78881154],
+        "first_column": 0,
+        "first_row": 2106,
+        "size": [3293,1054]
+      },
+      {
+        "bbox": [-122.401144185,37.779356772,-122.386353424,37.78408191],
+        "first_column": 0,
+        "first_row": 3159,
+        "size": [3293,1052]
       }
     ],
-    "bbox": [-122.401062666,37.779421195,-122.386433602,37.7932822],
-    "bytes": 42606018,
     "pixel_deg": 0.000004491576420597607,
     "provider": "usgs-3dep",
-    "requested_at": "2026-11-21T18:49:12.686Z",
+    "requested_at": "2026-11-26T17:30:45.704Z",
     "seams": [
       {
-        "band": 1,
-        "compared": 3257,
-        "max_difference_m": 0.0002,
-        "missing_mismatch": 0
+        "compared": 3293,
+        "max_difference_m": 0.0001,
+        "missing_mismatch": 0,
+        "piece": 1
       },
       {
-        "band": 2,
-        "compared": 3257,
-        "max_difference_m": 0.0001,
-        "missing_mismatch": 0
+        "compared": 3293,
+        "max_difference_m": 0.0003,
+        "missing_mismatch": 0,
+        "piece": 2
+      },
+      {
+        "compared": 3293,
+        "max_difference_m": 0,
+        "missing_mismatch": 0,
+        "piece": 3
       }
     ],
-    "size": [3257,3086],
+    "size": [3293,4211],
     "survey": {
       "acquisition_date": "2023-04-20",
       "name": "CA_SanFrancisco_B23"
     },
-    "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=-122.401062666,37.779421195,-122.386433602,37.7932822&bboxSR=4326&imageSR=4326&size=3257,3086&format=tiff&pixelType=F32&noDataInterpretation=esriNoDataMatchAny&interpolation=RSP_BilinearInterpolation&compression=None&f=image"
+    "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=-122.401144185,37.779356772,-122.386353424,37.7982708&bboxSR=4326&imageSR=4326&size=3293,4211&format=tiff&pixelType=F32&noData=-999999&noDataInterpretation=esriNoDataMatchAny&interpolation=RSP_BilinearInterpolation&compression=None&f=image"
   }
 }

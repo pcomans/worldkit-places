@@ -226,3 +226,61 @@ The world tree's generated lists (`open.json`, `summary.json`) in this
 folder are from the first builds; the next build with the tree rewrites
 them. Pictures: none taken for this round; the owner looks at the grown
 place.
+
+## The two north rows added (2026-11-26)
+
+Owner's request: the Ferry Building's surroundings, built and connected to
+downtown. The place grows by rows `849VQJV2+` to `849VQJV6+` and
+`849VQJW2+` to `849VQJW6+` (lat 37.7925 to 37.7975), less `849VQJW6+`:
+34 cells. Origin unchanged. Fetched and built with harness `main`
+(f7c2199), worktree `world-harness-worktrees/build-ferry`; evidence,
+builds and pictures in `world-harness-data/world-test-plan/ferry-rows/`
+(`REPORT.md` there has the full fault list).
+
+- **Place file:** `clip_polygon` grown north; `water_level_m: -1.08`
+  added (the bay's level the first place and the 100-cell measurement
+  place state for the same survey; the place now holds bay water). No
+  `sea_area`: the outline takes in every cell, so there is no cell for it
+  to sort.
+- **`849VQJW6+` refused** (measured): the 2023 survey ends in the bay
+  there; the raster has no data over about 4,000 m² of the cell's 77,400 m²
+  (its north-east), and the build refuses no-data on the land: "the
+  terrain raster has no data at 4986 survey vertices the build meshes as
+  land, inside the place's outline and 10 m round it: 849VQJW6+ 4986".
+  The outline leaves the cell out (a notch at the north-east corner).
+- **Download** (measured, the fetch tool with `--max-bytes 200000000`):
+  190,408,182 bytes. Map: the same snapshot `norcal-261117.osm.pbf` from
+  the cache, cut again to the new box (677,778 bytes; 741 buildings, 617
+  before). Terrain: exported again whole, 3293 × 4211 px in 4 pieces,
+  60.8 MB, seams at most 0.3 mm, now asked with `noData=-999999`. Point
+  cloud: 741 EPT nodes downloaded (125.9 MB); 1,036 nodes copied from
+  another author's downtown fetch (`world-test-plan/piers/lidar-downtown`,
+  same EPT, checked by the fetch by size and MD5); 8,785 nodes, 331.3 M
+  points in all.
+- **Derive steps** (harness f7c2199): 741 buildings measured, 71
+  structure ways. The re-exported terrain moved every earlier building's
+  measured ground and roof by at most 6.8 cm (9 of 440 by more than 1 cm):
+  that is the whole change in the earlier cells' `roof-heights.json`.
+- **The pier under the Ferry Building is in the raster** (measured): the
+  fresh export holds the pier w661723975 at a median 3.43 m (no no-data;
+  the 100-cell place's older raster has none there).
+- **Build** `build-slice.mjs --grade --start=849VQJQ2` (main f7c2199,
+  `node --max-old-space-size=20480`): 34 cells, 321 tile files, 649 s wall
+  on a busy machine (load 10 at the start), peak resident 6.8 GB; fails on
+  36 reasons (33 for the 25 cells on 2026-11-21 with an older harness). The
+  ground check passes at every level (the old T-junction in 849VQJP2 is
+  gone). Drive check: 58 bridges, 9 pass, 42 fail, 7 not drawn; 22 passages,
+  17 pass.
+- **What looks wrong in the new rows** (pictures in the evidence folder):
+  the bay inside the outline is unknown ground (magenta), not water (the
+  survey's flattened water, −1.07 m, stands 1 cm above the water level);
+  the Ferry Building (w558731934) stands, drawn as one flat 15 m box (the
+  map's height; no clock tower, building parts are not drawn), on its
+  pier's deck at the survey's 3 m, the deck drawn as unknown ground; the
+  floating gates' gangways run out as lines over nothing; the terminal's
+  canopy (w69707604, `building=roof`) is a solid box; Pier 1's shed runs
+  past the north edge.
+- **The seam to downtown is closed** (measured): tests/slice-check.mjs
+  finds no border mismatch between any tiles at levels 0 to 2 (row R
+  against row V included); its failures are 150 level-4 skirt edges on the
+  east edge of block `849VQJJ6-x4`.
