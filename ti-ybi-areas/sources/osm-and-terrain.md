@@ -26,3 +26,26 @@ that reach YBI (05450305, 05500305, 05500310, 05500315, 05550310). The
 world-harness pipeline at 954a8d0 reads one geographic float32 GeoTIFF only
 (`terrain-raster.mjs`), and TI's graded build used the 1 m 3DEP raster, so the
 trial uses the 1 m raster for both islands. No lidar tile was fetched.
+
+## The map since 2026-11-25: the pinned Geofabrik snapshot
+
+The first place's map is cut from the same Geofabrik snapshot as the second
+place's (owner, 2026-11-25: one pinned snapshot for both), replacing the
+2026-08-27 OSM API snapshot (its raw file, `treasure-island/data/osm/...`,
+was deleted with that folder on 2026-11-25).
+
+| | |
+|---|---|
+| provider | geofabrik |
+| url | https://download.geofabrik.de/north-america/us/california/norcal/norcal-latest.osm.pbf |
+| resolved_url | https://download.geofabrik.de/north-america/us/california/norcal/norcal-261117.osm.pbf |
+| md5 | 7ed38d98ef8b5527397fe185d612eb54 (checked on the cached file, 2026-11-25) |
+| replication_timestamp | 2026-11-17T21:24:30Z (read with `osmium fileinfo`) |
+| region_bytes | 656,319,485 |
+| extract_command | `osmium extract --polygon data/clip.geojson --strategy smart --set-bounds --overwrite --output data/ti-ybi-norcal-261117.osm.pbf <cache>/norcal-261117.osm.pbf` (the harness's `osmPlan`, its record `clipGeoJson`: the union of the outline and the sea area) |
+| extract | `data/ti-ybi-norcal-261117.osm.pbf`, SHA-256 bc00c10ef164aaaab7466cd5000265a10aed562d401a2da638d88338de3331e7, 272,229 bytes |
+| record | `data/clip.geojson` (`extract_sha256` the extract's) |
+
+Cut offline from the cached region file with the harness's functions at
+worldkit branch world/sea-cells 524850e (no network); no `sources.json` is
+written (this place's records are these files). The terrain is unchanged.

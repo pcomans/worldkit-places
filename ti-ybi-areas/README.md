@@ -27,15 +27,16 @@ folder's `place.json`.
 Put these in `data/` before a build (the terrain's size and SHA-256 in
 `sources/osm-and-terrain.md`):
 
-- `data/ti-ybi-2026-08-27.osm.pbf`: an OpenStreetMap extract of a frozen
-  snapshot taken on 2026-08-28 (map call of the OSM API), not a Geofabrik
-  file. Since the sea cell (NOTES.md, Sea cell 849VRJCC) it was the extract
-  cut to the outline and the sea cell, SHA-256
-  `3b19b3182607d43140a20666eb20a33efe7179bb2ebaa5824409bb076dbec943`
-  (280,890 bytes), not the box cut `sources/osm-and-terrain.md` lists
-  (`4cf17ab6…c2c1`). The sea area (NOTES.md, Sea area) needs an extract
-  cut to the outline and the sea area, the block 849VRJCC-x4: that one is
-  not cut yet (the frozen snapshot is gone; see there).
+- `data/ti-ybi-norcal-261117.osm.pbf`: the OpenStreetMap extract, cut
+  offline (2026-11-25) with the harness's own fetch functions from the
+  pinned Geofabrik snapshot `norcal-261117.osm.pbf` (MD5
+  `7ed38d98ef8b5527397fe185d612eb54`, replication 2026-11-17T21:24:30Z,
+  656,319,485 bytes; the second place's snapshot: one pinned snapshot for
+  both places, owner 2026-11-25), to the outline and the sea area (NOTES.md,
+  Sea area; `sources/osm-and-terrain.md`). SHA-256
+  `bc00c10ef164aaaab7466cd5000265a10aed562d401a2da638d88338de3331e7`
+  (272,229 bytes). The map before it (the 2026-08-27 OSM API snapshot, now
+  gone) and what changed: NOTES.md, Sea area.
 - `data/clip.geojson`: the polygon that extract was cut to and its SHA-256
   (`extract_sha256`), which the build reads for a place with a sea area
   (harness `docs/PLACE.md`, `sea_area`). It is written with the extract.

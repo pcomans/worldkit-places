@@ -904,13 +904,37 @@ lies inside the extract's polygon. With the cell alone it does not, and the
 cell is undecided (not built), on both snapshots (measured with the
 harness's classifier, evidence in world-harness-data/world-test-plan/sea-cells/real/).
 
-**The extract has to be cut again.** The polygon is now the outline and the
-block, wider than the extract on disk (`3b19b318…c943`, cut to the outline
-and the cell). The frozen 2026-08-28 snapshot it was cut from
-(`treasure-island/data/osm/...`) was deleted with that folder on
-2026-11-25, so it cannot be cut again from the same map. Checked in a
-scratch copy with the current Geofabrik snapshot (`norcal-261117.osm.pbf`,
-the second place's): 849VRJCC is sea (nothing but water mapped in it; the
-bay's relation's `gnis:feature_id` and `wikimedia_commons` are non-physical
-keys now) and builds. Moving this place to that snapshot changes its map
-everywhere (a newer map), so it is the owner's call, not done here.
+**The extract was cut again, from the pinned snapshot** (owner,
+2026-11-25: the first place moves to the current snapshot,
+`norcal-261117.osm.pbf`, the second place's; `sources/osm-and-terrain.md`).
+The frozen 2026-08-28 snapshot the old extract came from was deleted with
+its folder on 2026-11-25, so the old map cannot be cut again. 849VRJCC is
+sea on the new map (nothing but water mapped in it; the bay's relation's
+`gnis:feature_id` and `wikimedia_commons` are non-physical keys now).
+
+What changed in the map (old extract `3b19b318…c943`, cut to the outline
+and the cell, against the new one, counted by the harness's own reader
+over every object; the full list with ids is in the author's evidence,
+world-harness-data/world-test-plan/sea-cells/real/first-place-mapdiff.tsv):
+
+- Inside the old extract's polygon: added 2 buildings, 41 road objects
+  (ways and nodes: crossings, signals), 40 paths, 32 barriers, 33 ground
+  covers and 28 others; removed 4 road objects (one way), 1 path, 3
+  barriers, 2 ground covers, 4 others; geometry changed for 3 buildings,
+  70 road and 61 path objects, 16 ground covers, 15 barriers, 23 others.
+- Tags that change how something is built: 1 bridge (w1000066948:
+  `man_made=bridge` became `bridge=yes`), 2 buildings (a type, one
+  `building:levels=6` added), 13 roads (surfaces, lanes, a signal became a
+  stop), 30 paths (access, one footway now a path), 4 ground covers (one
+  residential land use now construction), 4 barriers. Address and other
+  tags only: 146 buildings, 166 other objects.
+- Only in the wider polygon (the sea area's block, new): 9 coastline ways
+  (the old extract held none), the bay's relation, 11 others.
+- The world tree's map ids all hold: the decision's way w50691047 and the
+  piece's ways (w11415208, w35536683, w52527662, w643588094) are in the new
+  map with the same geometry and tags.
+
+Not rebuilt: the place and its demo stages are built again only when the
+harness branch lands (world/sea-cells: `sea_area`); a build of this place
+at the harness's main refuses this file (`sea_area` is a field it does not
+know), and the harness branch refuses the old file (`sea_cells`).
