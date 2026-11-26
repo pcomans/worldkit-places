@@ -888,3 +888,29 @@ link to it, as Git ignores `data/`); the box-cut extract stays in
 rewritten in Git: a build at aefaa89 rewrites every one of them (harness
 changes since they were written, besides the sea cell's new cell
 849V/RJ/CC), which is left for its own change.
+
+## Sea area (2026-11-25, harness branch world/sea-cells)
+
+`place.json` states a sea area instead of listing the sea cell (harness
+docs/PLACE.md, `sea_area`): the 4 × 4 block 849VRJCC-x4, whose one cell the
+outline does not cover is 849VRJCC. The build finds the sea cells from the
+map's coastline; on this place that is 849VRJCC alone, as before, so the
+world keeps its 61 cells.
+
+Why the block and not the cell's own rectangle: the build reads which side
+of the coastline a cell is on at the coastline nearest its middle (here
+254 m off, on the island), and only trusts that when the straight way there
+lies inside the extract's polygon. With the cell alone it does not, and the
+cell is undecided (not built), on both snapshots (measured with the
+harness's classifier, evidence in world-harness-data/world-test-plan/sea-cells/real/).
+
+**The extract has to be cut again.** The polygon is now the outline and the
+block, wider than the extract on disk (`3b19b318…c943`, cut to the outline
+and the cell). The frozen 2026-08-28 snapshot it was cut from
+(`treasure-island/data/osm/...`) was deleted with that folder on
+2026-11-25, so it cannot be cut again from the same map. Checked in a
+scratch copy with the current Geofabrik snapshot (`norcal-261117.osm.pbf`,
+the second place's): 849VRJCC is sea (nothing but water mapped in it; the
+bay's relation's `gnis:feature_id` and `wikimedia_commons` are non-physical
+keys now) and builds. Moving this place to that snapshot changes its map
+everywhere (a newer map), so it is the owner's call, not done here.

@@ -29,14 +29,16 @@ Put these in `data/` before a build (the terrain's size and SHA-256 in
 
 - `data/ti-ybi-2026-08-27.osm.pbf`: an OpenStreetMap extract of a frozen
   snapshot taken on 2026-08-28 (map call of the OSM API), not a Geofabrik
-  file. Since the sea cell (NOTES.md, Sea cell 849VRJCC) it is the extract
+  file. Since the sea cell (NOTES.md, Sea cell 849VRJCC) it was the extract
   cut to the outline and the sea cell, SHA-256
   `3b19b3182607d43140a20666eb20a33efe7179bb2ebaa5824409bb076dbec943`
   (280,890 bytes), not the box cut `sources/osm-and-terrain.md` lists
-  (`4cf17ab6…c2c1`).
+  (`4cf17ab6…c2c1`). The sea area (NOTES.md, Sea area) needs an extract
+  cut to the outline and the sea area, the block 849VRJCC-x4: that one is
+  not cut yet (the frozen snapshot is gone; see there).
 - `data/clip.geojson`: the polygon that extract was cut to and its SHA-256
-  (`extract_sha256`), which the build reads for a place with sea cells
-  (harness `docs/PLACE.md`, `sea_cells`). It is written with the extract.
+  (`extract_sha256`), which the build reads for a place with a sea area
+  (harness `docs/PLACE.md`, `sea_area`). It is written with the extract.
 - `data/ti-ybi-usgs-3dep-1m-2023.tif`: USGS 3DEP 1 m elevation of the
   2023 survey `CA_SanFrancisco_B23`, a mosaic of two exports on one pixel
   grid.
