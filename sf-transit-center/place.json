@@ -1,0 +1,41 @@
+{
+  "id": "sf-transit-center",
+  "display_name": "Transit center and Rincon Hill, San Francisco",
+  "origin": {
+    "lon": -122.39375,
+    "lat": 37.7875
+  },
+  "clip_polygon": [
+    [
+      -122.4,
+      37.78
+    ],
+    [
+      -122.3875,
+      37.78
+    ],
+    [
+      -122.3875,
+      37.795
+    ],
+    [
+      -122.39,
+      37.795
+    ],
+    [
+      -122.39,
+      37.7975
+    ],
+    [
+      -122.4,
+      37.7975
+    ]
+  ],
+  "osm": "data/sf-transit-center.osm.pbf",
+  "terrain": "data/terrain.tif",
+  "terrain_grid_m": 1,
+  "chunk_size_m": 128,
+  "terrain_survey": "CA_SanFrancisco_B23",
+  "water_level_m": -1.07,
+  "world": "world"
+}
