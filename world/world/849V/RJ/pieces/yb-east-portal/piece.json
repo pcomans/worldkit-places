@@ -1,0 +1,787 @@
+{
+ "format": "world-harness/piece",
+ "version": 1,
+ "id": "yb-east-portal",
+ "note": "The east portal of the Yerba Buena Island tunnel (I-80 lower deck, OSM w50691047's east end; the trench road w52527662), grey box. Made by make.mjs in this folder; see the place's NOTES.md.",
+ "footprint": [
+  [
+   480.236,
+   1500.348
+  ],
+  [
+   519.238,
+   1534.74
+  ],
+  [
+   541.064,
+   1509.989
+  ],
+  [
+   502.062,
+   1475.597
+  ]
+ ],
+ "max_move_m": 15,
+ "replaces": [
+  "w643588094"
+ ],
+ "touches": [
+  "tunnel_mouth:w11415208:start",
+  "tunnel_mouth:w11415208:end",
+  "tunnel_mouth:w50691047:start",
+  "bridge_end:w35536683",
+  "retaining_wall:w643588094"
+ ],
+ "ground": [
+  {
+   "name": "trench floor and stub floor",
+   "polygon": [
+    [
+     495.057,
+     1505.085,
+     55.915
+    ],
+    [
+     510.433,
+     1518.644,
+     55.915
+    ],
+    [
+     515.228,
+     1513.206,
+     56.176
+    ],
+    [
+     515.027,
+     1511.695,
+     null
+    ],
+    [
+     515.4,
+     1510.857,
+     null
+    ],
+    [
+     515.772,
+     1510.019,
+     null
+    ],
+    [
+     516.145,
+     1509.181,
+     null
+    ],
+    [
+     516.517,
+     1508.343,
+     null
+    ],
+    [
+     517.421,
+     1508.073,
+     null
+    ],
+    [
+     518.325,
+     1507.804,
+     null
+    ],
+    [
+     519.229,
+     1507.535,
+     null
+    ],
+    [
+     520.134,
+     1507.265,
+     null
+    ],
+    [
+     521.038,
+     1506.996,
+     null
+    ],
+    [
+     521.712,
+     1506.447,
+     null
+    ],
+    [
+     522.386,
+     1505.899,
+     null
+    ],
+    [
+     523.06,
+     1505.351,
+     null
+    ],
+    [
+     523.734,
+     1504.802,
+     null
+    ],
+    [
+     524.408,
+     1504.254,
+     null
+    ],
+    [
+     525.082,
+     1503.705,
+     null
+    ],
+    [
+     525.756,
+     1503.157,
+     null
+    ],
+    [
+     526.37,
+     1502.587,
+     null
+    ],
+    [
+     526.983,
+     1502.017,
+     null
+    ],
+    [
+     527.597,
+     1501.447,
+     null
+    ],
+    [
+     528.211,
+     1500.877,
+     null
+    ],
+    [
+     528.824,
+     1500.307,
+     null
+    ],
+    [
+     529.438,
+     1499.738,
+     null
+    ],
+    [
+     528.703,
+     1499.089,
+     null
+    ],
+    [
+     527.967,
+     1498.44,
+     null
+    ],
+    [
+     527.231,
+     1497.792,
+     null
+    ],
+    [
+     526.496,
+     1497.143,
+     null
+    ],
+    [
+     525.76,
+     1496.494,
+     null
+    ],
+    [
+     525.024,
+     1495.845,
+     null
+    ],
+    [
+     524.289,
+     1495.197,
+     null
+    ],
+    [
+     523.553,
+     1494.548,
+     null
+    ],
+    [
+     522.818,
+     1493.899,
+     null
+    ],
+    [
+     522.082,
+     1493.251,
+     null
+    ],
+    [
+     521.346,
+     1492.602,
+     null
+    ],
+    [
+     520.611,
+     1491.953,
+     null
+    ],
+    [
+     519.875,
+     1491.305,
+     null
+    ],
+    [
+     519.14,
+     1490.656,
+     null
+    ],
+    [
+     518.404,
+     1490.007,
+     null
+    ],
+    [
+     517.668,
+     1489.359,
+     null
+    ],
+    [
+     516.933,
+     1488.71,
+     null
+    ],
+    [
+     516.197,
+     1488.061,
+     null
+    ],
+    [
+     515.461,
+     1487.413,
+     null
+    ],
+    [
+     514.726,
+     1486.764,
+     null
+    ],
+    [
+     513.99,
+     1486.115,
+     null
+    ],
+    [
+     513.255,
+     1485.467,
+     null
+    ],
+    [
+     512.519,
+     1484.818,
+     null
+    ],
+    [
+     511.783,
+     1484.169,
+     null
+    ],
+    [
+     511.048,
+     1483.521,
+     null
+    ],
+    [
+     510.312,
+     1482.872,
+     null
+    ],
+    [
+     509.754,
+     1483.58,
+     null
+    ],
+    [
+     509.197,
+     1484.288,
+     null
+    ],
+    [
+     508.639,
+     1484.996,
+     null
+    ],
+    [
+     508.081,
+     1485.704,
+     null
+    ],
+    [
+     507.523,
+     1486.412,
+     null
+    ],
+    [
+     506.966,
+     1487.121,
+     null
+    ],
+    [
+     506.408,
+     1487.829,
+     null
+    ],
+    [
+     505.85,
+     1488.537,
+     null
+    ],
+    [
+     505.292,
+     1489.245,
+     null
+    ],
+    [
+     504.735,
+     1489.953,
+     null
+    ],
+    [
+     504.489,
+     1490.879,
+     null
+    ],
+    [
+     504.244,
+     1491.806,
+     null
+    ],
+    [
+     503.998,
+     1492.732,
+     null
+    ],
+    [
+     503.753,
+     1493.658,
+     null
+    ],
+    [
+     503.507,
+     1494.585,
+     null
+    ],
+    [
+     503.262,
+     1495.511,
+     null
+    ],
+    [
+     503.016,
+     1496.437,
+     null
+    ],
+    [
+     502.531,
+     1497.176,
+     null
+    ],
+    [
+     502.046,
+     1497.915,
+     null
+    ],
+    [
+     501.561,
+     1498.654,
+     null
+    ],
+    [
+     501.077,
+     1499.393,
+     null
+    ],
+    [
+     499.853,
+     1499.647,
+     56.176
+    ]
+   ],
+   "evidence": {
+    "guess": "the trench floor's level (56.05 m at the face) and grade (3.6 % outwards) read from the 2023 1 m lidar survey, not from a photo, and carried on at that grade under the stub; its edges along the banks' feet traced from the survey's shape",
+    "settle": "a photo along the trench road towards the portal, showing the road's level against the face and where the banks meet the floor"
+   }
+  }
+ ],
+ "solids": [
+  {
+   "name": "portal face",
+   "colour": "#9a968c",
+   "inner_colour": "#1c1c1e",
+   "face": {
+    "from": [
+     493.6,
+     1498.8
+    ],
+    "to": [
+     515.6,
+     1518.2
+    ],
+    "outline": [
+     [
+      0,
+      54
+     ],
+     [
+      6,
+      54
+     ],
+     [
+      6,
+      62.3
+     ],
+     [
+      25,
+      62.3
+     ],
+     [
+      25,
+      54
+     ],
+     [
+      29.332,
+      54
+     ],
+     [
+      29.332,
+      71
+     ],
+     [
+      0,
+      71
+     ]
+    ],
+    "holes": [
+     [
+      [
+       6,
+       63.3
+      ],
+      [
+       25,
+       63.3
+      ],
+      [
+       25,
+       65.5
+      ],
+      [
+       24.817,
+       66.241
+      ],
+      [
+       24.277,
+       66.954
+      ],
+      [
+       23.399,
+       67.611
+      ],
+      [
+       22.218,
+       68.187
+      ],
+      [
+       20.778,
+       68.66
+      ],
+      [
+       19.135,
+       69.011
+      ],
+      [
+       17.353,
+       69.227
+      ],
+      [
+       15.5,
+       69.3
+      ],
+      [
+       13.647,
+       69.227
+      ],
+      [
+       11.865,
+       69.011
+      ],
+      [
+       10.222,
+       68.66
+      ],
+      [
+       8.782,
+       68.187
+      ],
+      [
+       7.601,
+       67.611
+      ],
+      [
+       6.723,
+       66.954
+      ],
+      [
+       6.183,
+       66.241
+      ],
+      [
+       6,
+       65.5
+      ]
+     ]
+    ],
+    "depth": 4.5
+   },
+   "evidence": {
+    "seen": {
+     "source": "Google Earth 3D of the portal, imagery dated 2024-04-01 (looked at 2026-11-14 only: nothing saved, traced or measured)",
+     "date": "2024-04-01",
+     "shows": "a flat concrete headwall with the lower deck's opening and the upper deck entering an arch over it: a portal with two decks",
+     "inferred": "every dimension is a guess, not measured (the survey has no structure; 14 ft posted clearance): the openings' sides (6 and 25 m along the face), the lower opening's top (62.3 m), the upper deck's slab (to 63.3 m), the arch's springing (65.5 m) and crown (69.3 m), the face's top (71 m) and its depth (4.5 m); its line is the mapped wall's segment (OSM w643588094), not the photo's",
+     "settle": "a dated photo of the face from the trench road, square on, with the lower deck's opening and the arch over it whole: their heights against a car or a sign of known size, and the face's top"
+    }
+   }
+  },
+  {
+   "name": "stub back",
+   "colour": "#050506",
+   "prism": {
+    "ring": [
+     [
+      496.041,
+      1504.952
+     ],
+     [
+      510.442,
+      1517.651
+     ],
+     [
+      510.607,
+      1517.464
+     ],
+     [
+      496.206,
+      1504.765
+     ]
+    ],
+    "bottom": 54,
+    "top": 69.8
+   },
+   "evidence": {
+    "guess": "a stand-in for the tunnel beyond the openings, not seen (Street View found only user photospheres inside the tunnel, Aug 2019): its depth (2.75 m) chosen so the bench behind stays under the face's top, its colours chosen; a black slab facing the openings, where the car stops",
+    "settle": "a photo into the lower deck's opening from the trench road, showing how deep the tunnel's lining and ceiling run behind the face and how they meet it"
+   }
+  },
+  {
+   "name": "stub back, behind",
+   "colour": "#9a968c",
+   "prism": {
+    "ring": [
+     [
+      494.381,
+      1505.475
+     ],
+     [
+      510.131,
+      1519.364
+     ],
+     [
+      511.117,
+      1518.246
+     ],
+     [
+      495.366,
+      1504.357
+     ]
+    ],
+    "bottom": 54,
+    "top": 71
+   },
+   "evidence": {
+    "guess": "a stand-in for the tunnel beyond the openings, not seen (Street View found only user photospheres inside the tunnel, Aug 2019): its depth (2.75 m) chosen so the bench behind stays under the face's top, its colours chosen; a block in the face's colour closing the stub behind its back slab, sized to hide the floor's back edge",
+    "settle": "a photo into the lower deck's opening from the trench road, showing how deep the tunnel's lining and ceiling run behind the face and how they meet it"
+   }
+  },
+  {
+   "name": "stub lining, north-west",
+   "colour": "#1c1c1e",
+   "prism": {
+    "ring": [
+     [
+      496.116,
+      1505.018
+     ],
+     [
+      496.304,
+      1505.184
+     ],
+     [
+      498.288,
+      1502.934
+     ],
+     [
+      498.1,
+      1502.768
+     ]
+    ],
+    "bottom": 54,
+    "top": 62.3
+   },
+   "evidence": {
+    "guess": "a stand-in for the tunnel beyond the openings, not seen (Street View found only user photospheres inside the tunnel, Aug 2019): its depth (2.75 m) chosen so the bench behind stays under the face's top, its colours chosen; the opening's side lined dark, 0.25 m thick",
+    "settle": "a photo into the lower deck's opening from the trench road, showing how deep the tunnel's lining and ceiling run behind the face and how they meet it"
+   }
+  },
+  {
+   "name": "stub lining, south-east",
+   "colour": "#1c1c1e",
+   "prism": {
+    "ring": [
+     [
+      510.179,
+      1517.42
+     ],
+     [
+      510.367,
+      1517.585
+     ],
+     [
+      512.351,
+      1515.335
+     ],
+     [
+      512.163,
+      1515.17
+     ]
+    ],
+    "bottom": 54,
+    "top": 62.3
+   },
+   "evidence": {
+    "guess": "a stand-in for the tunnel beyond the openings, not seen (Street View found only user photospheres inside the tunnel, Aug 2019): its depth (2.75 m) chosen so the bench behind stays under the face's top, its colours chosen; the opening's side lined dark, 0.25 m thick",
+    "settle": "a photo into the lower deck's opening from the trench road, showing how deep the tunnel's lining and ceiling run behind the face and how they meet it"
+   }
+  },
+  {
+   "name": "stub lining, ceiling",
+   "colour": "#1c1c1e",
+   "prism": {
+    "ring": [
+     [
+      496.116,
+      1505.018
+     ],
+     [
+      510.367,
+      1517.585
+     ],
+     [
+      512.351,
+      1515.335
+     ],
+     [
+      498.1,
+      1502.768
+     ]
+    ],
+    "bottom": 62.25,
+    "top": 62.3
+   },
+   "evidence": {
+    "guess": "a stand-in for the tunnel beyond the openings, not seen (Street View found only user photospheres inside the tunnel, Aug 2019): its depth (2.75 m) chosen so the bench behind stays under the face's top, its colours chosen; the lower opening's ceiling under the upper deck's slab",
+    "settle": "a photo into the lower deck's opening from the trench road, showing how deep the tunnel's lining and ceiling run behind the face and how they meet it"
+   }
+  },
+  {
+   "name": "side wall, north-west",
+   "colour": "#9a968c",
+   "prism": {
+    "ring": [
+     [
+      492.339,
+      1499.021
+     ],
+     [
+      497.626,
+      1503.684
+     ],
+     [
+      501.595,
+      1499.184
+     ],
+     [
+      496.307,
+      1494.521
+     ]
+    ],
+    "bottom": 55,
+    "top": [
+     71,
+     71,
+     57.169,
+     71
+    ]
+   },
+   "evidence": {
+    "seen": {
+     "source": "Google Maps satellite, top view of the portal (map data 2026; the imagery's own date not shown; looked at 2026-11-14 only: nothing saved, traced or measured)",
+     "date": "2026-11-14",
+     "shows": "where a short wall comes forward from the north-west end of the headwall, seen from above: its place, not its height or the slope of its top",
+     "inferred": "its length (5 m forward of the face), its width (from beyond the mapped wall's first leg to the opening's lining), the slope of its top (the face's top at the back, 0.3 m over the survey at the front corners) and its foot (1.5 m under the survey) are guesses: the top view shows where the wall is, not its height",
+     "settle": "a dated photo from the trench road of the north-west side wall, showing how far it comes forward of the face, how its top falls and where it meets the bank"
+    }
+   }
+  },
+  {
+   "name": "side wall, south-east",
+   "colour": "#9a968c",
+   "prism": {
+    "ring": [
+     [
+      511.502,
+      1515.92
+     ],
+     [
+      515.552,
+      1519.491
+     ],
+     [
+      519.521,
+      1514.991
+     ],
+     [
+      515.47,
+      1511.419
+     ]
+    ],
+    "bottom": 54,
+    "top": [
+     71,
+     71,
+     63.192,
+     56.667
+    ]
+   },
+   "evidence": {
+    "seen": {
+     "source": "Google Maps satellite, top view of the portal (map data 2026; the imagery's own date not shown; looked at 2026-11-14 only: nothing saved, traced or measured)",
+     "date": "2026-11-14",
+     "shows": "where a short wall comes forward from the south-east end of the headwall, seen from above: its place, not its height or the slope of its top",
+     "inferred": "its length (5 m forward of the face), its width (from the opening's lining to beyond the mapped wall's first leg), the slope of its top (the face's top at the back, 0.3 m over the survey at the front corners) and its foot (1.5 m under the survey) are guesses: the top view shows where the wall is, not its height",
+     "settle": "a dated photo from the trench road of the south-east side wall, showing how far it comes forward of the face, how its top falls and where it meets the bank"
+    }
+   }
+  }
+ ]
+}

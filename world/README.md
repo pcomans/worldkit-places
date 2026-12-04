@@ -1,0 +1,30 @@
+# world
+
+The first joined place: downtown San Francisco, Treasure Island and Yerba
+Buena Island in one world (the owner, 2026-12-03 and 2026-12-04: one world,
+id `world`, name "World"). Written by hand from the two places in this
+repository at f3aba8b; the water design's piece P6
+(`world-harness-data/water-design/DESIGN.md` section 8).
+
+- `place.json`: three `areas`. `downtown` is `sf-transit-center`'s
+  `clip_polygon` as it is (with the Ferry Building rows);
+  `treasure-island` and `yerba-buena-island` are `ti-ybi-areas`'s areas as
+  they are. Origin: Treasure Island's (-122.3708, 37.8237), because the
+  island's piece and decision are in x, z from it. `water_level_m` -1.07 and
+  `terrain_survey` CA_SanFrancisco_B23, as both places state.
+- No `sea_area` yet: the build on main refuses one on the halving grid, so
+  the first build is land only (the owner, 2026-12-04, "Land first, then
+  water"); the cells between the areas are not built. The sea area comes
+  with the sea work (P5, P7 step 2).
+- `sources.json` holds only the map snapshot the fetch must take again
+  (norcal-261117, the snapshot both places were built from and the one the
+  world tree's map ids refer to); the fetch writes the full record.
+- `survey.json`: the survey both places name, its vertical datum as the
+  code `NAVD88`.
+- `world/`: `frame.json` naming `world` and the origin; the island's piece
+  `yb-east-portal` and its decision `tunnel_mouth.w50691047.end`, copied
+  unchanged (same origin); the Ferry Building's building file
+  `w558731934`, copied unchanged (its fit holds at the new origin: the
+  largest edge difference 8.6 mm against the 50 mm tolerance). No derived
+  files: roof heights and decks are derived again for this place.
+- Left out: the Bay Bridge (listed, not drawn, until the bridge talk).
