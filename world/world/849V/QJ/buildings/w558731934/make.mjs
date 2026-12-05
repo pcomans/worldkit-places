@@ -1,10 +1,10 @@
 // make.mjs: the place-side generator of the building file for way w558731934
 // (the San Francisco Ferry Building), stages 1 (shape) and 2 (openings).
 // Standard library only, deterministic, no network. Run: node make.mjs
-// Writes w558731934.building.json (format "worldkit/building" version 1 as on
-// origin/world/building-file 1bc6b48), w558731934.faces.json (named faces and
-// their flush openings, beside the file, for a later harness grid) and
-// work/groups.json (the named parts of each solid's triangles).
+// Writes building.json beside it (format "worldkit/building" version 1,
+// docs/BUILDINGS.md in the harness), its colours in the file. Kept with the
+// place; the modeller's first version (which also wrote the named faces, a
+// colours side file and the bay-side gallery) stays in the private folder.
 //
 // Every number below carries its evidence mark and source. Sources:
 //   D <sec>   the description, revision 3 (description/w558731934.description.md)
@@ -29,22 +29,30 @@ import { createHash } from "node:crypto";
 import { readFileSync, writeFileSync } from "node:fs";
 
 const HERE = new URL(".", import.meta.url).pathname;
-const SCRIPT = "model/make.mjs";
+const SCRIPT = "make.mjs";
 const SELF_SHA = createHash("sha256").update(readFileSync(new URL(import.meta.url))).digest("hex");
 
 // ===========================================================================
 // PARAMETERS
 // ===========================================================================
 
-// --- The fit record (measured: map, work/map-derived.json) -----------------
-const OUTLINE_LENGTHS = [1.535, 25.168, 3.912, 47.627, 8.9, 22.356, 20.894, 8.907, 49.086, 3.828, 25.924, 0.923, 12.079, 1.891, 2.237, 2.085, 1.92, 6.007, 2.147, 18.94, 18.019, 7.088, 3.333, 2.58, 2.396, 8.454, 32.051, 2.49, 4.411, 6.887, 11.993, 1.144, 13.279, 7.088, 1.657, 1.859, 6.778, 15.834, 10.582, 2.038, 8.167, 2.711, 2.552, 27.89, 26.764, 2.085, 2.196, 2.223, 1.367, 12.636];
-const OUTLINE_TURNS = [90.58, -0.35, 0.03, 0, -90.16, 90.22, -0.11, 89.85, -89.8, 1.09, -1.33, 0.22, 89.53, 0.95, -0.59, 0.03, -0.5, 0.39, -0.01, -0.02, 90.25, -0.07, 0.04, 0.14, -0.15, -0.01, 0.03, -0.1, 0.16, -0.06, -0.02, 0.07, -0.04, -0.06, 0.27, -0.22, 0.03, -0.05, 0.06, -0.04, 0, -0.06, 0.17, -0.11, 89.77, 0.14, -0.33, 0.2, 0.26, -0.3];
-// The bearing of e0 itself (the 1.535 m stub, NW corner to O), clockwise from
-// north in PLAN.md's plan frame: 143.37 deg (measured: map). Not the frame's
-// fitted u axis (143.708 deg, the length-weighted mean of e1..e3, e8..e11):
-// the format defines this field as the direction of the file's first edge.
-const E0_BEARING = 143.37;
-const MEMBERS = ["w24460886", "w404449724", "w406710833", "w406710834", "w406710835", "w406710836", "w406710837", "w406710838", "w406710839", "w1189071405"];
+// --- The fit record (measured: map) -----------------------------------------
+// The map's outline at the snapshot in the build's own plan frame (the
+// harness's projection.mjs, from the downtown place's origin), e0 the 1.54 m
+// stub before the 25.2 m edge: the modeller's record (made in PLAN.md's frame,
+// work/map-derived.json) recomputed so the build's fit check takes it
+// (2026-11-26, the building-wiring work). The coordinates below stay in the
+// modeller's frame; the build's frame differs from it by millimetres.
+const OUTLINE_LENGTHS = [1.538, 25.207, 3.918, 47.7, 8.902, 22.39, 20.927, 8.91, 49.162, 3.834, 25.964, 0.924, 12.083, 1.891, 2.238, 2.085, 1.922, 6.009, 2.148, 18.946, 18.047, 7.1, 3.338, 2.584, 2.399, 8.468, 32.1, 2.493, 4.418, 6.897, 12.012, 1.146, 13.299, 7.099, 1.66, 1.862, 6.789, 15.859, 10.598, 2.042, 8.179, 2.715, 2.556, 27.933, 26.771, 2.086, 2.197, 2.223, 1.368, 12.64];
+const OUTLINE_TURNS = [90.35, -0.34, 0.03, 0, -89.94, 89.99, -0.11, 90.09, -90.04, 1.08, -1.32, 0.24, 89.74, 0.94, -0.56, 0.01, -0.49, 0.39, -0.01, -0.02, 90.02, -0.06, 0.04, 0.12, -0.11, -0.04, 0.03, -0.09, 0.15, -0.06, -0.02, 0.09, -0.06, -0.07, 0.31, -0.27, 0.05, -0.05, 0.06, -0.03, -0.01, -0.06, 0.2, -0.13, 90, 0.11, -0.28, 0.18, 0.27, -0.31];
+// The bearing of e0 itself (the stub, NW corner to O), clockwise from north,
+// in the same frame. Not the frame's fitted u axis (the length-weighted mean
+// of e1..e3, e8..e11): the format defines this field as the direction of the
+// file's first edge.
+const E0_BEARING = 143.49;
+// The bay-side gallery (the map's member w1189071405) is left out of the
+// file, as the place's file has had it since 2026-11-26 (the stage-3 look).
+const MEMBERS = ["w24460886", "w404449724", "w406710833", "w406710834", "w406710835", "w406710836", "w406710837", "w406710838", "w406710839"];
 const STANDS_ON = "w661723975";
 const BASE = { elevation_m: 3.43, ev: "measured: lidar-2023, median of the pier's ground returns (class 2) round the building, survey elevation (NAVD 88 inferred); D Frame, 1.1" };
 
@@ -226,22 +234,13 @@ const PAVILION_BAYS = { // D 2.2, measured c04 at 30.6 px/m (+-0.3)
   // side bays' small arch: R2 in c04 at the fitted camera: crown 6.9 +-0.3, 3.9 m wide (120 px at 31.0 px/m); a half-circle: springing 4.95
   sides: { centres: [81.25, 115.6], windows: { width: 1.0, pitch: 1.45, z: [9.0, 11.0] }, arch: { width: 3.9, spring: 4.95 } },
 };
-const CLOCK = { d: 7.0, z: 34.5 }; // diameter seen nrhp / measured c04; centre inferred c04 fit (D 2.3)
-const ATTIC_BAND = { count: 7, w: 0.85, h: 1.1, pitch: 1.2, zc: 41.3 }; // D default 13; zc plain (mid-band above the string)
-const LUNETTES = { count: 23, radius: 3.6, spring: 8.75 }; // D 2.4: seen c29/c19; even layout inferred; sizes measured c19
-const SOUTH_END = [ // D Stage 4 (c29 at 3.8 px/m, +-1.5 m), flush and dark
-  { id: "S2", d: 16.75, width: 6.3, sill: 6.9, crown: 13.3 },
-  { id: "S3", d: 31.0, width: 6.7, sill: 6.9, crown: 12.6 },
-  { id: "S4", d: 43.0, width: 5.0, sill: 6.7, crown: 11.7 },
-];
-const NORTH_END = [{ id: "N4", d: 43.0, width: 5.0, sill: 6.7, crown: 11.7 }]; // sized as S4 (inferred)
-
 
 // --- Colours (stage 4, first pass): flat per part, from dated daylight photos
 // (the 2016 c04 is at dusk and not used for colour). Pixel means, softened
-// for flat shading; each with its photo.
+// for flat shading; each with its photo. Written into the file (docs/BUILDINGS.md,
+// Colours): `colour` on a volume or a stage ("<stack>/<stage>"), a solid's
+// named parts (its triangle groups below) as `parts`.
 const COLOURS = {
-  about: "Flat colours per volume and per named part (work/groups.json names a solid's parts), from dated daylight photos. The format has no colour field yet; this file sits beside the building file.",
   sources: {
     wall: "c06 2026-08-04 pier in midday sun C2C4BE and the description's #AEB0AA (c06): taken between",
     bay_side: "c19 2025-07-12 bay wall #939289 (D 3, measured)",
@@ -250,10 +249,8 @@ const COLOURS = {
     frames: "c06 2026 mullions 686C5E",
     tower: "c01 2024 and c06 2026: one shade lighter than the wings (D 3)",
     sign: "c19 2025 white capitals; c04/c02 dark steel lattice",
-    gallery: "c19 2025 dark band",
     flags: "c02 2022 and c06 2026: yellow, blue, white, red flags (they vary by date); the tower's US flag drawn red",
   },
-  ground: "#8C8A85",
   volumes: {
     "front-range-north": { default: "#B4B6AF", reveal: "#A2A49D", "arcade-back": "#222A33", "window-back": "#26303A", roof: "#75726C", floor: "#75726C" },
     "front-range-south": { default: "#B4B6AF", reveal: "#A2A49D", "arcade-back": "#222A33", "window-back": "#26303A", roof: "#75726C", floor: "#75726C" },
@@ -284,15 +281,10 @@ const COLOURS = {
     "sign-port-of-letters": "#F2F1EC",
     "sign-san-francisco-frame": "#3B3E42",
     "sign-port-of-frame": "#3B3E42",
-    gallery: "#4C5054",
-    "gallery-posts": "#3F4346",
-    "gallery-glazing": { default: "#5E6358", "gallery-glass": "#27313B" },
   },
-  faces: { glass: "#26303A", dial: "#EAE6DA" },
 };
 
-// --- Gallery and sign (stage 1) ------------------------------------------
-const GALLERY = { ring: [[-1.30, 47.0], [199.87, 47.0], [199.926, 47.33], [199.931, 50.244], [-1.345, 50.183], [-1.356, 47.262]], z: [3.7, 8.7] };
+// --- Sign (stage 1) ------------------------------------------------------
 const SIGN = { d: [23.15, 23.45], letters: [18.3, 21.0], foot: 15.6, words: [["sign-san-francisco", 55, 82], ["sign-port-of", 113, 129]] };
 
 const MARK = {
@@ -791,10 +783,14 @@ function groundFill(m, P, o) {
   if (o.kind === "arch") boxP(m, P, [(o.x0 + o.x1) / 2 - 0.05, (o.x0 + o.x1) / 2 + 0.05], [2.98, head + (o.x1 - o.x0) / 2 - 0.04], [T - 0.08, T], "frame");
 }
 
+// Small detail under a pixel beyond the near ring: far "none" (docs/BUILDINGS.md,
+// the solid's far table); the flagpole on the tower too.
+const FAR_NONE = ["wing-window-frames", "pavilion-window-frames", "clock-marks-and-hands", "tower-ball-finials", "roof-flagpoles", "flags", "sign-san-francisco-letters", "sign-san-francisco-frame", "sign-port-of-letters", "sign-port-of-frame"];
+
 function stage3Volumes({ north, south }) {
   const out = [];
   const shellOf = (fn) => { const m = meshBuilder(); fn(m); return m; };
-  const S3 = (id, m, ev) => out.push(solidVolume(id, m, ev, { far: "bounds" }));
+  const S3 = (id, m, ev) => out.push(solidVolume(id, m, ev, { far: FAR_NONE.includes(id) ? "none" : "bounds" }));
 
   // 1. Wing cornice and string course (seen c04, c06, c08, c23; R2: the dentil
   // line at 14.1, the wall top 14.74): a cornice band 13.3-14.1 standing
@@ -964,29 +960,11 @@ function stage3Volumes({ north, south }) {
     S3(`${id}-frame`, frame, "inferred: the open steel lattice behind the letters (seen c04 2016, c02 2022 from the plaza): posts about every 3 m from the nave roof to 21.45, two rails, X bracing below the letters (sizes estimated)");
   }
 
-  // 10. The bay-side gallery's posts and glazing (seen c19 2025, c21 2011,
-  // c12 2022): posts under its outer edge at half the lunette pitch, a glazed
-  // band 4.85-7.7 on its outer face with mullions about every 2.9 m.
-  const A = GALLERY.ring[4];
-  const B = GALLERY.ring[3];
-  const L = Math.hypot(B[0] - A[0], B[1] - A[1]);
-  const tg = [(B[0] - A[0]) / L, (B[1] - A[1]) / L, 0];
-  const ng = [-tg[1], tg[0], 0];
-  const Pg = frameP([A[0], A[1], 0], tg, [0, 0, 1], ng);
-  const posts = meshBuilder();
-  const nPosts = 46;
-  for (let k = 0; k <= nPosts; k += 1) { const sx = Math.min(L - 0.25, Math.max(0.25, (L * k) / nPosts)); boxP(posts, Pg, [sx - 0.15, sx + 0.15], [0, GALLERY.z[0]], [-0.5, -0.2], "gallery-post"); }
-  S3("gallery-posts", posts, "inferred: posts under the gallery's outer edge (seen c19 2025), 0.3 m square at half the lunette pitch (about 4.4 m, estimated), from the deck to its underside 3.7");
-  const glaze = meshBuilder();
-  boxP(glaze, Pg, [0.05, L - 0.05], [4.85, 7.7], [0, 0.03], "gallery-glass");
-  const nM = 69;
-  for (let k = 1; k < nM; k += 1) { const sx = (L * k) / nM; boxP(glaze, Pg, [sx - 0.05, sx + 0.05], [4.86, 7.69], [0.035, 0.09], "frame"); }
-  S3("gallery-glazing", glaze, "inferred: the gallery's glazed band 4.85-7.7 (D 1.5, c19 ruler) on its outer face, mullions about every 2.9 m (c19 shows about 6 lights a bay; drawn at 3 a bay)");
   return out;
 }
 
 // ===========================================================================
-// THE FILE AND THE FACES
+// THE FILE
 // ===========================================================================
 
 const groupsOut = {};
@@ -1009,9 +987,48 @@ const onFront = ([p, q]) => {
 const onLineAtV = ([p, q], v) => [p[0] + ((v - p[1]) * (q[0] - p[0])) / (q[1] - p[1]), v];
 const pavFaceV = (u) => (u <= PAV_FRONT[1][0] ? lerp(PAV_FRONT[0][1], PAV_FRONT[1][1], (u - PAV_FRONT[0][0]) / (PAV_FRONT[1][0] - PAV_FRONT[0][0])) : lerp(PAV_FRONT[1][1], PAV_FRONT[2][1], (u - PAV_FRONT[1][0]) / (PAV_FRONT[2][0] - PAV_FRONT[1][0])));
 
+// The colours (COLOURS) into the volumes: `colour` on a volume or a stage, a
+// solid's named parts as `parts` from its triangle groups (adjacent ranges
+// joined). A name that matches nothing is refused.
+function applyColours(volumes) {
+  const hex = (c) => {
+    if (!/^#[0-9A-Fa-f]{6}$/u.test(c)) throw new Error(`not a colour: ${c}`);
+    return c.toLowerCase();
+  };
+  const byId = new Map(volumes.map((v) => [v.id, v]));
+  for (const [name, value] of Object.entries(COLOURS.volumes)) {
+    if (name.includes("/")) {
+      const [stack, stage] = name.split("/");
+      const s = byId.get(stack)?.stages?.find((x) => x.id === stage);
+      if (!s) throw new Error(`colour ${name}: no such stage`);
+      s.colour = hex(value);
+      continue;
+    }
+    const volume = byId.get(name);
+    if (!volume) throw new Error(`colour ${name}: no such volume`);
+    if (typeof value === "string") { volume.colour = hex(value); continue; }
+    if (volume.kind !== "solid") throw new Error(`colour ${name}: named parts on a ${volume.kind}`);
+    if (value.default) volume.colour = hex(value.default);
+    const parts = [];
+    for (const [part, colour] of Object.entries(value)) {
+      if (part === "default") continue;
+      const mine = groupsOut[name].filter((r) => r.part === part).map((r) => [r.first, r.count]).sort((x, y) => x[0] - y[0]);
+      if (mine.length === 0) throw new Error(`colour ${name}/${part}: no triangles named so`);
+      const joined = [];
+      for (const r of mine) {
+        const last = joined.at(-1);
+        if (last && last[0] + last[1] === r[0]) last[1] += r[1];
+        else joined.push([...r]);
+      }
+      parts.push({ id: part, colour: hex(colour), ranges: joined });
+    }
+    if (parts.length) volume.parts = parts;
+  }
+  return volumes;
+}
+
 function build() {
   const volumes = [];
-  const faces = [];
 
   // --- The front range: north and south pieces, cut by the tower. ---------
   const north = wingOpenings("north");
@@ -1075,7 +1092,7 @@ function build() {
   const pole = revolveSolid(tc, [[0, POLE.bottom], [POLE.d / 2, POLE.bottom], [POLE.d / 2, POLE.top], [0, POLE.top]], POLE.sides, [null, null, null], "flagpole");
   const poleBy = {};
   pole.vertices.forEach((p, k) => { if (Math.hypot(p[0] - tc[0], p[1] - tc[1]) > 1e-6) { poleBy[`vertices.${k}.0`] = "inferred: 0.15 m thick, an estimate of the pole seen in c04 (1-2 px at 1920 width at about 57 m: 0.08-0.2 m)"; poleBy[`vertices.${k}.1`] = "inferred: 0.15 m thick (c04, range 0.08-0.2)"; } });
-  volumes.push(solidVolume("flagpole", pole, "measured: top 79.3 (lidar-2023 sparse returns, D 1.4 T11); stands on the finial (foot hidden)", {}, poleBy));
+  volumes.push(solidVolume("flagpole", pole, "measured: top 79.3 (lidar-2023 sparse returns, D 1.4 T11); stands on the finial (foot hidden)", { far: "none" }, poleBy));
 
   // Pavilion columns (grey) and pedestals (orange depth).
   const P = PAVILION_BAYS;
@@ -1096,51 +1113,8 @@ function build() {
   const peds = mergeMeshes(pedShells);
   volumes.push(solidVolume("pavilion-pedestals", peds, "measured: one pedestal a pair, 2.2 m wide, 0 to 3.5 (D default 5, c04); its depth plain (see ev_by)"));
 
-  // Gallery and sign (stage 1).
-  const gallery = prismSolid(GALLERY.ring, GALLERY.z[0], GALLERY.z[1], [null, null, null], "gallery");
-  const gBy = {};
-  gallery.vertices.forEach((p, k) => { if (p[2] === GALLERY.z[0]) gBy[`vertices.${k}.2`] = "inferred: underside 3.7 from the c19 (2025-07-12) ruler (D 1.5)"; if (p[1] === 47.0) gBy[`vertices.${k}.1`] = "inferred: the back sunk 0.27 m into the range's bay wall (hidden overlap)"; });
-  volumes.push(solidVolume("gallery", gallery, "measured: plan the map member w1189071405 (building=roof) beside the bay side, 2.9 m deep; roof 8.7 (lidar median); D 1.5, default 11", {}, gBy));
   // Stage 3: detail solids (see STAGE 3 below).
   volumes.push(...stage3Volumes({ north, south }));
-
-  // --- Named faces (beside the file) ----------------------------------------
-  const tFront = [1, SLOPE_F, 0].map((x, i, arr) => x / Math.hypot(...arr));
-  const nFront = [tFront[1], -tFront[0], 0];
-  const face = (f) => faces.push(f);
-  for (const [wing, g, dir] of [["north", north, -1], ["south", south, 1]]) {
-    face({ id: `front-${wing}-wing`, on: `front-range-${wing}`, origin: W(WINGS[wing].pavilion, 0, 0).map(r4), along: tFront.map((x) => r4(x * dir)), up: [0, 0, 1], width: r4(Math.abs(WINGS[wing].corner - WINGS[wing].pavilion)), height: 14.74, facing: nFront.map(r4), mark: "seen: pier lines fitted to c04 at R1's fitted camera (R2); heights c04 fitted; depths plain", grid: { bays: 18, pitch: r4(g.pitch), pier1_u: WINGS[wing].pier1, junction_pier: r4(g.junction), end_pier: r4(g.endPier), numbered: "from the pavilion", opening_width: BAY_UNIT.width, opening_width_note: "a choice: one width for both storeys so they share jamb lines; measured ground 3.15-3.2, upper 2.9", ground: { arch_spring: BAY_UNIT.ground.spring, crown: BAY_UNIT.ground.spring + 1.5, impost_read: 2.7, depth: 1.35 }, upper: { sill: BAY_UNIT.upper.sill, spring: BAY_UNIT.upper.spring, crown: BAY_UNIT.upper.spring + 1.5, cap_block_top_read: 9.85, depth: 0.6 }, exceptions: [`bays 11-12: one flat-headed opening, head ${FLAT_HEAD}, depth 1.35`, ...(wing === "north" ? [`bay 2: flat-headed doorway, head ${FLAT_HEAD}`] : [])] }, cut: true, centres_u: g.centres.map(r4), fill_later: "in each upper recess: three-light window 5.1-7.35, three blank panels 7.45-8.55, transom 8.8, lattice fanlight 8.8-10.5 (D 2.1, seen c04 c03 c06 c23)" });
-  }
-  // Pavilion front: flush openings (D default 4, PLAIN).
-  const pavEls = [];
-  for (const [k, c] of P.arches.centres.entries()) {
-    pavEls.push({ id: `great-arch-${k + 1}-entrance`, shape: "rect", s: [c - P.arches.width / 2, c + P.arches.width / 2], z: [0, P.arches.entrance], fill: "glass" });
-    pavEls.push({ id: `great-arch-${k + 1}-lights`, shape: "arch", s: [c - P.arches.width / 2, c + P.arches.width / 2], z: [P.arches.band[1], P.arches.spring], spring: P.arches.spring, fill: "glass" });
-  }
-  for (const [k, c] of P.sides.centres.entries()) {
-    for (const j of [-1, 0, 1]) pavEls.push({ id: `side-${k + 1}-window-${j + 2}`, shape: "rect", s: [c + j * P.sides.windows.pitch - P.sides.windows.width / 2, c + j * P.sides.windows.pitch + P.sides.windows.width / 2], z: P.sides.windows.z, fill: "glass" });
-    pavEls.push({ id: `side-${k + 1}-arch-and-door`, shape: "arch", s: [c - P.sides.arch.width / 2, c + P.sides.arch.width / 2], z: [0, P.sides.arch.spring], spring: P.sides.arch.spring, fill: "glass" });
-  }
-  face({ id: "pavilion-front", on: "pavilion", origin: [PAV_FRONT[0][0], PAV_FRONT[0][1], 0], along: [1, 0, 0], up: [0, 0, 1], width: r4(PAV_FRONT[2][0] - PAV_FRONT[0][0]), height: 14.0, facing: [0, -1, 0], s_is_u: true, mark: "measured: c04 ruler 30.6 px/m (+-0.3); heights inferred +-0.4; flush: D default 4 (PLAIN)", cut: false, elements: pavEls });
-  // Tower faces: clocks, attic-band openings.
-  const towerFaces = [["west", [tc[0] - h, tc[1] - h], [1, 0, 0], [0, -1, 0]], ["south", [tc[0] + h, tc[1] - h], [0, 1, 0], [1, 0, 0]], ["east", [tc[0] + h, tc[1] + h], [-1, 0, 0], [0, 1, 0]], ["north", [tc[0] - h, tc[1] + h], [0, -1, 0], [-1, 0, 0]]];
-  for (const [name, o, along, facing] of towerFaces) {
-    const els = [{ id: "clock", shape: "circle", s_centre: h, z_centre: CLOCK.z, d: CLOCK.d, fill: "dial", mark: "seen: west c04 c01 c03, north c06, east c19 c21, south c21 c08 c22; d 7.0 (nrhp, c04); centre 34.5 inferred (c04 fit)" }];
-    for (let k = 0; k < ATTIC_BAND.count; k += 1) {
-      const sc = h + (k - (ATTIC_BAND.count - 1) / 2) * ATTIC_BAND.pitch;
-      els.push({ id: `attic-opening-${k + 1}`, shape: "rect", s: [r4(sc - ATTIC_BAND.w / 2), r4(sc + ATTIC_BAND.w / 2)], z: [r4(ATTIC_BAND.zc - ATTIC_BAND.h / 2), r4(ATTIC_BAND.zc + ATTIC_BAND.h / 2)], fill: "glass", mark: "measured c04 (sizes, pitch); centre height plain; west face seen, others inferred (D 2.3)" });
-    }
-    face({ id: `tower-${name}`, on: "tower", origin: [o[0], o[1], 0], along, up: [0, 0, 1], width: 10.75, height: 40.1, facing, cut: false, elements: els, also: "belfry core: two dark windows a face (seen c04 west; sizes not measured, not placed)" });
-  }
-  // Bay side: 23 lunettes, evenly (D 2.4), flush (D default 10).
-  const bayLen = Math.hypot(SE[0] - NE[0], SE[1] - NE[1]);
-  const tBay = [(SE[0] - NE[0]) / bayLen, (SE[1] - NE[1]) / bayLen, 0];
-  const pitchL = bayLen / LUNETTES.count;
-  face({ id: "bay-side", on: "range", origin: [NE[0], NE[1], 0], along: tBay.map(r4), up: [0, 0, 1], width: r4(bayLen), height: 13.35, facing: [r4(-tBay[1]), r4(tBay[0]), 0], cut: false, mark: "seen: 23 (c29 2021, c19 2025); laid out evenly (inferred); radius 3.6, springing 8.75 (measured c19 ruler, 3 %); flush (D default 10, PLAIN)", grid: { count: LUNETTES.count, pitch: r4(pitchL), first_centre: r4(pitchL / 2) }, elements: Array.from({ length: LUNETTES.count }, (_, k) => ({ id: `lunette-${k + 1}`, shape: "half-round", s: [r4(pitchL * (k + 0.5) - LUNETTES.radius), r4(pitchL * (k + 0.5) + LUNETTES.radius)], z: [LUNETTES.spring, LUNETTES.spring + LUNETTES.radius], spring: LUNETTES.spring, fill: "glass" })) });
-  // End walls: S2-S4, N4 flush (D default 22), on the rear range's ends.
-  const endFace = (id, uf, sgn, list) => face({ id, on: "range", end: sgn < 0 ? "north" : "south", origin: W(uf(0), 0, 0).map(r4), along: (() => { const [A, B] = sgn < 0 ? [NW, NE] : [SW, SE]; const L = Math.hypot(B[0] - A[0], B[1] - A[1]); return [r4((B[0] - A[0]) / L), r4((B[1] - A[1]) / L), 0]; })(), up: [0, 0, 1], s_is_d: true, width: 47.3, height: 18.35, facing: [sgn, 0, 0], cut: false, mark: "inferred: c29 (2021, 3.8 px/m) +-1.5 m; N4 sized as S4 (c12 2022); flush (D default 22)", elements: list.map((w) => ({ id: w.id, shape: "arch", s: [w.d - w.width / 2, w.d + w.width / 2], z: [w.sill, w.crown], spring: w.crown - w.width / 2, fill: "glass" })) });
-  endFace("end-south", uSouth, 1, SOUTH_END);
-  endFace("end-north", uNorth, -1, NORTH_END);
 
   const file = {
     format: "worldkit/building",
@@ -1154,14 +1128,11 @@ function build() {
       base: BASE,
     },
     frame: { origin: "e1.start", u_along: ["e1", "e2", "e3", "e8", "e9", "e10", "e11"] },
-    volumes,
+    volumes: applyColours(volumes),
   };
-  return { file, faces };
+  return file;
 }
 
-const { file, faces } = build();
-writeFileSync(`${HERE}w558731934.building.json`, `${JSON.stringify(file, null, 1)}\n`);
-writeFileSync(`${HERE}w558731934.faces.json`, `${JSON.stringify({ about: "Named faces of w558731934 in the building file's frame (u, v, z above the deck), beside the building file (the format has no faces yet). Each face: origin, along (unit), up, width, height, facing; elements in face coordinates s (metres along) and z; cut: true where the openings are cut as recesses in the solid, false where they are flush (the description's PLAIN defaults) and drawn only as regions. Made by model/make.mjs.", made_by: `${SCRIPT} sha256:${SELF_SHA}`, faces }, null, 1)}\n`);
-writeFileSync(`${HERE}work/groups.json`, `${JSON.stringify(groupsOut)}\n`);
-writeFileSync(`${HERE}w558731934.colours.json`, `${JSON.stringify({ ...COLOURS, made_by: `${SCRIPT} sha256:${SELF_SHA}` }, null, 1)}\n`);
-console.log(`wrote w558731934.building.json (${file.volumes.length} volumes) and w558731934.faces.json (${faces.length} faces); make.mjs sha256 ${SELF_SHA.slice(0, 12)}`);
+const file = build();
+writeFileSync(`${HERE}building.json`, `${JSON.stringify(file)}\n`);
+console.log(`wrote building.json (${file.volumes.length} volumes); make.mjs sha256 ${SELF_SHA.slice(0, 12)}`);
