@@ -8,10 +8,13 @@
 // docs/WORLD.md). The checkout and the place file (whose terrain and
 // origin it reads) are passed in, never found by a path from here.
 //
-// The frame: u along the portal's face (OSM w643588094's segment from
-// 493.6, 1498.8 to 515.6, 1518.2, the man_made=tunnel outline's edge), from
-// its north-west end; w in front of it (towards the trench, north-east),
-// negative behind it (into the hill). World x east, z south.
+// The frame: u along the portal's face (OSM w643588094's segment, the
+// man_made=tunnel outline's edge, typed as world x, z 493.6, 1498.8 to
+// 515.6, 1518.2 at the place's origin, kept as the [lon, lat] they named),
+// from its north-west end; w in front of it (towards the trench,
+// north-east), negative behind it (into the hill). Worked in the place's
+// world x east, z south (the harness's toPlan of the anchors); written as
+// [lon, lat] (the harness's pieceToFile: piece file version 2).
 // Heights from the 2023 1 m survey (this folder's terrain), read with the
 // harness's own terrain code; see NOTES.md (Tunnel mouth piece).
 
@@ -24,13 +27,21 @@ const [harness, placeFile] = process.argv.slice(2);
 if (!harness || !placeFile) throw new Error("usage: node make.mjs <world-harness checkout> <place file>");
 const { loadTerrainRaster } = await import(join(harness, "pipeline/lib/terrain-raster.mjs"));
 const { createProjection } = await import(join(harness, "pipeline/lib/projection.mjs"));
+const { pieceToFile } = await import(join(harness, "pipeline/lib/pieces.mjs"));
 const { createTerrainSurface } = await import(join(harness, "pipeline/lib/terrain-surface.mjs"));
 const place = JSON.parse((await import("node:fs")).readFileSync(placeFile, "utf8"));
-const surface = createTerrainSurface({ raster: loadTerrainRaster(join(dirname(placeFile), place.terrain), place.water_level_m), projection: createProjection(place.origin), gridM: 1 });
+const projection = createProjection(place.origin);
+const surface = createTerrainSurface({ raster: loadTerrainRaster(join(dirname(placeFile), place.terrain), place.water_level_m), projection, gridM: 1 });
 const survey = ([x, z]) => surface.elevationAt(x, -z);
 
-const A = [493.6, 1498.8];
-const B = [515.6, 1518.2];
+// The anchors, [lon, lat] (the exact images of the x, z typed before the
+// piece file held lon/lat), in the place's world x, z.
+const toWorld = (lonLat) => {
+  const [east, north] = projection.toPlan(lonLat);
+  return [east, -north];
+};
+const A = toWorld([-122.36518653466135, 37.81023605052162]);
+const B = toWorld([-122.36493633969083, 37.8100617773565]);
 const FACE = Math.hypot(B[0] - A[0], B[1] - A[1]); // 29.33 m
 const U = [(B[0] - A[0]) / FACE, (B[1] - A[1]) / FACE];
 const W = [U[1], -U[0]];
@@ -214,7 +225,7 @@ const TOUCHES = ["tunnel_mouth:w11415208:start", "tunnel_mouth:w11415208:end", "
 const footprint = [at(-9, -10), at(43, -10), at(43, FRONT), at(-9, FRONT)];
 const piece = {
   format: "world-harness/piece",
-  version: 1,
+  version: 2,
   id: "yb-east-portal",
   note: "The east portal of the Yerba Buena Island tunnel (I-80 lower deck, OSM w50691047's east end; the trench road w52527662), grey box. Made by make.mjs in this folder; see the place's NOTES.md.",
   footprint,
@@ -229,5 +240,5 @@ const piece = {
   ground: [{ name: "trench floor and stub floor", polygon: trench, evidence: FLOOR_EVIDENCE }],
   solids,
 };
-writeFileSync(join(here, "piece.json"), `${JSON.stringify(piece, null, 1)}\n`);
+writeFileSync(join(here, "piece.json"), `${JSON.stringify(pieceToFile(piece, projection), null, 1)}\n`);
 console.log(`piece.json: ${solids.length} solids, ${trench.length} floor corners`);
