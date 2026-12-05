@@ -9,8 +9,10 @@ repository at f3aba8b; the water design's piece P6
 - `place.json`: three `areas`. `downtown` is `sf-transit-center`'s
   `clip_polygon` as it is (with the Ferry Building rows);
   `treasure-island` and `yerba-buena-island` are `ti-ybi-areas`'s areas as
-  they are. Origin: Treasure Island's (-122.3708, 37.8237), because the
-  island's piece and decision are in x, z from it. `water_level_m` -1.07 and
+  they are. Origin: Treasure Island's (-122.3708, 37.8237), the tree's
+  (world/frame.json; its piece holds [lon, lat] since projection ticket 1,
+  but a tree's decks files still hold plan metres from its origin, so the
+  harness keeps the check). `water_level_m` -1.07 and
   `terrain_survey` CA_SanFrancisco_B23, as both places state.
 - No `sea_area` yet: the build on main refuses one on the halving grid, so
   the first build is land only (the owner, 2026-12-04, "Land first, then
