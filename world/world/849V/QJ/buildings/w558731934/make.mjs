@@ -66,6 +66,14 @@ const NE = [-1.356, 47.262];
 const PAV_FRONT = [[76.684, -8.888], [99.039, -8.859], [119.933, -8.872]];
 const PAV_RETURN_N = [[76.706, 0.012], [76.684, -8.888]];
 const PAV_RETURN_S = [[119.933, -8.872], [119.961, 0.036]];
+// The pavilion is the map's outline in front of the frame's v 0 (the wings'
+// front line through e1), a footprint clip, so its walls are the map's: the
+// far form draws the map's outline too (the range's footprint), and a typed
+// copy of it lies within a millimetre of it (PLAN.md's frame is about 0.15 %
+// short of the build's). Its lower u bound cuts nothing: from u 38.2 (the
+// front edge e3-e4) to the return at 76.8 the outline lies behind v 0
+// (measured: map, at the joined world's and downtown's origins); midway.
+const PAV_FROM_U = 57.5;
 const PAV_TOP = 14.0; // the cornice ledge (measured: lidar grid v -9..-8; D 1.3)
 // The attic (D 1.3, default 6; R1 correction 2): band 1.0 m at d -8.0..-7.0,
 // top 16.05 (measured lidar); its ends on the pavilion's returns (seen: c04 at
@@ -126,8 +134,7 @@ const FRONT_BEHIND = [FRONT_RANGE[0], [0, 13.45, "map", "xs"], ...FRONT_RANGE.sl
 const TC_D = TOWER_CENTRE[1] + TOWER_HALF; // 10.325: the tower's back face
 const TC_Z = +(15.3 + ((17.32 - 15.3) * (TC_D - 9.0)) / (14.5 - 9.0)).toFixed(3);
 // Volumes that touch along a plane are set 1 mm apart (the rear range from the
-// front block, the pavilion from the front block, the pedestals from the
-// pavilion): touching faces whose corners are rounded independently leave
+// front block, the pedestals from the pavilion's typed face): touching faces whose corners are rounded independently leave
 // slivers the format reads as faces drawn twice. 1 mm draws nothing visible.
 const GAP = 0.001;
 const REAR_D = 9.0 + GAP;
@@ -191,8 +198,8 @@ const SEGMENTS = [ // [from, to, kind, cut by the tower]
 // (c04 spacing), junction by closing (hidden in c04 too). Both ends inferred
 // +-0.8 until the owner's square-on photo (shot list 3).
 const WINGS = {
-  north: { pavilion: 76.706, corner: NW[0], endPier: 1.0, pitch: 4.29, dir: -1, bays: 18 },
-  south: { pavilion: 119.961, corner: SW[0], endPier: 1.0, pitch: 4.31, dir: 1, bays: 18 },
+  north: { pavilion: PAV_RETURN_N[0][0], corner: NW[0], endPier: 1.0, pitch: 4.29, dir: -1, bays: 18 },
+  south: { pavilion: PAV_RETURN_S[1][0], corner: SW[0], endPier: 1.0, pitch: 4.31, dir: 1, bays: 18 },
 };
 // Depths (R2b, c08 2015 with a camera from two vanishing points, f 670 px;
 // c20 for the belfry): ground arcade 2.2 m from the wall face to the glass
@@ -259,6 +266,8 @@ const COLOURS = {
     range: { default: "#75726C", "bay-wall": "#939289", "end-wall": "#939289", skylight: "#5E6873", "raised-section": "#7E7B76", monitor: "#75726C", "front-wall": "#B4B6AF", "tower-cut": "#B4B6AF" },
     pavilion: "#B4B6AF",
     "pavilion-attic": "#B8BAB3",
+    "pavilion-attic-north": "#B8BAB3",
+    "pavilion-attic-south": "#B8BAB3",
     tower: "#C3C1B9",
     "tower/belfry-core": "#9E9C95",
     "belfry-colonnade": "#C3C1B9",
@@ -784,8 +793,13 @@ function groundFill(m, P, o) {
 }
 
 // Small detail under a pixel beyond the near ring: far "none" (docs/BUILDINGS.md,
-// the solid's far table); the flagpole on the tower too.
-const FAR_NONE = ["wing-window-frames", "pavilion-window-frames", "clock-marks-and-hands", "tower-ball-finials", "roof-flagpoles", "flags", "sign-san-francisco-letters", "sign-san-francisco-frame", "sign-port-of-letters", "sign-port-of-frame"];
+// the solid's far table); the flagpole on the tower too. The cornices, the
+// pavilion's columns and its pedestals too: they lie along the front's faces,
+// which the far form draws from the map (the range's footprint), while their
+// own coordinates are typed, so a box round one would meet the map's face
+// within a millimetre ("plan" would too, and is refused for them, harness
+// fault filed); beyond the near ring they are a pixel's ledge on the face.
+const FAR_NONE = ["wing-cornices", "pavilion-cornice", "wing-window-frames", "pavilion-window-frames", "clock-marks-and-hands", "tower-ball-finials", "roof-flagpoles", "flags", "sign-san-francisco-letters", "sign-san-francisco-frame", "sign-port-of-letters", "sign-port-of-frame"];
 
 function stage3Volumes({ north, south }) {
   const out = [];
@@ -977,13 +991,6 @@ function solidVolume(id, m, ev, extra = {}, evByExtra = {}) {
   return { id, kind: "solid", ...extra, made_by: `${SCRIPT} sha256:${SELF_SHA}`, ev, ...(Object.keys(evBy).length ? { ev_by: evBy } : {}), vertices: m.vertices, triangles: m.triangles };
 }
 const rect = (u0, u1, v0, v1) => [[u0, v0], [u1, v0], [u1, v1], [u0, v1]];
-// Where a line through two points crosses the front line.
-const onFront = ([p, q]) => {
-  // p + t (q - p) with v = vFront(u) - GAP
-  const f = (t) => p[1] + t * (q[1] - p[1]) - vFront(p[0] + t * (q[0] - p[0])) + GAP;
-  const t = f(0) / (f(0) - f(1));
-  return [p[0] + t * (q[0] - p[0]), p[1] + t * (q[1] - p[1])];
-};
 const onLineAtV = ([p, q], v) => [p[0] + ((v - p[1]) * (q[0] - p[0])) / (q[1] - p[1]), v];
 const pavFaceV = (u) => (u <= PAV_FRONT[1][0] ? lerp(PAV_FRONT[0][1], PAV_FRONT[1][1], (u - PAV_FRONT[0][0]) / (PAV_FRONT[1][0] - PAV_FRONT[0][0])) : lerp(PAV_FRONT[1][1], PAV_FRONT[2][1], (u - PAV_FRONT[1][0]) / (PAV_FRONT[2][0] - PAV_FRONT[1][0])));
 
@@ -1042,23 +1049,31 @@ function build() {
   const fbs = frontRangePiece({ uStart: tw1, uEnd: pvS, front: [], startOps: [], endOps: [], C: FRONT_BEHIND });
   const fs = frontRangePiece({ uStart: pvS, uEnd: uSouth, front: south.openings, startOps: [], endOps: endUnit("S1") });
   const frEv = "seen: the wings' front block (wall top 14.74 lidar p90, gutter, ridge 14.95, valley 13.5 at d 9.0: lidar, measured) with the bay grid: 18 bays a wing (count seen c22, c04, c06), pier lines fitted to the piers in c04 at R1's fitted camera (R2; pitch 4.30 north, 4.31 south, residuals up to 0.3 m), openings 3.0 m for both storeys (a choice: measured 3.15-3.2 ground, 2.9 upper), crowns 4.4 and 11.8, sill 5.8 (c04 fitted, +-0.15 m); bays 11-12 one flat-headed opening, north bay 2 flat-headed, heads 4.4 (inferred: at the arches' crown); N1/S1 the same unit on the ends (D Stage 4, inferred); recess depths plain (see ev_by): orange";
-  volumes.push(solidVolume("front-range-north", fn.m, frEv, { far: "bounds" }));
-  volumes.push(solidVolume("front-behind-pavilion-north", fbn.m, "measured: the front block behind the pavilion, without a parapet (lidar grid v 0..1 reads 13.2 there); roof profile as the wings'", { far: "bounds" }));
-  volumes.push(solidVolume("front-behind-pavilion-south", fbs.m, "measured: the front block behind the pavilion, without a parapet (lidar grid v 0..1 reads 13.2 there); roof profile as the wings'", { far: "bounds" }));
-  volumes.push(solidVolume("front-range-south", fs.m, frEv, { far: "bounds" }));
+  // Far: the footprint (the whole building, under the range's), not a box: a
+  // box's front edge would be typed and run within a millimetre of the map's
+  // front line ("plan", one outline each, is refused for them: harness fault
+  // filed).
+  volumes.push(solidVolume("front-range-north", fn.m, frEv, { far: "footprint" }));
+  volumes.push(solidVolume("front-behind-pavilion-north", fbn.m, "measured: the front block behind the pavilion, without a parapet (lidar grid v 0..1 reads 13.2 there); roof profile as the wings'", { far: "footprint" }));
+  volumes.push(solidVolume("front-behind-pavilion-south", fbs.m, "measured: the front block behind the pavilion, without a parapet (lidar grid v 0..1 reads 13.2 there); roof profile as the wings'", { far: "footprint" }));
+  volumes.push(solidVolume("front-range-south", fs.m, frEv, { far: "footprint" }));
 
   // --- The rear range. ------------------------------------------------------
   const rear = rearRangeSolid();
   volumes.push(solidVolume("range", rear, "measured: the range behind the front block (d 9 to the bay side): plan from the map; roof profile across d fitted to the lidar-2023 cross-section and grid, constant along u; gables following the profile at both ends (D 1.2); cut round the tower's shaft; see ev_by for the seen and inferred numbers", { far: "footprint" }));
 
   // --- Pavilion, attic, tower (named shapes). --------------------------------
-  const backN = onFront(PAV_RETURN_N);
-  const backS = onFront(PAV_RETURN_S);
-  volumes.push({ id: "pavilion", kind: "prism", plan: { polygon: [...PAV_FRONT, backS, backN].map((p) => p.map(r4)) }, z: [0, PAV_TOP], ev: "measured: the map outline's pavilion vertices e5..e7, its returns met with the wings' front line (where it touches the front block); top the cornice ledge 14.0 (lidar grid v -9..-8, D 1.3); roof behind the attic flat at 14.0 (D default 6)" });
+  volumes.push({ id: "pavilion", kind: "prism", plan: { footprint: { u: [PAV_FROM_U, null], v: [null, 0] } }, z: [0, PAV_TOP], ev: "measured: the map outline's pavilion (e4..e8), in front of the frame's v 0 (the wings' front line through e1); top the cornice ledge 14.0 (lidar grid v -9..-8, D 1.3); roof behind the attic flat at 14.0 (D default 6)", ev_by: { "plan.footprint.u": "inferred: a bound that cuts nothing: the outline lies behind v 0 from u 38.2 (the front edge e3-e4) to the return at 76.8 (measured: map at the joined world's and downtown's origins); midway" } });
+  // The attic: a band whose ends are the pavilion's returns and a leg inside
+  // each return, so three clips (the map's returns are its outer walls).
   const a = ATTIC;
   const aN = (v) => onLineAtV(PAV_RETURN_N, v)[0];
   const aS = (v) => onLineAtV(PAV_RETURN_S, v)[0];
-  volumes.push({ id: "pavilion-attic", kind: "prism", plan: { polygon: [[aN(a.front), a.front], [aS(a.front), a.front], [aS(a.legBack), a.legBack], [aS(a.legBack) - a.legWidth, a.legBack], [aS(a.back) - a.legWidth, a.back], [aN(a.back) + a.legWidth, a.back], [aN(a.legBack) + a.legWidth, a.legBack], [aN(a.legBack), a.legBack]].map((p) => p.map(r4)) }, z: a.z, ev: "measured: lidar-2023 roof grid, band v -8.0..-7.0 at 15.8-16.0 (+-0.5 m), top 16.05 (D 1.3, default 6); legs to v -6.0 (grid cell u 78, v -7..-6: 15.8)", ev_by: { "plan.polygon.0.0": "seen: c04 (2016-04-22) at R1's fitted camera: the attic's north corner at u 77.1, the full width (+-0.4 m); on the return's line", "plan.polygon.1.0": "seen: c04 at R1's fitted camera: the south corner at u 120.3; on the return's line", "plan.polygon.2.0": "seen: c04, on the south return's line", "plan.polygon.7.0": "seen: c04, on the north return's line" } });
+  const atticEv = "measured: lidar-2023 roof grid, band v -8.0..-7.0 at 15.8-16.0 (+-0.5 m), top 16.05 (D 1.3, default 6); legs to v -6.0 (grid cell u 78, v -7..-6: 15.8)";
+  const onReturns = "seen: c04 (2016-04-22) at R1's fitted camera: the attic's corners at u 77.1 and 120.3, the full width (+-0.4 m), on the returns' lines: so the map's returns";
+  volumes.push({ id: "pavilion-attic", kind: "prism", plan: { footprint: { u: [null, null], v: [a.front, a.back] } }, z: a.z, ev: `${atticEv}; its ends ${onReturns}` });
+  volumes.push({ id: "pavilion-attic-north", kind: "prism", plan: { footprint: { u: [null, r4(aN(a.back) + a.legWidth)], v: [a.back, a.legBack] } }, z: a.z, ev: `${atticEv}; its outer side ${onReturns}; its inner side 1 m inside the return as typed (PLAN.md's frame)` });
+  volumes.push({ id: "pavilion-attic-south", kind: "prism", plan: { footprint: { u: [r4(aS(a.back) - a.legWidth), null], v: [a.back, a.legBack] } }, z: a.z, ev: `${atticEv}; its outer side ${onReturns}; its inner side 1 m inside the return as typed (PLAN.md's frame)` });
   volumes.push({ id: "tower", kind: "stack", centre: TOWER_CENTRE, ev: "measured: the map's eight tower parts are concentric at u 98.6, v 4.95 (D 1.4)", stages: TOWER_STAGES.map(([id, plan, z0, z1, ev, evBy]) => ({ id, plan, z: [z0, z1], ev, ...(evBy ? { ev_by: evBy } : {}) })) });
 
   // Belfry colonnade: corner piers and columns (several shells, one solid).
@@ -1109,9 +1124,9 @@ function build() {
     const ring = [[u0, pavFaceV(u0) - P.pedestal.depth], [u1, pavFaceV(u1) - P.pedestal.depth], [u1, pavFaceV(u1) - GAP], [u0, pavFaceV(u0) - GAP]];
     pedShells.push(prismSolid(ring, P.pedestal.z[0], P.pedestal.z[1], [null, null, null], "pedestal", (k) => (k < 2 ? [null, "plainDepth", null] : [null, null, null])));
   }
-  volumes.push(solidVolume("pavilion-columns", mergeMeshes(colShells), "measured: six pairs at u 77.9, 84.6, 93.8, 103.0, 112.2, 118.95, columns 0.85 m thick 1.1 m apart in a pair, shafts 3.5 to 11.7 (c04 ruler 30.6 px/m, +-0.1 m; heights inferred +-0.4 m), round as 12-sided prisms, centres 0.43 m in front of the wall (D default 5: touching it)"));
+  volumes.push(solidVolume("pavilion-columns", mergeMeshes(colShells), "measured: six pairs at u 77.9, 84.6, 93.8, 103.0, 112.2, 118.95, columns 0.85 m thick 1.1 m apart in a pair, shafts 3.5 to 11.7 (c04 ruler 30.6 px/m, +-0.1 m; heights inferred +-0.4 m), round as 12-sided prisms, centres 0.43 m in front of the wall (D default 5: touching it)", { far: "none" }));
   const peds = mergeMeshes(pedShells);
-  volumes.push(solidVolume("pavilion-pedestals", peds, "measured: one pedestal a pair, 2.2 m wide, 0 to 3.5 (D default 5, c04); its depth plain (see ev_by)"));
+  volumes.push(solidVolume("pavilion-pedestals", peds, "measured: one pedestal a pair, 2.2 m wide, 0 to 3.5 (D default 5, c04); its depth plain (see ev_by)", { far: "none" }));
 
   // Stage 3: detail solids (see STAGE 3 below).
   volumes.push(...stage3Volumes({ north, south }));

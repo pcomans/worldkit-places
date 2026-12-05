@@ -24,7 +24,11 @@ repository at f3aba8b; the water design's piece P6
 - `world/`: `frame.json` naming `world` and the origin; the island's piece
   `yb-east-portal` and its decision `tunnel_mouth.w50691047.end`, copied
   unchanged (same origin); the Ferry Building's building file
-  `w558731934`, copied unchanged (its fit holds at the new origin: the
-  largest edge difference 8.6 mm against the 50 mm tolerance). No derived
+  `w558731934`, copied (its fit holds at the new origin: the largest edge
+  difference 8.6 mm against the 50 mm tolerance), then made by its
+  `make.mjs` beside it, which also states the pavilion and its attic as
+  footprint clips (the map's walls) and gives the front blocks and the
+  front's details far stand-ins that never meet the map's outline within
+  a millimetre, so harness main's sliver check passes it. No derived
   files: roof heights and decks are derived again for this place.
 - Left out: the Bay Bridge (listed, not drawn, until the bridge talk).
