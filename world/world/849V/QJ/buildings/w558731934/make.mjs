@@ -134,7 +134,7 @@ const FRONT_BEHIND = [FRONT_RANGE[0], [0, 13.45, "map", "xs"], ...FRONT_RANGE.sl
 const TC_D = TOWER_CENTRE[1] + TOWER_HALF; // 10.325: the tower's back face
 const TC_Z = +(15.3 + ((17.32 - 15.3) * (TC_D - 9.0)) / (14.5 - 9.0)).toFixed(3);
 // Volumes that touch along a plane are set 1 mm apart (the rear range from the
-// front block, the pedestals from the pavilion's typed face): touching faces whose corners are rounded independently leave
+// front block): touching faces whose corners are rounded independently leave
 // slivers the format reads as faces drawn twice. 1 mm draws nothing visible.
 const GAP = 0.001;
 const REAR_D = 9.0 + GAP;
@@ -275,7 +275,12 @@ const COLOURS = {
     finial: "#BDBBB3",
     flagpole: "#DADAD6",
     "pavilion-columns": "#BCBDB6",
-    "pavilion-pedestals": "#BCBDB6",
+    "pavilion-pedestal-1": "#BCBDB6",
+    "pavilion-pedestal-2": "#BCBDB6",
+    "pavilion-pedestal-3": "#BCBDB6",
+    "pavilion-pedestal-4": "#BCBDB6",
+    "pavilion-pedestal-5": "#BCBDB6",
+    "pavilion-pedestal-6": "#BCBDB6",
     "wing-cornices": "#BFC1BA",
     "pavilion-cornice": "#BFC1BA",
     "wing-window-frames": { default: "#5E6358", panel: "#8E918A" },
@@ -793,8 +798,8 @@ function groundFill(m, P, o) {
 }
 
 // Small detail under a pixel beyond the near ring: far "none" (docs/BUILDINGS.md,
-// the solid's far table); the flagpole on the tower too. The cornices, the
-// pavilion's columns and its pedestals too: they lie along the front's faces,
+// the solid's far table); the flagpole on the tower too. The cornices and the
+// pavilion's columns too: they lie along the front's faces,
 // which the far form draws from the map (the range's footprint), while their
 // own coordinates are typed, so a box round one would meet the map's face
 // within a millimetre ("plan" would too, and is refused for them, harness
@@ -1112,8 +1117,7 @@ function build() {
   // Pavilion columns (grey) and pedestals (orange depth).
   const P = PAVILION_BAYS;
   const colShells = [];
-  const pedShells = [];
-  const pedBy = {};
+  const peds = [];
   for (const pc of P.pairs) {
     for (const s of [-P.pairGap / 2, P.pairGap / 2]) {
       const u = pc + s;
@@ -1121,12 +1125,13 @@ function build() {
       colShells.push(prismSolid(ngon(c, P.col, P.colSides), P.colZ[0], P.colZ[1], [null, null, null], "pavilion-column"));
     }
     const [u0, u1] = [pc - P.pedestal.width / 2, pc + P.pedestal.width / 2];
-    const ring = [[u0, pavFaceV(u0) - P.pedestal.depth], [u1, pavFaceV(u1) - P.pedestal.depth], [u1, pavFaceV(u1) - GAP], [u0, pavFaceV(u0) - GAP]];
-    pedShells.push(prismSolid(ring, P.pedestal.z[0], P.pedestal.z[1], [null, null, null], "pedestal", (k) => (k < 2 ? [null, "plainDepth", null] : [null, null, null])));
+    // Its back on v 0, the pavilion clip's own back line: it overlaps the
+    // pavilion behind the face, so the union draws them as one volume and
+    // the face it stands on is the pavilion's (the map's).
+    peds.push({ id: `pavilion-pedestal-${peds.length + 1}`, kind: "prism", plan: { polygon: [[u0, pavFaceV(u0) - P.pedestal.depth], [u1, pavFaceV(u1) - P.pedestal.depth], [u1, 0], [u0, 0]].map((p) => p.map(r4)) }, z: P.pedestal.z, ev: "measured: one pedestal a pair, 2.2 m wide, 0 to 3.5 (D default 5, c04); its depth plain (see ev_by); its back the pavilion's back line, inside the pavilion", ev_by: { "plan.polygon.0.1": MARK.plainDepth, "plan.polygon.1.1": MARK.plainDepth } });
   }
   volumes.push(solidVolume("pavilion-columns", mergeMeshes(colShells), "measured: six pairs at u 77.9, 84.6, 93.8, 103.0, 112.2, 118.95, columns 0.85 m thick 1.1 m apart in a pair, shafts 3.5 to 11.7 (c04 ruler 30.6 px/m, +-0.1 m; heights inferred +-0.4 m), round as 12-sided prisms, centres 0.43 m in front of the wall (D default 5: touching it)", { far: "none" }));
-  const peds = mergeMeshes(pedShells);
-  volumes.push(solidVolume("pavilion-pedestals", peds, "measured: one pedestal a pair, 2.2 m wide, 0 to 3.5 (D default 5, c04); its depth plain (see ev_by)", { far: "none" }));
+  volumes.push(...peds);
 
   // Stage 3: detail solids (see STAGE 3 below).
   volumes.push(...stage3Volumes({ north, south }));
