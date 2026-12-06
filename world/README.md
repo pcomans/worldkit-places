@@ -44,5 +44,5 @@ repository at f3aba8b; the water design's piece P6
   that draw worse than their plain box next to their Street View:
   w91626348 (100 First: a dark slate base where the real building has
   beige stone piers) and w260318176 (One Hawthorne: dark glass from the
-  third storey where the real podium is beige cast stone for five to ten).
+  third storey where the real podium is beige cast stone for five to ten storeys).
 - Left out: the Bay Bridge (listed, not drawn, until the bridge talk).
