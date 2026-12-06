@@ -1,0 +1,181 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w32862919",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "claude-sonnet-5-5",
+  "date": "2026-11-30",
+  "catalogue": "1.1",
+  "run_record": "sha256:254c4c346836fba31ce1b30a0079ba8c161404146fe006e533bd31db5aa1ca24"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    15.473,
+    4.009,
+    10.062,
+    19.284,
+    15.891,
+    18.132,
+    10.61,
+    10.662,
+    15.136,
+    5.207,
+    4.386,
+    99.768,
+    53.35
+   ],
+   "turns_deg": [
+    89.401,
+    49.233,
+    -0.052,
+    -46.245,
+    46.589,
+    -47.573,
+    48.968,
+    -48.965,
+    47.749,
+    41.487,
+    1.18,
+    88.048,
+    90.178
+   ],
+   "e0_bearing_deg": 136.846
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e0",
+  "e11",
+  "e12"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "heavy_concrete"
+     ],
+     "note": "Pale precast tower with deep vertical piers and recessed narrow windows over a smooth, plainer podium; it could also be read as late modern."
+    },
+    "base_height": {
+     "pick": [
+      "multi_storey"
+     ]
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "smooth_panel"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "beige"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "pick": [
+      "punched"
+     ]
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "vertical"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing",
+      "blank_wall"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "recessed"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "plain_parapet"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "none"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: n09-s1.jpg, n09-s2.jpg, n09-s3.jpg, n09-o.jpg. A tall pale precast tower with deep vertical piers and narrow dark windows, standing on a four-storey podium with ribbon glazing and a recessed entrance."
+  }
+ ]
+}

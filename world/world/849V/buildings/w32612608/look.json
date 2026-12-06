@@ -1,0 +1,208 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w32612608",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "claude-sonnet-5-5",
+  "date": "2026-11-30",
+  "catalogue": "1.1",
+  "run_record": "sha256:dfca6e85c022ae546abcaad9d3c2fe18ceb576c646e193efd6fdb5560acd607a"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    5.491,
+    5.164,
+    4.353,
+    4.481,
+    2.067,
+    6.472,
+    12.267,
+    5.451,
+    36.86,
+    5.641,
+    19.63,
+    6.595,
+    2.468,
+    4.795,
+    5.805,
+    4.884,
+    2.6,
+    6.023,
+    10.545,
+    5.19,
+    41.577,
+    5.19,
+    12.23
+   ],
+   "turns_deg": [
+    90,
+    -0.876,
+    89.877,
+    -89.805,
+    89.952,
+    -90.366,
+    89.927,
+    -89.946,
+    89.919,
+    90.066,
+    -90.096,
+    90.132,
+    87.383,
+    -87.013,
+    89.919,
+    -89.866,
+    89.868,
+    -89.584,
+    90.577,
+    -90.697,
+    89.906,
+    90.094,
+    -89.371
+   ],
+   "e0_bearing_deg": 170.493
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e4",
+  "e6",
+  "e8",
+  "e10",
+  "e11",
+  "e13",
+  "e15",
+  "e17"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "heavy_concrete"
+     ],
+     "note": "A tower of deep precast concrete piers on a rough concrete podium, with glass only at the entrance."
+    },
+    "base_height": {
+     "pick": [
+      "multi_storey"
+     ]
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "exposed_concrete"
+      ]
+     },
+     "body": {
+      "pick": [
+       "smooth_panel"
+      ],
+      "better_option": "Precast concrete piers with deep spandrel panels in thick vertical members."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "light_grey"
+      ]
+     },
+     "body": {
+      "pick": [
+       "beige"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "pick": [
+      "grid_infill"
+     ]
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "vertical"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing",
+      "blank_wall",
+      "vehicle_entry"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "canopy"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "canopy"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: n31-o.jpg, n31-s1.jpg, n31-s2.jpg. A tall office tower of pale precast concrete with unbroken vertical piers and narrow dark windows, standing on a heavy concrete podium with a glass entrance canopy."
+  }
+ ]
+}

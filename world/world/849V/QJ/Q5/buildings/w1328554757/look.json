@@ -1,0 +1,262 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w1328554757",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "claude-sonnet-5-5",
+  "date": "2026-11-30",
+  "catalogue": "1.1",
+  "run_record": "sha256:8297adced6884477ce49badff44b3c2486948259149b338f2d3fa887cc53e985"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    2.998,
+    2.773,
+    3.721,
+    5.568,
+    6.459,
+    6.118,
+    6.609,
+    35.452,
+    6.525,
+    35.567,
+    13.988,
+    3.58,
+    3.209,
+    10.273,
+    9.317,
+    4.343,
+    4.458,
+    3.219,
+    3.654,
+    5.738,
+    5.431,
+    4.992,
+    14.101,
+    33.197,
+    41.061,
+    8.822,
+    3.67,
+    4.391,
+    6.089,
+    7.028,
+    7.812
+   ],
+   "turns_deg": [
+    30.414,
+    17.351,
+    41.603,
+    -31.481,
+    8.343,
+    11.448,
+    -10.242,
+    2.557,
+    0.039,
+    87.374,
+    5.574,
+    -14.333,
+    37.483,
+    -33.618,
+    17.654,
+    25.852,
+    25.4,
+    48.421,
+    -23.895,
+    -8.095,
+    13.012,
+    8.718,
+    -9.646,
+    -0.366,
+    89.115,
+    -2.466,
+    -3.204,
+    26.175,
+    -33.985,
+    23.198,
+    11.6
+   ],
+   "e0_bearing_deg": 174.947
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e0",
+  "e1",
+  "e2",
+  "e3",
+  "e4",
+  "e5",
+  "e6",
+  "e7",
+  "e8",
+  "e15",
+  "e16",
+  "e17",
+  "e18",
+  "e19",
+  "e20",
+  "e21",
+  "e22",
+  "e23",
+  "e24",
+  "e25",
+  "e26",
+  "e27",
+  "e28",
+  "e29",
+  "e30"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "contemporary_glass"
+     ],
+     "note": "Towers are glass curtain wall; the lower wings are grey panel with projecting glass-guard balconies."
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ]
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "glass"
+      ]
+     },
+     "body": {
+      "pick": [
+       "glass"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "charcoal"
+      ]
+     },
+     "body": {
+      "pick": [
+       "charcoal"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "pick": [
+      "curtain_wall"
+     ]
+    },
+    "window_shape": {
+     "pick": [
+      "full_height"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "tinted_blue_green"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing",
+      "blank_wall"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "flush"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "plain_parapet"
+     ],
+     "better_option": "The tower tops are not visible; the lower wing ends in a plain edge."
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "balconies_projecting"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "lower_part"
+     ]
+    }
+   },
+   "second_part_details": {
+    "wall_material": {
+     "pick": [
+      "smooth_panel"
+     ]
+    },
+    "wall_colour": {
+     "pick": [
+      "light_grey"
+     ]
+    },
+    "window_arrangement": {
+     "pick": [
+      "grid_infill"
+     ]
+    },
+    "window_shape": {
+     "pick": [
+      "full_height"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: n29-o.jpg, n29-s1.jpg, n29-s2.jpg, n29-s3.jpg. Two blue glass curtain-wall residential towers rise from a glazed lobby base, flanked by lower grey-panel wings with projecting balconies."
+  }
+ ]
+}

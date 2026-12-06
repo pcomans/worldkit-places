@@ -1,0 +1,211 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w136104348",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "claude-sonnet-5-5",
+  "date": "2026-11-30",
+  "catalogue": "1.1",
+  "run_record": "sha256:3f12e4677eac62bd51b729d8d0fdd6978df2e1ca1b41d3734d7648587dd3f606"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    19.802,
+    13.859,
+    19.438,
+    14.07,
+    60.188,
+    48.155,
+    9.245,
+    3.126,
+    46.123,
+    3.285,
+    3.427,
+    20.185
+   ],
+   "turns_deg": [
+    89.698,
+    0.483,
+    90.631,
+    -89.814,
+    89.783,
+    90.224,
+    90.978,
+    -91.127,
+    90.376,
+    89.685,
+    -90.158,
+    -0.759
+   ],
+   "e0_bearing_deg": 136.404
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e0",
+  "e1",
+  "e2",
+  "e4",
+  "e5",
+  "e6",
+  "e7",
+  "e8",
+  "e10",
+  "e11"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "contemporary_glass"
+     ],
+     "note": "A modern office block mixing white precast, tan panel and blue curtain-wall glass faces."
+    },
+    "base_height": {
+     "pick": [
+      "multi_storey"
+     ]
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "smooth_panel"
+      ]
+     },
+     "body": {
+      "pick": [
+       "smooth_panel"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "white"
+      ]
+     },
+     "body": {
+      "pick": [
+       "white"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "pick": [
+      "grid_infill"
+     ]
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ],
+     "better_option": "The tower's curtain-wall glass is blue and reflective, while the windows in the panelled faces are ordinary."
+    },
+    "relief": {
+     "pick": [
+      "grid"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing",
+      "open_colonnade",
+      "service_doors"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "canopy"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "screen_crown"
+     ],
+     "better_option": "A wide overhanging flat roof plate above a louvred top storey."
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "canopy"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "other_faces"
+     ]
+    }
+   },
+   "second_part_details": {
+    "wall_material": {
+     "pick": [
+      "smooth_panel"
+     ]
+    },
+    "wall_colour": {
+     "pick": [
+      "tan"
+     ]
+    },
+    "window_arrangement": {
+     "pick": [
+      "punched"
+     ]
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: n08-o.jpg, n08-s1.jpg, n08-s2.jpg, n08-s3.jpg, n08-s4.jpg. A tall office block with white precast faces and tan panelled faces over a tall glazed colonnaded base, with a blue glass tower rising above."
+  }
+ ]
+}
