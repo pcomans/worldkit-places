@@ -41,15 +41,20 @@ const SELF_SHA = createHash("sha256").update(readFileSync(new URL(import.meta.ur
 // harness's projection.mjs, from the downtown place's origin), e0 the 1.54 m
 // stub before the 25.2 m edge: the modeller's record (made in PLAN.md's frame,
 // work/map-derived.json) recomputed so the build's fit check takes it
-// (2026-11-26, the building-wiring work). The coordinates below stay in the
-// modeller's frame; the build's frame differs from it by millimetres.
-const OUTLINE_LENGTHS = [1.538, 25.207, 3.918, 47.7, 8.902, 22.39, 20.927, 8.91, 49.162, 3.834, 25.964, 0.924, 12.083, 1.891, 2.238, 2.085, 1.922, 6.009, 2.148, 18.946, 18.047, 7.1, 3.338, 2.584, 2.399, 8.468, 32.1, 2.493, 4.418, 6.897, 12.012, 1.146, 13.299, 7.099, 1.66, 1.862, 6.789, 15.859, 10.598, 2.042, 8.179, 2.715, 2.556, 27.933, 26.771, 2.086, 2.197, 2.223, 1.368, 12.64];
-const OUTLINE_TURNS = [90.35, -0.34, 0.03, 0, -89.94, 89.99, -0.11, 90.09, -90.04, 1.08, -1.32, 0.24, 89.74, 0.94, -0.56, 0.01, -0.49, 0.39, -0.01, -0.02, 90.02, -0.06, 0.04, 0.12, -0.11, -0.04, 0.03, -0.09, 0.15, -0.06, -0.02, 0.09, -0.06, -0.07, 0.31, -0.27, 0.05, -0.05, 0.06, -0.03, -0.01, -0.06, 0.2, -0.13, 90, 0.11, -0.28, 0.18, 0.27, -0.31];
+// (2026-11-26, the building-wiring work), and recomputed again on 2026-12-05
+// when the harness's plan frame moved to the WGS84 ellipsoid's two radii (the
+// harness's projection-ellipsoid record, ferry.mjs --refit: the same vertices,
+// start and direction; lengths up to 0.073 m shorter, turns up to 0.24 deg
+// apart, e0 0.12 deg). It fits at downtown's and at the joined world's
+// origins. The coordinates below stay in the modeller's frame; the build's
+// frame differs from it by centimetres.
+const OUTLINE_LENGTHS = [1.535, 25.17, 3.912, 47.63, 8.901, 22.357, 20.895, 8.908, 49.089, 3.828, 25.926, 0.923, 12.08, 1.891, 2.237, 2.085, 1.92, 6.008, 2.148, 18.942, 18.021, 7.089, 3.333, 2.58, 2.396, 8.454, 32.053, 2.49, 4.411, 6.887, 11.994, 1.144, 13.28, 7.089, 1.657, 1.859, 6.779, 15.835, 10.583, 2.038, 8.167, 2.711, 2.552, 27.892, 26.766, 2.085, 2.196, 2.224, 1.367, 12.638];
+const OUTLINE_TURNS = [90.59, -0.35, 0.03, 0, -90.17, 90.22, -0.11, 89.85, -89.8, 1.09, -1.33, 0.22, 89.53, 0.95, -0.59, 0.03, -0.5, 0.39, -0.01, -0.02, 90.25, -0.07, 0.04, 0.14, -0.15, -0.01, 0.03, -0.1, 0.16, -0.06, -0.02, 0.07, -0.04, -0.06, 0.27, -0.22, 0.03, -0.05, 0.06, -0.04, 0, -0.06, 0.17, -0.11, 89.77, 0.14, -0.33, 0.2, 0.26, -0.3];
 // The bearing of e0 itself (the stub, NW corner to O), clockwise from north,
 // in the same frame. Not the frame's fitted u axis (the length-weighted mean
 // of e1..e3, e8..e11): the format defines this field as the direction of the
 // file's first edge.
-const E0_BEARING = 143.49;
+const E0_BEARING = 143.37;
 // The bay-side gallery (the map's member w1189071405) is left out of the
 // file, as the place's file has had it since 2026-11-26 (the stage-3 look).
 const MEMBERS = ["w24460886", "w404449724", "w406710833", "w406710834", "w406710835", "w406710836", "w406710837", "w406710838", "w406710839"];
@@ -1142,7 +1147,7 @@ function build() {
     key: { map_id: "w558731934", snapshot: "2026-11-17" },
     written: { model: "Claude Opus 5.5 (claude-opus-5-5), modeller", date: "2026-11-26", description: "description of w558731934, revision 3, 2026-11-26 (private folder ferry-building/description); stages 1 (shape) and 2 (openings), after the stage-1 review (model/review/review-stage1.md)" },
     fit: {
-      outline: { lengths_m: OUTLINE_LENGTHS, turns_deg: OUTLINE_TURNS, e0_bearing_deg: E0_BEARING, ev: "measured: the map's outline w558731934 at the snapshot norcal-261117, projected in PLAN.md's local frame (work/prep-map.mjs); e0's bearing that of the 1.535 m stub itself" },
+      outline: { lengths_m: OUTLINE_LENGTHS, turns_deg: OUTLINE_TURNS, e0_bearing_deg: E0_BEARING, ev: "measured: the map's outline w558731934 at the snapshot norcal-261117, in the harness's plan frame at downtown's origin (projection.mjs on the WGS84 ellipsoid, 2026-12-05); e0's bearing that of the 1.535 m stub itself" },
       members: MEMBERS,
       stands_on: STANDS_ON,
       base: BASE,
