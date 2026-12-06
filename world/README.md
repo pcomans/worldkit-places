@@ -42,7 +42,7 @@ repository at f3aba8b; the water design's piece P6
   build reads it; key, picks, seen faces and parts are as picked. Left
   out: the 5 the generator still refuses at their real positions
   (w112774489, w1487223700, w32612520 and w359267373 under PHP-222;
-  w945361247 for coplanar faces, PHP-301), and two
+  w945361247: its tier cores meet along an edge only, PHP-301), and two
   that draw worse than their plain box next to their Street View:
   w91626348 (100 First: a dark slate base where the real building has
   beige stone piers) and w260318176 (One Hawthorne: dark glass from the
