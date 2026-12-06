@@ -1,0 +1,166 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w939497446",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "claude-sonnet-5-5",
+  "date": "2026-11-30",
+  "catalogue": "1.1",
+  "run_record": "sha256:e4bb44f938678bf73e510c9e6e2bd768654bd7340897f375c6aff1787ccb8a86"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    44.389,
+    38.934,
+    43.813,
+    38.236
+   ],
+   "turns_deg": [
+    89.77,
+    91.081,
+    89.823,
+    89.326
+   ],
+   "e0_bearing_deg": 135.065
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e1",
+  "e2",
+  "e3"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "contemporary_glass"
+     ],
+     "note": "A modern apartment block with white flat panels, dark-framed windows and a stepped top, mixing panel and bay-window features."
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ]
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "smooth_panel"
+      ]
+     },
+     "body": {
+      "pick": [
+       "smooth_panel"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "mid_grey"
+      ]
+     },
+     "body": {
+      "pick": [
+       "white"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "pick": [
+      "punched"
+     ]
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ],
+     "better_option": "Window bays project from the flat white panel wall in stacked boxes, but there are no continuous piers or bands standing forward."
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing",
+      "blank_wall",
+      "service_doors"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "canopy"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "setback_top"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "sign_or_billboard"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "balconies_projecting"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: n49-o.jpg, n49-s1.jpg, n49-s2.jpg, n49-s3.jpg. A white-panelled apartment block on a grey stone-panel base, with dark-framed upright windows and projecting bays, stepping back into terraces at the top."
+  }
+ ]
+}

@@ -1,0 +1,167 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w112758588",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "claude-sonnet-5-5",
+  "date": "2026-11-30",
+  "catalogue": "1.1",
+  "run_record": "sha256:ac2a63e3c4e9aa26e450dd77b2437ded2ed5a7a9533530145aac0d4f6b11caaa"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    42.333,
+    72.659,
+    42.332,
+    33.594,
+    39.064
+   ],
+   "turns_deg": [
+    90.201,
+    89.797,
+    90.204,
+    89.792,
+    0.006
+   ],
+   "e0_bearing_deg": 135.067
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e0",
+  "e1",
+  "e3",
+  "e4"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "deco_vertical"
+     ],
+     "note": "A 1920s-style stone-faced industrial block with vertical piers, flat geometric ornament and a stepped top."
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ]
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "stone_terracotta"
+      ]
+     },
+     "body": {
+      "pick": [
+       "stone_terracotta"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "cream"
+      ]
+     },
+     "body": {
+      "pick": [
+       "cream"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "pick": [
+      "grid_infill"
+     ]
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "vertical"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows",
+      "large_glazing"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "canopy"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "setback_top"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "canopy",
+      "fascia_sign"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: n35-o.jpg, n35-s1.jpg, n35-s2.jpg, n35-s3.jpg. A cream, stone-faced loft-style block with tall steel windows between wide piers, flat geometric ornament at the top and stepped set-backs."
+  }
+ ]
+}

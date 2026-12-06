@@ -1,0 +1,181 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w80296730",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "claude-sonnet-5-5",
+  "date": "2026-11-30",
+  "catalogue": "1.1",
+  "run_record": "sha256:ed6b0c6a418c86c791068d291ee8d291c0a21c8a9a0220654bcab98c5a3c6749"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    33.586,
+    1.366,
+    4.098,
+    6.125,
+    13.516,
+    0.342,
+    72.686,
+    47.443,
+    84.276
+   ],
+   "turns_deg": [
+    90.214,
+    89.759,
+    -0.03,
+    0.08,
+    -89.794,
+    -0.435,
+    90.207,
+    90.212,
+    89.785
+   ],
+   "e0_bearing_deg": 135.411
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e0",
+  "e1",
+  "e2",
+  "e3",
+  "e4",
+  "e5",
+  "e6",
+  "e7",
+  "e8"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "industrial_loft"
+     ],
+     "note": "A modern loft-style brick block with a glass set-back top storey."
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ]
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "brick"
+      ]
+     },
+     "top": {
+      "pick": [
+       "glass"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "red_brick"
+      ]
+     },
+     "top": {
+      "pick": [
+       "charcoal"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "pick": [
+      "punched"
+     ],
+     "better_option": "Tall window bays stacked between brick piers, with dark spandrels, between punched and a framed grid."
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "vertical"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing",
+      "blank_wall",
+      "service_doors"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "setback_top"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "none"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: n28-s1.jpg, n28-s2.jpg, n28-s3.jpg, n28-s4.jpg. A five-storey red-brick loft-style building with large dark-framed windows, a glazed ground floor and set-back dark glass top floors."
+  }
+ ]
+}

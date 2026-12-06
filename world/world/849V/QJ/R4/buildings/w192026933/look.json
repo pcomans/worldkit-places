@@ -1,0 +1,177 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w192026933",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "claude-sonnet-5-5",
+  "date": "2026-11-30",
+  "catalogue": "1.1",
+  "run_record": "sha256:41e6a0e67ccc95d497a2016f89aae9437db0da744ed4a979466b0e2614a1fa6a"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    33.993,
+    5.591,
+    3.62,
+    3.747,
+    22.501,
+    7.382,
+    6.161,
+    34.092,
+    34.267
+   ],
+   "turns_deg": [
+    90.228,
+    89.685,
+    -89.698,
+    -0.025,
+    89.541,
+    90.455,
+    -90.178,
+    90.201,
+    89.792
+   ],
+   "e0_bearing_deg": 134.561
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e0",
+  "e1",
+  "e2",
+  "e3",
+  "e8"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "postmodern_clad"
+     ],
+     "note": "Thin flat stone cladding with separate punched windows and a heavier multi-storey base, in the manner of 1980s postmodern towers."
+    },
+    "base_height": {
+     "pick": [
+      "multi_storey"
+     ]
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "stone_terracotta"
+      ]
+     },
+     "body": {
+      "pick": [
+       "stone_terracotta"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "beige"
+      ]
+     },
+     "body": {
+      "pick": [
+       "beige"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "pick": [
+      "punched"
+     ]
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "service_doors",
+      "ordinary_windows",
+      "large_glazing"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "canopy"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "plain_parapet"
+     ],
+     "better_option": "The top of the tower is not visible in the photos; the laser survey notes a stepped roof with two heights."
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "none"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "blank"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: n33-o.jpg, n33-s1.jpg, n33-s2.jpg, n33-s3.jpg. A tall travertine-clad office tower with regular small punched windows in dark red-brown frames, a heavier stone base with garage doors and a canopied entrance."
+  }
+ ]
+}

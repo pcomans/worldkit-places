@@ -1,0 +1,198 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w242940296",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "claude-sonnet-5-5",
+  "date": "2026-11-30",
+  "catalogue": "1.1",
+  "run_record": "sha256:7a424e0e7b7720a49c2eceb9d18c0e77ae9a8d85dabee413ec29c640c392a40f"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    13.22,
+    2.84,
+    35.625,
+    69.116,
+    25.836,
+    14.083,
+    23.025,
+    52.208
+   ],
+   "turns_deg": [
+    90.202,
+    -89.998,
+    90.002,
+    89.787,
+    90.197,
+    89.799,
+    -89.806,
+    89.817
+   ],
+   "e0_bearing_deg": 134.988
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e1",
+  "e3",
+  "e4",
+  "e6",
+  "e7"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "contemporary_glass"
+     ],
+     "note": "Main body is beige precast panel with punched windows, mixed with a large glass curtain-wall section, a glazed lobby and a screen-and-fin top."
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ]
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "smooth_panel"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "beige"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "pick": [
+      "punched"
+     ]
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ],
+     "better_option": "Windows are slightly wider than tall and tilted-looking in the photos, roughly square with dark frames."
+    },
+    "window_panes": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "mirror"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing",
+      "service_doors",
+      "open_colonnade"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "canopy"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "screen_crown"
+     ],
+     "better_option": "The top floor steps back behind a louvred screen under a sloped overhanging fin roof edge."
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "none"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "other_faces"
+     ]
+    }
+   },
+   "second_part_details": {
+    "wall_material": {
+     "pick": [
+      "glass"
+     ]
+    },
+    "wall_colour": {
+     "pick": [
+      "light_grey"
+     ]
+    },
+    "window_arrangement": {
+     "pick": [
+      "curtain_wall"
+     ]
+    },
+    "window_shape": {
+     "pick": [
+      "full_height"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: n12-o.jpg, n12-s1.jpg, n12-s2.jpg, n12-s3.jpg. A tall office block with beige precast panel walls and punched dark-framed windows, a blue reflective glass curtain-wall section, a glazed lobby under columns and a set-back top with a sloped fin roof edge."
+  }
+ ]
+}

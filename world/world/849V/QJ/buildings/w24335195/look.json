@@ -1,0 +1,192 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w24335195",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "claude-sonnet-5-5",
+  "date": "2026-11-30",
+  "catalogue": "1.1",
+  "run_record": "sha256:ba75beac877e3ce5b9b275cad45b00755d223e55c4079de8b8cab844d8bec9f2"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    10.622,
+    26.794,
+    8.753,
+    6.045,
+    5.744,
+    1.189,
+    56.343,
+    5.69,
+    5.556,
+    25.225,
+    5.19,
+    18.007,
+    2.111,
+    62.448
+   ],
+   "turns_deg": [
+    90.19,
+    0.036,
+    -0.002,
+    -0.047,
+    89.83,
+    90.22,
+    -90.23,
+    90.22,
+    -90.239,
+    90.236,
+    89.807,
+    -89.8,
+    0.053,
+    89.727
+   ],
+   "e0_bearing_deg": 135.275
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e0",
+  "e1",
+  "e2",
+  "e3",
+  "e7",
+  "e9",
+  "e11",
+  "e12",
+  "e13"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "plain_utilitarian"
+     ],
+     "note": "A concrete parking garage with open decks and no designed front, closest to plain utilitarian."
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ]
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "navy"
+      ],
+      "better_option": "The shopfront base is painted teal-blue, with some black and white parts."
+     },
+     "body": {
+      "pick": [
+       "white"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "pick": [
+      "open_decks"
+     ]
+    },
+    "window_shape": {
+     "pick": [
+      "none"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "none"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "none"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "none"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "horizontal"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing",
+      "vehicle_entry",
+      "service_doors",
+      "blank_wall"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "flush"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "plain_parapet"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "canopy"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: n32-s2.jpg, n32-s3.jpg, n32-s4.jpg. A multi-level concrete parking garage with open decks and louvred screens above a ground floor of shopfronts and garage entries."
+  }
+ ]
+}

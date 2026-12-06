@@ -1,0 +1,199 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w136104349",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "claude-sonnet-5-5",
+  "date": "2026-11-30",
+  "catalogue": "1.1",
+  "run_record": "sha256:0ae8ac4abc55981a8fa910ce65cc9698b2fc5b02262fb71217bac39ccd95f85c"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    24.434,
+    21.897,
+    12.107,
+    8.542,
+    14.717,
+    61.79,
+    83.226,
+    60.16,
+    23.535,
+    23.478
+   ],
+   "turns_deg": [
+    90.286,
+    89.868,
+    -89.794,
+    -0.302,
+    0.599,
+    89.505,
+    90.183,
+    89.773,
+    90.072,
+    -90.191
+   ],
+   "e0_bearing_deg": 135.275
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e0",
+  "e5",
+  "e6",
+  "e7"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "contemporary_glass"
+     ],
+     "note": "The main walls are glass curtain wall, but other faces are flush grey panel with punched windows and the white-framed grid on side F."
+    },
+    "base_height": {
+     "pick": [
+      "multi_storey"
+     ]
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "smooth_panel"
+      ]
+     },
+     "body": {
+      "pick": [
+       "glass"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "white"
+      ]
+     },
+     "body": {
+      "pick": [
+       "mid_grey"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "pick": [
+      "curtain_wall"
+     ]
+    },
+    "window_shape": {
+     "pick": [
+      "full_height"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "tinted_blue_green"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing",
+      "service_doors",
+      "vehicle_entry"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "canopy"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "setback_top"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "none"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "other_faces"
+     ]
+    }
+   },
+   "second_part_details": {
+    "wall_material": {
+     "pick": [
+      "smooth_panel"
+     ]
+    },
+    "wall_colour": {
+     "pick": [
+      "charcoal"
+     ]
+    },
+    "window_arrangement": {
+     "pick": [
+      "punched"
+     ]
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: n06-o.jpg, n06-s1.jpg, n06-s2-x12.jpg, n06-s3.jpg, n06-s4.jpg. A large glass-walled office block with a tall white base, some faces clad in dark grey panels with separate windows, and a set-back glass top under a thin projecting roof."
+  }
+ ]
+}

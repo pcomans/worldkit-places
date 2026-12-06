@@ -1,0 +1,175 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w260318176",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "claude-sonnet-5-5",
+  "date": "2026-11-30",
+  "catalogue": "1.1",
+  "run_record": "sha256:5c1f14bda278325d92520e5fe2e561afd22df83f848d1dd693ddb54cc9636f22"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    49.681,
+    2.721,
+    22.61,
+    4.748,
+    13.364,
+    8.74,
+    2.923,
+    33.402,
+    21.347
+   ],
+   "turns_deg": [
+    90.213,
+    89.754,
+    0.022,
+    0.003,
+    90.188,
+    89.823,
+    -89.861,
+    0.079,
+    89.78
+   ],
+   "e0_bearing_deg": 134.873
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e0",
+  "e8"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "contemporary_glass"
+     ],
+     "note": "The tall glass tower is the main body; its podium is clad in beige cast stone with punched windows."
+    },
+    "base_height": {
+     "pick": [
+      "multi_storey"
+     ]
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "smooth_panel"
+      ]
+     },
+     "body": {
+      "pick": [
+       "glass"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "beige"
+      ]
+     },
+     "body": {
+      "pick": [
+       "mid_grey"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "pick": [
+      "curtain_wall"
+     ]
+    },
+    "window_shape": {
+     "pick": [
+      "full_height"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "tinted_blue_green"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing",
+      "vehicle_entry"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "canopy"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "setback_top"
+     ],
+     "better_option": "The tower rises behind and above a lower stone podium; the actual top of the tower is not visible."
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "balconies_projecting",
+      "canopy",
+      "blade_sign"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: n50-s1.jpg, n50-s2.jpg, n50-o.jpg. A tall blue-glazed residential tower with projecting balconies standing on a beige stone-clad podium with a canopy entrance and a roller garage door."
+  }
+ ]
+}
