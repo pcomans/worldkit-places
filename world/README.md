@@ -33,18 +33,21 @@ repository at f3aba8b; the water design's piece P6
   front's details far stand-ins that never meet the map's outline within
   a millimetre, so harness main's sliver check passes it. No derived
   files: roof heights and decks are derived again for this place.
-- `world/**/buildings/<map key>/look.json`: 47 downtown looks from the
+- `world/**/buildings/<map key>/look.json`: 46 downtown looks from the
   next-50 shootout (28 first, 14 more on 2026-12-06 once harness 9a05c248
-  built them, and 5 more on 2026-12-07 once harness 5fe4ff39, PHP-222
+  built them, and 4 more on 2026-12-07 once harness 5fe4ff39, PHP-222
   branch 1, drew a look's far form from its record's boxes: w112774489,
-  w1487223700, w32612520, w359267373, and w945361247, whose tier cores
-  meet along an edge only, PHP-301) (picked 2026-11-30 by the model each file's `written`
+  w1487223700, w32612520, and w945361247, whose tier cores meet along an
+  edge only, PHP-301) (picked 2026-11-30 by the model each file's `written`
   names; its run record, whose sha256 the file holds, stays in the data
   folder). Each fit record (`fit.outline` only) is recomputed for the
   ellipsoid plan frame at this place's origin, from the map's ring as the
   build reads it; key, picks, seen faces and parts are as picked. None is
-  refused. Left out: two that draw worse than their plain box next to their Street View:
+  refused. Left out: three that draw worse than their plain box next to their Street View:
   w91626348 (100 First: a dark slate base where the real building has
-  beige stone piers) and w260318176 (One Hawthorne: dark glass from the
-  third storey where the real podium is beige cast stone for five to ten storeys).
+  beige stone piers), w260318176 (One Hawthorne: dark glass from the
+  third storey where the real podium is beige cast stone for five to ten storeys)
+  and w359267373 (340 Fremont: white walls on the five-to-seven-storey podium,
+  where the real podium is dark charcoal panels; needs a podium part of its
+  own, which waits for per-part looks).
 - Left out: the Bay Bridge (listed, not drawn, until the bridge talk).
