@@ -68,7 +68,9 @@ const BAND = 1.0; // guess: the white band's depth at each floor line (photo: a 
 const RIM_TOP = 326.5; // measured: the crown rim's returns, 99th percentile 326.8 above the base; the map says 326
 const ROOF_IN = 322.3; // measured: the returns inside the crown cluster at 322-324 above 4.8 m
 const RIM = 1.2; // inferred: the rim's returns lie in the outer 1-2 m
-const TIERS = [0, 28, 41, 52, 60].map((k) => (k === 0 ? 0 : r3(LOBBY_TOP + k * STOREY))); // tier tops at floor lines
+// Ten tiers, finer toward the top where the taper is steepest, so the far form (one prism a tier) steps
+// by under a metre and reads as the curve from afar (game shot embarcadero-far: five tiers showed as steps).
+const TIERS = [0, 28, 33, 38, 42, 46, 49, 52, 55, 58, 60].map((k) => (k === 0 ? 0 : r3(LOBBY_TOP + k * STOREY))); // tier tops at floor lines
 
 const N = 48; // points round each section
 const ang = (SIDE_DEG * Math.PI) / 180;
