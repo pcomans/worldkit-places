@@ -1,0 +1,200 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w32612520",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "claude-sonnet-5-5",
+  "date": "2026-11-30",
+  "catalogue": "1.1",
+  "run_record": "sha256:91320931c4c1e8737c1a3f9ad9700820a3518a7c4f8e88e5d0e51f2f9914477a"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    4.802,
+    7.132,
+    5.629,
+    5.331,
+    2.472,
+    4.107,
+    4.649,
+    6.94,
+    66.081,
+    10.304,
+    3.612,
+    9.64,
+    3.364,
+    3.962,
+    10.552,
+    40.965,
+    31.937,
+    5.534,
+    6.271
+   ],
+   "turns_deg": [
+    90.019,
+    0.089,
+    89.927,
+    -89.988,
+    89.998,
+    -89.939,
+    89.972,
+    -90.001,
+    89.904,
+    90.094,
+    89.847,
+    -89.836,
+    -0.013,
+    -90.001,
+    90.024,
+    89.912,
+    0.003,
+    90.058,
+    -90.07
+   ],
+   "e0_bearing_deg": 170.712
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e0",
+  "e1",
+  "e3",
+  "e5",
+  "e7",
+  "e15",
+  "e16",
+  "e17",
+  "e18"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "heavy_concrete"
+     ],
+     "note": "Tower and podium are both precast or bare concrete with deep vertical members, which suggests a Brutalist-era build."
+    },
+    "base_height": {
+     "pick": [
+      "multi_storey"
+     ]
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "exposed_concrete"
+      ]
+     },
+     "body": {
+      "pick": [
+       "exposed_concrete"
+      ],
+      "better_option": "Precast concrete piers and spandrels in a repeating pattern, with glass between."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "light_grey"
+      ]
+     },
+     "body": {
+      "pick": [
+       "light_grey"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "pick": [
+      "grid_infill"
+     ]
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "vertical"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing",
+      "blank_wall"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "recessed"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "none"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: n20-s1.jpg, n20-s3.jpg, n20-o.jpg. A tall concrete-clad tower with narrow vertical precast piers and blue-tinted windows rising from a heavy grey concrete podium with glazed lobby and shop openings."
+  }
+ ]
+}
