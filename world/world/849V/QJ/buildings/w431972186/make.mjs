@@ -65,12 +65,13 @@ const LOBBY_TOP = 12; // guess: a tall glazed ground storey; no photo of the bas
 const STOREY = 4.6; // inferred: 60 storeys between the lobby and the crown's floor
 const STOREYS = 60;
 const CROWN_FLOOR = r3(LOBBY_TOP + STOREYS * STOREY); // 288: the lidar's returns cluster there inside the crown
-const BAND = 1.0; // guess: the white band's depth at each floor line (photo: a band, its depth not measured)
-// The guessed numbers' marks (by path, ev_by), so the triangles they touch count as invented: the lobby's top,
-// the band's depth, the crown bands' depth in (BAND_IN).
+// inferred: the white band's height at each floor line. The photos show the band (BUILDINGS.md, Evidence
+// marks: an unseen dimension of a thing seen is inferred, not guessed); its height read as about a fifth
+// of the storey in the Street View zoom and the Earth close oblique, not measured.
+const BAND = 1.0;
+// The lobby's top is the one guess in the facade: no photo shows the base. Its numbers are marked guess by
+// path (ev_by), so the triangles they touch count as invented.
 const GUESS_LOBBY = "guess: the lobby's top at 12 m, a tall glazed ground storey; no photo of the base yet";
-const GUESS_BAND = "guess: the white band's depth, 1.0 m; the photos show a band at each floor, its depth not measured";
-const GUESS_BAND_IN = "guess: the crown bands' depth in, 0.4 m; not measured";
 const RIM_TOP = 326.5; // measured: the crown rim's returns, 99th percentile 326.8 above the base; the map says 326
 const ROOF_IN = 322.3; // measured: the returns inside the crown cluster at 322-324 above 4.8 m
 // Ten tiers, finer toward the top where the taper is steepest, so the far form (one prism a tier) steps
@@ -127,7 +128,8 @@ const kindOf = (z0, z1) => (z1 <= LOBBY_TOP ? "lobby" : z0 < CROWN_FLOOR && r3(z
 // 3D (imagery 4/11/2024, a far view from the north-east and a close oblique of the crown). The facade is a
 // dense white grid (a band each floor, vertical fins about 1.5-2 m apart) over blue-grey glass; its mean
 // pixel is about (95-113, 117-126, 143-144), the crown lighter (132,148,166) (measured, scratch sample.mjs).
-// The fins are drawn as geometry (below), one at each of the N section points, about 2.5-3 m apart: half
+// The fins are drawn as geometry (below), N evenly along the wall, 3.8-3.9 m apart up the shaft and 2.0 m at
+// the rim (measured): about half
 // the photos' density, as the triangle limit allows. The glass is near-dielectric: metallic 0.45 and 0.8 made the game mirror its sky
 // and read saturated blue (game facade mean 143,178,215 against the photos' about 105,122,143). Neutral
 // albedo, so it reads the same under any light (owner's material brief).
@@ -138,15 +140,11 @@ const LATTICE = { colour: "#dcdcd8", roughness: 0.55, metallic: 0.05 }; // the c
 const CORE = { colour: "#7a8087", roughness: 0.5, metallic: 0.05 }; // what shows through the crown's grid
 const ROOF = { colour: "#8b8b88", roughness: 0.9, metallic: 0 };
 
-const EV_TIER = "inferred: sections fitted to the 3DEP 2023-04-20 lidar's wall returns per 10 m band (half-width and half-diagonal, about +-0.3 m), turned to the sides the map's crown parts give; the storey lines (z of the inner rings) spread from the map's 61 levels up to the crown floor in the lidar";
-// The z of each ring at the lobby's top or a band's top, marked guess.
+const EV_TIER = "inferred: sections fitted to the 3DEP 2023-04-20 lidar's wall returns per 10 m band (half-width and half-diagonal, about +-0.3 m), turned to the sides the map's crown parts give; the storey lines (z of the inner rings) spread from the map's 61 levels up to the crown floor in the lidar; each band's top 1.0 m over its floor line, the unseen height of a band the photos show";
+// The z of each ring at the lobby's top, marked guess.
 function guessRings(V) {
   const by = {};
-  V.forEach(([, , z], i) => {
-    const f = (z - LOBBY_TOP) / STOREY - Math.round((z - LOBBY_TOP) / STOREY), b = (z - BAND - LOBBY_TOP) / STOREY;
-    if (z === LOBBY_TOP) by[`vertices.${i}.2`] = GUESS_LOBBY;
-    else if (Math.abs(b - Math.round(b)) < 1e-6 && Math.abs(f) > 1e-6 && z < CROWN_FLOOR) by[`vertices.${i}.2`] = GUESS_BAND;
-  });
+  V.forEach(([, , z], i) => { if (z === LOBBY_TOP) by[`vertices.${i}.2`] = GUESS_LOBBY; });
   return by;
 }
 const volumes = [];
@@ -162,9 +160,9 @@ for (let k = 0; k + 1 < TIERS.length; k++) {
 // (BAND_IN deep). The grid is near detail (far none); afar the crown is its core.
 const CORE_IN = 1.0; // inferred: the fins' depth (0.45) plus a gap; small, as afar the crown is its core
 const FIN_OUT = 0.15, FIN_IN = 0.45, FIN_W = 0.5; // inferred: fins read about half a metre wide in the close oblique
-const BAND_IN = 0.4; // guess: the crown bands' depth, not measured
+const BAND_IN = 0.4; // inferred: the crown bands' depth in, unseen (the oblique shows the bands, not their depth); under FIN_IN, so the fins pass through them
 const FIN_TOP = 326.8; // measured: the rim's returns, 99th percentile above the base
-const EV_CROWN = "inferred: the crown's grid and core from the Earth close oblique (4/11/2024), on the sections fitted to the lidar; rim and roof heights measured (lidar: rim 326.8, roof 322.3 above the base; the map 326)";
+const EV_CROWN = "inferred: the crown's grid and core from the Earth close oblique (4/11/2024), on the sections fitted to the lidar; rim and roof heights measured (lidar: rim 326.8, roof 322.3 above the base; the map 326); the bands' height and depth in, unseen dimensions of bands the photos show";
 const crownZs = [CROWN_FLOOR]; for (let z = CROWN_FLOOR + STOREY; z < ROOF_IN - 0.5; z += STOREY) crownZs.push(r3(z)); crownZs.push(ROOF_IN);
 // The core: one closed solid a crown storey (far plan each, so afar the crown keeps the taper as the
 // tiers do: one core prism showed afar as a straight cap), set in by CORE_IN.
@@ -183,16 +181,12 @@ for (let k = 0; k + 1 < crownZs.length; k++) {
     ...(top ? { parts: [{ id: "roof", ...ROOF, ranges: ranges(kinds, "roof") }] } : {}), ev: EV_CROWN, vertices: V, triangles: T });
 }
 { // the bands: one closed ring solid of shells, each a band BAND (1 m) deep in height and BAND_IN in depth
-  const V = [], T = [], evBy = {};
+  const V = [], T = [];
   const bands = crownZs.slice(1, -1).map((z) => [z, r3(z + BAND)]); bands.push([r3(RIM_TOP - BAND), RIM_TOP]);
-  const mark = (at, n, keys, note) => { for (let i = at; i < at + n; i++) for (const c of keys) evBy[`vertices.${i}.${c}`] = note; };
-  for (const [b, [z0, z1]] of bands.entries()) {
+  for (const [z0, z1] of bands) {
     const o0 = V.length; V.push(...ring(section(z0), z0)); const o1 = V.length; V.push(...ring(section(z1), z1));
     const inn = (z) => { const [a, d] = section(z); return ring([a - BAND_IN, d - BAND_IN], z); };
     const i0 = V.length; V.push(...inn(z0)); const i1 = V.length; V.push(...inn(z1));
-    const rim = b + 1 === bands.length; // the rim band's top is measured, its bottom the guessed depth below
-    mark(i0, 2 * N, [0, 1], GUESS_BAND_IN);
-    for (const at of rim ? [o0, i0] : [o1, i1]) mark(at, N, [2], GUESS_BAND);
     for (let i = 0; i < N; i++) {
       const j = (i + 1) % N;
       T.push([o0 + i, o0 + j, o1 + j], [o0 + i, o1 + j, o1 + i]); // outer, facing out
@@ -201,35 +195,39 @@ for (let k = 0; k + 1 < crownZs.length; k++) {
       T.push([o0 + i, i0 + j, o0 + j], [o0 + i, i0 + i, i0 + j]); // bottom, facing down
     }
   }
-  volumes.push({ id: "crown-bands", kind: "solid", ...LATTICE, far: "none", made_by: MADE_BY, ev: EV_CROWN, ev_by: evBy, vertices: V, triangles: T });
+  volumes.push({ id: "crown-bands", kind: "solid", ...LATTICE, far: "none", made_by: MADE_BY, ev: EV_CROWN, vertices: V, triangles: T });
 }
-// The fins: one solid of N shells, one at every section point (about 2.5-3 m apart), each a box FIN_W wide
-// standing FIN_OUT proud of the outer surface and FIN_IN deep, from the lobby's top to the rim in one piece
-// (a fin ending at the crown's floor would lay its top in tier 10's top plane). A fin needs a ring only where
-// its line would leave the section: levels at the shaft's end and the lidar taper's knots, a knot skipped
-// while the straight line past it stays within FIN_SAG of the section there.
-const FIN_SAG = 0.05; // m
-const finZs = (() => {
-  const zOf = (h) => r3(h - BASE_M + GROUND_LIDAR_M);
-  const cands = [LOBBY_TOP, zOf(SHAFT_TO), ...TAPER.map(([h]) => zOf(h)).filter((z) => z < FIN_TOP - 0.5), FIN_TOP];
-  const sags = (z0, z1, z) => { const t = (z - z0) / (z1 - z0), [a0, d0] = section(z0), [a1, d1] = section(z1), [a, d] = section(z);
-    return Math.abs(a0 + t * (a1 - a0) - a) > FIN_SAG || Math.abs(d0 + t * (d1 - d0) - d) > FIN_SAG; };
-  const out = [cands[0]];
-  let from = 0; // the last level kept
-  for (let k = 1; k + 1 < cands.length; k++) {
-    // keep knot k when the line from the last level kept to knot k + 1 leaves the section at any knot between
-    if (cands.slice(from + 1, k + 1).some((z) => sags(cands[from], cands[k + 1], z))) { out.push(cands[k]); from = k; }
-  }
-  out.push(cands.at(-1));
-  return out;
-})();
-const EV_FINS = "inferred: vertical fins seen in Street View (Sep 2022, Sep 2026) and the Earth close oblique (4/11/2024), about 1.5-2 m apart there (here one at each section point, half as dense), on the sections fitted to the lidar; their size read from the close oblique, the rim from the lidar";
+// The fins: one solid of N shells, each a box FIN_W wide standing FIN_OUT proud of the wall and FIN_IN deep,
+// from the lobby's top to the rim in one piece (a fin ending at the crown's floor would lay its top in tier
+// 10's top plane). Spaced evenly along the wall, not at the ring's points (those are even by angle and bunch
+// at the corners): fin f sits at the same fraction (f / N) of the ring's length at every level, counted from
+// a face's middle, so each face has 12 and they run up the taper together. Measured (centre to centre,
+// scratch finwall.mjs): 3.81-3.89 m apart at the lobby's top, 2.94-3.01 at 284.8 m, 2.05-2.08 at 320.8,
+// against the photos' 1.5-2 m. Each
+// fin's facing is the chord across its own width. A ring at the shaft's end and at every lidar taper knot.
+const zOf = (h) => r3(h - BASE_M + GROUND_LIDAR_M); // a lidar height (above 4.8 m) to the file's
+const finZs = [LOBBY_TOP, zOf(SHAFT_TO), ...TAPER.map(([h]) => zOf(h)).filter((z) => z < FIN_TOP - 0.5), FIN_TOP];
+// The point at fraction q of a closed ring's length, counted from the middle of its edge N-1 -> 0 (a face's middle).
+function along(R, q) {
+  const n = R.length, len = R.map((p, i) => Math.hypot(R[(i + 1) % n][0] - p[0], R[(i + 1) % n][1] - p[1]));
+  const total = len.reduce((x, y) => x + y, 0);
+  let s = ((((total - len[n - 1] / 2) + q * total) % total) + total) % total, i = 0; // from vertex 0
+  while (s > len[i]) { s -= len[i]; i += 1; }
+  const p = R[i], r = R[(i + 1) % n], t = s / len[i];
+  return [p[0] + t * (r[0] - p[0]), p[1] + t * (r[1] - p[1])];
+}
+const EV_FINS = "inferred: vertical fins seen in Street View (Sep 2022, Sep 2026) and the Earth close oblique (4/11/2024), about 1.5-2 m apart there (here N evenly along the wall, 3.8-3.9 m apart up the shaft, 2.0 at the rim), on the sections fitted to the lidar; their size read from the close oblique, the rim from the lidar";
+const finFrame = (z, f) => { // the fin's centre on the wall, its tangent and outward normal at height z
+  const R = ring(section(z), z), total = R.reduce((x, p, i) => x + Math.hypot(R[(i + 1) % N][0] - p[0], R[(i + 1) % N][1] - p[1]), 0);
+  const q = f / N, dq = FIN_W / 2 / total, P = along(R, q), A = along(R, q - dq), B = along(R, q + dq);
+  const tx = B[0] - A[0], ty = B[1] - A[1], tl = Math.hypot(tx, ty), t = [tx / tl, ty / tl];
+  return { P, t, n: [t[1], -t[0]] }; // outward on a counter-clockwise ring
+};
 {
   const V = [], T = [];
   for (let f = 0; f < N; f += 1) {
     const levels = finZs.map((z) => {
-      const R = ring(section(z), z), P = R[f], A = R[(f - 1 + N) % N], B = R[(f + 1) % N];
-      const tx = B[0] - A[0], ty = B[1] - A[1], tl = Math.hypot(tx, ty), t = [tx / tl, ty / tl], n = [t[1], -t[0]]; // outward on a counter-clockwise ring
+      const { P, t, n } = finFrame(z, f);
       const at = (o, w) => [r3(P[0] + n[0] * o + t[0] * w), r3(P[1] + n[1] * o + t[1] * w), r3(z)];
       const k = V.length; V.push(at(FIN_OUT, -FIN_W / 2), at(FIN_OUT, FIN_W / 2), at(-FIN_IN, FIN_W / 2), at(-FIN_IN, -FIN_W / 2));
       return k; // corners counter-clockwise from above: out-left, out-right, in-right, in-left
@@ -240,7 +238,7 @@ const EV_FINS = "inferred: vertical fins seen in Street View (Sep 2022, Sep 2026
     for (let k = 0; k + 1 < levels.length; k++) for (let e = 0; e < 4; e++) { const a = levels[k] + e, b = levels[k] + ((e + 1) % 4), c = levels[k + 1] + ((e + 1) % 4), d = levels[k + 1] + e; T.push([a, b, c], [a, c, d]); }
   }
   const evBy = {}; for (let f = 0; f < N; f++) for (let c = 0; c < 4; c++) evBy[`vertices.${f * finZs.length * 4 + c}.2`] = GUESS_LOBBY;
-  console.log(`fins: ${finZs.length} levels (${finZs.join(", ")}), ${T.length} triangles, ${T.length / N} a fin`);
+  console.log(`fins: ${finZs.length} levels, ${T.length} triangles, ${T.length / N} a fin`);
   volumes.push({ id: "fins", kind: "solid", ...LATTICE, far: "none", made_by: MADE_BY, ev: EV_FINS, ev_by: evBy, vertices: V, triangles: T });
 }
 // The east wing outside the tower only: the map part's points outside the shaft's ring, then the
