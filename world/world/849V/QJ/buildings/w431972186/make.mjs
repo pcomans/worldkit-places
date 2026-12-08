@@ -64,9 +64,9 @@ function section(z) { // z above the base
 // --- Heights (above the base) ----------------------------------------------------------------
 const LOBBY_TOP = 12; // guess: a tall glazed ground storey; no photo of the base yet
 const STOREY = 4.6; // inferred: 60 storeys between the lobby and 288 m, where the lidar's returns cluster inside the crown
-// The facade's floor lines run on past 288 to the roof at the same storey (Earth close oblique: the grid's
-// rows keep their height to the top band): 68 lines, the last at 324.8, its white band to the roof.
-const FLOOR_LINES = 68;
+// The facade's floor lines run on past 288 at the same storey (Earth close oblique: the grid's rows keep
+// their height to the top band): 67 lines, the last at 320.2, then glass up to the roof deck.
+const FLOOR_LINES = 67;
 // inferred: the white band's height at each floor line. The photos show the band (BUILDINGS.md, Evidence
 // marks: an unseen dimension of a thing seen is inferred, not guessed); its height read as about a fifth
 // of the storey in the Street View zoom and the Earth close oblique, not measured.
@@ -74,16 +74,25 @@ const BAND = 1.0;
 // The lobby's top is the one guess in the facade: no photo shows the base. Its numbers are marked guess by
 // path (ev_by), so the triangles they touch count as invented.
 const GUESS_LOBBY = "guess: the lobby's top at 12 m, a tall glazed ground storey; no photo of the base yet";
-// The roof: the top of the last floor line's band. Only the fins stand above it, open, to the rim (FIN_TOP).
-// inferred from the Earth close oblique (4/11/2024): the see-through strip of slats at the top measured
-// 7-10 px against a storey of 31 px there (1.0-1.5 m), standing on a white band; so the roof is 1.0 m
-// under the rim. The lidar's returns inside the crown cluster at 322-324 m (lower): not followed, the
-// photo shows the facade closed up to the strip (the returns may be from inside, through the slats).
-const ROOF_TOP = r3(LOBBY_TOP + FLOOR_LINES * STOREY + BAND); // 325.8
+// The top, from two sources: the lidar (3DEP 2023, heights above the base) and the Earth close oblique
+// (4/11/2024; scratch rim/profile.mjs, a storey 31 px there).
+// - The roof deck, measured: within 10 m of the centre 23,754 returns lie at 323.25-323.5 m, the densest
+//   quarter metre over the crown: the tiers' top cap.
+// - Over it a closed white band, inferred: Earth shows a white band 5-8 px (0.75-1.2 m) under the strip;
+//   the lidar's returns on the wall ring (13-16.5 m out) are dense up to 324.5 m. One band height, as the
+//   floors' bands.
+// - Then the open strip of fins, inferred: Earth shows slats 7-10 px (1.0-1.5 m) with the deck behind; the
+//   lidar's wall-ring returns are sparse at 324.75-325.5 m. Here 1.4 m.
+// - Then the rim: one continuous ring BAND high, its top RIM_TOP (the wall ring's returns' 99th percentile,
+//   326.8; their dense flat top is at about 326.1, 325.75-326.25 m, which the ring's middle covers).
+const DECK = 323.4; // measured: see above
+const TOP_BAND = r3(DECK + BAND); // 324.4: inferred, see above
+const RIM_TOP = 326.8; // measured: the wall ring's returns' 99th percentile above the base (map 326)
+const RIM_FROM = r3(RIM_TOP - BAND); // 325.8: inferred, see above; open from TOP_BAND to here, 1.4 m
 // Ten tiers, finer toward the top where the taper is steepest, so the far form (one prism a tier) steps
 // by under a metre and reads as the curve from afar (game shot embarcadero-far: five tiers showed as steps).
 // Above 288 the taper is steepest: a tier each storey up to the roof.
-const TIERS = [...[0, 28, 33, 38, 42, 46, 49, 52, 55, 58, 60, 61, 62, 63, 64, 65, 66, 67].map((k) => (k === 0 ? 0 : r3(LOBBY_TOP + k * STOREY))), ROOF_TOP]; // tier tops at floor lines, the last the roof
+const TIERS = [...[0, 28, 33, 38, 42, 46, 49, 52, 55, 58, 60, 61, 62, 63, 64, 65, 66, 67].map((k) => (k === 0 ? 0 : r3(LOBBY_TOP + k * STOREY))), DECK]; // tier tops at floor lines, the last the deck
 
 const N = 48; // points round each section
 const ang = (SIDE_DEG * Math.PI) / 180;
@@ -143,7 +152,7 @@ const kindOf = (z0, z1) => (z1 <= LOBBY_TOP ? "lobby" : r3(z1 - z0) === BAND && 
 const GLASS = { colour: "#62666a", roughness: 0.35, metallic: 0.1 }; // a lighter #6c7075 measured about 10 % light against the photos in the game
 const BANDC = { colour: "#ecece8", roughness: 0.55, metallic: 0.05 };
 const LOBBY = { colour: "#4f565c", roughness: 0.2, metallic: 0.2 };
-const LATTICE = { colour: "#dcdcd8", roughness: 0.55, metallic: 0.05 }; // the fins
+const FINC = { colour: "#dcdcd8", roughness: 0.55, metallic: 0.05 }; // the fins
 const ROOF = { colour: "#8b8b88", roughness: 0.9, metallic: 0 };
 
 const EV_TIER = "inferred: sections fitted to the 3DEP 2023-04-20 lidar's wall returns per 10 m band (half-width and half-diagonal, about +-0.3 m), turned to the sides the map's crown parts give; the storey lines (z of the inner rings) spread from the map's 61 levels up to the crown floor in the lidar (288) and on at the same storey to the roof, as the Earth close oblique shows the grid's rows to the top; each band's top 1.0 m over its floor line, the unseen height of a band the photos show";
@@ -161,9 +170,11 @@ for (let k = 0; k + 1 < TIERS.length; k++) {
   volumes.push({ id: `tier-${k + 1}`, kind: "solid", ...GLASS, far: "plan", made_by: MADE_BY, parts, ev: EV_TIER, ev_by: guessRings(V), vertices: V, triangles: T });
 }
 const FIN_OUT = 0.15, FIN_IN = 0.45, FIN_W = 0.5; // inferred: fins read about half a metre wide in the close oblique
-const FIN_TOP = 326.8; // measured: the rim's returns, 99th percentile above the base: the fins' tops
+// The fins end inside the rim ring, so their tops are buried in it (a fin top in the ring's top plane would
+// flicker). The rim's top, RIM_TOP 326.8, is the returns' 99th percentile; their dense surface is at about 326.1.
+const FIN_TOP = r3(RIM_TOP - BAND / 2); // 326.3
 // The fins: one solid of N shells, each a box FIN_W wide standing FIN_OUT proud of the wall and FIN_IN deep,
-// from the lobby's top to the rim in one piece; the last 1.0 m, above the roof, is the open strip. Spaced evenly along the wall, not at the ring's points (those are even by angle and bunch
+// from the lobby's top to the rim in one piece; above the top band they are the open strip, their tops inside the rim. Spaced evenly along the wall, not at the ring's points (those are even by angle and bunch
 // at the corners): fin f sits at the same fraction (f / N) of the ring's length at every level, counted from
 // a face's middle, so each face has 12 and they run up the taper together. Measured (centre to centre,
 // scratch finwall.mjs): 3.81-3.89 m apart at the lobby's top, 2.94-3.01 at 284.8 m, 2.05-2.08 at 320.8,
@@ -203,8 +214,29 @@ const finFrame = (z, f) => { // the fin's centre on the wall, its tangent and ou
   }
   const evBy = {}; for (let f = 0; f < N; f++) for (let c = 0; c < 4; c++) evBy[`vertices.${f * finZs.length * 4 + c}.2`] = GUESS_LOBBY;
   console.log(`fins: ${finZs.length} levels, ${T.length} triangles, ${T.length / N} a fin`);
-  volumes.push({ id: "fins", kind: "solid", ...LATTICE, far: "none", made_by: MADE_BY, ev: EV_FINS, ev_by: evBy, vertices: V, triangles: T });
+  volumes.push({ id: "fins", kind: "solid", ...FINC, far: "none", made_by: MADE_BY, ev: EV_FINS, ev_by: evBy, vertices: V, triangles: T });
 }
+// The top band and the rim: closed ring shells from the wall (out FIN_OUT + 0.1 for the rim, over the fins'
+// faces: at + 0.05 a fin's corner stood 17 mm out of it, scratch finwall.mjs; 0 for the band, so the fins stand proud of it as of the floors' bands) to RING_IN in, past the
+// fins' inner faces, so the fins run through them. Far none: afar the top is the deck's tier.
+const RING_IN = 0.5; // inferred: past FIN_IN, unseen
+function ringShell(z0, z1, out) {
+  const V = [], T = [];
+  const at = (z, o) => { const [a, d] = section(z); return ring([a + o, d + o], z); };
+  const o0 = V.length; V.push(...at(z0, out)); const o1 = V.length; V.push(...at(z1, out));
+  const i0 = V.length; V.push(...at(z0, -RING_IN)); const i1 = V.length; V.push(...at(z1, -RING_IN));
+  for (let i = 0; i < N; i++) {
+    const j = (i + 1) % N;
+    T.push([o0 + i, o0 + j, o1 + j], [o0 + i, o1 + j, o1 + i]); // outer, facing out
+    T.push([i0 + i, i1 + j, i0 + j], [i0 + i, i1 + i, i1 + j]); // inner, facing in
+    T.push([o1 + i, o1 + j, i1 + j], [o1 + i, i1 + j, i1 + i]); // top, facing up
+    T.push([o0 + i, i0 + j, o0 + j], [o0 + i, i0 + i, i0 + j]); // bottom, facing down
+  }
+  return { vertices: V, triangles: T };
+}
+const EV_TOP = "inferred: the top band and the rim from the Earth close oblique (4/11/2024: a white band under the open strip, a white top edge over it) and the lidar's returns on the wall ring (dense to 324.5, sparse 324.75-325.5, dense again 325.75-326.25 m); the rim's top measured (99th percentile, 326.8); their depth in unseen";
+volumes.push({ id: "top-band", kind: "solid", ...BANDC, far: "none", made_by: MADE_BY, ev: EV_TOP, ...ringShell(DECK, TOP_BAND, 0) });
+volumes.push({ id: "rim", kind: "solid", ...BANDC, far: "none", made_by: MADE_BY, ev: EV_TOP, ...ringShell(RIM_FROM, RIM_TOP, FIN_OUT + 0.1) });
 // The east wing outside the tower only: the map part's points outside the shaft's ring, then the
 // ring's own points back along the tower (so the two share those points exactly and no bottom
 // overlaps). Each end joins the ring point that leaves the segment wholly outside the ring.
