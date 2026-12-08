@@ -1,0 +1,163 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w192883918",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "claude-sonnet-5-5",
+  "date": "2026-12-07",
+  "catalogue": "1.1",
+  "run_record": "sha256:e4e03afa529eaa895a0ac61b1183138a2ca1e41245bf25391ea53d2387fa0fa0"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    18.489,
+    18.972,
+    19.207,
+    18.152
+   ],
+   "turns_deg": [
+    87.956,
+    89.842,
+    92.639,
+    89.564
+   ],
+   "e0_bearing_deg": 135.153
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e0",
+  "e3"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "industrial_loft"
+     ],
+     "note": "Early concrete warehouse with large steel-framed windows and painted signage."
+    },
+    "base_height": {
+     "pick": [
+      "no_distinct_base"
+     ]
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "exposed_concrete"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "tan"
+      ],
+      "better_option": "Weathered grey-tan concrete, between beige and tan."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "pick": [
+      "punched"
+     ]
+    },
+    "window_shape": {
+     "pick": [
+      "wide"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "blank_wall",
+      "ordinary_windows"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "recessed"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "plain_parapet"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "none"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: m129-s2.jpg, m129-s3.jpg. A two-storey board-marked concrete industrial building with large multi-pane windows, faded painted lettering and a grilled arched entrance."
+  }
+ ]
+}

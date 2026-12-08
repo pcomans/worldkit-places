@@ -33,8 +33,13 @@ repository at f3aba8b; the water design's piece P6
   front's details far stand-ins that never meet the map's outline within
   a millimetre, so harness main's sliver check passes it. No derived
   files: roof heights and decks are derived again for this place.
-- `world/**/buildings/<map key>/look.json`: 46 downtown looks from the
-  next-50 shootout (28 first, 14 more on 2026-12-06 once harness 9a05c248
+- `world/**/buildings/<map key>/look.json`: 68 downtown looks. 22 come
+  from the 2026-12-07 API run (Sonnet 5.5 over the API, checked by
+  Opus 5.5; batch 1 of its landing: the 25 with the most agreement between
+  the two models, no podium, none waiting for a catalogue change; 3 held
+  at review: w260291406, w79377160, w113103847). Their fit records are the
+  run's own (`fit.outline` recomputed the same way as below). The other 46
+  come from the next-50 shootout (28 first, 14 more on 2026-12-06 once harness 9a05c248
   built them, and 4 more on 2026-12-07 once harness 5fe4ff39, PHP-222
   branch 1, drew a look's far form from its record's boxes: w112774489,
   w1487223700, w32612520, and w945361247, whose tier cores meet along an

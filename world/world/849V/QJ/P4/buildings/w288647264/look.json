@@ -1,0 +1,194 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w288647264",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "claude-sonnet-5-5",
+  "date": "2026-12-07",
+  "catalogue": "1.1",
+  "run_record": "sha256:c4c854ca7293f1711d116b05a1a85b5a8da2666f63dc66c934908f464a6c9322"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    9.879,
+    20.772,
+    0.44,
+    1.889,
+    4.29,
+    5.146,
+    3.582,
+    0.749,
+    1.585,
+    8.594,
+    9.838,
+    26.566,
+    5.839,
+    2.033,
+    4.151,
+    36.723
+   ],
+   "turns_deg": [
+    89.771,
+    50.332,
+    -5.09,
+    -87.33,
+    102.63,
+    -8.111,
+    -17.724,
+    107.281,
+    -96.746,
+    6.447,
+    89.206,
+    38.716,
+    91.728,
+    -92.213,
+    -43.884,
+    134.987
+   ],
+   "e0_bearing_deg": 135.242
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e1",
+  "e2",
+  "e4",
+  "e5",
+  "e6",
+  "e8",
+  "e9",
+  "e15"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "plain_utilitarian"
+     ],
+     "note": "A plain tiled windowless box, probably a mid-century industrial or utility building, with no designed front."
+    },
+    "base_height": {
+     "pick": [
+      "no_distinct_base"
+     ]
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "smooth_panel"
+      ],
+      "better_option": "Small square ceramic tiles in a regular grid, which the list lacks."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "white"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "pick": [
+      "none_blank"
+     ]
+    },
+    "window_shape": {
+     "pick": [
+      "none"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "none"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "none"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "none"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "blank_wall",
+      "service_doors"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "canopy"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "plain_parapet"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "canopy",
+      "fire_escape"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "blank"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: m86-s1.jpg, m86-s2.jpg. A low, plain two-storey windowless box clad in small square tiles, white on most walls and darker grey at one end, with a roller door, a small entrance canopy and a metal stair."
+  }
+ ]
+}
