@@ -18,8 +18,8 @@
 // The form: a rounded square ("superellipse": |x/a|^p + |y/a|^p = 1, a its half-width and p
 // set by the half-diagonal d through d/a = 2^(1/2 - 1/p)) turned to the tower's sides, constant
 // to about 141 m and then tapering to the crown, as the lidar shows. One solid a tier (the far
-// form draws each tier as a prism over its own outline, so the taper steps afar). The crown is
-// open at the top: its rim stands above a roof set down inside it (lidar).
+// form draws each tier as a prism over its own outline, so the taper steps afar). The crown is an
+// open grid of fins and bands round a closed core whose top is the roof (Earth 3D; lidar).
 import { readFileSync, writeFileSync } from "node:fs";
 import { createHash } from "node:crypto";
 import { fileURLToPath } from "node:url";
@@ -68,7 +68,6 @@ const CROWN_FLOOR = r3(LOBBY_TOP + STOREYS * STOREY); // 288: the lidar's return
 const BAND = 1.0; // guess: the white band's depth at each floor line (photo: a band, its depth not measured)
 const RIM_TOP = 326.5; // measured: the crown rim's returns, 99th percentile 326.8 above the base; the map says 326
 const ROOF_IN = 322.3; // measured: the returns inside the crown cluster at 322-324 above 4.8 m
-const RIM = 1.2; // inferred: the rim's returns lie in the outer 1-2 m
 // Ten tiers, finer toward the top where the taper is steepest, so the far form (one prism a tier) steps
 // by under a metre and reads as the curve from afar (game shot embarcadero-far: five tiers showed as steps).
 const TIERS = [0, 28, 33, 38, 42, 46, 49, 52, 55, 58, 60].map((k) => (k === 0 ? 0 : r3(LOBBY_TOP + k * STOREY))); // tier tops at floor lines
@@ -90,7 +89,7 @@ function ring([a, d], z) {
 
 // A closed tier: rings at the given heights (bottom first); returns vertices, triangles and the
 // triangle ranges per kind ("band", "lobby") so they can be coloured.
-function tier(zs, kindOf, top = null) {
+function tier(zs, kindOf) {
   const V = [], T = [], kinds = [];
   const rings = zs.map((z) => { const at = V.length; V.push(...ring(section(z), z)); return at; });
   const cB = V.length; V.push([r3(CENTRE[0]), r3(CENTRE[1]), r3(zs[0])]);
@@ -100,21 +99,8 @@ function tier(zs, kindOf, top = null) {
     for (let i = 0; i < N; i++) { const j = (i + 1) % N; T.push([L + i, L + j, U + j], [L + i, U + j, U + i]); kinds.push(kind, kind); }
   }
   const O = rings.at(-1), zt = zs.at(-1);
-  if (!top) {
-    const cT = V.length; V.push([r3(CENTRE[0]), r3(CENTRE[1]), r3(zt)]);
-    for (let i = 0; i < N; i++) { T.push([cT, O + i, O + ((i + 1) % N)]); kinds.push("cap"); }
-  } else { // the crown: rim, then the roof set down inside it
-    const [a, d] = section(zt);
-    const I = V.length; V.push(...ring([a - RIM, d - RIM], zt));
-    const J = V.length; V.push(...ring([a - RIM, d - RIM], top));
-    const cR = V.length; V.push([r3(CENTRE[0]), r3(CENTRE[1]), r3(top)]);
-    for (let i = 0; i < N; i++) {
-      const j = (i + 1) % N;
-      T.push([O + i, O + j, I + j], [O + i, I + j, I + i]); kinds.push("rim", "rim");
-      T.push([J + i, I + j, J + j], [J + i, I + i, I + j]); kinds.push("rim", "rim");
-      T.push([cR, J + i, J + j]); kinds.push("roof");
-    }
-  }
+  const cT = V.length; V.push([r3(CENTRE[0]), r3(CENTRE[1]), r3(zt)]);
+  for (let i = 0; i < N; i++) { T.push([cT, O + i, O + ((i + 1) % N)]); kinds.push("cap"); }
   return { V, T, kinds };
 }
 function ranges(kinds, want) {
@@ -132,15 +118,20 @@ function storeyRings(z0, z1) {
 }
 const kindOf = (z0, z1) => (z1 <= LOBBY_TOP ? "lobby" : z0 < CROWN_FLOOR && r3(z1 - z0) === BAND && Math.abs(((z0 - LOBBY_TOP) / STOREY) - Math.round((z0 - LOBBY_TOP) / STOREY)) < 1e-6 ? "band" : "glass");
 
-// Look, from Street View 1st St at Mission (Google, Sep 2026) and Salesforce Park (Sep 2022): the tower
-// reads pale silver-white (white floor bands and close white vertical fins over the glass), the sky
-// mirrored only in parts. Metallic 0.8 made it read saturated sky-blue in the game (game shot
-// first-mission, d7b315f), so the glass is lighter and less of a mirror; the fins (too narrow for this
-// mesh's 48 sections) are folded into the glass's lighter colour.
-const GLASS = { colour: "#c3cbd0", roughness: 0.18, metallic: 0.45 };
-const BANDC = { colour: "#f0efea", roughness: 0.5, metallic: 0.1 };
-const LOBBY = { colour: "#6f7f8a", roughness: 0.08, metallic: 0.7 };
-const CROWN = { colour: "#dde2e4", roughness: 0.3, metallic: 0.3 }; // seen: the crown reads whiter, a lattice
+// Look. Photos: Street View 1st St at Mission (Google, Sep 2026), Salesforce Park (Sep 2022), Google Earth
+// 3D (imagery 4/11/2024, a far view from the north-east and a close oblique of the crown). The facade is a
+// dense white grid (a band each floor, vertical fins about 1.5-2 m apart) over blue-grey glass; its mean
+// pixel is about (95-113, 117-126, 143-144), the crown lighter (132,148,166) (measured, scratch sample.mjs).
+// The shaft's fins are too close for this mesh: drawn as colour they would cost about 500 triangles a fin,
+// and the 26,000 limit leaves room for about 16 (one every 12 m), which would read wrong; so they are folded
+// into the glass's colour. The glass is near-dielectric: metallic 0.45 and 0.8 made the game mirror its sky
+// and read saturated blue (game facade mean 143,178,215 against the photos' about 105,122,143). Neutral
+// albedo, so it reads the same under any light (owner's material brief).
+const GLASS = { colour: "#6c7075", roughness: 0.35, metallic: 0.1 };
+const BANDC = { colour: "#ecece8", roughness: 0.55, metallic: 0.05 };
+const LOBBY = { colour: "#4f565c", roughness: 0.2, metallic: 0.2 };
+const LATTICE = { colour: "#ecece8", roughness: 0.55, metallic: 0.05 }; // the crown's open grid: the facade's bands and fins
+const CORE = { colour: "#7a8087", roughness: 0.5, metallic: 0.05 }; // what shows through the crown's grid
 const ROOF = { colour: "#8b8b88", roughness: 0.9, metallic: 0 };
 
 const EV_TIER = "inferred: sections fitted to the 3DEP 2023-04-20 lidar's wall returns per 10 m band (half-width and half-diagonal, about +-0.3 m), turned to the sides the map's crown parts give; the storey lines (z of the inner rings) spread from the map's 61 levels, the lobby's height a guess";
@@ -150,13 +141,64 @@ for (let k = 0; k + 1 < TIERS.length; k++) {
   const parts = [["bands", BANDC, "band"], ["lobby", LOBBY, "lobby"]].map(([id, look, kind]) => ({ id, ...look, ranges: ranges(kinds, kind) })).filter((p) => p.ranges.length);
   volumes.push({ id: `tier-${k + 1}`, kind: "solid", ...GLASS, far: "plan", made_by: MADE_BY, parts, ev: EV_TIER, vertices: V, triangles: T });
 }
-{
-  const zs = [CROWN_FLOOR]; for (let z = CROWN_FLOOR + STOREY; z < RIM_TOP - 1; z += STOREY) zs.push(r3(z)); zs.push(RIM_TOP);
-  const { V, T, kinds } = tier(zs, () => "crown", ROOF_IN);
-  volumes.push({ id: "crown", kind: "solid", ...CROWN, far: "plan", made_by: MADE_BY,
-    parts: [{ id: "roof", ...ROOF, ranges: ranges(kinds, "roof") }],
-    ev: "inferred: the crown's sections fitted to the lidar as the tiers'; its rim top and the roof inside it measured (lidar: rim 326.8, roof 322.3 above the base; the map 326), the rim's thickness inferred from where those returns lie",
-    vertices: V, triangles: T });
+// The crown (288 to the rim): an open grid round a closed core (Earth close oblique, 4/11/2024: the
+// facade's bands and fins run on past the last floor with the inside showing through; lidar: the roof
+// inside at 322.3, the rim to 326.8). The core is set in CORE_IN behind the grid, up to the roof; the grid
+// is N vertical fins (one at every section point, about 2.5-3 m apart, standing FIN_OUT proud of the outer surface and
+// FIN_IN deep) and a band ring at each crown storey line and at the rim (BAND_IN deep). The grid is near
+// detail (far none); afar the crown is its core.
+const CORE_IN = 1.5; // inferred: the grid's depth plus a gap, from the close oblique
+const FIN_OUT = 0.15, FIN_IN = 0.45, FIN_W = 0.5; // inferred: fins read about half a metre wide in the close oblique
+const BAND_IN = 0.4; // inferred
+const FIN_TOP = 326.8; // measured: the rim's returns, 99th percentile above the base
+const EV_CROWN = "inferred: the crown's grid and core from the Earth close oblique (4/11/2024), on the sections fitted to the lidar; rim and roof heights measured (lidar: rim 326.8, roof 322.3 above the base; the map 326)";
+const crownZs = [CROWN_FLOOR]; for (let z = CROWN_FLOOR + STOREY; z < ROOF_IN - 0.5; z += STOREY) crownZs.push(r3(z)); crownZs.push(ROOF_IN);
+{ // the core: a tier set in by CORE_IN, closed, its top the roof
+  const inset = (z) => { const [a, d] = section(z); return [a - CORE_IN, d - CORE_IN]; };
+  const V = [], T = [], kinds = [];
+  const rings = crownZs.map((z) => { const at = V.length; V.push(...ring(inset(z), z)); return at; });
+  const cB = V.length; V.push([r3(CENTRE[0]), r3(CENTRE[1]), r3(crownZs[0])]);
+  const cT = V.length; V.push([r3(CENTRE[0]), r3(CENTRE[1]), r3(ROOF_IN)]);
+  for (let i = 0; i < N; i++) { const j = (i + 1) % N; T.push([cB, rings[0] + j, rings[0] + i]); kinds.push("core"); }
+  for (let k = 0; k + 1 < rings.length; k++) for (let i = 0; i < N; i++) { const j = (i + 1) % N, L = rings[k], U = rings[k + 1]; T.push([L + i, L + j, U + j], [L + i, U + j, U + i]); kinds.push("core", "core"); }
+  const O = rings.at(-1);
+  for (let i = 0; i < N; i++) { T.push([cT, O + i, O + ((i + 1) % N)]); kinds.push("roof"); }
+  volumes.push({ id: "crown-core", kind: "solid", ...CORE, far: "plan", made_by: MADE_BY, parts: [{ id: "roof", ...ROOF, ranges: ranges(kinds, "roof") }], ev: EV_CROWN, vertices: V, triangles: T });
+}
+{ // the bands: one closed ring solid of shells, each a band BAND (1 m) deep in height and BAND_IN in depth
+  const V = [], T = [];
+  const bands = crownZs.slice(1, -1).map((z) => [z, r3(z + BAND)]); bands.push([r3(RIM_TOP - BAND), RIM_TOP]);
+  for (const [z0, z1] of bands) {
+    const o0 = V.length; V.push(...ring(section(z0), z0)); const o1 = V.length; V.push(...ring(section(z1), z1));
+    const inn = (z) => { const [a, d] = section(z); return ring([a - BAND_IN, d - BAND_IN], z); };
+    const i0 = V.length; V.push(...inn(z0)); const i1 = V.length; V.push(...inn(z1));
+    for (let i = 0; i < N; i++) {
+      const j = (i + 1) % N;
+      T.push([o0 + i, o0 + j, o1 + j], [o0 + i, o1 + j, o1 + i]); // outer, facing out
+      T.push([i0 + i, i1 + j, i0 + j], [i0 + i, i1 + i, i1 + j]); // inner, facing in
+      T.push([o1 + i, o1 + j, i1 + j], [o1 + i, i1 + j, i1 + i]); // top, facing up
+      T.push([o0 + i, i0 + j, o0 + j], [o0 + i, i0 + i, i0 + j]); // bottom, facing down
+    }
+  }
+  volumes.push({ id: "crown-bands", kind: "solid", ...LATTICE, far: "none", made_by: MADE_BY, ev: EV_CROWN, vertices: V, triangles: T });
+}
+{ // the fins: one solid of FINS shells, each a box swept up the curved outer surface
+  const V = [], T = [];
+  const fz = [...crownZs.slice(0, -1), FIN_TOP];
+  for (let f = 0; f < N; f += 1) {
+    const levels = fz.map((z) => {
+      const R = ring(section(z), z), P = R[f], A = R[(f - 1 + N) % N], B = R[(f + 1) % N];
+      const tx = B[0] - A[0], ty = B[1] - A[1], tl = Math.hypot(tx, ty), t = [tx / tl, ty / tl], n = [t[1], -t[0]]; // outward on a counter-clockwise ring
+      const at = (o, w) => [r3(P[0] + n[0] * o + t[0] * w), r3(P[1] + n[1] * o + t[1] * w), r3(z)];
+      const k = V.length; V.push(at(FIN_OUT, -FIN_W / 2), at(FIN_OUT, FIN_W / 2), at(-FIN_IN, FIN_W / 2), at(-FIN_IN, -FIN_W / 2));
+      return k; // corners counter-clockwise from above: out-left, out-right, in-right, in-left
+    });
+    const L0 = levels[0], Lt = levels.at(-1);
+    T.push([L0, L0 + 2, L0 + 1], [L0, L0 + 3, L0 + 2]); // bottom, facing down
+    T.push([Lt, Lt + 1, Lt + 2], [Lt, Lt + 2, Lt + 3]); // top, facing up
+    for (let k = 0; k + 1 < levels.length; k++) for (let e = 0; e < 4; e++) { const a = levels[k] + e, b = levels[k] + ((e + 1) % 4), c = levels[k + 1] + ((e + 1) % 4), d = levels[k + 1] + e; T.push([a, b, c], [a, c, d]); }
+  }
+  volumes.push({ id: "crown-fins", kind: "solid", ...LATTICE, far: "none", made_by: MADE_BY, ev: EV_CROWN, vertices: V, triangles: T });
 }
 // The east wing outside the tower only: the map part's points outside the shaft's ring, then the
 // ring's own points back along the tower (so the two share those points exactly and no bottom
