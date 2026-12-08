@@ -127,10 +127,10 @@ const kindOf = (z0, z1) => (z1 <= LOBBY_TOP ? "lobby" : z0 < CROWN_FLOOR && r3(z
 // into the glass's colour. The glass is near-dielectric: metallic 0.45 and 0.8 made the game mirror its sky
 // and read saturated blue (game facade mean 143,178,215 against the photos' about 105,122,143). Neutral
 // albedo, so it reads the same under any light (owner's material brief).
-const GLASS = { colour: "#6c7075", roughness: 0.35, metallic: 0.1 };
+const GLASS = { colour: "#62666a", roughness: 0.35, metallic: 0.1 }; // ddceb85 (#6c7075) measured (105-109,129-133,155-162) in the game: about 10 % light
 const BANDC = { colour: "#ecece8", roughness: 0.55, metallic: 0.05 };
 const LOBBY = { colour: "#4f565c", roughness: 0.2, metallic: 0.2 };
-const LATTICE = { colour: "#ecece8", roughness: 0.55, metallic: 0.05 }; // the crown's open grid: the facade's bands and fins
+const LATTICE = { colour: "#dcdcd8", roughness: 0.55, metallic: 0.05 }; // the crown's open grid: the facade's bands and fins
 const CORE = { colour: "#7a8087", roughness: 0.5, metallic: 0.05 }; // what shows through the crown's grid
 const ROOF = { colour: "#8b8b88", roughness: 0.9, metallic: 0 };
 
@@ -147,23 +147,27 @@ for (let k = 0; k + 1 < TIERS.length; k++) {
 // is N vertical fins (one at every section point, about 2.5-3 m apart, standing FIN_OUT proud of the outer surface and
 // FIN_IN deep) and a band ring at each crown storey line and at the rim (BAND_IN deep). The grid is near
 // detail (far none); afar the crown is its core.
-const CORE_IN = 1.5; // inferred: the grid's depth plus a gap, from the close oblique
+const CORE_IN = 1.0; // inferred: the fins' depth (0.45) plus a gap; small, as afar the crown is its core
 const FIN_OUT = 0.15, FIN_IN = 0.45, FIN_W = 0.5; // inferred: fins read about half a metre wide in the close oblique
 const BAND_IN = 0.4; // inferred
 const FIN_TOP = 326.8; // measured: the rim's returns, 99th percentile above the base
 const EV_CROWN = "inferred: the crown's grid and core from the Earth close oblique (4/11/2024), on the sections fitted to the lidar; rim and roof heights measured (lidar: rim 326.8, roof 322.3 above the base; the map 326)";
 const crownZs = [CROWN_FLOOR]; for (let z = CROWN_FLOOR + STOREY; z < ROOF_IN - 0.5; z += STOREY) crownZs.push(r3(z)); crownZs.push(ROOF_IN);
-{ // the core: a tier set in by CORE_IN, closed, its top the roof
-  const inset = (z) => { const [a, d] = section(z); return [a - CORE_IN, d - CORE_IN]; };
-  const V = [], T = [], kinds = [];
-  const rings = crownZs.map((z) => { const at = V.length; V.push(...ring(inset(z), z)); return at; });
-  const cB = V.length; V.push([r3(CENTRE[0]), r3(CENTRE[1]), r3(crownZs[0])]);
-  const cT = V.length; V.push([r3(CENTRE[0]), r3(CENTRE[1]), r3(ROOF_IN)]);
-  for (let i = 0; i < N; i++) { const j = (i + 1) % N; T.push([cB, rings[0] + j, rings[0] + i]); kinds.push("core"); }
-  for (let k = 0; k + 1 < rings.length; k++) for (let i = 0; i < N; i++) { const j = (i + 1) % N, L = rings[k], U = rings[k + 1]; T.push([L + i, L + j, U + j], [L + i, U + j, U + i]); kinds.push("core", "core"); }
-  const O = rings.at(-1);
-  for (let i = 0; i < N; i++) { T.push([cT, O + i, O + ((i + 1) % N)]); kinds.push("roof"); }
-  volumes.push({ id: "crown-core", kind: "solid", ...CORE, far: "plan", made_by: MADE_BY, parts: [{ id: "roof", ...ROOF, ranges: ranges(kinds, "roof") }], ev: EV_CROWN, vertices: V, triangles: T });
+// The core: one closed solid a crown storey (far plan each, so afar the crown keeps the taper as the
+// tiers do: game shot earth-far-ne of ddceb85 showed one core prism as a straight cap), set in by CORE_IN.
+const coreRing = (z) => { const [a, d] = section(z); return ring([a - CORE_IN, d - CORE_IN], z); };
+for (let k = 0; k + 1 < crownZs.length; k++) {
+  const [z0, z1] = [crownZs[k], crownZs[k + 1]], top = k + 2 === crownZs.length;
+  const V = [...coreRing(z0), ...coreRing(z1), [r3(CENTRE[0]), r3(CENTRE[1]), r3(z0)], [r3(CENTRE[0]), r3(CENTRE[1]), r3(z1)]];
+  const T = [], kinds = [], cB = 2 * N, cT = 2 * N + 1;
+  for (let i = 0; i < N; i++) {
+    const j = (i + 1) % N;
+    T.push([cB, j, i]); kinds.push("cap");
+    T.push([i, j, N + j], [i, N + j, N + i]); kinds.push("core", "core");
+    T.push([cT, N + i, N + j]); kinds.push(top ? "roof" : "cap");
+  }
+  volumes.push({ id: `crown-core-${k + 1}`, kind: "solid", ...CORE, far: "plan", made_by: MADE_BY,
+    ...(top ? { parts: [{ id: "roof", ...ROOF, ranges: ranges(kinds, "roof") }] } : {}), ev: EV_CROWN, vertices: V, triangles: T });
 }
 { // the bands: one closed ring solid of shells, each a band BAND (1 m) deep in height and BAND_IN in depth
   const V = [], T = [];
