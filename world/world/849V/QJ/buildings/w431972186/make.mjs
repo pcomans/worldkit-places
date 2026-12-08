@@ -11,7 +11,8 @@
 //   harness's readSurvey: the outermost wall returns (99.5th percentile) along the tower's four
 //   side normals and four diagonals, per 10 m band, above ground 4.8 m NAVD88 (the ground returns'
 //   median beside the tower). The base below is the place's terrain along the outline.
-// - One dated photo (Street View, Jun 2023, from the Transit Center park side): pale glass,
+// - Street View: Jun 2023 (Transit Center park path), Sep 2022 (Salesforce Park), Sep 2026 (1st St at
+//   Mission, Google): pale glass,
 //   a white horizontal band at every floor, rounded corners.
 //
 // The form: a rounded square ("superellipse": |x/a|^p + |y/a|^p = 1, a its half-width and p
@@ -131,10 +132,15 @@ function storeyRings(z0, z1) {
 }
 const kindOf = (z0, z1) => (z1 <= LOBBY_TOP ? "lobby" : z0 < CROWN_FLOOR && r3(z1 - z0) === BAND && Math.abs(((z0 - LOBBY_TOP) / STOREY) - Math.round((z0 - LOBBY_TOP) / STOREY)) < 1e-6 ? "band" : "glass");
 
-const GLASS = { colour: "#a7b6c2", roughness: 0.1, metallic: 0.8 };
-const BANDC = { colour: "#e4e2dc", roughness: 0.45, metallic: 0.2 };
+// Look, from Street View 1st St at Mission (Google, Sep 2026) and Salesforce Park (Sep 2022): the tower
+// reads pale silver-white (white floor bands and close white vertical fins over the glass), the sky
+// mirrored only in parts. Metallic 0.8 made it read saturated sky-blue in the game (game shot
+// first-mission, d7b315f), so the glass is lighter and less of a mirror; the fins (too narrow for this
+// mesh's 48 sections) are folded into the glass's lighter colour.
+const GLASS = { colour: "#c3cbd0", roughness: 0.18, metallic: 0.45 };
+const BANDC = { colour: "#f0efea", roughness: 0.5, metallic: 0.1 };
 const LOBBY = { colour: "#6f7f8a", roughness: 0.08, metallic: 0.7 };
-const CROWN = { colour: "#c6d1d9", roughness: 0.2, metallic: 0.6 };
+const CROWN = { colour: "#dde2e4", roughness: 0.3, metallic: 0.3 }; // seen: the crown reads whiter, a lattice
 const ROOF = { colour: "#8b8b88", roughness: 0.9, metallic: 0 };
 
 const EV_TIER = "inferred: sections fitted to the 3DEP 2023-04-20 lidar's wall returns per 10 m band (half-width and half-diagonal, about +-0.3 m), turned to the sides the map's crown parts give; the storey lines (z of the inner rings) spread from the map's 61 levels, the lobby's height a guess";
@@ -175,7 +181,7 @@ volumes.push({ id: "east-wing", kind: "prism", plan: { polygon: wingPlan() }, z:
 const file = {
   format: "worldkit/building", version: 1,
   key: { map_id: "w431972186", snapshot: "2026-11-17" },
-  written: { model: "claude-opus-5-5", date: "2026-12-07", description: "none yet: written from the map, the 3DEP 2023 lidar and one Jun 2023 Street View photo (make.mjs's header); photo pairs to follow" },
+  written: { model: "claude-opus-5-5", date: "2026-12-07", description: "none yet: written from the map, the 3DEP 2023 lidar and Street View (Jun 2023, Sep 2022, Sep 2026; make.mjs's header)" },
   fit: { outline: { lengths_m: LENGTHS, turns_deg: TURNS, e0_bearing_deg: E0_BEARING, ev: "measured: the map's outline (norcal-261117) through the place's projection" },
     members: MEMBERS, stands_on: "ground",
     base: { elevation_m: BASE_M, ev: "measured: the place's terrain along the outline (median of 48 samples, 4.74 to 5.49)" } },
