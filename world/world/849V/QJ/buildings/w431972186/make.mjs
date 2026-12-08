@@ -18,8 +18,9 @@
 // The form: a rounded square ("superellipse": |x/a|^p + |y/a|^p = 1, a its half-width and p
 // set by the half-diagonal d through d/a = 2^(1/2 - 1/p)) turned to the tower's sides, constant
 // to about 141 m and then tapering to the crown, as the lidar shows. One solid a tier (the far
-// form draws each tier as a prism over its own outline, so the taper steps afar). The crown is an
-// open grid of fins and bands round a closed core whose top is the roof (Earth 3D; lidar).
+// form draws each tier as a prism over its own outline, so the taper steps afar). The facade (glass, a
+// white band each floor, the fins) runs on to the roof; above it only the fins stand open, a short strip
+// to the rim (Earth 3D close oblique; owner's markup of the crown, 2026-12-08).
 import { readFileSync, writeFileSync } from "node:fs";
 import { createHash } from "node:crypto";
 import { fileURLToPath } from "node:url";
@@ -62,9 +63,10 @@ function section(z) { // z above the base
 
 // --- Heights (above the base) ----------------------------------------------------------------
 const LOBBY_TOP = 12; // guess: a tall glazed ground storey; no photo of the base yet
-const STOREY = 4.6; // inferred: 60 storeys between the lobby and the crown's floor
-const STOREYS = 60;
-const CROWN_FLOOR = r3(LOBBY_TOP + STOREYS * STOREY); // 288: the lidar's returns cluster there inside the crown
+const STOREY = 4.6; // inferred: 60 storeys between the lobby and 288 m, where the lidar's returns cluster inside the crown
+// The facade's floor lines run on past 288 to the roof at the same storey (Earth close oblique: the grid's
+// rows keep their height to the top band): 68 lines, the last at 324.8, its white band to the roof.
+const FLOOR_LINES = 68;
 // inferred: the white band's height at each floor line. The photos show the band (BUILDINGS.md, Evidence
 // marks: an unseen dimension of a thing seen is inferred, not guessed); its height read as about a fifth
 // of the storey in the Street View zoom and the Earth close oblique, not measured.
@@ -72,11 +74,16 @@ const BAND = 1.0;
 // The lobby's top is the one guess in the facade: no photo shows the base. Its numbers are marked guess by
 // path (ev_by), so the triangles they touch count as invented.
 const GUESS_LOBBY = "guess: the lobby's top at 12 m, a tall glazed ground storey; no photo of the base yet";
-const RIM_TOP = 326.5; // measured: the crown rim's returns, 99th percentile 326.8 above the base; the map says 326
-const ROOF_IN = 322.3; // measured: the returns inside the crown cluster at 322-324 above 4.8 m
+// The roof: the top of the last floor line's band. Only the fins stand above it, open, to the rim (FIN_TOP).
+// inferred from the Earth close oblique (4/11/2024): the see-through strip of slats at the top measured
+// 7-10 px against a storey of 31 px there (1.0-1.5 m), standing on a white band; so the roof is 1.0 m
+// under the rim. The lidar's returns inside the crown cluster at 322-324 m (lower): not followed, the
+// photo shows the facade closed up to the strip (the returns may be from inside, through the slats).
+const ROOF_TOP = r3(LOBBY_TOP + FLOOR_LINES * STOREY + BAND); // 325.8
 // Ten tiers, finer toward the top where the taper is steepest, so the far form (one prism a tier) steps
 // by under a metre and reads as the curve from afar (game shot embarcadero-far: five tiers showed as steps).
-const TIERS = [0, 28, 33, 38, 42, 46, 49, 52, 55, 58, 60].map((k) => (k === 0 ? 0 : r3(LOBBY_TOP + k * STOREY))); // tier tops at floor lines
+// Above 288 the taper is steepest: a tier each storey up to the roof.
+const TIERS = [...[0, 28, 33, 38, 42, 46, 49, 52, 55, 58, 60, 61, 62, 63, 64, 65, 66, 67].map((k) => (k === 0 ? 0 : r3(LOBBY_TOP + k * STOREY))), ROOF_TOP]; // tier tops at floor lines, the last the roof
 
 const N = 48; // points round each section
 const ang = (SIDE_DEG * Math.PI) / 180;
@@ -95,7 +102,7 @@ function ring([a, d], z) {
 
 // A closed tier: rings at the given heights (bottom first); returns vertices, triangles and the
 // triangle ranges per kind ("band", "lobby") so they can be coloured.
-function tier(zs, kindOf) {
+function tier(zs, kindOf, topKind = "cap") {
   const V = [], T = [], kinds = [];
   const rings = zs.map((z) => { const at = V.length; V.push(...ring(section(z), z)); return at; });
   const cB = V.length; V.push([r3(CENTRE[0]), r3(CENTRE[1]), r3(zs[0])]);
@@ -106,7 +113,7 @@ function tier(zs, kindOf) {
   }
   const O = rings.at(-1), zt = zs.at(-1);
   const cT = V.length; V.push([r3(CENTRE[0]), r3(CENTRE[1]), r3(zt)]);
-  for (let i = 0; i < N; i++) { T.push([cT, O + i, O + ((i + 1) % N)]); kinds.push("cap"); }
+  for (let i = 0; i < N; i++) { T.push([cT, O + i, O + ((i + 1) % N)]); kinds.push(topKind); }
   return { V, T, kinds };
 }
 function ranges(kinds, want) {
@@ -119,10 +126,10 @@ function ranges(kinds, want) {
 function storeyRings(z0, z1) {
   const zs = new Set([z0, z1]);
   if (z0 < LOBBY_TOP && z1 >= LOBBY_TOP) zs.add(LOBBY_TOP);
-  for (let k = 0; k <= STOREYS; k++) { const f = r3(LOBBY_TOP + k * STOREY); for (const z of [f, r3(f + BAND)]) if (z > z0 && z < z1) zs.add(z); }
+  for (let k = 0; k <= FLOOR_LINES; k++) { const f = r3(LOBBY_TOP + k * STOREY); for (const z of [f, r3(f + BAND)]) if (z > z0 && z < z1) zs.add(z); }
   return [...zs].sort((a, b) => a - b);
 }
-const kindOf = (z0, z1) => (z1 <= LOBBY_TOP ? "lobby" : z0 < CROWN_FLOOR && r3(z1 - z0) === BAND && Math.abs(((z0 - LOBBY_TOP) / STOREY) - Math.round((z0 - LOBBY_TOP) / STOREY)) < 1e-6 ? "band" : "glass");
+const kindOf = (z0, z1) => (z1 <= LOBBY_TOP ? "lobby" : r3(z1 - z0) === BAND && Math.abs(((z0 - LOBBY_TOP) / STOREY) - Math.round((z0 - LOBBY_TOP) / STOREY)) < 1e-6 ? "band" : "glass");
 
 // Look. Photos: Street View 1st St at Mission (Google, Sep 2026), Salesforce Park (Sep 2022), Google Earth
 // 3D (imagery 4/11/2024, a far view from the north-east and a close oblique of the crown). The facade is a
@@ -136,11 +143,10 @@ const kindOf = (z0, z1) => (z1 <= LOBBY_TOP ? "lobby" : z0 < CROWN_FLOOR && r3(z
 const GLASS = { colour: "#62666a", roughness: 0.35, metallic: 0.1 }; // a lighter #6c7075 measured about 10 % light against the photos in the game
 const BANDC = { colour: "#ecece8", roughness: 0.55, metallic: 0.05 };
 const LOBBY = { colour: "#4f565c", roughness: 0.2, metallic: 0.2 };
-const LATTICE = { colour: "#dcdcd8", roughness: 0.55, metallic: 0.05 }; // the crown's open grid: the facade's bands and fins
-const CORE = { colour: "#7a8087", roughness: 0.5, metallic: 0.05 }; // what shows through the crown's grid
+const LATTICE = { colour: "#dcdcd8", roughness: 0.55, metallic: 0.05 }; // the fins
 const ROOF = { colour: "#8b8b88", roughness: 0.9, metallic: 0 };
 
-const EV_TIER = "inferred: sections fitted to the 3DEP 2023-04-20 lidar's wall returns per 10 m band (half-width and half-diagonal, about +-0.3 m), turned to the sides the map's crown parts give; the storey lines (z of the inner rings) spread from the map's 61 levels up to the crown floor in the lidar; each band's top 1.0 m over its floor line, the unseen height of a band the photos show";
+const EV_TIER = "inferred: sections fitted to the 3DEP 2023-04-20 lidar's wall returns per 10 m band (half-width and half-diagonal, about +-0.3 m), turned to the sides the map's crown parts give; the storey lines (z of the inner rings) spread from the map's 61 levels up to the crown floor in the lidar (288) and on at the same storey to the roof, as the Earth close oblique shows the grid's rows to the top; each band's top 1.0 m over its floor line, the unseen height of a band the photos show";
 // The z of each ring at the lobby's top, marked guess.
 function guessRings(V) {
   const by = {};
@@ -149,57 +155,15 @@ function guessRings(V) {
 }
 const volumes = [];
 for (let k = 0; k + 1 < TIERS.length; k++) {
-  const { V, T, kinds } = tier(storeyRings(TIERS[k], TIERS[k + 1]), kindOf);
-  const parts = [["bands", BANDC, "band"], ["lobby", LOBBY, "lobby"]].map(([id, look, kind]) => ({ id, ...look, ranges: ranges(kinds, kind) })).filter((p) => p.ranges.length);
+  const top = k + 2 === TIERS.length;
+  const { V, T, kinds } = tier(storeyRings(TIERS[k], TIERS[k + 1]), kindOf, top ? "roof" : "cap");
+  const parts = [["bands", BANDC, "band"], ["lobby", LOBBY, "lobby"], ["roof", ROOF, "roof"]].map(([id, look, kind]) => ({ id, ...look, ranges: ranges(kinds, kind) })).filter((p) => p.ranges.length);
   volumes.push({ id: `tier-${k + 1}`, kind: "solid", ...GLASS, far: "plan", made_by: MADE_BY, parts, ev: EV_TIER, ev_by: guessRings(V), vertices: V, triangles: T });
 }
-// The crown (288 to the rim): an open grid round a closed core (Earth close oblique, 4/11/2024: the
-// facade's bands and fins run on past the last floor with the inside showing through; lidar: the roof
-// inside at 322.3, the rim to 326.8). The core is set in CORE_IN behind the grid, up to the roof; the grid
-// is the facade's fins running on (below) and a band ring at each crown storey line and at the rim
-// (BAND_IN deep). The grid is near detail (far none); afar the crown is its core.
-const CORE_IN = 1.0; // inferred: the fins' depth (0.45) plus a gap; small, as afar the crown is its core
 const FIN_OUT = 0.15, FIN_IN = 0.45, FIN_W = 0.5; // inferred: fins read about half a metre wide in the close oblique
-const BAND_IN = 0.4; // inferred: the crown bands' depth in, unseen (the oblique shows the bands, not their depth); under FIN_IN, so the fins pass through them
-const FIN_TOP = 326.8; // measured: the rim's returns, 99th percentile above the base
-const EV_CROWN = "inferred: the crown's grid and core from the Earth close oblique (4/11/2024), on the sections fitted to the lidar; rim and roof heights measured (lidar: rim 326.8, roof 322.3 above the base; the map 326); the bands' height and depth in, unseen dimensions of bands the photos show";
-const crownZs = [CROWN_FLOOR]; for (let z = CROWN_FLOOR + STOREY; z < ROOF_IN - 0.5; z += STOREY) crownZs.push(r3(z)); crownZs.push(ROOF_IN);
-// The core: one closed solid a crown storey (far plan each, so afar the crown keeps the taper as the
-// tiers do: one core prism showed afar as a straight cap), set in by CORE_IN.
-const coreRing = (z) => { const [a, d] = section(z); return ring([a - CORE_IN, d - CORE_IN], z); };
-for (let k = 0; k + 1 < crownZs.length; k++) {
-  const [z0, z1] = [crownZs[k], crownZs[k + 1]], top = k + 2 === crownZs.length;
-  const V = [...coreRing(z0), ...coreRing(z1), [r3(CENTRE[0]), r3(CENTRE[1]), r3(z0)], [r3(CENTRE[0]), r3(CENTRE[1]), r3(z1)]];
-  const T = [], kinds = [], cB = 2 * N, cT = 2 * N + 1;
-  for (let i = 0; i < N; i++) {
-    const j = (i + 1) % N;
-    T.push([cB, j, i]); kinds.push("cap");
-    T.push([i, j, N + j], [i, N + j, N + i]); kinds.push("core", "core");
-    T.push([cT, N + i, N + j]); kinds.push(top ? "roof" : "cap");
-  }
-  volumes.push({ id: `crown-core-${k + 1}`, kind: "solid", ...CORE, far: "plan", made_by: MADE_BY,
-    ...(top ? { parts: [{ id: "roof", ...ROOF, ranges: ranges(kinds, "roof") }] } : {}), ev: EV_CROWN, vertices: V, triangles: T });
-}
-{ // the bands: one closed ring solid of shells, each a band BAND (1 m) deep in height and BAND_IN in depth
-  const V = [], T = [];
-  const bands = crownZs.slice(1, -1).map((z) => [z, r3(z + BAND)]); bands.push([r3(RIM_TOP - BAND), RIM_TOP]);
-  for (const [z0, z1] of bands) {
-    const o0 = V.length; V.push(...ring(section(z0), z0)); const o1 = V.length; V.push(...ring(section(z1), z1));
-    const inn = (z) => { const [a, d] = section(z); return ring([a - BAND_IN, d - BAND_IN], z); };
-    const i0 = V.length; V.push(...inn(z0)); const i1 = V.length; V.push(...inn(z1));
-    for (let i = 0; i < N; i++) {
-      const j = (i + 1) % N;
-      T.push([o0 + i, o0 + j, o1 + j], [o0 + i, o1 + j, o1 + i]); // outer, facing out
-      T.push([i0 + i, i1 + j, i0 + j], [i0 + i, i1 + i, i1 + j]); // inner, facing in
-      T.push([o1 + i, o1 + j, i1 + j], [o1 + i, i1 + j, i1 + i]); // top, facing up
-      T.push([o0 + i, i0 + j, o0 + j], [o0 + i, i0 + i, i0 + j]); // bottom, facing down
-    }
-  }
-  volumes.push({ id: "crown-bands", kind: "solid", ...LATTICE, far: "none", made_by: MADE_BY, ev: EV_CROWN, vertices: V, triangles: T });
-}
+const FIN_TOP = 326.8; // measured: the rim's returns, 99th percentile above the base: the fins' tops
 // The fins: one solid of N shells, each a box FIN_W wide standing FIN_OUT proud of the wall and FIN_IN deep,
-// from the lobby's top to the rim in one piece (a fin ending at the crown's floor would lay its top in tier
-// 10's top plane). Spaced evenly along the wall, not at the ring's points (those are even by angle and bunch
+// from the lobby's top to the rim in one piece; the last 1.0 m, above the roof, is the open strip. Spaced evenly along the wall, not at the ring's points (those are even by angle and bunch
 // at the corners): fin f sits at the same fraction (f / N) of the ring's length at every level, counted from
 // a face's middle, so each face has 12 and they run up the taper together. Measured (centre to centre,
 // scratch finwall.mjs): 3.81-3.89 m apart at the lobby's top, 2.94-3.01 at 284.8 m, 2.05-2.08 at 320.8,
