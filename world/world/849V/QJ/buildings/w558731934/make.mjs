@@ -255,8 +255,10 @@ const PAVILION_BAYS = { // D 2.2, measured c04 at 30.6 px/m (+-0.3)
 // metal) nearest in sRGB to the flat colour sampled from dated daylight
 // photos (the 2016 c04 is at dusk and not used for colour); that sample is
 // kept beside each as the photo's evidence. The blue flags take
-// painted_smooth.8, the palette's one blue, not the sRGB-nearest grey
-// (painted_smooth.5, 113 against 136). `swatch` on a volume or a stage
+// painted_smooth.8, the palette's one blue: the nearest by CIELAB dE76 (47),
+// where the sRGB-nearest is a grey (painted_smooth.5, 113 against 136). The
+// flags drift from the photos (dE76): yellow 42 (to a tan), blue 47 (to a
+// navy), red 25-26 (to a brick red), white 1. `swatch` on a volume or a stage
 // ("<stack>/<stage>"), a solid's named parts (its triangle groups below) as
 // `parts`; every volume, stage and solid names one (applySwatches refuses one
 // left to the harness's default).
