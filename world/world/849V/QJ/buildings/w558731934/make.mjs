@@ -2,7 +2,7 @@
 // (the San Francisco Ferry Building), stages 1 (shape) and 2 (openings).
 // Standard library only, deterministic, no network. Run: node make.mjs
 // Writes building.json beside it (format "worldkit/building" version 1,
-// docs/BUILDINGS.md in the harness), its colours in the file. Kept with the
+// docs/BUILDINGS.md in the harness), its palette swatches in the file. Kept with the
 // place; the modeller's first version (which also wrote the named faces, a
 // colours side file and the bay-side gallery) stays in the private folder.
 //
@@ -247,12 +247,20 @@ const PAVILION_BAYS = { // D 2.2, measured c04 at 30.6 px/m (+-0.3)
   sides: { centres: [81.25, 115.6], windows: { width: 1.0, pitch: 1.45, z: [9.0, 11.0] }, arch: { width: 3.9, spring: 4.95 } },
 };
 
-// --- Colours (stage 4, first pass): flat per part, from dated daylight photos
-// (the 2016 c04 is at dusk and not used for colour). Pixel means, softened
-// for flat shading; each with its photo. Written into the file (docs/BUILDINGS.md,
-// Colours): `colour` on a volume or a stage ("<stack>/<stage>"), a solid's
-// named parts (its triangle groups below) as `parts`.
-const COLOURS = {
+// --- Surfaces (stage 4): one palette swatch per part (docs/BUILDINGS.md in
+// the harness, Colours: a building file names a swatch for every surface,
+// never a colour; the harness refuses a colour). Each swatch is the one of the
+// part's material (the description, D 3: coated stone walls and tower, a
+// smooth coated bay side, standing-seam roofs, glass, dark mullions, painted
+// metal) nearest in sRGB to the flat colour sampled from dated daylight
+// photos (the 2016 c04 is at dusk and not used for colour); that sample is
+// kept beside each as the photo's evidence. The blue flags take
+// painted_smooth.8, the palette's one blue, not the sRGB-nearest grey
+// (painted_smooth.5, 113 against 136). `swatch` on a volume or a stage
+// ("<stack>/<stage>"), a solid's named parts (its triangle groups below) as
+// `parts`; every volume, stage and solid names one (applySwatches refuses one
+// left to the harness's default).
+const SURFACES = {
   sources: {
     wall: "c06 2026-08-04 pier in midday sun C2C4BE and the description's #AEB0AA (c06): taken between",
     bay_side: "c19 2025-07-12 bay wall #939289 (D 3, measured)",
@@ -264,42 +272,43 @@ const COLOURS = {
     flags: "c02 2022 and c06 2026: yellow, blue, white, red flags (they vary by date); the tower's US flag drawn red",
   },
   volumes: {
-    "front-range-north": { default: "#B4B6AF", reveal: "#A2A49D", "arcade-back": "#222A33", "window-back": "#26303A", roof: "#75726C", floor: "#75726C" },
-    "front-range-south": { default: "#B4B6AF", reveal: "#A2A49D", "arcade-back": "#222A33", "window-back": "#26303A", roof: "#75726C", floor: "#75726C" },
-    "front-behind-pavilion-north": { default: "#B4B6AF", roof: "#75726C" },
-    "front-behind-pavilion-south": { default: "#B4B6AF", roof: "#75726C" },
-    range: { default: "#75726C", "bay-wall": "#939289", "end-wall": "#939289", skylight: "#5E6873", "raised-section": "#7E7B76", monitor: "#75726C", "front-wall": "#B4B6AF", "tower-cut": "#B4B6AF" },
-    pavilion: "#B4B6AF",
-    "pavilion-attic": "#B8BAB3",
-    "pavilion-attic-north": "#B8BAB3",
-    "pavilion-attic-south": "#B8BAB3",
-    tower: "#C3C1B9",
-    "tower/belfry-core": "#9E9C95",
-    "belfry-colonnade": "#C3C1B9",
-    dome: "#BDBBB3",
-    finial: "#BDBBB3",
-    flagpole: "#DADAD6",
-    "pavilion-columns": "#BCBDB6",
-    "pavilion-pedestal-1": "#BCBDB6",
-    "pavilion-pedestal-2": "#BCBDB6",
-    "pavilion-pedestal-3": "#BCBDB6",
-    "pavilion-pedestal-4": "#BCBDB6",
-    "pavilion-pedestal-5": "#BCBDB6",
-    "pavilion-pedestal-6": "#BCBDB6",
-    "wing-cornices": "#BFC1BA",
-    "pavilion-cornice": "#BFC1BA",
-    "wing-window-frames": { default: "#5E6358", panel: "#8E918A" },
-    "pavilion-window-frames": "#5E6358",
-    "clock-dials": "#EAE6DA",
-    "clock-marks-and-hands": "#1B1B1B",
-    "tower-ball-finials": "#C3C1B9",
-    "lantern-columns": "#C3C1B9",
-    "roof-flagpoles": "#DADAD6",
-    flags: { "flag-0": "#E3C23A", "flag-1": "#2F6FCF", "flag-2": "#EEEEEA", "flag-3": "#C2362B", "flag-4": "#2F6FCF", "flag-us": "#B22234" },
-    "sign-san-francisco-letters": "#F2F1EC",
-    "sign-port-of-letters": "#F2F1EC",
-    "sign-san-francisco-frame": "#3B3E42",
-    "sign-port-of-frame": "#3B3E42",
+    // "<swatch> <the photo colour it stands for>"
+    "front-range-north": { default: "stone_terracotta.4 #B4B6AF", reveal: "stone_terracotta.5 #A2A49D", "arcade-back": "glass.2 #222A33", "window-back": "glass.2 #26303A", roof: "metal_sheet.2 #75726C", floor: "exposed_concrete.2 #75726C" },
+    "front-range-south": { default: "stone_terracotta.4 #B4B6AF", reveal: "stone_terracotta.5 #A2A49D", "arcade-back": "glass.2 #222A33", "window-back": "glass.2 #26303A", roof: "metal_sheet.2 #75726C", floor: "exposed_concrete.2 #75726C" },
+    "front-behind-pavilion-north": { default: "stone_terracotta.4 #B4B6AF", roof: "metal_sheet.2 #75726C" },
+    "front-behind-pavilion-south": { default: "stone_terracotta.4 #B4B6AF", roof: "metal_sheet.2 #75726C" },
+    range: { default: "metal_sheet.2 #75726C", "bay-wall": "painted_smooth.5 #939289", "end-wall": "painted_smooth.5 #939289", skylight: "glass.1 #5E6873", "raised-section": "metal_sheet.2 #7E7B76", monitor: "metal_sheet.2 #75726C", "front-wall": "stone_terracotta.4 #B4B6AF", "tower-cut": "stone_terracotta.4 #B4B6AF" },
+    pavilion: "stone_terracotta.4 #B4B6AF",
+    "pavilion-attic": "stone_terracotta.4 #B8BAB3",
+    "pavilion-attic-north": "stone_terracotta.4 #B8BAB3",
+    "pavilion-attic-south": "stone_terracotta.4 #B8BAB3",
+    tower: "stone_terracotta.4 #C3C1B9",
+    "tower/belfry-core": "stone_terracotta.5 #9E9C95",
+    "belfry-colonnade": "stone_terracotta.4 #C3C1B9",
+    dome: "stone_terracotta.4 #BDBBB3",
+    finial: "stone_terracotta.4 #BDBBB3",
+    flagpole: "painted_smooth.1 #DADAD6",
+    "pavilion-columns": "stone_terracotta.4 #BCBDB6",
+    "pavilion-pedestal-1": "stone_terracotta.4 #BCBDB6",
+    "pavilion-pedestal-2": "stone_terracotta.4 #BCBDB6",
+    "pavilion-pedestal-3": "stone_terracotta.4 #BCBDB6",
+    "pavilion-pedestal-4": "stone_terracotta.4 #BCBDB6",
+    "pavilion-pedestal-5": "stone_terracotta.4 #BCBDB6",
+    "pavilion-pedestal-6": "stone_terracotta.4 #BCBDB6",
+    "wing-cornices": "stone_terracotta.4 #BFC1BA",
+    "pavilion-cornice": "stone_terracotta.4 #BFC1BA",
+    "wing-window-frames": { default: "frame.0 #5E6358", panel: "painted_smooth.5 #8E918A" },
+    "pavilion-window-frames": "frame.0 #5E6358",
+    "clock-dials": "painted_smooth.0 #EAE6DA",
+    "clock-marks-and-hands": "smooth_panel.5 #1B1B1B",
+    "tower-ball-finials": "stone_terracotta.4 #C3C1B9",
+    "lantern-columns": "stone_terracotta.4 #C3C1B9",
+    "roof-flagpoles": "painted_smooth.1 #DADAD6",
+    flags: { "flag-0": "painted_smooth.3 #E3C23A", "flag-1": "painted_smooth.8 #2F6FCF", "flag-2": "painted_smooth.0 #EEEEEA", "flag-3": "painted_smooth.7 #C2362B", "flag-4": "painted_smooth.8 #2F6FCF", "flag-us": "painted_smooth.7 #B22234" },
+    "sign-san-francisco-letters": "painted_smooth.0 #F2F1EC",
+    "sign-port-of-letters": "painted_smooth.0 #F2F1EC",
+    "sign-san-francisco-frame": "metal_sheet.3 #3B3E42",
+    "sign-port-of-frame": "metal_sheet.3 #3B3E42",
   },
 };
 
@@ -1004,43 +1013,52 @@ const rect = (u0, u1, v0, v1) => [[u0, v0], [u1, v0], [u1, v1], [u0, v1]];
 const onLineAtV = ([p, q], v) => [p[0] + ((v - p[1]) * (q[0] - p[0])) / (q[1] - p[1]), v];
 const pavFaceV = (u) => (u <= PAV_FRONT[1][0] ? lerp(PAV_FRONT[0][1], PAV_FRONT[1][1], (u - PAV_FRONT[0][0]) / (PAV_FRONT[1][0] - PAV_FRONT[0][0])) : lerp(PAV_FRONT[1][1], PAV_FRONT[2][1], (u - PAV_FRONT[1][0]) / (PAV_FRONT[2][0] - PAV_FRONT[1][0])));
 
-// The colours (COLOURS) into the volumes: `colour` on a volume or a stage, a
-// solid's named parts as `parts` from its triangle groups (adjacent ranges
-// joined). A name that matches nothing is refused.
-function applyColours(volumes) {
-  const hex = (c) => {
-    if (!/^#[0-9A-Fa-f]{6}$/u.test(c)) throw new Error(`not a colour: ${c}`);
-    return c.toLowerCase();
+// The swatches (SURFACES) into the volumes: `swatch` on a volume or a stage,
+// a solid's named parts as `parts` from its triangle groups (adjacent ranges
+// joined). A name that matches nothing is refused, and so is a volume, stage
+// or solid left naming no swatch (it would fall to the harness's default,
+// massing.default: every surface of this building is chosen here).
+function applySwatches(volumes) {
+  const swatch = (entry, where) => {
+    const m = /^([a-z_]+\.[a-z0-9]+) #[0-9A-Fa-f]{6}$/u.exec(entry);
+    if (!m) throw new Error(`${where}: "${entry}" is not "<swatch> #<photo colour>"`);
+    return m[1];
   };
   const byId = new Map(volumes.map((v) => [v.id, v]));
-  for (const [name, value] of Object.entries(COLOURS.volumes)) {
+  for (const [name, value] of Object.entries(SURFACES.volumes)) {
     if (name.includes("/")) {
       const [stack, stage] = name.split("/");
       const s = byId.get(stack)?.stages?.find((x) => x.id === stage);
-      if (!s) throw new Error(`colour ${name}: no such stage`);
-      s.colour = hex(value);
+      if (!s) throw new Error(`swatch ${name}: no such stage`);
+      s.swatch = swatch(value, name);
       continue;
     }
     const volume = byId.get(name);
-    if (!volume) throw new Error(`colour ${name}: no such volume`);
-    if (typeof value === "string") { volume.colour = hex(value); continue; }
-    if (volume.kind !== "solid") throw new Error(`colour ${name}: named parts on a ${volume.kind}`);
-    if (value.default) volume.colour = hex(value.default);
+    if (!volume) throw new Error(`swatch ${name}: no such volume`);
+    if (typeof value === "string") { volume.swatch = swatch(value, name); continue; }
+    if (volume.kind !== "solid") throw new Error(`swatch ${name}: named parts on a ${volume.kind}`);
+    if (value.default) volume.swatch = swatch(value.default, name);
     const parts = [];
-    for (const [part, colour] of Object.entries(value)) {
+    for (const [part, entry] of Object.entries(value)) {
       if (part === "default") continue;
       const mine = groupsOut[name].filter((r) => r.part === part).map((r) => [r.first, r.count]).sort((x, y) => x[0] - y[0]);
-      if (mine.length === 0) throw new Error(`colour ${name}/${part}: no triangles named so`);
+      if (mine.length === 0) throw new Error(`swatch ${name}/${part}: no triangles named so`);
       const joined = [];
       for (const r of mine) {
         const last = joined.at(-1);
         if (last && last[0] + last[1] === r[0]) last[1] += r[1];
         else joined.push([...r]);
       }
-      parts.push({ id: part, colour: hex(colour), ranges: joined });
+      parts.push({ id: part, swatch: swatch(entry, `${name}/${part}`), ranges: joined });
     }
     if (parts.length) volume.parts = parts;
   }
+  // No surface left to the default: every prism names a swatch, every stage
+  // its own or its stack's, every solid its own unless its parts cover all
+  // its triangles and it has no far stand-in (far "none").
+  const covered = (v) => (v.parts ?? []).reduce((n, p) => n + p.ranges.reduce((m, [, c]) => m + c, 0), 0) === v.triangles.length && v.far === "none";
+  const unnamed = volumes.flatMap((v) => (v.kind === "stack" ? v.stages.filter((st) => !st.swatch && !v.swatch).map((st) => `${v.id}/${st.id}`) : v.swatch || (v.kind === "solid" && covered(v)) ? [] : [v.id]));
+  if (unnamed.length) throw new Error(`no swatch for ${unnamed.join(", ")}: name one in SURFACES (none falls to the harness's default)`);
   return volumes;
 }
 
@@ -1153,7 +1171,7 @@ function build() {
       base: BASE,
     },
     frame: { origin: "e1.start", u_along: ["e1", "e2", "e3", "e8", "e9", "e10", "e11"] },
-    volumes: applyColours(volumes),
+    volumes: applySwatches(volumes),
   };
   return file;
 }
