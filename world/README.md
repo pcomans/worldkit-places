@@ -18,14 +18,19 @@ repository at f3aba8b; the water design's piece P6
   the first build is land only (the owner, 2026-12-04, "Land first, then
   water"); the cells between the areas are not built. The sea area comes
   with the sea work (P5, P7 step 2).
-- `sources.json` and `ATTRIBUTION.md`: the fetch's record (harness
-  1bae8bcb, 2026-12-05): the map snapshot norcal-261117 (the snapshot both
-  places were built from and the one the world tree's map ids refer to),
-  the terrain and the point cloud (CA_SanFrancisco_1_B23's EPT copy:
-  17589 nodes, 677349486 points, `data/point-cloud`, datum NAD83(2011) and
-  NAVD88), and their credits. `data/` is not in Git; the folder on disk
-  must be the record's (its node keys' `nodes_sha256`, nodes, points and
-  bytes).
+- `sources.json`, `ATTRIBUTION.md` and `catalog.json`: the fetch's record
+  and skeleton building catalog (harness 1bae8bcb, 2026-12-05), unchanged:
+  the map snapshot norcal-261117 (the snapshot both places were built from
+  and the one the world tree's map ids refer to), the terrain and the
+  point cloud (CA_SanFrancisco_1_B23's EPT copy: 17589 nodes, 677349486
+  points, `data/point-cloud`, datum NAD83(2011) and NAVD88), and their
+  credits. `data/` is not in Git; the folder on disk must be the record's
+  (its node keys' `nodes_sha256`, nodes, points and bytes). The record
+  predates the ellipsoid projection (harness 2419a05e): re-planned on
+  harness 392665b7, the terrain part of the point cloud's area reaches
+  about 3.5 m past the recorded area's north edge, while its decks and
+  buildings parts lie inside it (by 100 m or more). The decks were derived
+  from this record as it is; a new fetch would record the new area.
 - `survey.json`: the survey both places name, its vertical datum as the
   code `NAVD88`.
 - `world/`: `frame.json` naming `world` and the origin; the island's piece
