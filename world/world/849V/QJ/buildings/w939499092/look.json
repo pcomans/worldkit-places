@@ -9,7 +9,15 @@
   "model": "claude-sonnet-5-5",
   "date": "2026-11-30",
   "catalogue": "1.1",
-  "run_record": "sha256:f34c49095ee20f52411b87c5679f64956130aeafdb47752f149a18715d98027e"
+  "run_record": "sha256:f34c49095ee20f52411b87c5679f64956130aeafdb47752f149a18715d98027e",
+  "migrations": [
+   {
+    "from": "1.1",
+    "to": "1.2",
+    "by": "catalogue-1.1-to-1.2",
+    "date": "2026-12-09"
+   }
+  ]
  },
  "fit": {
   "outline": {
@@ -55,7 +63,20 @@
     "base_height": {
      "pick": [
       "one_storey"
-     ]
+     ],
+     "tall_ground_storey": false,
+     "migrated": {
+      "by": "catalogue-1.1-to-1.2",
+      "marks": {
+       "pick": "carried",
+       "tall_ground_storey": "carried"
+      },
+      "was": {
+       "pick": [
+        "one_storey"
+       ]
+      }
+     }
     },
     "wall_material": {
      "base": {
@@ -92,10 +113,58 @@
      }
     },
     "window_arrangement": {
-     "pick": [
-      "ribbon"
-     ],
-     "better_option": "Large windows in angled, staggered bays that shift from floor to floor, interleaved with projecting balcony slabs."
+     "base": {
+      "pick": [
+       "same_as_body"
+      ],
+      "migrated": {
+       "by": "catalogue-1.1-to-1.2",
+       "marks": {
+        "pick": "carried"
+       },
+       "was": {
+        "pick": [
+         "ribbon"
+        ],
+        "better_option": "Large windows in angled, staggered bays that shift from floor to floor, interleaved with projecting balcony slabs."
+       }
+      }
+     },
+     "body": {
+      "pick": [
+       "ribbon"
+      ],
+      "better_option": "Large windows in angled, staggered bays that shift from floor to floor, interleaved with projecting balcony slabs.",
+      "migrated": {
+       "by": "catalogue-1.1-to-1.2",
+       "marks": {
+        "pick": "carried"
+       },
+       "was": {
+        "pick": [
+         "ribbon"
+        ],
+        "better_option": "Large windows in angled, staggered bays that shift from floor to floor, interleaved with projecting balcony slabs."
+       }
+      }
+     },
+     "top": {
+      "pick": [
+       "cannot_tell"
+      ],
+      "migrated": {
+       "by": "catalogue-1.1-to-1.2",
+       "marks": {
+        "pick": "not_asked"
+       },
+       "was": {
+        "pick": [
+         "ribbon"
+        ],
+        "better_option": "Large windows in angled, staggered bays that shift from floor to floor, interleaved with projecting balcony slabs."
+       }
+      }
+     }
     },
     "window_shape": {
      "pick": [

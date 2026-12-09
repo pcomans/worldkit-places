@@ -9,7 +9,15 @@
   "model": "claude-sonnet-5-5",
   "date": "2026-11-30",
   "catalogue": "1.1",
-  "run_record": "sha256:254c4c346836fba31ce1b30a0079ba8c161404146fe006e533bd31db5aa1ca24"
+  "run_record": "sha256:254c4c346836fba31ce1b30a0079ba8c161404146fe006e533bd31db5aa1ca24",
+  "migrations": [
+   {
+    "from": "1.1",
+    "to": "1.2",
+    "by": "catalogue-1.1-to-1.2",
+    "date": "2026-12-09"
+   }
+  ]
  },
  "fit": {
   "outline": {
@@ -66,7 +74,24 @@
     "base_height": {
      "pick": [
       "multi_storey"
-     ]
+     ],
+     "storeys": 4,
+     "tall_ground_storey": "cannot_tell",
+     "migrated": {
+      "by": "catalogue-1.1-to-1.2",
+      "marks": {
+       "pick": "inferred",
+       "storeys": "inferred",
+       "tall_ground_storey": "not_asked"
+      },
+      "from": "summary",
+      "quote": "a four-storey podium",
+      "was": {
+       "pick": [
+        "multi_storey"
+       ]
+      }
+     }
     },
     "wall_material": {
      "base": {
@@ -103,9 +128,56 @@
      }
     },
     "window_arrangement": {
-     "pick": [
-      "punched"
-     ]
+     "base": {
+      "pick": [
+       "ribbon"
+      ],
+      "migrated": {
+       "by": "catalogue-1.1-to-1.2",
+       "marks": {
+        "pick": "inferred"
+       },
+       "from": "summary",
+       "quote": "a four-storey podium with ribbon glazing",
+       "was": {
+        "pick": [
+         "punched"
+        ]
+       }
+      }
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ],
+      "migrated": {
+       "by": "catalogue-1.1-to-1.2",
+       "marks": {
+        "pick": "carried"
+       },
+       "was": {
+        "pick": [
+         "punched"
+        ]
+       }
+      }
+     },
+     "top": {
+      "pick": [
+       "cannot_tell"
+      ],
+      "migrated": {
+       "by": "catalogue-1.1-to-1.2",
+       "marks": {
+        "pick": "not_asked"
+       },
+       "was": {
+        "pick": [
+         "punched"
+        ]
+       }
+      }
+     }
     },
     "window_shape": {
      "pick": [

@@ -9,7 +9,15 @@
   "model": "claude-sonnet-5-5",
   "date": "2026-11-30",
   "catalogue": "1.1",
-  "run_record": "sha256:1b3ec2c0995821689ffacf0bc421df0d1c812f41043527d432f4bce84d41ef29"
+  "run_record": "sha256:1b3ec2c0995821689ffacf0bc421df0d1c812f41043527d432f4bce84d41ef29",
+  "migrations": [
+   {
+    "from": "1.1",
+    "to": "1.2",
+    "by": "catalogue-1.1-to-1.2",
+    "date": "2026-12-09"
+   }
+  ]
  },
  "fit": {
   "outline": {
@@ -78,8 +86,19 @@
     },
     "base_height": {
      "pick": [
-      "multi_storey"
-     ]
+      "cannot_tell"
+     ],
+     "migrated": {
+      "by": "catalogue-1.1-to-1.2",
+      "marks": {
+       "pick": "not_asked"
+      },
+      "was": {
+       "pick": [
+        "multi_storey"
+       ]
+      }
+     }
     },
     "wall_material": {
      "base": {
@@ -116,9 +135,54 @@
      }
     },
     "window_arrangement": {
-     "pick": [
-      "grid_infill"
-     ]
+     "base": {
+      "pick": [
+       "cannot_tell"
+      ],
+      "migrated": {
+       "by": "catalogue-1.1-to-1.2",
+       "marks": {
+        "pick": "not_asked"
+       },
+       "was": {
+        "pick": [
+         "grid_infill"
+        ]
+       }
+      }
+     },
+     "body": {
+      "pick": [
+       "grid_infill"
+      ],
+      "migrated": {
+       "by": "catalogue-1.1-to-1.2",
+       "marks": {
+        "pick": "carried"
+       },
+       "was": {
+        "pick": [
+         "grid_infill"
+        ]
+       }
+      }
+     },
+     "top": {
+      "pick": [
+       "cannot_tell"
+      ],
+      "migrated": {
+       "by": "catalogue-1.1-to-1.2",
+       "marks": {
+        "pick": "not_asked"
+       },
+       "was": {
+        "pick": [
+         "grid_infill"
+        ]
+       }
+      }
+     }
     },
     "window_shape": {
      "pick": [

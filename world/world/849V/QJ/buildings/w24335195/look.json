@@ -9,7 +9,15 @@
   "model": "claude-sonnet-5-5",
   "date": "2026-11-30",
   "catalogue": "1.1",
-  "run_record": "sha256:ba75beac877e3ce5b9b275cad45b00755d223e55c4079de8b8cab844d8bec9f2"
+  "run_record": "sha256:ba75beac877e3ce5b9b275cad45b00755d223e55c4079de8b8cab844d8bec9f2",
+  "migrations": [
+   {
+    "from": "1.1",
+    "to": "1.2",
+    "by": "catalogue-1.1-to-1.2",
+    "date": "2026-12-09"
+   }
+  ]
  },
  "fit": {
   "outline": {
@@ -74,7 +82,20 @@
     "base_height": {
      "pick": [
       "one_storey"
-     ]
+     ],
+     "tall_ground_storey": false,
+     "migrated": {
+      "by": "catalogue-1.1-to-1.2",
+      "marks": {
+       "pick": "carried",
+       "tall_ground_storey": "carried"
+      },
+      "was": {
+       "pick": [
+        "one_storey"
+       ]
+      }
+     }
     },
     "wall_material": {
      "base": {
@@ -112,9 +133,54 @@
      }
     },
     "window_arrangement": {
-     "pick": [
-      "open_decks"
-     ]
+     "base": {
+      "pick": [
+       "same_as_body"
+      ],
+      "migrated": {
+       "by": "catalogue-1.1-to-1.2",
+       "marks": {
+        "pick": "carried"
+       },
+       "was": {
+        "pick": [
+         "open_decks"
+        ]
+       }
+      }
+     },
+     "body": {
+      "pick": [
+       "open_decks"
+      ],
+      "migrated": {
+       "by": "catalogue-1.1-to-1.2",
+       "marks": {
+        "pick": "carried"
+       },
+       "was": {
+        "pick": [
+         "open_decks"
+        ]
+       }
+      }
+     },
+     "top": {
+      "pick": [
+       "cannot_tell"
+      ],
+      "migrated": {
+       "by": "catalogue-1.1-to-1.2",
+       "marks": {
+        "pick": "not_asked"
+       },
+       "was": {
+        "pick": [
+         "open_decks"
+        ]
+       }
+      }
+     }
     },
     "window_shape": {
      "pick": [

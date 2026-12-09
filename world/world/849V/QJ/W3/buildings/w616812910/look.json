@@ -9,7 +9,15 @@
   "model": "claude-sonnet-5-5",
   "date": "2026-11-30",
   "catalogue": "1.1",
-  "run_record": "sha256:a8826fdab2533d3a5b2356277a765b1061fc648a1bd82d1fee7c2cfbdd383188"
+  "run_record": "sha256:a8826fdab2533d3a5b2356277a765b1061fc648a1bd82d1fee7c2cfbdd383188",
+  "migrations": [
+   {
+    "from": "1.1",
+    "to": "1.2",
+    "by": "catalogue-1.1-to-1.2",
+    "date": "2026-12-09"
+   }
+  ]
  },
  "fit": {
   "outline": {
@@ -89,8 +97,19 @@
     },
     "base_height": {
      "pick": [
-      "multi_storey"
-     ]
+      "cannot_tell"
+     ],
+     "migrated": {
+      "by": "catalogue-1.1-to-1.2",
+      "marks": {
+       "pick": "not_asked"
+      },
+      "was": {
+       "pick": [
+        "multi_storey"
+       ]
+      }
+     }
     },
     "wall_material": {
      "base": {
@@ -128,10 +147,59 @@
      }
     },
     "window_arrangement": {
-     "pick": [
-      "grid_infill"
-     ],
-     "better_option": "Tall narrow windows between projecting vertical fins with spandrel panels at each floor."
+     "base": {
+      "pick": [
+       "cannot_tell"
+      ],
+      "migrated": {
+       "by": "catalogue-1.1-to-1.2",
+       "marks": {
+        "pick": "not_asked"
+       },
+       "was": {
+        "pick": [
+         "grid_infill"
+        ],
+        "better_option": "Tall narrow windows between projecting vertical fins with spandrel panels at each floor."
+       }
+      }
+     },
+     "body": {
+      "pick": [
+       "cannot_tell"
+      ],
+      "migrated": {
+       "by": "catalogue-1.1-to-1.2",
+       "marks": {
+        "pick": "not_asked"
+       },
+       "from": "window_arrangement.better_option",
+       "quote": "Tall narrow windows between projecting vertical fins with spandrel panels at each floor.",
+       "was": {
+        "pick": [
+         "grid_infill"
+        ],
+        "better_option": "Tall narrow windows between projecting vertical fins with spandrel panels at each floor."
+       }
+      }
+     },
+     "top": {
+      "pick": [
+       "cannot_tell"
+      ],
+      "migrated": {
+       "by": "catalogue-1.1-to-1.2",
+       "marks": {
+        "pick": "not_asked"
+       },
+       "was": {
+        "pick": [
+         "grid_infill"
+        ],
+        "better_option": "Tall narrow windows between projecting vertical fins with spandrel panels at each floor."
+       }
+      }
+     }
     },
     "window_shape": {
      "pick": [
