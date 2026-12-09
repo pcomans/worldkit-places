@@ -155,7 +155,7 @@ const kindOf = (z0, z1) => (z1 <= LOBBY_TOP ? "lobby" : r3(z1 - z0) === BAND && 
 // before (kept here as the evidence: glass #62666a roughness 0.35 metallic
 // 0.1; bands #ecece8 and fins #dcdcd8 roughness 0.55 metallic 0.05, white
 // metal; lobby glass #4f565c roughness 0.2 metallic 0.2; roof #8b8b88 0.9).
-const GLASS = { swatch: "glass.1" };
+const GLASS = { swatch: "glass.5" };
 const BANDC = { swatch: "metal_sheet.0" };
 const LOBBY = { swatch: "glass.0" };
 const FINC = { swatch: "metal_sheet.0" }; // the fins
