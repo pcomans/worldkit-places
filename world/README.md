@@ -18,9 +18,14 @@ repository at f3aba8b; the water design's piece P6
   the first build is land only (the owner, 2026-12-04, "Land first, then
   water"); the cells between the areas are not built. The sea area comes
   with the sea work (P5, P7 step 2).
-- `sources.json` holds only the map snapshot the fetch must take again
-  (norcal-261117, the snapshot both places were built from and the one the
-  world tree's map ids refer to); the fetch writes the full record.
+- `sources.json` and `ATTRIBUTION.md`: the fetch's record (harness
+  1bae8bcb, 2026-12-05): the map snapshot norcal-261117 (the snapshot both
+  places were built from and the one the world tree's map ids refer to),
+  the terrain and the point cloud (CA_SanFrancisco_1_B23's EPT copy:
+  17589 nodes, 677349486 points, `data/point-cloud`, datum NAD83(2011) and
+  NAVD88), and their credits. `data/` is not in Git; the folder on disk
+  must be the record's (its node keys' `nodes_sha256`, nodes, points and
+  bytes).
 - `survey.json`: the survey both places name, its vertical datum as the
   code `NAVD88`.
 - `world/`: `frame.json` naming `world` and the origin; the island's piece
@@ -31,8 +36,15 @@ repository at f3aba8b; the water design's piece P6
   `make.mjs` beside it, which also states the pavilion and its attic as
   footprint clips (the map's walls) and gives the front blocks and the
   front's details far stand-ins that never meet the map's outline within
-  a millimetre, so harness main's sliver check passes it. No derived
-  files: roof heights and decks are derived again for this place.
+  a millimetre, so harness main's sliver check passes it.
+- `world/**/decks.json`: the decks, derived for this place (26 squares,
+  method 5) on harness 392665b7, from the harness, with `node
+  pipeline/derive-decks.mjs <places>/world/place.json
+  <places>/world/data/point-cloud --survey=<places>/world/survey.json`
+  under the machine lock; generated, never
+  edited: derived again when the survey, the map's structure ways or the
+  deck method change. Roof heights are not derived for this place yet
+  (PHP-316): every building height here is the map's.
 - `world/**/buildings/<map key>/look.json`: 68 downtown looks. 22 come
   from the 2026-12-07 API run (Sonnet 5.5 over the API, checked by
   Opus 5.5; batch 1 of its landing: the 25 with the most agreement between
@@ -55,4 +67,6 @@ repository at f3aba8b; the water design's piece P6
   and w359267373 (340 Fremont: white walls on the five-to-seven-storey podium,
   where the real podium is dark charcoal panels; needs a podium part of its
   own, which waits for per-part looks).
-- Left out: the Bay Bridge (listed, not drawn, until the bridge talk).
+- Left out: the Bay Bridge's structure (towers, cables, truss, piers; until
+  the bridge talk). Its decks are drawn as plain slabs where they lie in
+  the place; the span over the water is in no area.
