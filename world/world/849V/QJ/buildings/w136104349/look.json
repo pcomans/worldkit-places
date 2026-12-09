@@ -68,12 +68,20 @@
     },
     "base_height": {
      "pick": [
-      "cannot_tell"
+      "one_storey"
      ],
+     "tall_ground_storey": true,
      "migrated": {
       "by": "catalogue-1.1-to-1.2",
       "marks": {
-       "pick": "not_asked"
+       "pick": "asked",
+       "tall_ground_storey": "asked"
+      },
+      "from": "n06-s1.jpg",
+      "quote": "A tall green-glazed street storey, about two floors of the curtain wall high, the curtain wall right above.",
+      "asked": {
+       "model": "claude-opus-5-5",
+       "date": "2026-12-09"
       },
       "was": {
        "pick": [
@@ -119,12 +127,18 @@
     "window_arrangement": {
      "base": {
       "pick": [
-       "cannot_tell"
+       "same_as_body"
       ],
       "migrated": {
        "by": "catalogue-1.1-to-1.2",
        "marks": {
-        "pick": "not_asked"
+        "pick": "asked"
+       },
+       "from": "n06-s1.jpg",
+       "quote": "Only the tall glazed street storey differs; the curtain wall's floors start directly over it.",
+       "asked": {
+        "model": "claude-opus-5-5",
+        "date": "2026-12-09"
        },
        "was": {
         "pick": [

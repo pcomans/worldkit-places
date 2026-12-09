@@ -63,12 +63,22 @@
     },
     "base_height": {
      "pick": [
-      "cannot_tell"
+      "multi_storey"
      ],
+     "storeys": 2,
+     "tall_ground_storey": true,
      "migrated": {
       "by": "catalogue-1.1-to-1.2",
       "marks": {
-       "pick": "not_asked"
+       "pick": "asked",
+       "storeys": "asked",
+       "tall_ground_storey": "asked"
+      },
+      "from": "m14-s1.jpg",
+      "quote": "Arched windows about two storeys high in rusticated stone, one storey of separate windows over them, then a carved frieze band.",
+      "asked": {
+       "model": "claude-opus-5-5",
+       "date": "2026-12-09"
       },
       "was": {
        "pick": [
@@ -114,12 +124,18 @@
     "window_arrangement": {
      "base": {
       "pick": [
-       "cannot_tell"
+       "punched"
       ],
       "migrated": {
        "by": "catalogue-1.1-to-1.2",
        "marks": {
-        "pick": "not_asked"
+        "pick": "asked"
+       },
+       "from": "m14-s1.jpg",
+       "quote": "Over the arches, separate deep-set windows in the rusticated stone, with wide wall between them.",
+       "asked": {
+        "model": "claude-opus-5-5",
+        "date": "2026-12-09"
        },
        "was": {
         "pick": [

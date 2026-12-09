@@ -65,12 +65,22 @@
     },
     "base_height": {
      "pick": [
-      "cannot_tell"
+      "multi_storey"
      ],
+     "storeys": 2,
+     "tall_ground_storey": true,
      "migrated": {
       "by": "catalogue-1.1-to-1.2",
       "marks": {
-       "pick": "not_asked"
+       "pick": "asked",
+       "storeys": "asked",
+       "tall_ground_storey": "asked"
+      },
+      "from": "n19-s1.jpg",
+      "quote": "A double-height glazed lobby, then one storey of white trusses with louvred triangular panels, then the glass tower.",
+      "asked": {
+       "model": "claude-opus-5-5",
+       "date": "2026-12-09"
       },
       "was": {
        "pick": [
@@ -116,12 +126,18 @@
     "window_arrangement": {
      "base": {
       "pick": [
-       "cannot_tell"
+       "none_blank"
       ],
       "migrated": {
        "by": "catalogue-1.1-to-1.2",
        "marks": {
-        "pick": "not_asked"
+        "pick": "asked"
+       },
+       "from": "n19-s1.jpg",
+       "quote": "The storey over the lobby has no windows, only louvred triangles between white truss members.",
+       "asked": {
+        "model": "claude-opus-5-5",
+        "date": "2026-12-09"
        },
        "was": {
         "pick": [

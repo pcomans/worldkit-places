@@ -78,12 +78,20 @@
     },
     "base_height": {
      "pick": [
-      "cannot_tell"
+      "one_storey"
      ],
+     "tall_ground_storey": true,
      "migrated": {
       "by": "catalogue-1.1-to-1.2",
       "marks": {
-       "pick": "not_asked"
+       "pick": "asked",
+       "tall_ground_storey": "asked"
+      },
+      "from": "n08-s1.jpg",
+      "quote": "A colonnade of white columns as tall as two window rows of the tan grid beside it, the grid right above.",
+      "asked": {
+       "model": "claude-opus-5-5",
+       "date": "2026-12-09"
       },
       "was": {
        "pick": [
@@ -129,12 +137,18 @@
     "window_arrangement": {
      "base": {
       "pick": [
-       "cannot_tell"
+       "same_as_body"
       ],
       "migrated": {
        "by": "catalogue-1.1-to-1.2",
        "marks": {
-        "pick": "not_asked"
+        "pick": "asked"
+       },
+       "from": "n08-s1.jpg",
+       "quote": "Only the double-height colonnade differs; the tan grid of windows runs on directly over it.",
+       "asked": {
+        "model": "claude-opus-5-5",
+        "date": "2026-12-09"
        },
        "was": {
         "pick": [

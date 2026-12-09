@@ -55,12 +55,21 @@
     },
     "base_height": {
      "pick": [
-      "cannot_tell"
+      "one_storey"
      ],
+     "tall_ground_storey": true,
+     "better_option": "The base is under construction: a floor slab shows at mid-height behind the open bays, so it may be two storeys.",
      "migrated": {
       "by": "catalogue-1.1-to-1.2",
       "marks": {
-       "pick": "not_asked"
+       "pick": "asked",
+       "tall_ground_storey": "asked"
+      },
+      "from": "m18-s1.jpg",
+      "quote": "Open double-height bays between the white piers under the first row of deep-set windows.",
+      "asked": {
+       "model": "claude-opus-5-5",
+       "date": "2026-12-09"
       },
       "was": {
        "pick": [
@@ -106,12 +115,18 @@
     "window_arrangement": {
      "base": {
       "pick": [
-       "cannot_tell"
+       "same_as_body"
       ],
       "migrated": {
        "by": "catalogue-1.1-to-1.2",
        "marks": {
-        "pick": "not_asked"
+        "pick": "asked"
+       },
+       "from": "m18-s1.jpg",
+       "quote": "Only the double-height bays differ; the deep-set window grid starts directly over them.",
+       "asked": {
+        "model": "claude-opus-5-5",
+        "date": "2026-12-09"
        },
        "was": {
         "pick": [

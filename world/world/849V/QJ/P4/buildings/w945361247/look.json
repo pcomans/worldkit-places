@@ -291,12 +291,23 @@
     },
     "base_height": {
      "pick": [
-      "cannot_tell"
+      "multi_storey"
      ],
+     "storeys": 3,
+     "tall_ground_storey": false,
+     "better_option": "The banded stone entrance block between the towers rises higher than the three-storey dark stone base of the tower beside it.",
      "migrated": {
       "by": "catalogue-1.1-to-1.2",
       "marks": {
-       "pick": "not_asked"
+       "pick": "asked",
+       "storeys": "asked",
+       "tall_ground_storey": "asked"
+      },
+      "from": "n48-s1.jpg",
+      "quote": "Under the cream tower a dark grey stone base: an ordinary-height street storey with doors and two rows of separate windows over it.",
+      "asked": {
+       "model": "claude-opus-5-5",
+       "date": "2026-12-09"
       },
       "was": {
        "pick": [
@@ -343,12 +354,18 @@
     "window_arrangement": {
      "base": {
       "pick": [
-       "cannot_tell"
+       "punched"
       ],
       "migrated": {
        "by": "catalogue-1.1-to-1.2",
        "marks": {
-        "pick": "not_asked"
+        "pick": "asked"
+       },
+       "from": "n48-s1.jpg",
+       "quote": "Separate square windows set in the dark grey stone, with wide wall between them.",
+       "asked": {
+        "model": "claude-opus-5-5",
+        "date": "2026-12-09"
        },
        "was": {
         "pick": [

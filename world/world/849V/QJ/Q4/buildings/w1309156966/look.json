@@ -76,12 +76,22 @@
     },
     "base_height": {
      "pick": [
-      "cannot_tell"
+      "multi_storey"
      ],
+     "storeys": 2,
+     "tall_ground_storey": "cannot_tell",
      "migrated": {
       "by": "catalogue-1.1-to-1.2",
       "marks": {
-       "pick": "not_asked"
+       "pick": "asked",
+       "storeys": "asked",
+       "tall_ground_storey": "asked"
+      },
+      "from": "n24-s2.jpg",
+      "quote": "Polished dark granite: the glazed street storey, then one granite storey with a long window band, then the ribbon floors; the street storey's height is cut off.",
+      "asked": {
+       "model": "claude-opus-5-5",
+       "date": "2026-12-09"
       },
       "was": {
        "pick": [
@@ -127,12 +137,18 @@
     "window_arrangement": {
      "base": {
       "pick": [
-       "cannot_tell"
+       "ribbon"
       ],
       "migrated": {
        "by": "catalogue-1.1-to-1.2",
        "marks": {
-        "pick": "not_asked"
+        "pick": "asked"
+       },
+       "from": "n24-s2.jpg",
+       "quote": "The granite storey over the street has one long band of windows touching each other, solid granite above and below.",
+       "asked": {
+        "model": "claude-opus-5-5",
+        "date": "2026-12-09"
        },
        "was": {
         "pick": [

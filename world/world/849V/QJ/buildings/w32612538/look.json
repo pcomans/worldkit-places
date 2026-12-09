@@ -86,12 +86,23 @@
     },
     "base_height": {
      "pick": [
-      "cannot_tell"
+      "multi_storey"
      ],
+     "storeys": 2,
+     "tall_ground_storey": false,
+     "better_option": "A blank concrete band one to two storeys high tops the two glazed podium storeys, under the tower's fins.",
      "migrated": {
       "by": "catalogue-1.1-to-1.2",
       "marks": {
-       "pick": "not_asked"
+       "pick": "asked",
+       "storeys": "asked",
+       "tall_ground_storey": "asked"
+      },
+      "from": "n26-s1.jpg",
+      "quote": "Concrete podium: a glazed street storey, a glazed storey over it between concrete piers, then a tall blank concrete band.",
+      "asked": {
+       "model": "claude-opus-5-5",
+       "date": "2026-12-09"
       },
       "was": {
        "pick": [
@@ -137,12 +148,18 @@
     "window_arrangement": {
      "base": {
       "pick": [
-       "cannot_tell"
+       "grid_infill"
       ],
       "migrated": {
        "by": "catalogue-1.1-to-1.2",
        "marks": {
-        "pick": "not_asked"
+        "pick": "asked"
+       },
+       "from": "n26-s1.jpg",
+       "quote": "The storey over the street is two large windows per bay between slim concrete piers.",
+       "asked": {
+        "model": "claude-opus-5-5",
+        "date": "2026-12-09"
        },
        "was": {
         "pick": [

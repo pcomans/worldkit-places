@@ -58,12 +58,22 @@
     },
     "base_height": {
      "pick": [
-      "cannot_tell"
+      "multi_storey"
      ],
+     "storeys": 2,
+     "tall_ground_storey": true,
      "migrated": {
       "by": "catalogue-1.1-to-1.2",
       "marks": {
-       "pick": "not_asked"
+       "pick": "asked",
+       "storeys": "asked",
+       "tall_ground_storey": "asked"
+      },
+      "from": "m13-s1.jpg",
+      "quote": "Columns about two storeys high with glazing between, an entablature, one storey of windows, then the heavy cornice under the body.",
+      "asked": {
+       "model": "claude-opus-5-5",
+       "date": "2026-12-09"
       },
       "was": {
        "pick": [
@@ -109,12 +119,18 @@
     "window_arrangement": {
      "base": {
       "pick": [
-       "cannot_tell"
+       "punched"
       ],
       "migrated": {
        "by": "catalogue-1.1-to-1.2",
        "marks": {
-        "pick": "not_asked"
+        "pick": "asked"
+       },
+       "from": "m13-s1.jpg",
+       "quote": "Between entablature and cornice, separate upright windows between ornamented pilasters.",
+       "asked": {
+        "model": "claude-opus-5-5",
+        "date": "2026-12-09"
        },
        "was": {
         "pick": [

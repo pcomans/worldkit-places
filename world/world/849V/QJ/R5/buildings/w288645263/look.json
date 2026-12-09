@@ -370,12 +370,22 @@
     },
     "base_height": {
      "pick": [
-      "cannot_tell"
+      "multi_storey"
      ],
+     "storeys": 2,
+     "tall_ground_storey": false,
      "migrated": {
       "by": "catalogue-1.1-to-1.2",
       "marks": {
-       "pick": "not_asked"
+       "pick": "asked",
+       "storeys": "asked",
+       "tall_ground_storey": "asked"
+      },
+      "from": "n44-o.jpg",
+      "quote": "A mostly blank brick street storey, then one brick storey of wide window bands under a deep brick band, then the deep-set body windows.",
+      "asked": {
+       "model": "claude-opus-5-5",
+       "date": "2026-12-09"
       },
       "was": {
        "pick": [
@@ -421,12 +431,18 @@
     "window_arrangement": {
      "base": {
       "pick": [
-       "cannot_tell"
+       "grid_infill"
       ],
       "migrated": {
        "by": "catalogue-1.1-to-1.2",
        "marks": {
-        "pick": "not_asked"
+        "pick": "asked"
+       },
+       "from": "n44-o.jpg",
+       "quote": "The storey over the street has wide windows between narrow brick piers.",
+       "asked": {
+        "model": "claude-opus-5-5",
+        "date": "2026-12-09"
        },
        "was": {
         "pick": [

@@ -88,12 +88,20 @@
     },
     "base_height": {
      "pick": [
-      "cannot_tell"
+      "one_storey"
      ],
+     "tall_ground_storey": true,
      "migrated": {
       "by": "catalogue-1.1-to-1.2",
       "marks": {
-       "pick": "not_asked"
+       "pick": "asked",
+       "tall_ground_storey": "asked"
+      },
+      "from": "n25-s2.jpg",
+      "quote": "White columns about two storeys high carry the brown panel grid; the grid starts right above them.",
+      "asked": {
+       "model": "claude-opus-5-5",
+       "date": "2026-12-09"
       },
       "was": {
        "pick": [
@@ -140,12 +148,18 @@
     "window_arrangement": {
      "base": {
       "pick": [
-       "cannot_tell"
+       "same_as_body"
       ],
       "migrated": {
        "by": "catalogue-1.1-to-1.2",
        "marks": {
-        "pick": "not_asked"
+        "pick": "asked"
+       },
+       "from": "n25-s2.jpg",
+       "quote": "Only the double-height columned street storey differs; the body's windows start directly over it.",
+       "asked": {
+        "model": "claude-opus-5-5",
+        "date": "2026-12-09"
        },
        "was": {
         "pick": [
