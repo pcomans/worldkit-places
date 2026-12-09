@@ -92,12 +92,16 @@
      "migrated": {
       "by": "catalogue-1.1-to-1.2",
       "marks": {
-       "pick": "inferred",
-       "storeys": "inferred",
-       "tall_ground_storey": "not_asked"
+       "pick": "asked",
+       "storeys": "asked",
+       "tall_ground_storey": "asked"
       },
-      "from": "summary",
-      "quote": "a two-storey base of stone piers and glazing",
+      "from": "n11-s2.jpg",
+      "quote": "Stone piers frame a glazed street storey and one storey of large glazing over it; trees and a car hide the street storey's height.",
+      "asked": {
+       "model": "claude-opus-5-5",
+       "date": "2026-12-09"
+      },
       "was": {
        "pick": [
         "multi_storey"
@@ -142,12 +146,18 @@
     "window_arrangement": {
      "base": {
       "pick": [
-       "cannot_tell"
+       "grid_infill"
       ],
       "migrated": {
        "by": "catalogue-1.1-to-1.2",
        "marks": {
-        "pick": "not_asked"
+        "pick": "asked"
+       },
+       "from": "n11-s2.jpg",
+       "quote": "The storey over the street is large glazing between stone piers narrower than half a window.",
+       "asked": {
+        "model": "claude-opus-5-5",
+        "date": "2026-12-09"
        },
        "was": {
         "pick": [

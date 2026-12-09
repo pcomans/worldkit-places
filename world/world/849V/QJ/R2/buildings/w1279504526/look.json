@@ -172,16 +172,20 @@
       "multi_storey"
      ],
      "storeys": 2,
-     "tall_ground_storey": "cannot_tell",
+     "tall_ground_storey": true,
      "migrated": {
       "by": "catalogue-1.1-to-1.2",
       "marks": {
-       "pick": "inferred",
-       "storeys": "inferred",
-       "tall_ground_storey": "not_asked"
+       "pick": "asked",
+       "storeys": "asked",
+       "tall_ground_storey": "asked"
       },
-      "from": "summary",
-      "quote": "a two-storey granite base",
+      "from": "n03-s2.jpg",
+      "quote": "Red granite base: a shopfront storey well taller than the window storey over it, then a granite band under the body grid.",
+      "asked": {
+       "model": "claude-opus-5-5",
+       "date": "2026-12-09"
+      },
       "was": {
        "pick": [
         "multi_storey"
@@ -226,12 +230,18 @@
     "window_arrangement": {
      "base": {
       "pick": [
-       "cannot_tell"
+       "grid_infill"
       ],
       "migrated": {
        "by": "catalogue-1.1-to-1.2",
        "marks": {
-        "pick": "not_asked"
+        "pick": "asked"
+       },
+       "from": "n03-s2.jpg",
+       "quote": "The base's upper storey has large windows between granite piers less than half a window wide.",
+       "asked": {
+        "model": "claude-opus-5-5",
+        "date": "2026-12-09"
        },
        "was": {
         "pick": [

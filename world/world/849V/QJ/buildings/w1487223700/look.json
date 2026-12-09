@@ -87,17 +87,21 @@
      "pick": [
       "multi_storey"
      ],
-     "storeys": 3,
-     "tall_ground_storey": "cannot_tell",
+     "storeys": 2,
+     "tall_ground_storey": true,
      "migrated": {
       "by": "catalogue-1.1-to-1.2",
       "marks": {
-       "pick": "inferred",
-       "storeys": "inferred",
-       "tall_ground_storey": "not_asked"
+       "pick": "asked",
+       "storeys": "asked",
+       "tall_ground_storey": "asked"
       },
-      "from": "summary",
-      "quote": "a three-storey red brick podium",
+      "from": "n46-s2.jpg",
+      "quote": "Red brick podium: a street storey of shopfronts and a garage door about two tower floors high, one storey of louvres over it, then the cornice.",
+      "asked": {
+       "model": "claude-opus-5-5",
+       "date": "2026-12-09"
+      },
       "was": {
        "pick": [
         "multi_storey"
@@ -142,12 +146,18 @@
     "window_arrangement": {
      "base": {
       "pick": [
-       "cannot_tell"
+       "none_blank"
       ],
       "migrated": {
        "by": "catalogue-1.1-to-1.2",
        "marks": {
-        "pick": "not_asked"
+        "pick": "asked"
+       },
+       "from": "n46-s2.jpg",
+       "quote": "The storey over the street has no windows, only louvre grilles in the brick.",
+       "asked": {
+        "model": "claude-opus-5-5",
+        "date": "2026-12-09"
        },
        "was": {
         "pick": [

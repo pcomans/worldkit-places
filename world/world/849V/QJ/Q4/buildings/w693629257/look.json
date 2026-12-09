@@ -68,15 +68,19 @@
     },
     "base_height": {
      "pick": [
-      "cannot_tell"
+      "multi_storey"
      ],
+     "storeys": 5,
+     "tall_ground_storey": true,
      "migrated": {
       "by": "catalogue-1.1-to-1.2",
       "marks": {
-       "pick": "asked"
+       "pick": "asked",
+       "storeys": "asked",
+       "tall_ground_storey": "asked"
       },
       "from": "n04-s1.jpg",
-      "quote": "A glazed podium under the overhanging tower, but its large tilted glass panels show no storey lines to count.",
+      "quote": "The glazed podium reaches the neighbour's roof, about five of its floors, its lobby portal as tall as the neighbour's tall street storey (estimated by height).",
       "asked": {
        "model": "claude-opus-5-5",
        "date": "2026-12-09"

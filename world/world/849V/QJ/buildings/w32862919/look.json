@@ -76,16 +76,20 @@
       "multi_storey"
      ],
      "storeys": 4,
-     "tall_ground_storey": "cannot_tell",
+     "tall_ground_storey": true,
      "migrated": {
       "by": "catalogue-1.1-to-1.2",
       "marks": {
-       "pick": "inferred",
-       "storeys": "inferred",
-       "tall_ground_storey": "not_asked"
+       "pick": "asked",
+       "storeys": "asked",
+       "tall_ground_storey": "asked"
       },
-      "from": "summary",
-      "quote": "a four-storey podium",
+      "from": "n09-s1.jpg",
+      "quote": "A tall glazed street storey, then three storey-high podium bands, solid, glazed and solid, to the tower's setback.",
+      "asked": {
+       "model": "claude-opus-5-5",
+       "date": "2026-12-09"
+      },
       "was": {
        "pick": [
         "multi_storey"
@@ -135,10 +139,14 @@
       "migrated": {
        "by": "catalogue-1.1-to-1.2",
        "marks": {
-        "pick": "inferred"
+        "pick": "asked"
        },
-       "from": "summary",
-       "quote": "a four-storey podium with ribbon glazing",
+       "from": "n09-s1.jpg",
+       "quote": "The podium's one glazed band runs as a continuous strip of glass between solid bands.",
+       "asked": {
+        "model": "claude-opus-5-5",
+        "date": "2026-12-09"
+       },
        "was": {
         "pick": [
          "punched"
