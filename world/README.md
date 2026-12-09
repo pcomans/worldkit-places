@@ -14,10 +14,32 @@ repository at f3aba8b; the water design's piece P6
   but a tree's decks files still hold plan metres from its origin, so the
   harness keeps the check). `water_level_m` -1.07 and
   `terrain_survey` CA_SanFrancisco_B23, as both places state.
-- No `sea_area` yet: the build on main refuses one on the halving grid, so
-  the first build is land only (the owner, 2026-12-04, "Land first, then
-  water"); the cells between the areas are not built. The sea area comes
-  with the sea work (P5, P7 step 2).
+- `sea_area` (bridge step S2, harness branch `world/sea-cells`): one ring
+  on the halving grid's lines (each corner 1e-7 degree outward, so every
+  cell is taken in whole) round the Bay Bridge's west span between
+  downtown and Yerba Buena Island: 25 grid cells off the land, all sea
+  (0 shore, 0 land, 0 refused, 0 undecided on that branch), the span's 11
+  cells among them, so the span's decks are drawn over the water. Its
+  shape: the spike's span corridor grown one cell (33 cells off the land),
+  less the 8 border cells whose nearest coastline lay past the extract's
+  edge (the build refuses such a cell: the sea area must reach the
+  coastline). The bridge's pier foundations (Pier B, D, E, mapped
+  `man_made=pier`) and the air-gap station stand in it as parts of the
+  bridge (owner, 2026-12-09: "On the bridge = bridge"); they are not
+  drawn.
+- `data/world.osm.pbf` and `data/clip.geojson` (not in Git): the map
+  extract was re-cut to the outline and the sea area by running the
+  fetch's recorded command by hand, because the fetch tool has no map-only
+  path (it always downloads the terrain again). The command is the one
+  `sources.json` records (`osm.extract_command`), run against the cached
+  snapshot it records (norcal-261117, its MD5 and replication timestamp
+  checked first), with `data/clip.geojson` written by the harness's own
+  `clipGeoJson` (tools/lib/fetch-plan.mjs) and then given the extract's
+  SHA-256 as the fetch does: `world-harness-data/world-test-plan/bridge-s2/
+  scripts/recut.mjs` (`recut-twice.sh` beside it ran it twice: identical bytes). So `sources.json` is
+  unchanged: same snapshot, same command. The extract's SHA-256 is
+  `1d45192f53376dba8af62d14ae49b3bbd2b46d62fd4ccbe1acda2b27c2e0bacc` (822087 bytes) and the record's `d675a3527885e5b16b5ffb669e1e3cf7086e73d103d8588e3f4cb05eeb7bfc5a`. The terrain and the point
+  cloud are the fetch's as before.
 - `sources.json`, `ATTRIBUTION.md` and `catalog.json`: the fetch's record
   and skeleton building catalog (harness 1bae8bcb, 2026-12-05), unchanged:
   the map snapshot norcal-261117 (the snapshot both places were built from
@@ -73,5 +95,5 @@ repository at f3aba8b; the water design's piece P6
   where the real podium is dark charcoal panels; needs a podium part of its
   own, which waits for per-part looks).
 - Left out: the Bay Bridge's structure (towers, cables, truss, piers; until
-  the bridge talk). Its decks are drawn as plain slabs where they lie in
-  the place; the span over the water is in no area.
+  the bridge talk). Its decks are drawn as plain slabs wherever they lie in
+  the place's grid cells, the span over the sea cells too.
