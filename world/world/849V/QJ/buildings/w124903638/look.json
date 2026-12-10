@@ -1,0 +1,195 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w124903638",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "claude-opus-5-5",
+  "date": "2026-12-10",
+  "catalogue": "1.2",
+  "run_record": "sha256:7dc50514f7abfb4823e364de1567411b09b61f2809b3429a10e0e6ecca3c80ec"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    22.791,
+    15.248,
+    6.715,
+    2.173,
+    6.604,
+    14.255,
+    6.326,
+    2.457,
+    6.387,
+    14.497,
+    13.132,
+    24.125,
+    10.006,
+    24.518
+   ],
+   "turns_deg": [
+    90.213,
+    89.789,
+    90.231,
+    -90.144,
+    -89.875,
+    89.784,
+    90.259,
+    -90.214,
+    -89.792,
+    90.657,
+    89.256,
+    91.339,
+    -91.291,
+    89.787
+   ],
+   "e0_bearing_deg": 135.044
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e0",
+  "e10"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "masonry_block"
+     ],
+     "note": "The front on side I is painted brown over brick with a painted ground storey, while the long side A on the side street is left as bare pale red brick."
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "body": {
+      "pick": [
+       "brick"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "beige"
+      ]
+     },
+     "body": {
+      "pick": [
+       "brown"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "arched"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "recessed"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "fire_escape",
+      "fascia_sign"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: p195-s1.jpg, p195-s2.jpg. A three-storey brick block with segmental-arched sash windows, fire escapes, a painted base on the front and a projecting cornice."
+  }
+ ]
+}

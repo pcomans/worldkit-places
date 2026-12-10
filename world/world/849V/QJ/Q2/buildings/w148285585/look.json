@@ -1,0 +1,178 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w148285585",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "claude-opus-5-5",
+  "date": "2026-12-10",
+  "catalogue": "1.2",
+  "run_record": "sha256:3b60b848916a9473d4319bae3386e776cab8d1ecdc4cc72587744e3ea460d803"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    9.667,
+    22.641,
+    9.675,
+    22.649
+   ],
+   "turns_deg": [
+    90.296,
+    89.684,
+    90.27,
+    89.75
+   ],
+   "e0_bearing_deg": 134.736
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e0",
+  "e3"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "masonry_block"
+     ],
+     "note": "An early brick commercial block whose street storey has been painted black with a newer pub front."
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "brick"
+      ]
+     },
+     "body": {
+      "pick": [
+       "brick"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "black"
+      ]
+     },
+     "body": {
+      "pick": [
+       "tan"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "arched"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "small_pane_grid"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing",
+      "ordinary_windows",
+      "blank_wall"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "flush"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "fire_escape",
+      "awning",
+      "fascia_sign"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: p82-s1.jpg, p82-s2.jpg. A five-storey buff brick corner block with segmental-arched multi-pane windows, quoins, a dentilled cornice and a black-painted pub storey at street level."
+  }
+ ]
+}

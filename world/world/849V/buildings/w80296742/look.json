@@ -1,0 +1,184 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w80296742",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "claude-opus-5-5",
+  "date": "2026-12-10",
+  "catalogue": "1.2",
+  "run_record": "sha256:19e3f8431d7243185333653e2fd1a026e496bcc1d96724e315aba5974a15fc47"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    27.148,
+    3.632,
+    22.134,
+    8.714,
+    27.266,
+    21.987,
+    5.078
+   ],
+   "turns_deg": [
+    90.289,
+    -90.4,
+    90.384,
+    89.866,
+    90.132,
+    0.031,
+    89.697
+   ],
+   "e0_bearing_deg": 134.455
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e3",
+  "e6"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "industrial_loft"
+     ],
+     "note": "An old painted-brick loft with wide window groups and fire escapes; the C-front ground storey was refitted with a smooth grey storefront and glass-block transom."
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "body": {
+      "pick": [
+       "brick"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "mid_grey"
+      ]
+     },
+     "body": {
+      "pick": [
+       "light_grey"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "grid_infill"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "wide"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ],
+     "better_option": "Each wide opening holds four side-by-side white sash units, each with one horizontal bar."
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing",
+      "ordinary_windows"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "flush"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "setback_top"
+     ],
+     "better_option": "On side C the painted wall stops in a plain parapet with a railing, and a grey upper storey stands set back behind a roof deck; the E end rises flush to a plain edge."
+    },
+    "rooftop_features": {
+     "pick": [
+      "planted_terrace"
+     ],
+     "better_option": "A railed roof deck in front of the set-back upper storey, with the fire escape climbing onto it; no planting is visible."
+    },
+    "projections": {
+     "pick": [
+      "fire_escape"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: p10-s1.jpg, p10-s2.jpg. A narrow through-lot painted-brick loft building with wide groups of white-framed sash windows, red fire escapes and a dark grey storefront base with a glass-block band."
+  }
+ ]
+}

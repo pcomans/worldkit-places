@@ -1,0 +1,193 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w421816058",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "claude-opus-5-5",
+  "date": "2026-12-10",
+  "catalogue": "1.2",
+  "run_record": "sha256:8265fe32bf6ee52b59691a1899dd7921917558ece6a2e00d513cdfe7130df6a5"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    32.864,
+    3.248,
+    3.258,
+    38.371,
+    24.342,
+    18.734,
+    8.14,
+    4.718,
+    1.785,
+    4.713,
+    1.862,
+    12.933
+   ],
+   "turns_deg": [
+    90.225,
+    89.87,
+    -89.887,
+    89.797,
+    91.465,
+    88.514,
+    -89.793,
+    89.845,
+    -89.827,
+    89.904,
+    -89.964,
+    89.851
+   ],
+   "e0_bearing_deg": 135.12
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e0",
+  "e2"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "contemporary_glass"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": true
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "glass"
+      ]
+     },
+     "body": {
+      "pick": [
+       "glass"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "light_grey"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "curtain_wall"
+      ],
+      "better_option": "Glass curtain-wall bays, slightly angled to one another, each framed by wide light grey metal-panel piers and bands."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "full_height"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "tinted_blue_green"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "vertical"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing",
+      "open_colonnade",
+      "service_doors"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "recessed"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "plain_parapet"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "equipment"
+     ],
+     "better_option": "A rounded glass rooftop enclosure, likely a stair or lift pavilion, rises over the roof edge."
+    },
+    "projections": {
+     "pick": [
+      "none"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: p90-s1.jpg. A contemporary building of faceted blue-green glass curtain-wall bays framed by light grey metal panels, over a tall glazed street storey with a round column under an overhanging corner."
+  }
+ ]
+}

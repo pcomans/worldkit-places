@@ -1,0 +1,179 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w71211341",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "claude-opus-5-5",
+  "date": "2026-12-10",
+  "catalogue": "1.2",
+  "run_record": "sha256:f1a109735d065920f2f13e509ea32042f77ca35aa4b91878fd98a27279bc330b"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    21.432,
+    21.13,
+    11.004,
+    10.475,
+    21.177
+   ],
+   "turns_deg": [
+    88.709,
+    91.165,
+    88.564,
+    0.305,
+    91.257
+   ],
+   "e0_bearing_deg": 136.129
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e1"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "deco_vertical"
+     ],
+     "note": "An industrial Art Deco hybrid: unbroken piers, recessed spandrel panels and a stepped top, but with factory-style steel multi-pane windows."
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "concrete_block"
+      ],
+      "better_option": "Grey-painted wall in large staggered ashlar-like blocks, possibly cast or scored concrete imitating stone rather than plain concrete block."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "mid_grey"
+      ],
+      "better_option": "A mid grey with a slight green cast."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "vertical_strips"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "small_pane_grid"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "vertical"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "blank_wall",
+      "service_doors"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ],
+     "better_option": "A recessed doorway under a projecting arched hood with a moulded ledge above it."
+    },
+    "roofline": {
+     "pick": [
+      "shaped_parapet"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "none"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "blank"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: p96-s1.jpg, p96-o.jpg. A grey block-walled inter-war building of about three storeys with tall steel multi-pane windows recessed between full-height piers, an arched entrance and a stepped parapet, beside an ivy-covered gated side strip."
+  }
+ ]
+}

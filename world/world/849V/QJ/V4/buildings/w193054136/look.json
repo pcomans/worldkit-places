@@ -1,0 +1,182 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w193054136",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "claude-opus-5-5",
+  "date": "2026-12-10",
+  "catalogue": "1.2",
+  "run_record": "sha256:207bb4bdf406bd6198535a3526b40b6c41edf94e6dcf3aa0fa6364e99c2a4a38"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    14.035,
+    41.934,
+    14.037,
+    41.899
+   ],
+   "turns_deg": [
+    90.078,
+    89.92,
+    90.222,
+    89.781
+   ],
+   "e0_bearing_deg": 135.058
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e2",
+  "e3"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "masonry_block"
+     ],
+     "note": "A Victorian brick block with a cast-iron shopfront and a Second Empire slate mansard, older and more ornate than the Commercial Style the family names."
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "painted_smooth"
+      ],
+      "better_option": "Painted cast-iron storefront pilasters and moulded panels rather than stucco."
+     },
+     "body": {
+      "pick": [
+       "brick"
+      ]
+     },
+     "top": {
+      "pick": [
+       "wood_siding"
+      ],
+      "better_option": "The top storey is a slate-shingled mansard roof with dormers, not wall siding."
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "white"
+      ]
+     },
+     "body": {
+      "pick": [
+       "red_brick"
+      ]
+     },
+     "top": {
+      "pick": [
+       "mid_grey"
+      ],
+      "better_option": "Blue-grey slate shingles."
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "punched"
+      ],
+      "better_option": "Separate dormer windows standing out of the mansard roof."
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "arched"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "ornate"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "flush"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "pitched_roof"
+     ],
+     "better_option": "A slate mansard with dormers sitting on a bracketed projecting brick cornice."
+    },
+    "rooftop_features": {
+     "pick": [
+      "equipment"
+     ],
+     "better_option": "Tall brick chimneys rise from the mansard."
+    },
+    "projections": {
+     "pick": [
+      "awning",
+      "fascia_sign",
+      "blade_sign"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: p28-o.jpg, p28-s1.jpg, p28-s3.jpg. A three-storey Victorian corner block of red brick with a painted cast-iron shopfront under black awnings and a slate mansard top storey with dormers."
+  }
+ ]
+}

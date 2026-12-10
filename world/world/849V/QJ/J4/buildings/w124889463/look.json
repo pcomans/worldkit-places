@@ -1,0 +1,187 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w124889463",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "claude-opus-5-5",
+  "date": "2026-12-10",
+  "catalogue": "1.2",
+  "run_record": "sha256:3f4ce74cff76202251e18e0c35d91d26e8e03c4d03c8071e046bb639773b7b8a"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    36.176,
+    7.129,
+    13.872,
+    22.795,
+    7.768,
+    4.081,
+    8.662,
+    13.872
+   ],
+   "turns_deg": [
+    90.214,
+    -0.019,
+    89.806,
+    90.212,
+    -0.066,
+    0.129,
+    -0.041,
+    89.766
+   ],
+   "e0_bearing_deg": 134.833
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e2",
+  "e7"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "postmodern_clad"
+     ],
+     "note": "A recent stucco infill block with glass bay stacks and a stepped top; it could also be read as contemporary."
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "brick"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "red_brick"
+      ]
+     },
+     "body": {
+      "pick": [
+       "light_grey"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "vertical_strips"
+      ],
+      "better_option": "Full-height stacks of projecting glass bay windows set in a plain stucco wall, with a few separate small windows between."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "vertical"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing",
+      "service_doors"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "canopy"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "shaped_parapet"
+     ],
+     "better_option": "A plain parapet stepped to two heights, with the glass bay stacks rising above it as glazed roof-deck boxes topped by metal railings."
+    },
+    "rooftop_features": {
+     "pick": [
+      "planted_terrace"
+     ],
+     "better_option": "Metal roof-deck guard railings on top of the glass bay stacks; the deck surface itself is not visible."
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_glazed",
+      "canopy"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: p152-s1.jpg, p152-s2.jpg. A four-storey light grey stucco block with full-height stacks of dark-framed projecting glass bays that rise above the roof as railed roof-deck boxes, over a ground floor of brick piers, shop glazing and a roller door."
+  }
+ ]
+}

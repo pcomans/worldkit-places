@@ -1,0 +1,198 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w148551346",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "claude-opus-5-5",
+  "date": "2026-12-10",
+  "catalogue": "1.2",
+  "run_record": "sha256:57d8e5001e76426f57c2366ee0fb2c7c3e2b59e8deac3323b9e3079c2c4e86aa"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    6.496,
+    0.741,
+    0.868,
+    1.213,
+    18.617,
+    2.2,
+    1.802,
+    1.279,
+    0.821,
+    1.103,
+    26.971,
+    35.135,
+    24.259,
+    3.607,
+    4.666
+   ],
+   "turns_deg": [
+    92.379,
+    -78.91,
+    37.206,
+    15.416,
+    25.441,
+    87.966,
+    -80.068,
+    29.197,
+    20.398,
+    -51.04,
+    83.49,
+    90.599,
+    89.899,
+    89.057,
+    -91.03
+   ],
+   "e0_bearing_deg": 134.202
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e12"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "postmodern_clad"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": true
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "smooth_panel"
+      ]
+     },
+     "body": {
+      "pick": [
+       "smooth_panel"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "beige"
+      ]
+     },
+     "body": {
+      "pick": [
+       "taupe"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "canopy"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "plain_parapet"
+     ],
+     "better_option": "A plain flat edge, with an open metal pergola frame and railing over the glazed corner bays at the top."
+    },
+    "rooftop_features": {
+     "pick": [
+      "planted_terrace"
+     ],
+     "better_option": "Only a roof railing and an open metal pergola frame are seen, suggesting a roof terrace; no planting is visible."
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_glazed",
+      "balconies_projecting",
+      "canopy"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: p58-s2.jpg. An 18-storey residential tower clad in flat taupe panels with separate upright windows, stacked curved glass corner bays, curved balconies on the north-east face and a light stone-panel lobby storey with a glass canopy."
+  }
+ ]
+}

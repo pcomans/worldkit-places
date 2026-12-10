@@ -1,0 +1,208 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w125401311",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "claude-opus-5-5",
+  "date": "2026-12-10",
+  "catalogue": "1.2",
+  "run_record": "sha256:73ef13efb413784e72c6039a2d08118a9cf4786201409b0694ddb81b188c1b59"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    2.597,
+    8.665,
+    1.835,
+    25.864,
+    31.402,
+    2.681,
+    2.331,
+    2.336,
+    2.298,
+    2.158,
+    1.67,
+    0.546,
+    0.511,
+    35.399
+   ],
+   "turns_deg": [
+    89.907,
+    1.603,
+    -50.305,
+    89.739,
+    90.343,
+    19.016,
+    27.621,
+    17.244,
+    24.919,
+    12.688,
+    28.537,
+    -84.868,
+    0.94,
+    92.617
+   ],
+   "e0_bearing_deg": 135.172
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e0",
+  "e1",
+  "e2",
+  "e4",
+  "e5",
+  "e6",
+  "e7",
+  "e8",
+  "e9",
+  "e10",
+  "e13"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "postmodern_clad"
+     ],
+     "note": "A late twentieth-century stucco block that nods to Mediterranean buildings with arches, bracketed eaves and a tile roof, without real carved detail."
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "red_brick"
+      ],
+      "better_option": "The stucco is a rose or salmon terracotta pink, lighter and pinker than brick red."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing",
+      "blank_wall",
+      "service_doors"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "recessed"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "pitched_roof"
+     ],
+     "better_option": "A low hipped tile roof whose bracketed eaves project over the wall."
+    },
+    "rooftop_features": {
+     "pick": [
+      "equipment"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "awning",
+      "balconies_projecting"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: p78-s1.jpg, p78-s2.jpg, p78-s3.jpg. A three-storey rose-red stucco block in a Mediterranean revival style with separate windows, arched recesses, bracketed eaves under a low tile roof and a restaurant with striped awnings along the ground floor."
+  }
+ ]
+}

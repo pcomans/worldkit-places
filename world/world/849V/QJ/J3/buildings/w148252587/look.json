@@ -1,0 +1,190 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w148252587",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "claude-opus-5-5",
+  "date": "2026-12-10",
+  "catalogue": "1.2",
+  "run_record": "sha256:264299941170c1ed088ad597d7e5e19c5d157c0a4c5b098150aa067880f2e1c7"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    8.252,
+    0.173,
+    3.334,
+    2.387,
+    4.258,
+    2.387,
+    0.271,
+    7.425,
+    7.597,
+    23.275,
+    7.508
+   ],
+   "turns_deg": [
+    90.247,
+    89.913,
+    -89.924,
+    89.768,
+    -89.771,
+    -90.229,
+    -0.357,
+    90.628,
+    89.656,
+    90.3,
+    89.77
+   ],
+   "e0_bearing_deg": 135.147
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e10"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ],
+     "note": "A narrow wood-frame flat building with angled bays and an overhanging eave, but its street bays are faced in buff brick rather than siding and it carries no Victorian trim."
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "brick"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "cream"
+      ],
+      "better_option": "Pale buff brick, between cream and tan."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "open_colonnade",
+      "ordinary_windows"
+     ],
+     "better_option": "A recessed entry porch behind square stucco piers and a metal gate, next to a barred window in the brick wall."
+    },
+    "main_entrance": {
+     "pick": [
+      "recessed"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "overhanging_eave"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "blank"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: p56-s1.jpg. A narrow four-storey apartment building with a pale buff brick front of angled bays and upright white-framed windows, a recessed ground-floor entry behind square piers, a flat overhanging eave, and a plain wood-sided side wall."
+  }
+ ]
+}

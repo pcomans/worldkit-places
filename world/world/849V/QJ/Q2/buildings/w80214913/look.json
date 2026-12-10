@@ -1,0 +1,181 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w80214913",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "claude-opus-5-5",
+  "date": "2026-12-10",
+  "catalogue": "1.2",
+  "run_record": "sha256:0843fc1969d7a26536c83fba8701e07ebc47175d7b2e935325aefd4fada9e372"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    9.675,
+    16.474,
+    6.245,
+    7.619,
+    26.087,
+    13.926
+   ],
+   "turns_deg": [
+    90.293,
+    0.08,
+    89.871,
+    0.017,
+    89.947,
+    89.791
+   ],
+   "e0_bearing_deg": 134.782
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e5"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "industrial_loft"
+     ],
+     "note": "An old plain brick workshop or warehouse with a sawtooth parapet and a roller door, but with no large multi-pane windows on the sides shown."
+    },
+    "base_height": {
+     "pick": [
+      "no_distinct_base"
+     ]
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "brick"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "mid_grey"
+      ],
+      "better_option": "The street front is painted a slate blue-grey, between mid grey and dark blue; the side wall is a dull dark grey."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "none_blank"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "none"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "none"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "none"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "none"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "service_doors",
+      "blank_wall"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "flush"
+     ],
+     "better_option": "A plain round-arched doorway set in the brick front beside the roller door."
+    },
+    "roofline": {
+     "pick": [
+      "shaped_parapet"
+     ],
+     "better_option": "A sawtooth parapet whose top edge rises and falls in repeated teeth, following a sawtooth roof."
+    },
+    "rooftop_features": {
+     "pick": [
+      "sign_or_billboard"
+     ],
+     "better_option": "A small empty steel frame, likely an old sign mount, rises above the roof at the street corner."
+    },
+    "projections": {
+     "pick": [
+      "blade_sign"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "blank"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: p179-s1.jpg. A low one-storey painted brick workshop with a sawtooth parapet, a roller door, a blind arch and an arched doorway on its street front and a blank rough brick side wall."
+  }
+ ]
+}

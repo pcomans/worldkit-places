@@ -1,0 +1,201 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w32862485",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "claude-opus-5-5",
+  "date": "2026-12-10",
+  "catalogue": "1.2",
+  "run_record": "sha256:20a9671cb4890cc816ebdf1705a4e7112734584287a08c1b7bd4ac48f45ed46d"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    2.928,
+    17.892,
+    3.954,
+    5.598,
+    5.863,
+    9.177,
+    27.244,
+    7.273,
+    29.027,
+    3.709,
+    6.218,
+    41.979,
+    9.816,
+    3.954,
+    10.899,
+    5.656
+   ],
+   "turns_deg": [
+    90.198,
+    -0.027,
+    -0.014,
+    -0.003,
+    -0.047,
+    89.849,
+    90.218,
+    -90.242,
+    -89.766,
+    89.746,
+    0.081,
+    90.167,
+    89.813,
+    90.193,
+    -90.218,
+    0.049
+   ],
+   "e0_bearing_deg": 134.529
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e11"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "masonry_block"
+     ],
+     "note": "A brick-faced block on a cut-stone base with carved Mediterranean-revival trim, arcaded top floor and tiled cornice."
+    },
+    "base_height": {
+     "pick": [
+      "multi_storey"
+     ],
+     "storeys": 2,
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "stone_terracotta"
+      ]
+     },
+     "body": {
+      "pick": [
+       "brick"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "beige"
+      ]
+     },
+     "body": {
+      "pick": [
+       "red_brick"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "small_pane_grid"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "ornate"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows"
+     ],
+     "better_option": "Tall multi-pane windows in carved stone surrounds, larger than those above, with sills over a rusticated stone plinth."
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ],
+     "better_option": "A deep projecting eave with a dark tiled edge over a row of small arched openings, stepping at two roof heights."
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "balconies_projecting",
+      "fascia_sign"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: p86-s1.jpg. A ten-storey red-brick block with separate paired windows over a two-storey pale stone base with an arched portal, ending in arched top-floor windows, bracketed balconies and a tiled projecting cornice."
+  }
+ ]
+}
