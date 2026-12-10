@@ -1,0 +1,229 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w256067704",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "moonshotai/kimi-k3.1-pro",
+  "date": "2026-12-10",
+  "catalogue": "1.2",
+  "run_record": "sha256:9cbe892af3c23937efaf1729d9ae75529c95b248674210146975c373bdbb9099",
+  "migrations": [
+   {
+    "from": "1.2",
+    "to": "1.3",
+    "by": "catalogue-1.2-to-1.3",
+    "date": "2026-12-10"
+   }
+  ]
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    14.5,
+    36.623,
+    14.445,
+    35.391,
+    1.231
+   ],
+   "turns_deg": [
+    90.015,
+    90.02,
+    89.984,
+    89.928,
+    0.053
+   ],
+   "e0_bearing_deg": 170.637
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e0"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "heavy_concrete"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": "cannot_tell"
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "smooth_panel"
+      ]
+     },
+     "top": {
+      "pick": [
+       "cannot_tell"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "taupe"
+      ]
+     },
+     "top": {
+      "pick": [
+       "cannot_tell"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "vertical_strips"
+      ]
+     },
+     "top": {
+      "pick": [
+       "cannot_tell"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "full_height"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "dark_tinted"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "vertical"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ],
+     "migrated": {
+      "by": "catalogue-1.2-to-1.3",
+      "marks": {
+       "pick": "not_asked"
+      },
+      "was": {}
+     }
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ],
+     "migrated": {
+      "by": "catalogue-1.2-to-1.3",
+      "marks": {
+       "pick": "not_asked"
+      },
+      "was": {}
+     }
+    },
+    "projections": {
+     "pick": [
+      "none"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "some_windows"
+     ],
+     "better_option": "The exposed non-street side has open parking decks rather than conventional windows."
+    },
+    "second_part": {
+     "pick": [
+      "other_faces"
+     ]
+    }
+   },
+   "second_part_details": {
+    "wall_material": {
+     "pick": [
+      "smooth_panel"
+     ]
+    },
+    "wall_colour": {
+     "pick": [
+      "taupe"
+     ]
+    },
+    "window_arrangement": {
+     "pick": [
+      "open_decks"
+     ]
+    },
+    "window_shape": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: p41-s1.jpg. A mid-rise smooth-panel structure with a deeply recessed glazed street front and open parking decks along its side."
+  }
+ ]
+}

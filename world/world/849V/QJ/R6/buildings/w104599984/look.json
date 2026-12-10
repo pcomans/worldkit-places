@@ -1,0 +1,212 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w104599984",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "moonshotai/kimi-k3.1-pro",
+  "date": "2026-12-10",
+  "catalogue": "1.2",
+  "run_record": "sha256:67529ae30ed2ab31e0eb3b6091c00e7fb93359a06a56763dc83d613aeeb055b0",
+  "migrations": [
+   {
+    "from": "1.2",
+    "to": "1.3",
+    "by": "catalogue-1.2-to-1.3",
+    "date": "2026-12-10"
+   }
+  ]
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    10.226,
+    10.683,
+    2.737,
+    11.382,
+    20.899,
+    11.415,
+    2.7
+   ],
+   "turns_deg": [
+    90.953,
+    -0.785,
+    89.768,
+    0.622,
+    90.004,
+    89.933,
+    -0.495
+   ],
+   "e0_bearing_deg": 156.832
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e0",
+  "e1"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "masonry_block"
+     ],
+     "better_option": "A symmetrical white stucco-clad early twentieth-century civic building with a tiled pitched roof."
+    },
+    "base_height": {
+     "pick": [
+      "no_distinct_base"
+     ]
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "white"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "small_pane_grid"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows",
+      "vehicle_entry"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "none"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "pitched_roof"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ],
+     "migrated": {
+      "by": "catalogue-1.2-to-1.3",
+      "marks": {
+       "pick": "not_asked"
+      },
+      "was": {}
+     }
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ],
+     "migrated": {
+      "by": "catalogue-1.2-to-1.3",
+      "marks": {
+       "pick": "not_asked"
+      },
+      "was": {}
+     }
+    },
+    "projections": {
+     "pick": [
+      "fascia_sign"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: p128-s1.jpg. A two-storey white stucco building with dark multi-pane windows, central vehicle doors and a low tiled pitched roof."
+  }
+ ]
+}

@@ -1,0 +1,247 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w260286438",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "moonshotai/kimi-k3.1-pro",
+  "date": "2026-12-10",
+  "catalogue": "1.2",
+  "run_record": "sha256:42af4c2a7b357f30e9d0eb260f4ee02ce23d80af5bd122cdbd3f59b65a224fbe",
+  "migrations": [
+   {
+    "from": "1.2",
+    "to": "1.3",
+    "by": "catalogue-1.2-to-1.3",
+    "date": "2026-12-10"
+   }
+  ]
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    8.938,
+    1.743,
+    16.689,
+    1.832,
+    13.346,
+    18.994,
+    13.527,
+    1.884,
+    16.206,
+    1.884,
+    9.227,
+    18.788
+   ],
+   "turns_deg": [
+    90.069,
+    90.731,
+    -90.406,
+    -89.729,
+    89.412,
+    89.958,
+    90.369,
+    89.958,
+    -89.964,
+    -90.036,
+    89.972,
+    89.667
+   ],
+   "e0_bearing_deg": 170.82
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e5",
+  "e11"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "masonry_block"
+     ],
+     "note": "The main street front is ornate masonry, while the rear and adjoining side are plainly finished in brick."
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "stone_terracotta"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "white"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "vertical"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "ornate"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing",
+      "blank_wall",
+      "service_doors"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ],
+     "migrated": {
+      "by": "catalogue-1.2-to-1.3",
+      "marks": {
+       "pick": "not_asked"
+      },
+      "was": {}
+     }
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ],
+     "migrated": {
+      "by": "catalogue-1.2-to-1.3",
+      "marks": {
+       "pick": "not_asked"
+      },
+      "was": {}
+     }
+    },
+    "projections": {
+     "pick": [
+      "fire_escape",
+      "fascia_sign"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "some_windows"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "other_faces"
+     ]
+    }
+   },
+   "second_part_details": {
+    "wall_material": {
+     "pick": [
+      "brick"
+     ]
+    },
+    "wall_colour": {
+     "pick": [
+      "red_brick"
+     ]
+    },
+    "window_arrangement": {
+     "pick": [
+      "punched"
+     ]
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: p16-s1.jpg, p16-s2.jpg. An ornate pale stone-or-terracotta commercial block with regular sash windows, a classical cornice, and a plain brick rear with external ducts and a fire escape."
+  }
+ ]
+}
