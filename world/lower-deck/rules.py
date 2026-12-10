@@ -104,9 +104,14 @@ def own_surface(way, rows, road=None):
 # derive step truly measured the way, the profile agrees within STACKED_M). The derive step's trusted stations on
 # these ways read the upper road's deck over them (7-9 m higher): the hidden rule does not hide them, the upper deck
 # ways' drawn half width (6 m, width_m 12) not reaching their lines there, though the survey's upper deck does.
-# profile.py writes them to <extract>/held/<way>/profile.json; check.py checks them there. They go into the tree when
-# the hidden rule covers those stations (build s4b's refusal, 2026-12-10: world-test-plan/bridge-s4/logs/build-s4b.log).
+# profile.py writes them to <extract>/held/<way>/profile.json; check.py checks them there. The stations: build s4b's
+# refusal, 2026-12-10 (world-test-plan/bridge-s4/logs/build-s4b.log). What was tried to let them in (round 3,
+# world-test-plan/bridge-s4-hidden/, none landed): the hidden rule on the survey's measured extent of the upper deck
+# (hides w179235237's in its strip form; not w1034687989's end, s101.6, which reads a 60 m surface no mapped upper
+# deck is near, 836 ground returns at 51.76 under 300 deck returns at 59.96; and it hides a way beside a deck at one
+# height, a made-up test's case, no guard separating them), and a station read as two surfaces more than 4 m apart
+# being untrusted (1,870 right readings lost; these ways' strips hold the upper deck only). The lead's call.
 HELD = {
-    "w1034687989": "its s16-88 read the upper deck (w929579737, w497579295, w839972873; 58.1-59.9 m) as its own: 7.1 m over the profile",
-    "w179235237": "its s16-28 read the upper deck (w1343738800; 43.2-43.4 m) as its own: 9.0 m over the profile",
+    "w1034687989": "its s32-101.616 read the upper deck (w929579737, w497579295, w839972873; 58.1-59.96 m) as its own: 7.1-8.2 m over the profile (build s4b); its end s101.616 reads a 60 m surface no mapped upper deck is near (round 3): a reading question, filed by the lead",
+    "w179235237": "its s16-50 read the upper deck (w1343738800; 43.2-43.9 m) as its own: 8.7-9.0 m over the profile (build s4b); s4-14 read two levels (stacked, not trusted)",
 }

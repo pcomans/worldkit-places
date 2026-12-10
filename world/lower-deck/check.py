@@ -21,13 +21,17 @@ Checks, per way:
             a rule changed after seeing the data, for the reviewer to judge);
   span      on the bridge's spans (w661905446 s4 to its end) every station with a deck read over it lies
             SPAN_DZ under that deck's top (the reader's): the band the road's own edges are read in (rules.py), the
-            published 8.052 m road to road (HAER CA-32 sheet 5) in its middle; its median within 0.10 m of 8.052.
+            published 8.052 m road to road (HAER CA-32 sheet 5) in its middle; the median over its MEASURED stations
+            (evidence "measured": the road's own surface read) within 0.06 m of 8.052.
             The bars' history: written first (before any profile) as 7.85-8.20 m and a median within 0.06 m; both
             changed after the first green-attempt run, on the data: the survey's own depth at measured stations
             reaches 7.79-7.89 m along whole stretches (s476-538, s1522-1606, s1652-1714, s2734-2818: the road's
             edges read there, not a profile's choice), so the band became the reader's own (7.75-8.25), and the median
-            (7.990 m) failed 0.06 by 0.002, so its bar became 0.10 (the band's half width less half the 0.2 m
-            crossfall between the sides, rounded). Loosened after seeing the data: the S4 reviewer judges them;
+            over all stations (7.990 m) failed 0.06 by 0.002, so its bar became 0.10 (and its reason was given wrongly:
+            the band's half width 0.25 less half the 0.2 m crossfall is 0.15, not 0.10). The S4 review (2026-12-10,
+            scratch/review-bridge-s4/checkbreaks/check-rev.py) tightened both back: the band's top to 8.20 (the
+            measured deepest is 8.13; at 8.25 its break "every guessed span station 0.1 m lower" passed) and the
+            median to 0.06 over the measured stations only (the guessed ones are filled between them, no evidence);
   grade     the steepest grade over 10 m at most 5 % (a freeway's, DECKS.md road limits);
 and along the route: each join (the last station of a way, the first of the next) steps at most JOIN_M (the artist's
 Nov 29 record's bar).
@@ -43,7 +47,7 @@ ROUTE = ["w468201421", "w661905443", "w739661211", "w50690291", "w661905446", "w
 AFTER_TUNNEL = ["w52527662", "w1034687989"]  # east of the bore (the bore itself is S5's: no profile), joined
 RAMPS = ["w179235237"]  # the ramp beside, ending on the route's node at w739661211's end / w50690291's start
 JOINS = list(zip(ROUTE, ROUTE[1:])) + list(zip(AFTER_TUNNEL, AFTER_TUNNEL[1:])) + [("w179235237", "w50690291")]
-OWN_M, HALF, JOIN_M, GRADE, SPAN_DZ = 0.30, 3.5, 0.06, 0.05, (7.75, 8.25)
+OWN_M, HALF, JOIN_M, GRADE, SPAN_DZ = 0.30, 3.5, 0.06, 0.05, (7.75, 8.20)
 FORM = "world-harness/deck-profile"
 FIELDS = {"format", "version", "way", "line_digest", "stations", "sources"}
 EVIDENCE = {"measured", "seen", "guess"}
@@ -103,6 +107,10 @@ if BREAK and prof:
         prof["w52721870"]["stations"][3][2] = "joined"
     elif BREAK == "station-missing":       # own: a station left out
         del prof["w179235221"]["stations"][2]
+    elif BREAK == "guess-down0.1":         # the S4 review's: every guessed span station 0.1 m lower (passed at 8.25)
+        for st in prof["w661905446"]["stations"]:
+            if st[2] == "guess" and st[0] >= 4:
+                st[1] -= 0.1
     elif BREAK == "steep":                 # own: a 1 m hump over 10 m
         shift("w661905446", 2000, 2010, 1.0)
     elif BREAK == "ramp-down1":            # own: the on-ramp's measured stretch on its fill lowered 1 m
@@ -190,10 +198,14 @@ if "w661905446" in prof:
     if dz:
         v = np.array([x[1] for x in dz])
         notes.append(f"span: {len(dz)} stations, the deck over them {v.min():.2f} to {v.max():.2f} m higher, 5th-95th percentile {np.percentile(v, 5):.2f}-{np.percentile(v, 95):.2f}, median {np.median(v):.3f}")
-        # 0.10 m: the band's half width (0.25 m) less the crossfall between the two sides (0.2 m measured) halved,
-        # rounded; a first bar of 0.06 m (the joins' bar, no measurement tolerance) failed at 0.062 m and was changed
-        if abs(np.median(v) - 8.052) > 0.10:
-            fail("w661905446", f"span: median depth {np.median(v):.3f} m, more than 0.10 m from HAER's 8.052")
+        # 0.06 m (the joins' bar, no measurement tolerance), over the measured stations only (the S4 review's)
+        vm = np.array([tops[round(st[0], 3)] - st[1] for st in prof["w661905446"]["stations"] if st[0] >= 4 and st[2] == "measured" and tops.get(round(st[0], 3)) is not None])
+        if not len(vm):
+            fail("w661905446", "span: no measured station with a deck read over it (the median check did not run)")
+        else:
+            notes.append(f"span: median over its {len(vm)} measured stations {np.median(vm):.3f}")
+            if abs(np.median(vm) - 8.052) > 0.06:
+                fail("w661905446", f"span: median depth over the measured stations {np.median(vm):.3f} m, more than 0.06 m from HAER's 8.052")
 
 # --- grade --------------------------------------------------------------------------------------------------------
 for w, p in prof.items():
