@@ -42,13 +42,33 @@ deep, orange until the artist's faces come). Dated photos of the east portal's
 face: world-harness-data scratch/bridge-s5/photos (the west's outer face not
 found).
 
-**The map's headwalls.** The map draws each portal's headwall as a
-`barrier=retaining_wall` across the road at the way's end (w643588094 at the
-east portal, w643588092 at the west). The tube's faces draw the portals, so
-the build does not draw them (harness: a wall within 2 m of a tube way's end
-node; listed in todo.json under the part, `walls_not_drawn`). Drawn, the east
-one stood across the upper carriageway (native play, 2026-12-10). The wall
-w643588095, 26 m in over the bore, is the hill's and is drawn.
+**The map's headwalls: design (review F3, the lead, 2026-12-10).** The map
+draws each portal's headwall as a `barrier=retaining_wall` across the road at
+the way's end (w643588094 at the east portal, w643588092 at the west). Drawn
+whole, the east one stood across the upper carriageway (native play,
+2026-12-10). The r2 rule (any wall within 2 m of a tube way's end node, left
+out whole) was a second way of doing what the pieces already do, and is gone.
+Now a portal face does what a piece does with its footprint (harness
+docs/PIECES.md, What it replaces; build-slice.mjs, the barriers' clip):
+
+- The face's plan footprint is its slab seen from above: from the face's
+  plane outward by its `depth`, across its outline's whole width.
+- A map wall's stretch inside that footprint is cut out (the same clipLine
+  the pieces use); the rest of the wall is drawn. A wing wall running past the
+  face's width stays drawn outside it; a wall 2.5 m off the face is drawn.
+- The portal lists what it cuts in its `replaces`, as a piece does, checked
+  both ways: a wall held and not listed, or listed and not held, fails the
+  build. Nothing is cut that the file does not name.
+
+What this leaves on the island (the frame's stations, measured from the map,
+scratch/review-bridge-s5/measure/walls.mjs): the west headwall crosses the
+road 0.02 m outside the face's plane, inside the slab: cut over the face's
+26 m. The east headwall runs slantwise, from 0.3 m inside the face's plane at
+one side of the road to 0.3 m outside it at the other: the face cuts its
+stretch outside the plane (about 14 m); about 12 m, up to 0.24 m inside the
+plane, stays drawn. Whether that stretch stands in the car's way is measured
+in native play (the S5 r3 report). The wall w643588095, 26 m in over the
+bore, is the hill's and is drawn.
 
 **Open (2026-12-10, native play):** entering the upper level at the east
 portal the car stops against the ground: the survey rises up to 1.6 m over
