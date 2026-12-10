@@ -66,13 +66,17 @@ road 0.02 m outside the face's plane, inside the slab: cut over the face's
 26 m. The east headwall runs slantwise, from 0.3 m inside the face's plane at
 one side of the road to 0.3 m outside it at the other: the face cuts its
 stretch outside the plane (about 14 m); about 12 m, up to 0.24 m inside the
-plane, stays drawn. Whether that stretch stands in the car's way is measured
-in native play (the S5 r3 report). The wall w643588095, 26 m in over the
+plane, stays drawn. Measured (S5 r3 build, 2026-12-10,
+scratch/bridge-s5/measure/east-walls.mjs): that stretch is drawn from u 0 to
+15.7, its base at 55.7 m, on the upper road; native play upper westbound from
+the east approach stops against it at the face (route s 42.5 of 260.5 m, run
+twice; scratch/bridge-s5/play/run-r3). With the footprint reaching 2 m behind
+the face's plane as well (an experiment, not landed), the car drives through
+(257.6 of 260.5 m, 0 resets; play/run-r3-expb). Open: the lead's call. The wall w643588095, 26 m in over the
 bore, is the hill's and is drawn.
 
-**Open (2026-12-10, native play):** entering the upper level at the east
-portal the car stops against the ground: the survey rises up to 1.6 m over
-the upper road in the last metre before the face (the real headwall stands
-there; the map's way ends about a metre outside it), under the approach deck
-w497579295's end and the face's slab. The lower level drives through both
-portals; see the S5 report.
+**The east entry's ground lip** (2026-12-10): the survey rose up to 1.6 m
+over the upper road in the last metre before the face, under the face's slab.
+The opening now runs on under the slab (harness, the lead's option a), so the
+lip is gone; the face's floor shows at road height. The lower level drives
+through both portals; see the S5 reports.
