@@ -1,0 +1,166 @@
+{
+ "format": "world-harness/structure",
+ "version": 1,
+ "id": "yb-tunnel",
+ "note": "The Yerba Buena Island tunnel of the Bay Bridge: one bore, the westbound upper deck over the eastbound lower (bridge step S5, slice 1, the closed bore). The stand-in faces are drawn orange until the artist's faces come (the owner, 2026-12-09).",
+ "written": {
+  "model": "claude-opus-5-5",
+  "date": "2026-12-10",
+  "description": "The owner's one bore (2026-12-09: 160 m long, 23 m wide, 18 m high, both decks stacked, two portals), HAER CA-32 sheet 20's 6.32 m between the decks, the map's ways (their whole lengths: the faces' own stations are not known, so the bore runs the upper way's 170.5 m and its two openings take the rest), the 16 ft design headroom. See notes.md."
+ },
+ "made_by": {
+  "script": "make.mjs",
+  "sha256": "207cff478ce9bf7e9530dce582078d1e6e62af5506edb81e5d9fcc072e3add48"
+ },
+ "roadways": [
+  {
+   "id": "upper",
+   "ways": [
+    {
+     "key": "w11415208",
+     "line_digest": "sha256:ff94cab08256e72c2b35d519149f3e80"
+    }
+   ],
+   "width_m": 17.7,
+   "u_m": 0,
+   "thickness_m": 0.4,
+   "clearance_m": 4.88,
+   "colour": "#55565a",
+   "ev": "guess: the upper deck's slab, five lanes with their shoulders (17.7 m, 58 ft) on the map's line, 0.4 m thick",
+   "ev_by": {
+    "clearance_m": "seen: the design's 16 ft (4.88 m) headroom, published for the bridge's decks; the map tags the bore maxheight 14 ft (4.27 m), the posted limit, which is a sign's margin under the structure's own room, so the structure's number stands (DESIGN 4.3: the one clearance rule reads the structure first)"
+   }
+  },
+  {
+   "id": "lower",
+   "ways": [
+    {
+     "key": "w50691047",
+     "line_digest": "sha256:7fc2488e3bbd3bee0e8cddd7617cd521"
+    }
+   ],
+   "width_m": 17.7,
+   "u_m": -3.3,
+   "thickness_m": 0.4,
+   "clearance_m": 4.88,
+   "colour": "#55565a",
+   "ev": "guess: the lower deck's slab as the upper's, under it: the map draws the lower way about 3.3 m to the side of the upper's line (u_m), the decks stack in the bore",
+   "ev_by": {
+    "clearance_m": "seen: the design's 16 ft (4.88 m) headroom; the map's maxheight 14 ft (4.27 m) is the posted limit, under it (as the upper's)"
+   }
+  }
+ ],
+ "frame": {
+  "roadway": "upper",
+  "offset_m": 0,
+  "ev": "plain: the bore's axis on the upper road's line"
+ },
+ "crosses": [],
+ "panels": {},
+ "parts": [
+  {
+   "id": "bore",
+   "kind": "tube",
+   "s": [
+    0,
+    170.483
+   ],
+   "along": "upper",
+   "section": {
+    "kind": "box",
+    "inner_width_m": 21.4,
+    "wall_m": 0.8,
+    "invert_m": 1
+   },
+   "levels": [
+    {
+     "roadway": "lower",
+     "clear_m": 4.88
+    },
+    {
+     "roadway": "upper",
+     "clear_m": 9.28,
+     "top": {
+      "roof_m": 1
+     }
+    }
+   ],
+   "sides": {
+    "left": [
+     {
+      "s": [
+       0,
+       170.483
+      ],
+      "is": "wall"
+     }
+    ],
+    "right": [
+     {
+      "s": [
+       0,
+       170.483
+      ],
+      "is": "wall"
+     }
+    ]
+   },
+   "ends": {
+    "start": {
+     "portal": {
+      "outline": [
+       [
+        -13,
+        -9
+       ],
+       [
+        13,
+        -9
+       ],
+       [
+        13,
+        17
+       ],
+       [
+        -13,
+        17
+       ]
+      ],
+      "depth": 1,
+      "ev": "guess: a stand-in face at the east portal, wider than the bore and over its top, to hide the opening (drawn orange)"
+     }
+    },
+    "end": {
+     "portal": {
+      "outline": [
+       [
+        -13,
+        -9
+       ],
+       [
+        13,
+        -9
+       ],
+       [
+        13,
+        17
+       ],
+       [
+        -13,
+        17
+       ]
+      ],
+      "depth": 1,
+      "ev": "guess: a stand-in face at the west portal, as the east's"
+     }
+    }
+   },
+   "colour": "#8f8b84",
+   "inner_colour": "#6e6a64",
+   "ev": "guess: a box for the bore's arch, 23 m wide and 18 m high overall (the owner, 2026-12-09), its walls 0.8 m, its invert and roof 1.0 m; the upper level's room the rest of the height",
+   "ev_by": {
+    "levels.0.clear_m": "inferred: the lower deck's room, its 16 ft headroom, the slab between it and the upper deck what is left of HAER's 6.32 m"
+   }
+  }
+ ]
+}
