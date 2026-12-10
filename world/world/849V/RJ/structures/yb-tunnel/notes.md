@@ -41,3 +41,18 @@ the stand-in faces (26 m wide, 9 m under the upper road to 17 m over it, 1 m
 deep, orange until the artist's faces come). Dated photos of the east portal's
 face: world-harness-data scratch/bridge-s5/photos (the west's outer face not
 found).
+
+**The map's headwalls.** The map draws each portal's headwall as a
+`barrier=retaining_wall` across the road at the way's end (w643588094 at the
+east portal, w643588092 at the west). The tube's faces draw the portals, so
+the build does not draw them (harness: a wall within 2 m of a tube way's end
+node; listed in todo.json under the part, `walls_not_drawn`). Drawn, the east
+one stood across the upper carriageway (native play, 2026-12-10). The wall
+w643588095, 26 m in over the bore, is the hill's and is drawn.
+
+**Open (2026-12-10, native play):** entering the upper level at the east
+portal the car stops against the ground: the survey rises up to 1.6 m over
+the upper road in the last metre before the face (the real headwall stands
+there; the map's way ends about a metre outside it), under the approach deck
+w497579295's end and the face's slab. The lower level drives through both
+portals; see the S5 report.
