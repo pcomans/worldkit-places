@@ -29,7 +29,7 @@ import json, os, sys
 import numpy as np
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from rules import BAND, own_surface, pick, sides_seen
+from rules import BAND, HELD, own_surface, pick, sides_seen
 
 WORLD, EX = sys.argv[1], sys.argv[2]
 JOIN_MAX_M = 20.0
@@ -319,6 +319,8 @@ for w, st in R.items():
         sys.exit(f"{w}: the stations are not the way's")
     sq = ways[w]["square"]
     folder = os.path.join(WORLD, "world", sq[:4], *[sq[i:i + 2] for i in range(4, len(sq), 2)], "decks", w)
+    if w in HELD:  # the build refuses it (rules.py HELD): kept out of the tree, checked where it is
+        folder = os.path.join(EX, "held", w)
     os.makedirs(folder, exist_ok=True)
     body = {"format": "world-harness/deck-profile", "version": 1, "way": w, "line_digest": ways[w]["digest"],
             "stations": [[round(float(q[0]), 3), round(float(q[1]), 2), q[2], q[3]] for q in st],

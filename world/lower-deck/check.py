@@ -57,8 +57,21 @@ def fail(w, why):
 meta = json.load(open(os.path.join(EX, "ways.json")))
 ways = meta["ways"]
 prof = {}
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from rules import HELD  # profiles the build refuses, held out of the tree (rules.py): checked in <extract>/held
 for w in ROUTE + AFTER_TUNNEL + RAMPS:
     found = glob.glob(os.path.join(WORLD, "world", "**", "decks", w, "profile.json"), recursive=True)
+    if w in HELD:
+        if found:
+            fail(w, f"held ({HELD[w]}) but in the tree: {found}")
+            continue
+        held = os.path.join(EX, "held", w, "profile.json")
+        if not os.path.exists(held):
+            fail(w, f"held, and no profile at {held}")
+            continue
+        notes.append(f"HELD {w}: checked in {held}, not in the tree: {HELD[w]}")
+        prof[w] = json.load(open(held))
+        continue
     if len(found) != 1:
         fail(w, f"{len(found)} profile files (want exactly 1)")
         continue

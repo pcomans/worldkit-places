@@ -98,3 +98,15 @@ def own_surface(way, rows, road=None):
                     out[round(r["s"], 3)] = q["z"]
         return out
     return {}
+
+
+# Profiles made but held out of the world tree: the build refuses them (docs/DECKS.md, A hand deck profile: where the
+# derive step truly measured the way, the profile agrees within STACKED_M). The derive step's trusted stations on
+# these ways read the upper road's deck over them (7-9 m higher): the hidden rule does not hide them, the upper deck
+# ways' drawn half width (6 m, width_m 12) not reaching their lines there, though the survey's upper deck does.
+# profile.py writes them to <extract>/held/<way>/profile.json; check.py checks them there. They go into the tree when
+# the hidden rule covers those stations (build s4b's refusal, 2026-12-10: world-test-plan/bridge-s4/logs/build-s4b.log).
+HELD = {
+    "w1034687989": "its s16-88 read the upper deck (w929579737, w497579295, w839972873; 58.1-59.9 m) as its own: 7.1 m over the profile",
+    "w179235237": "its s16-28 read the upper deck (w1343738800; 43.2-43.4 m) as its own: 9.0 m over the profile",
+}
