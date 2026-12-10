@@ -85,3 +85,15 @@ over the upper road in the last metre before the face, under the face's slab.
 The opening now runs on under the slab (harness, the lead's option a), so the
 lip is gone; the face's floor shows at road height. The lower level drives
 through both portals; see the S5 reports.
+
+**Slice 2 (the covered stretch and the fork): parked, 2026-12-10.** The lead
+stopped it before the owner's review: the covered stretch already drives as a
+plain deck, and a fork tube would be a second way to draw a lower road under
+an upper deck. Harness branch world/bridge-s5b (WIP, not for landing) holds
+step 1 only: a borne ground road must have its hand profile (TF3-01, green),
+and a tube level takes its one way from a roadway of several. TF3-02 is red
+there: on the made-up TF3 fixture the bore's east portal zone stops at a
+"gully" where it joins the covered stretch, which is TF3-04 / Q6 work. Not on
+the branch: open tops, open sides and ends, the portal-to-open join, the
+fork, the branch tube, the gore, and anything on the island. This place file
+is unchanged by slice 2.
