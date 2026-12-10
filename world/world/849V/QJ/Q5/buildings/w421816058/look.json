@@ -9,7 +9,15 @@
   "model": "claude-opus-5-5",
   "date": "2026-12-10",
   "catalogue": "1.2",
-  "run_record": "sha256:8265fe32bf6ee52b59691a1899dd7921917558ece6a2e00d513cdfe7130df6a5"
+  "run_record": "sha256:8265fe32bf6ee52b59691a1899dd7921917558ece6a2e00d513cdfe7130df6a5",
+  "migrations": [
+   {
+    "from": "1.2",
+    "to": "1.3",
+    "by": "catalogue-1.2-to-1.3",
+    "date": "2026-12-10"
+   }
+  ]
  },
  "fit": {
   "outline": {
@@ -169,6 +177,30 @@
       "equipment"
      ],
      "better_option": "A rounded glass rooftop enclosure, likely a stair or lift pavilion, rises over the roof edge."
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ],
+     "migrated": {
+      "by": "catalogue-1.2-to-1.3",
+      "marks": {
+       "pick": "not_asked"
+      },
+      "was": {}
+     }
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ],
+     "migrated": {
+      "by": "catalogue-1.2-to-1.3",
+      "marks": {
+       "pick": "not_asked"
+      },
+      "was": {}
+     }
     },
     "projections": {
      "pick": [

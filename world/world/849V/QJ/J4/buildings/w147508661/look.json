@@ -9,7 +9,15 @@
   "model": "claude-opus-5-5",
   "date": "2026-12-10",
   "catalogue": "1.2",
-  "run_record": "sha256:97d1c456bcc0175a024a79946a355f37c352c2ec1655b9306b64f66f04087be4"
+  "run_record": "sha256:97d1c456bcc0175a024a79946a355f37c352c2ec1655b9306b64f66f04087be4",
+  "migrations": [
+   {
+    "from": "1.2",
+    "to": "1.3",
+    "by": "catalogue-1.2-to-1.3",
+    "date": "2026-12-10"
+   }
+  ]
  },
  "fit": {
   "outline": {
@@ -154,6 +162,30 @@
      "pick": [
       "cannot_tell"
      ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ],
+     "migrated": {
+      "by": "catalogue-1.2-to-1.3",
+      "marks": {
+       "pick": "not_asked"
+      },
+      "was": {}
+     }
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ],
+     "migrated": {
+      "by": "catalogue-1.2-to-1.3",
+      "marks": {
+       "pick": "not_asked"
+      },
+      "was": {}
+     }
     },
     "projections": {
      "pick": [
