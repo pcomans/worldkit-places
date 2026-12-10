@@ -1,0 +1,192 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w944025916",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "moonshotai/kimi-k3.1-pro",
+  "date": "2026-12-10",
+  "catalogue": "1.3",
+  "run_record": "sha256:8d8f1277d976e993bf1506f7cee48f54af3c013ba46f68a8929eb3a073e30eb3"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    34.258,
+    1.801,
+    3.319,
+    35.391,
+    16.288,
+    39.45,
+    17.346,
+    34.451
+   ],
+   "turns_deg": [
+    90.088,
+    0.061,
+    -0.12,
+    89.827,
+    0.315,
+    89.741,
+    90.189,
+    -0.101
+   ],
+   "e0_bearing_deg": 170.473
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e6",
+  "e7"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "late_modern"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "multi_storey"
+     ],
+     "storeys": 2,
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "exposed_concrete"
+      ]
+     },
+     "body": {
+      "pick": [
+       "smooth_panel"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "light_grey"
+      ]
+     },
+     "body": {
+      "pick": [
+       "light_grey"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "body": {
+      "pick": [
+       "grid_infill"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "mirror"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "recessed"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "plain_parapet"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "membrane"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "light_grey"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "canopy"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: q068-o.jpg, q068-s1.jpg. A tall slab with a two-storey arched concrete base and a regular skin of reflective glass and grey panels."
+  }
+ ]
+}

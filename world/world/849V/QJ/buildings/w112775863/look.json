@@ -1,0 +1,218 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w112775863",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "moonshotai/kimi-k3.1-pro",
+  "date": "2026-12-10",
+  "catalogue": "1.3",
+  "run_record": "sha256:9ee0f8610e3bcb13005d46ea205d78f2fa443b1da48ac77f08f362c27ce7a47e"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    11.582,
+    5.73,
+    37.459,
+    29.528,
+    47.536,
+    1.505,
+    23.798
+   ],
+   "turns_deg": [
+    90.226,
+    -90.149,
+    90.148,
+    89.79,
+    90.202,
+    0.25,
+    89.533
+   ],
+   "e0_bearing_deg": 134.703
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e0",
+  "e1",
+  "e2",
+  "e3",
+  "e6"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "industrial_loft"
+     ],
+     "note": "The large multi-pane industrial windows dominate the stuccoed body, while the parapet carries modest geometric ornament."
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "taupe"
+      ]
+     },
+     "body": {
+      "pick": [
+       "beige"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "grid_infill"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "wide"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "small_pane_grid"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "vertical"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing",
+      "blank_wall",
+      "vehicle_entry",
+      "service_doors"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "flush"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "shaped_parapet"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "membrane"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "light_grey"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "none"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "lower_part"
+     ]
+    }
+   },
+   "second_part_details": {
+    "wall_material": {
+     "pick": [
+      "painted_smooth"
+     ]
+    },
+    "wall_colour": {
+     "pick": [
+      "taupe"
+     ]
+    },
+    "window_arrangement": {
+     "pick": [
+      "grid_infill"
+     ]
+    },
+    "window_shape": {
+     "pick": [
+      "wide"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: q030-s1.jpg, q030-s2.jpg, q030-s3.jpg. A three-storey beige industrial loft with large dark-framed multi-pane windows, a darker one-storey base, a shaped parapet, and a lower wing."
+  }
+ ]
+}
