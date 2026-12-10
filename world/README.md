@@ -56,8 +56,10 @@ repository at f3aba8b; the water design's piece P6
 - `survey.json`: the survey both places name, its vertical datum as the
   code `NAVD88`.
 - `world/`: `frame.json` naming `world` and the origin; the island's piece
-  `yb-east-portal` and its decision `tunnel_mouth.w50691047.end`, copied
-  unchanged (same origin); the Ferry Building's building file
+  `yb-east-portal` and its decision `tunnel_mouth.w50691047.end` were
+  copied unchanged (same origin), and deleted in bridge step S5 (the owner,
+  2026-12-09: the tunnel's structure file `849V/RJ/structures/yb-tunnel`
+  draws the portals; PHP-297); the Ferry Building's building file
   `w558731934`, copied (its fit holds at the new origin: the largest edge
   difference 8.6 mm against the 50 mm tolerance), then made by its
   `make.mjs` beside it, which also states the pavilion and its attic as
