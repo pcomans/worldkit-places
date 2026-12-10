@@ -67,9 +67,7 @@ repository at f3aba8b; the water design's piece P6
   front's details far stand-ins that never meet the map's outline within
   a millimetre, so harness main's sliver check passes it.
 - `world/**/decks.json`: the decks, derived for this place (26 squares,
-  method 5) on harness 392665b7, and derived again on harness branch
-  world/road-widths-lanes 007f9e65 (PHP-59, the lane rule: a deck's width
-  is part of its entry; 12 squares changed), with `node
+  method 5) on harness 392665b7, from the harness, with `node
   pipeline/derive-decks.mjs <places>/world/place.json
   <places>/world/data/point-cloud --survey=<places>/world/survey.json`
   under the machine lock; generated, never
