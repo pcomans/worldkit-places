@@ -27,6 +27,9 @@ const { NOISE_CLASSES } = await lib("roof-heights.mjs");
 // The eastbound lower route, on-ramp to the covered stretch (PLAN.md section 2), and the ways over it (their tops).
 export const LOWER = ["w468201421", "w661905443", "w739661211", "w50690291", "w661905446", "w179235221", "w52721870", "w50691047", "w52527662", "w1034687989"];
 export const UPPER = ["w1343738800", "w8921938", "w23874736", "w11415208", "w497579295", "w839972873"];
+// Ways beside the route that meet it (2026-12-10, the lead's item 3): the ramp w179235237 from the lower deck's node at
+// w739661211/w50690291 to w661905445's end, drawn as a ground road 12.3 m under that node.
+export const SIDE = ["w179235237", "w661905445"];
 const CORRIDOR = 20; // m each side of a line kept (the reader looks 16 m across)
 const CELL = 10;
 
@@ -37,13 +40,13 @@ const { land: clip } = placeLand(place, projection, mapFeatures, placePath);
 const features = readAsDrawn(mapFeatures, clip).features;
 const byKey = new Map(features.filter((f) => f.line).map((f) => [f.source_key, f]));
 const ways = {};
-for (const key of [...LOWER, ...UPPER]) {
+for (const key of [...LOWER, ...UPPER, ...SIDE]) {
   const f = byKey.get(key);
   if (!f) throw new Error(`the map as the build reads it has no way ${key}`);
   const st = stationsOf(f.line);
   ways[key] = { line: f.line, digest: lineDigest(f.line), length_m: st.at(-1).s, stations: st.map((x) => x.s), in_place: st.map((x) => pointInMultiPolygon(x.p, clip)),
     // its folder's square: the smallest holding its line on the outline (docs/DECKS.md, A hand deck profile)
-    square: squareOfPoints(projection, st.map((x) => x.p).filter((p) => pointInMultiPolygon(p, clip))), tags: f.tags, role: LOWER.includes(key) ? "lower" : "upper" };
+    square: squareOfPoints(projection, st.map((x) => x.p).filter((p) => pointInMultiPolygon(p, clip))), tags: f.tags, role: LOWER.includes(key) ? "lower" : UPPER.includes(key) ? "upper" : "side" };
 }
 if (WAYS_ONLY) {
   mkdirSync(OUT, { recursive: true });

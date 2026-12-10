@@ -9,6 +9,14 @@ section 2.1, and profile.py there), on surf.py's surfaces (the horizontal surfac
 - the approach's merge (w50690291, s0 to 22.5): its south strip under the upper deck's edge, 8.3-8.8 m under it,
   right of the line, at least 100 returns (s24 on lies inside the anchorage's walls: the surfaces seen there at 7.0
   and 8.0 m under, 11-15 m off the line, are ledges on the walls' outside, not the road; the artist's reading);
+- the on-ramp (w468201421, s0 to 66) and the TI exit (w1034687989, s92 on): the survey's ground on the road's own
+  line (road.py: class 2 within 3 m of the line, at least 20 returns, spread p90-p10 at most 0.35 m): the road
+  on its fill, or out from under the upper road; elsewhere both are covered (the upper deck over them) and nothing
+  of them is seen on their line;
+- the ramp w179235237 (mapped as a ground road, from w661905445's end up to the lower deck's node at w739661211 /
+  w50690291; 2026-12-10, the lead's item 3): its deck surface seen under the upper deck's edge, on or just right of
+  its line (the surface of most returns, any side, nearest offset within 6 m, at least 100 returns, 8.4-9.2 m under
+  the deck over it); the same surface the approach's profile reads beside w661905443 and w739661211;
 - no other lower way on the route: hidden under the upper deck (w661905443, w739661211: the surface 9-16 m right
   of them is the Sterling ramp beside), on the Yerba Buena west viaduct (w179235221, w52721870: the surfaces at
   5.0-7.6 m under, 9-16 m right of the line, are not told apart from the viaduct's structure) or covered
@@ -17,6 +25,8 @@ section 2.1, and profile.py there), on surf.py's surfaces (the horizontal surfac
 
 BAND = {"w661905446": dict(lo=7.75, hi=8.25, omin=4.0, omax=12.5, nmin=9, sides=("L", "R"))}
 STRIP = {"w50690291": dict(lo=8.3, hi=8.8, nmin=100, side="R", s_max=22.5)}
+RAMP = {"w179235237": dict(lo=8.4, hi=9.2, nmin=100, near=6.0)}
+ROAD = {"w468201421": dict(nmin=20, spread=0.35, s_min=0.0, s_max=66.0), "w1034687989": dict(nmin=20, spread=0.35, s_min=92.0, s_max=1e9)}
 
 
 def pick(r, side, lo, hi, nmin, omin=None, omax=None):
@@ -50,12 +60,34 @@ def sides_seen(way, rows):
     return out
 
 
-def own_surface(way, rows):
-    """{s: z} at the stations where the way's own surface is seen (the mean of the sides seen there)."""
+def own_surface(way, rows, road=None):
+    """{s: z} at the stations where the way's own surface is seen (the mean of the sides seen there). rows: surf.py's;
+    road: road.py's rows, needed for the ways in ROAD (refused without them)."""
+    if way in ROAD:
+        if road is None:
+            raise ValueError(f"{way}: its own surface is read by road.py; no road rows given")
+        t = ROAD[way]
+        return {round(r["s"], 3): r["z"] for r in road
+                if t["s_min"] <= r["s"] <= t["s_max"] and r.get("n", 0) >= t["nmin"] and r.get("spread", 9) <= t["spread"]}
     if way in BAND:
         sides = sides_seen(way, rows)
         keys = sorted(set().union(*[set(v) for v in sides.values()]))
         return {s: sum(sides[sd][s][0] for sd in sides if s in sides[sd]) / sum(1 for sd in sides if s in sides[sd]) for s in keys}
+    if way in RAMP:
+        t = RAMP[way]
+        out = {}
+        for r in rows:
+            best = None
+            for q in r["surfs"]:
+                if q["dz"] is None or not t["lo"] <= q["dz"] <= t["hi"] or q["n"] < t["nmin"]:
+                    continue
+                if min(abs(q["o"][0]), abs(q["o"][1])) > t["near"] and not q["o"][0] <= 0 <= q["o"][1]:
+                    continue
+                if best is None or q["n"] > best["n"]:
+                    best = q
+            if best:
+                out[round(r["s"], 3)] = best["z"]
+        return out
     if way in STRIP:
         t = STRIP[way]
         out = {}

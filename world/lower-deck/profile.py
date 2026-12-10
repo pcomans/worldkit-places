@@ -4,7 +4,8 @@
 
   uv run --no-project --with numpy python profile.py <places world folder> <extract folder>
 
-Inputs: extract.mjs's ways.json (the build's lines, their digests, stations and squares) and surf.py's readings
+Inputs: extract.mjs's ways.json (the build's lines, their digests, stations and squares), road.py's readings (the
+survey's ground on a road's own line: w468201421, w1034687989) and surf.py's readings
 (surf/<way>.json: per station the deck over the line, the survey's ground, the horizontal surfaces under the deck).
 Every station of every way gets a height and an evidence word (measured | seen | guess) with its basis:
 
@@ -165,8 +166,59 @@ for w, off in (("w661905443", L468 - s_a), ("w739661211", L468 - s_a + L443)):
     st = []
     for r in rows[w]:
         d = d_a + (dz0_50690291 - d_a) * (off + r["s"]) / total
-        st.append([r["s"], r["top"] - d, "guess", f"hidden under the upper deck: the deck over it ({r['top']:.2f}) less {d:.2f}, the depth straight from the on-ramp w468201421's last measured station (s{s_a:.0f}, its own surface {q_a['side']} {q_a['o'][0]}..{q_a['o'][1]} m off its line, {d_a:.2f} under) to w50690291's first ({dz0_50690291:.2f}) over {total:.0f} m; the Sterling ramp's surface beside it (9-16 m right) reads the same depth"])
+        st.append([r["s"], r["top"] - d, "guess", f"hidden under the upper deck: the deck over it ({r['top']:.2f}) less {d:.2f}, the depth straight from the deck surface seen beside the on-ramp w468201421's end (its s{s_a:.0f}: {q_a['o'][0]}..{q_a['o'][1]} m off the ramp's line, {d_a:.2f} under the deck over it) to w50690291's first ({dz0_50690291:.2f}) over {total:.0f} m; the Sterling ramp's surface beside it (9-16 m right) reads the same depth"])
     R[w] = st
+
+
+# ---- the on-ramp, w468201421 (a ground road the upper deck covers from s68: docs/DECKS.md, A ground road under a deck)
+# Measured on its fill (road.py: the survey's ground on its own line); covered from s68 on, nothing of it seen on its
+# line: straight from its last measured station to the lower deck's start (w661905443 s0, the deck surface beside it).
+w = "w468201421"
+road_rows = {x: json.load(open(os.path.join(EX, "road", f"{x}.json")))["rows"] for x in ("w468201421", "w1034687989")}
+if [round(r["s"], 3) for r in road_rows[w]] != [round(x, 3) for x in ways[w]["stations"]]:
+    sys.exit(f"{w}: road.py's stations are not the way's: run road.py again")
+own = own_surface(w, rows[w], road_rows[w])
+ms = sorted(own)
+L = ways[w]["length_m"]
+z_end = R["w661905443"][0][1]
+st = []
+for r in road_rows[w]:
+    s_, key = r["s"], round(r["s"], 3)
+    if key in own:
+        st.append([s_, own[key], "measured", f"the survey's ground on its own line (road.py: {r['n']} class-2 returns within 3 m of the line, spread {r['spread']} m): the ramp on its fill"])
+    elif s_ < ms[-1]:
+        a = max(x for x in ms if x < s_); b = min(x for x in ms if x > s_)
+        z = own[a] + (own[b] - own[a]) * (s_ - a) / (b - a)
+        st.append([s_, z, "guess", f"joined: straight between its measured stations at {a:.0f} and {b:.0f} m"])
+    else:
+        z = own[ms[-1]] + (z_end - own[ms[-1]]) * (s_ - ms[-1]) / (L - ms[-1])
+        st.append([s_, z, "guess", f"covered by the upper deck (w619027325, w1343738800 over it), nothing of it seen on its line: straight from its last measured station (s{ms[-1]:.0f}, {own[ms[-1]]:.2f}) to the lower deck's start (w661905443 s0, {z_end:.2f}: the deck surface seen beside the ramp's end)"])
+R[w] = st
+
+
+# ---- the ramp w179235237 (mapped as a ground road under the upper deck's edge), from w661905445's end to the lower
+# deck's node at w739661211's end / w50690291's start: measured where its deck surface is seen (rules.py RAMP), joined
+# between, and from its last measured station straight to the node (w50690291's s0).
+w = "w179235237"
+own = own_surface(w, rows[w])
+ms = sorted(own)
+L = ways[w]["length_m"]
+z_node = R["w50690291"][0][1]
+st = []
+for r in rows[w]:
+    s_, key = r["s"], round(r["s"], 3)
+    if key in own:
+        st.append([s_, own[key], "measured", f"its deck surface seen under the upper deck's edge (rules.py RAMP), {r['top'] - own[key]:.2f} under the deck over it ({r['top']:.2f})"])
+    elif s_ < ms[0]:
+        sys.exit(f"{w}: s{s_} before its first measured station")
+    elif s_ < ms[-1]:
+        a = max(x for x in ms if x < s_); b = min(x for x in ms if x > s_)
+        z = own[a] + (own[b] - own[a]) * (s_ - a) / (b - a)
+        st.append([s_, z, "guess", f"{'joined' if b - a <= JOIN_MAX_M else f'not seen for {b - a:.0f} m'}: straight between its measured stations at {a:.0f} and {b:.0f} m"])
+    else:
+        z = own[ms[-1]] + (z_node - own[ms[-1]]) * (s_ - ms[-1]) / (L - ms[-1])
+        st.append([s_, z, "guess", f"under the upper deck, its surface not told apart: straight from its last measured station (s{ms[-1]:.0f}, {own[ms[-1]]:.2f}) to the lower deck's node it ends on (w50690291 s0, {z_node:.2f})"])
+R[w] = st
 
 
 # ---- the Yerba Buena west viaduct, w179235221 and w52721870, to the tunnel's west portal ----------------------------
@@ -219,6 +271,32 @@ for i, r in enumerate(rows[w]):
 R[w] = st
 
 
+# ---- the TI exit, w1034687989: covered by the upper road (w497579295, w929579737, w839972873 on layer 3) to s~90,
+# then out from under it. Measured where the survey's ground is seen on its own line (road.py); before that straight
+# from w52527662's end. The deck the derive step reads over it (57.5-59.9 m) is the upper road's, 7-8 m higher.
+w = "w1034687989"
+if [round(r["s"], 3) for r in road_rows[w]] != [round(x, 3) for x in ways[w]["stations"]]:
+    sys.exit(f"{w}: road.py's stations are not the way's: run road.py again")
+own = own_surface(w, rows[w], road_rows[w])
+ms = sorted(own)
+z0 = R["w52527662"][-1][1]
+st = []
+for r in road_rows[w]:
+    s_, key = r["s"], round(r["s"], 3)
+    if key in own:
+        st.append([s_, own[key], "measured", f"the survey's ground on its own line (road.py: {r['n']} class-2 returns within 3 m of the line, spread {r['spread']} m): out from under the upper road"])
+    elif s_ < ms[0]:
+        z = z0 + (own[ms[0]] - z0) * s_ / ms[0]
+        st.append([s_, z, "guess", f"covered by the upper road (its deck read over it, 57.5-59.9 m), nothing of it seen on its line: straight from w52527662's end ({z0:.2f}) to its first measured station (s{ms[0]:.0f}, {own[ms[0]]:.2f})"])
+    else:
+        a = max(x for x in ms if x < s_); b = min((x for x in ms if x > s_), default=None)
+        if b is None:
+            sys.exit(f"{w}: s{s_} past its last measured station")
+        z = own[a] + (own[b] - own[a]) * (s_ - a) / (b - a)
+        st.append([s_, z, "guess", f"joined: straight between its measured stations at {a:.0f} and {b:.0f} m"])
+R[w] = st
+
+
 # ---- write -------------------------------------------------------------------------------------------------------
 SRC = {
     "w661905446": ["HAER CA-32 (San Francisco-Oakland Bay Bridge), sheet 5: 8.052 m upper road to lower road at W5 (public domain, 1999)."],
@@ -227,6 +305,9 @@ SRC = {
     "w739661211": [],
     "w179235221": ["HAER CA-32: about 7.0 m on the Yerba Buena west viaduct (inferred from sheet 6 and the 1961 lowering), 6.32 m in the tunnel (sheet 20, scaled)."],
     "w52721870": ["HAER CA-32: about 7.0 m on the Yerba Buena west viaduct (inferred from sheet 6 and the 1961 lowering), 6.32 m in the tunnel (sheet 20, scaled)."],
+    "w468201421": [],
+    "w179235237": [],
+    "w1034687989": [],
     "w52527662": ["HAER CA-32 sheet 20: 6.32 m in the tunnel (scaled).", "Dameron et al. 2015 (YBITS plan and elevation): at Bent 48 eastbound 51.339 m, westbound 59.152 m, 7.81 m apart; Bent 48 about 163 m east of the portal (world-test-plan/research-east-portal, inferred)."],
 }
 summary = {}
