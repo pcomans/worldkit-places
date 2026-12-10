@@ -6,10 +6,14 @@
 // Writes <out>/pts.f32 (x, y, z, class per point, float32, plan metres; withheld and noise left out as the derive step
 // does) and <out>/ways.json ({ key: { line [[x, y]...], digest (decks.mjs lineDigest), length_m, stations [s...]
 // (decks.mjs stationsOf), tags, in_place [bool per station] } }), and prints what it read.
-import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
+import { readFileSync, readdirSync, writeFileSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 
 const WAYS_ONLY = process.argv.includes("--ways-only");
+// --all-decks (round 3, the hidden rule on the survey's extent): every way the place's decks files measure, points
+// of the deck and ground classes (17, 2) only, within CORRIDOR of each: what the measurement of the decks' real
+// extent and of the hidden rule's flips reads (world-harness-data/world-test-plan/bridge-s4-hidden/).
+const ALL_DECKS = process.argv.includes("--all-decks");
 const [H, placePath, OUT] = process.argv.slice(2).filter((a) => !a.startsWith("--"));
 if (!H || !placePath || !OUT) throw new Error("usage: node extract.mjs <harness> <place.json> <out folder>");
 const lib = (f) => import(join(H, "pipeline/lib", f));
@@ -40,13 +44,19 @@ const { land: clip } = placeLand(place, projection, mapFeatures, placePath);
 const features = readAsDrawn(mapFeatures, clip).features;
 const byKey = new Map(features.filter((f) => f.line).map((f) => [f.source_key, f]));
 const ways = {};
-for (const key of [...LOWER, ...UPPER, ...SIDE]) {
+const allDeckKeys = () => {
+  const keys = new Set();
+  const walk = (d) => { for (const e of readdirSync(d, { withFileTypes: true })) { const f = join(d, e.name); if (e.isDirectory()) walk(f); else if (e.name === "decks.json") for (const x of JSON.parse(readFileSync(f, "utf8")).decks) keys.add(x.source_key); } };
+  walk(join(dirname(placePath), "world"));
+  return [...keys].sort();
+};
+for (const key of ALL_DECKS ? allDeckKeys() : [...LOWER, ...UPPER, ...SIDE]) {
   const f = byKey.get(key);
   if (!f) throw new Error(`the map as the build reads it has no way ${key}`);
   const st = stationsOf(f.line);
   ways[key] = { line: f.line, digest: lineDigest(f.line), length_m: st.at(-1).s, stations: st.map((x) => x.s), in_place: st.map((x) => pointInMultiPolygon(x.p, clip)),
     // its folder's square: the smallest holding its line on the outline (docs/DECKS.md, A hand deck profile)
-    square: squareOfPoints(projection, st.map((x) => x.p).filter((p) => pointInMultiPolygon(p, clip))), tags: f.tags, role: LOWER.includes(key) ? "lower" : UPPER.includes(key) ? "upper" : "side" };
+    square: squareOfPoints(projection, st.map((x) => x.p).filter((p) => pointInMultiPolygon(p, clip))), tags: f.tags, role: LOWER.includes(key) ? "lower" : UPPER.includes(key) ? "upper" : SIDE.includes(key) ? "side" : "deck" };
 }
 if (WAYS_ONLY) {
   mkdirSync(OUT, { recursive: true });
@@ -83,6 +93,7 @@ const o = [0, 0];
 const visit = (p) => {
   read += 1;
   if (p.withheld || noise.has(p.cls)) { dropped += 1; return; }
+  if (ALL_DECKS && p.cls !== 17 && p.cls !== 2) return;
   t.toPlan(p.x, p.y, o);
   if (o[0] < bx0 || o[0] > bx1 || o[1] < by0 || o[1] > by1 || !cells.has(ck(o[0], o[1]))) return;
   if (n * 4 + 4 > buf.length) { const b = new Float32Array(buf.length * 2); b.set(buf); buf = b; }
