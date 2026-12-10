@@ -1,0 +1,203 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w1579648941",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "moonshotai/kimi-k3.1-pro",
+  "date": "2026-12-10",
+  "catalogue": "1.2",
+  "run_record": "sha256:086a80e0e3b352e38f0b82a17b36e30f93c7c824d25c4768241550df7e799392",
+  "migrations": [
+   {
+    "from": "1.2",
+    "to": "1.3",
+    "by": "catalogue-1.2-to-1.3",
+    "date": "2026-12-10"
+   }
+  ]
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    12.314,
+    12.816,
+    12.314,
+    12.817
+   ],
+   "turns_deg": [
+    90.201,
+    89.796,
+    90.201,
+    89.802
+   ],
+   "e0_bearing_deg": 135.112
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e1"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "plain_utilitarian"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "no_distinct_base"
+     ]
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "concrete_block"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "tan"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "none_blank"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "none"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "none"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "none"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "none"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "blank_wall"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "none"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "plain_parapet"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ],
+     "migrated": {
+      "by": "catalogue-1.2-to-1.3",
+      "marks": {
+       "pick": "not_asked"
+      },
+      "was": {}
+     }
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ],
+     "migrated": {
+      "by": "catalogue-1.2-to-1.3",
+      "marks": {
+       "pick": "not_asked"
+      },
+      "was": {}
+     }
+    },
+    "projections": {
+     "pick": [
+      "none"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: p44-s1.jpg. A low, plain utilitarian concrete-block building with a long blank tan street wall and a flat parapet."
+  }
+ ]
+}
