@@ -51,8 +51,9 @@ out whole) was a second way of doing what the pieces already do, and is gone.
 Now a portal face does what a piece does with its footprint (harness
 docs/PIECES.md, What it replaces; build-slice.mjs, the barriers' clip):
 
-- The face's plan footprint is its slab seen from above: from the face's
-  plane outward by its `depth`, across its outline's whole width.
+- The face's plan footprint, across its outline's whole width: from its
+  slab's outer surface (its plane outward by its `depth`) back over its
+  opening (decided after the measurement below).
 - A map wall's stretch inside that footprint is cut out (the same clipLine
   the pieces use); the rest of the wall is drawn. A wing wall running past the
   face's width stays drawn outside it; a wall 2.5 m off the face is drawn.
@@ -72,7 +73,11 @@ scratch/bridge-s5/measure/east-walls.mjs): that stretch is drawn from u 0 to
 the east approach stops against it at the face (route s 42.5 of 260.5 m, run
 twice; scratch/bridge-s5/play/run-r3). With the footprint reaching 2 m behind
 the face's plane as well (an experiment, not landed), the car drives through
-(257.6 of 260.5 m, 0 resets; play/run-r3-expb). Open: the lead's call. The wall w643588095, 26 m in over the
+(257.6 of 260.5 m, 0 resets; play/run-r3-expb). The lead's call
+(2026-12-10): the footprint reaches back behind the face's plane as far as
+the end's opening is cut (the opening's own s; no new number), so a wall is
+cut where the ground is opened and under the slab, nowhere else. On the
+island the east opening runs 1.99 m in, past the headwall's 0.3 m. The wall w643588095, 26 m in over the
 bore, is the hill's and is drawn.
 
 **The east entry's ground lip** (2026-12-10): the survey rose up to 1.6 m
