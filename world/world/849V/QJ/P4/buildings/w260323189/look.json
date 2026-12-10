@@ -1,0 +1,207 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w260323189",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "moonshotai/kimi-k3.1-pro",
+  "date": "2026-12-10",
+  "catalogue": "1.3",
+  "run_record": "sha256:8c4425167e03a7dfcded876ce1e7d1f8971d71b7955a7984d9452eed770bd820"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    5.987,
+    4.221,
+    8.431,
+    2.047,
+    2.729,
+    2.048,
+    9.244,
+    14.462,
+    0.653,
+    19.75,
+    4.469,
+    5.986,
+    5.774
+   ],
+   "turns_deg": [
+    90.2,
+    -90.094,
+    90.091,
+    89.913,
+    -89.852,
+    -90.168,
+    90.088,
+    89.841,
+    89.71,
+    0.479,
+    89.736,
+    -89.75,
+    89.807
+   ],
+   "e0_bearing_deg": 135.088
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e0",
+  "e2",
+  "e4",
+  "e6",
+  "e7"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ],
+     "better_option": "The plainly sided three-storey body lacks the projecting bays associated with the closest listed family."
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "stone_terracotta"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "light_grey"
+      ]
+     },
+     "body": {
+      "pick": [
+       "beige"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "small_pane_grid"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "canopy"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "overhanging_eave"
+     ],
+     "better_option": "The visible edge reads as a shallow projecting roof trim, without a clearly distinguishable standard profile."
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "membrane"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "white"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "balconies_projecting",
+      "canopy"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "low",
+   "summary": "Seen in: q106-s1.jpg, q106-s2.jpg. A three-storey beige-sided building with separate white-framed small-pane windows, projecting balconies on one front, and a lighter stone street-level base."
+  }
+ ]
+}

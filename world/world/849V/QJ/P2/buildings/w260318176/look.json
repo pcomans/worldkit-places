@@ -1,0 +1,198 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w260318176",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "moonshotai/kimi-k3.1-pro",
+  "date": "2026-12-10",
+  "catalogue": "1.3",
+  "run_record": "sha256:c18b7ea8b2998bd9efc0c33bbd74876bebca6994ad266a008b46f61828bb0480"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    49.681,
+    2.721,
+    22.61,
+    4.748,
+    13.364,
+    8.74,
+    2.923,
+    33.402,
+    21.347
+   ],
+   "turns_deg": [
+    90.213,
+    89.754,
+    0.022,
+    0.003,
+    90.188,
+    89.823,
+    -89.861,
+    0.079,
+    89.78
+   ],
+   "e0_bearing_deg": 134.873
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e0",
+  "e8"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "contemporary_glass"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "multi_storey"
+     ],
+     "storeys": 4,
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "smooth_panel"
+      ]
+     },
+     "body": {
+      "pick": [
+       "glass"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "beige"
+      ]
+     },
+     "body": {
+      "pick": [
+       "light_grey"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "body": {
+      "pick": [
+       "curtain_wall"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "full_height"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "tinted_blue_green"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "horizontal"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing",
+      "vehicle_entry"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "canopy"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "membrane"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "light_grey"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "balconies_projecting",
+      "canopy",
+      "blade_sign",
+      "fascia_sign"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: q010-o.jpg, q010-s1.jpg, q010-s2.jpg. A contemporary blue-green glass tower with projecting balconies rises from a four-storey beige panelled base."
+  }
+ ]
+}
