@@ -1,0 +1,193 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w192026935",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "moonshotai/kimi-k3.1-pro",
+  "date": "2026-12-10",
+  "catalogue": "1.3",
+  "run_record": "sha256:4531d73edc53cc10bf2243632e488482eb0e08f75eaa19ef9cb4e3ad707ff55c"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    34.97,
+    3.103,
+    33.394,
+    38.074,
+    4.95,
+    22.501,
+    5.942
+   ],
+   "turns_deg": [
+    90.238,
+    0.033,
+    89.752,
+    90.219,
+    89.789,
+    -0.002,
+    -0.029
+   ],
+   "e0_bearing_deg": 134.851
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e0",
+  "e1",
+  "e2"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "contemporary_glass"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "multi_storey"
+     ],
+     "storeys": 2,
+     "tall_ground_storey": true
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "smooth_panel"
+      ]
+     },
+     "body": {
+      "pick": [
+       "smooth_panel"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "light_grey"
+      ]
+     },
+     "body": {
+      "pick": [
+       "white"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "grid_infill"
+      ]
+     },
+     "body": {
+      "pick": [
+       "grid_infill"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "full_height"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "mirror"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing",
+      "blank_wall",
+      "service_doors"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "canopy"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "metal"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "green"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "canopy"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: q025-o.jpg, q025-s1.jpg, q025-s2.jpg. A tall blue-green reflective glass tower with a pale panel grid above a glazed stone-panel base."
+  }
+ ]
+}

@@ -1,0 +1,230 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w148252576",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "moonshotai/kimi-k3.1-pro",
+  "date": "2026-12-10",
+  "catalogue": "1.3",
+  "run_record": "sha256:505782587d503550fe2e6a59a32f76a2d8739cfef36751596491de24143664b1"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    2.131,
+    0.757,
+    3.175,
+    0.762,
+    2.939,
+    25.222,
+    8.251,
+    2.068,
+    0.52,
+    2.638,
+    0.52,
+    3.476,
+    0.625,
+    3.24,
+    0.626,
+    5.905,
+    0.652,
+    3.046,
+    0.653,
+    4.836
+   ],
+   "turns_deg": [
+    90.301,
+    -90.138,
+    90.01,
+    89.566,
+    -89.61,
+    89.898,
+    90.198,
+    89.839,
+    -89.375,
+    89.351,
+    90.649,
+    -90.684,
+    -89.886,
+    89.859,
+    90.206,
+    -90.142,
+    -88.918,
+    88.935,
+    89.823,
+    -89.881
+   ],
+   "e0_bearing_deg": 135.076
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e0",
+  "e1",
+  "e2",
+  "e4",
+  "e7",
+  "e9",
+  "e11",
+  "e13",
+  "e15",
+  "e17",
+  "e18",
+  "e19"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "charcoal"
+      ]
+     },
+     "body": {
+      "pick": [
+       "charcoal"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "vertical"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "ornate"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing",
+      "blank_wall"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "recessed"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "gravel_or_pavers"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "tan"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "fire_escape",
+      "awning",
+      "blade_sign",
+      "fascia_sign"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: q110-o.jpg, q110-s1.jpg, q110-s2.jpg. A dark grey three-storey wood-frame building with stacked bay windows, decorative cornices and a corner shopfront."
+  }
+ ]
+}

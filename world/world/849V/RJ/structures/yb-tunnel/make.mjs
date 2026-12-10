@@ -69,8 +69,11 @@ const ROOF = 1.0;
 const CLEARANCE = 4.88; // 16 ft
 const upperClear = round(OUTER_HEIGHT - SEP - THICK - INVERT - ROOF);
 // The lower way runs about 3.3 m to the left of the upper's line (its plan, looking along the upper westbound):
-// its slab is drawn under the upper's (u_m), the two decks stacked as they are.
-const lowerU = -3.3;
+// its slab is drawn under the upper's (u_m), the two decks stacked as they are. u_m is to the left along the
+// roadway's own way (docs/STRUCTURES.md), and the lower way runs eastbound: the upper's line is to its left,
+// so +3.3 (until 2026-12-10 -3.3, read to the frame's left by the tube and to the way's own by the drawn slab:
+// the slab drawn 6.6 m off, through the shell's wall under the hill; the owner's review).
+const lowerU = 3.3;
 // replaces: the map's headwall each face's footprint holds (its stretch there cut; notes.md, The map's headwalls).
 const portal = (ev, replaces) => ({ outline: [[-13, -9], [13, -9], [13, 17], [-13, 17]], depth: 1.0, replaces, ev });
 const body = {

@@ -1,0 +1,255 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w1474571838",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "moonshotai/kimi-k3.1-pro",
+  "date": "2026-12-10",
+  "catalogue": "1.3",
+  "run_record": "sha256:8dd84083a93455e6c2074794a1f9112ca81462b27c29a53a654003569ef2d5ec"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    18.241,
+    22.269,
+    6.848,
+    6.846,
+    17.898,
+    9.315,
+    10.923,
+    17.112,
+    14.967,
+    22.115,
+    18.287,
+    20.032,
+    2.028,
+    2.423,
+    9.114,
+    2.055,
+    15.931,
+    1.452,
+    11.435,
+    9.871,
+    12.53
+   ],
+   "turns_deg": [
+    90.726,
+    -0.045,
+    89.268,
+    -0.752,
+    0.918,
+    1.483,
+    -2.19,
+    1.271,
+    -0.154,
+    90.331,
+    1.359,
+    89.7,
+    0.159,
+    -1.799,
+    -0.064,
+    -89.875,
+    89.704,
+    90.029,
+    -90.044,
+    0.548,
+    -0.572
+   ],
+   "e0_bearing_deg": 134.649
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e9",
+  "e10",
+  "e11",
+  "e12",
+  "e13",
+  "e14",
+  "e16",
+  "e18",
+  "e19",
+  "e20"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "postmodern_clad"
+     ],
+     "note": "The white tower sections form the main body, while extensive dark grey panelled podium and lower wings wrap the street frontages."
+    },
+    "base_height": {
+     "pick": [
+      "multi_storey"
+     ],
+     "storeys": 4,
+     "tall_ground_storey": false,
+     "better_option": "The differing base varies in height, with two-storey sections elsewhere; the count is from the clearest street frontage."
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "smooth_panel"
+      ]
+     },
+     "body": {
+      "pick": [
+       "smooth_panel"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "charcoal"
+      ]
+     },
+     "body": {
+      "pick": [
+       "white"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "vertical"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing",
+      "blank_wall",
+      "vehicle_entry",
+      "service_doors"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "recessed"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "shaped_parapet"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "membrane"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "tan"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "bay_windows_glazed",
+      "fascia_sign"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "lower_part"
+     ]
+    }
+   },
+   "second_part_details": {
+    "wall_material": {
+     "pick": [
+      "smooth_panel"
+     ]
+    },
+    "wall_colour": {
+     "pick": [
+      "charcoal"
+     ]
+    },
+    "window_arrangement": {
+     "pick": [
+      "punched"
+     ]
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: q039-s1.jpg, q039-s3.jpg. A dark grey panelled podium and lower wings with white towers, projecting bay windows and stepped roof edges."
+  }
+ ]
+}
