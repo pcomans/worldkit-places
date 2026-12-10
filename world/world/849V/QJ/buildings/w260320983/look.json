@@ -221,24 +221,37 @@
     },
     "roof_material": {
      "pick": [
-      "cannot_tell"
+      "gravel_or_pavers"
      ],
      "migrated": {
       "by": "catalogue-1.2-to-1.3",
       "marks": {
-       "pick": "not_asked"
+       "pick": "asked"
+      },
+      "from": "aerial.jpg",
+      "quote": "Fine-speckled gravel or ballast covers most of the flat roof around the equipment.",
+      "asked": {
+       "model": "moonshotai/kimi-k3.1-pro",
+       "date": "2026-12-10"
       },
       "was": {}
      }
     },
     "roof_colour": {
      "pick": [
-      "cannot_tell"
+      "tan"
      ],
+     "better_option": "The gravel roof is a muted dark brownish grey rather than a clear sand or buff tan.",
      "migrated": {
       "by": "catalogue-1.2-to-1.3",
       "marks": {
-       "pick": "not_asked"
+       "pick": "asked"
+      },
+      "from": "aerial.jpg",
+      "quote": "Most of the roof is a muted brownish tan.",
+      "asked": {
+       "model": "moonshotai/kimi-k3.1-pro",
+       "date": "2026-12-10"
       },
       "was": {}
      }

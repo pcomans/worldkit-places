@@ -166,24 +166,37 @@
     },
     "roof_material": {
      "pick": [
-      "cannot_tell"
+      "gravel_or_pavers"
      ],
      "migrated": {
       "by": "catalogue-1.2-to-1.3",
       "marks": {
-       "pick": "not_asked"
+       "pick": "asked"
+      },
+      "from": "aerial.jpg",
+      "quote": "Fine-speckled flat roof surface with several long skylights",
+      "asked": {
+       "model": "moonshotai/kimi-k3.1-pro",
+       "date": "2026-12-10"
       },
       "was": {}
      }
     },
     "roof_colour": {
      "pick": [
-      "cannot_tell"
+      "tan"
      ],
+     "better_option": "The dominant roof colour is a weathered grey-brown rather than a clear sand or buff tan.",
      "migrated": {
       "by": "catalogue-1.2-to-1.3",
       "marks": {
-       "pick": "not_asked"
+       "pick": "asked"
+      },
+      "from": "aerial.jpg",
+      "quote": "Weathered grey-brown roof covering",
+      "asked": {
+       "model": "moonshotai/kimi-k3.1-pro",
+       "date": "2026-12-10"
       },
       "was": {}
      }

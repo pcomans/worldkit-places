@@ -182,24 +182,37 @@
     },
     "roof_material": {
      "pick": [
-      "cannot_tell"
+      "membrane"
      ],
+     "better_option": "The roof is mostly continuous paved parking decking rather than a conventional roof membrane.",
      "migrated": {
       "by": "catalogue-1.2-to-1.3",
       "marks": {
-       "pick": "not_asked"
+       "pick": "asked"
+      },
+      "from": "aerial.jpg",
+      "quote": "Smooth paved rooftop parking surface with marked bays, partly in deep shadow.",
+      "asked": {
+       "model": "moonshotai/kimi-k3.1-pro",
+       "date": "2026-12-10"
       },
       "was": {}
      }
     },
     "roof_colour": {
      "pick": [
-      "cannot_tell"
+      "tan"
      ],
      "migrated": {
       "by": "catalogue-1.2-to-1.3",
       "marks": {
-       "pick": "not_asked"
+       "pick": "asked"
+      },
+      "from": "aerial.jpg",
+      "quote": "The sunlit parking deck is predominantly warm grey-beige to tan.",
+      "asked": {
+       "model": "moonshotai/kimi-k3.1-pro",
+       "date": "2026-12-10"
       },
       "was": {}
      }
