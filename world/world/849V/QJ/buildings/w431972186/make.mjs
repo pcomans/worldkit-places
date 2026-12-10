@@ -149,11 +149,17 @@ const kindOf = (z0, z1) => (z1 <= LOBBY_TOP ? "lobby" : r3(z1 - z0) === BAND && 
 // the photos' density, as the triangle limit allows. The glass is near-dielectric: metallic 0.45 and 0.8 made the game mirror its sky
 // and read saturated blue (game facade mean 143,178,215 against the photos' about 105,122,143). Neutral
 // albedo, so it reads the same under any light (owner's material brief).
-const GLASS = { colour: "#62666a", roughness: 0.35, metallic: 0.1 }; // a lighter #6c7075 measured about 10 % light against the photos in the game
-const BANDC = { colour: "#ecece8", roughness: 0.55, metallic: 0.05 };
-const LOBBY = { colour: "#4f565c", roughness: 0.2, metallic: 0.2 };
-const FINC = { colour: "#dcdcd8", roughness: 0.55, metallic: 0.05 }; // the fins
-const ROOF = { colour: "#8b8b88", roughness: 0.9, metallic: 0 };
+// Each surface a palette swatch (docs/BUILDINGS.md in the harness, Colours:
+// a building file names a swatch, never a colour, roughness or metallic): the
+// one of its material nearest in sRGB to the flat colour this file drew
+// before (kept here as the evidence: glass #62666a roughness 0.35 metallic
+// 0.1; bands #ecece8 and fins #dcdcd8 roughness 0.55 metallic 0.05, white
+// metal; lobby glass #4f565c roughness 0.2 metallic 0.2; roof #8b8b88 0.9).
+const GLASS = { swatch: "glass.5" };
+const BANDC = { swatch: "metal_sheet.0" };
+const LOBBY = { swatch: "glass.0" };
+const FINC = { swatch: "metal_sheet.0" }; // the fins
+const ROOF = { swatch: "roof.0" };
 
 const EV_TIER = "inferred: sections fitted to the 3DEP 2023-04-20 lidar's wall returns per 10 m band (half-width and half-diagonal, about +-0.3 m), turned to the sides the map's crown parts give; the storey lines (z of the inner rings) spread from the map's 61 levels up to the crown floor in the lidar (288) and on at the same storey to the roof, as the Earth close oblique shows the grid's rows to the top; each band's top 1.0 m over its floor line, the unseen height of a band the photos show";
 // The z of each ring at the lobby's top, marked guess.
@@ -267,6 +273,10 @@ const file = {
   frame: { origin: "e0.start", u_along: ["e0"] },
   volumes,
 };
+// No surface left to the harness's default (massing.default): every prism and
+// solid names a swatch (a solid's parts are on top of its own).
+const unnamed = volumes.filter((v) => !v.swatch).map((v) => v.id);
+if (unnamed.length) throw new Error(`no swatch for ${unnamed.join(", ")}: every surface of this building is chosen here`);
 writeFileSync(join(here, "building.json"), JSON.stringify(file) + "\n");
 const tris = volumes.reduce((s, v) => s + (v.triangles?.length ?? 0), 0);
 console.log(`building.json: ${volumes.length} volumes, ${tris} triangles in solids; ${MADE_BY}`);
