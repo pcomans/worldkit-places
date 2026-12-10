@@ -71,7 +71,8 @@ const upperClear = round(OUTER_HEIGHT - SEP - THICK - INVERT - ROOF);
 // The lower way runs about 3.3 m to the left of the upper's line (its plan, looking along the upper westbound):
 // its slab is drawn under the upper's (u_m), the two decks stacked as they are.
 const lowerU = -3.3;
-const portal = (ev) => ({ outline: [[-13, -9], [13, -9], [13, 17], [-13, 17]], depth: 1.0, ev });
+// replaces: the map's headwall each face's footprint holds (its stretch there cut; notes.md, The map's headwalls).
+const portal = (ev, replaces) => ({ outline: [[-13, -9], [13, -9], [13, 17], [-13, 17]], depth: 1.0, replaces, ev });
 const body = {
   format: "world-harness/structure", version: 1, id: "yb-tunnel",
   note: "The Yerba Buena Island tunnel of the Bay Bridge: one bore, the westbound upper deck over the eastbound lower (bridge step S5, slice 1, the closed bore). The stand-in faces are drawn orange until the artist's faces come (the owner, 2026-12-09).",
@@ -92,7 +93,7 @@ const body = {
     section: { kind: "box", inner_width_m: round(OUTER_WIDTH - 2 * WALL), wall_m: WALL, invert_m: INVERT },
     levels: [{ roadway: "lower", clear_m: CLEARANCE }, { roadway: "upper", clear_m: upperClear, top: { roof_m: ROOF } }],
     sides: { left: [{ s: [0, round(length(upper))], is: "wall" }], right: [{ s: [0, round(length(upper))], is: "wall" }] },
-    ends: { start: { portal: portal("guess: a stand-in face at the east portal, wider than the bore and over its top, to hide the opening (drawn orange)") }, end: { portal: portal("guess: a stand-in face at the west portal, as the east's") } },
+    ends: { start: { portal: portal("guess: a stand-in face at the east portal, wider than the bore and over its top, to hide the opening (drawn orange)", ["w643588094"]) }, end: { portal: portal("guess: a stand-in face at the west portal, as the east's", ["w643588092"]) } },
     colour: "#8f8b84", inner_colour: "#6e6a64",
     ev: "guess: a box for the bore's arch, 23 m wide and 18 m high overall (the owner, 2026-12-09), its walls 0.8 m, its invert and roof 1.0 m; the upper level's room the rest of the height",
     ev_by: { "levels.0.clear_m": "inferred: the lower deck's room, its 16 ft headroom, the slab between it and the upper deck what is left of HAER's 6.32 m" },
