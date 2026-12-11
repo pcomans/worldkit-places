@@ -44,9 +44,10 @@ import numpy as np
 WORLD, EX = sys.argv[1], sys.argv[2]
 BREAK = next((a.split("=", 1)[1] for a in sys.argv[3:] if a.startswith("--break=")), None)
 ROUTE = ["w468201421", "w661905443", "w739661211", "w50690291", "w661905446", "w179235221", "w52721870"]  # joined end to start
-AFTER_TUNNEL = ["w52527662", "w1034687989"]  # east of the bore (the bore itself is S5's: no profile), joined
+AFTER_TUNNEL = ["w52527662", "w1034687989", "w1212176124"]  # east of the bore (the bore itself is S5's: no profile), joined
+# at w52527662's end: the TI exit off it, and the lower road straight on (w1212176124, 2026-12-11, tunnel round 3)
 RAMPS = ["w179235237"]  # the ramp beside, ending on the route's node at w739661211's end / w50690291's start
-JOINS = list(zip(ROUTE, ROUTE[1:])) + list(zip(AFTER_TUNNEL, AFTER_TUNNEL[1:])) + [("w179235237", "w50690291")]
+JOINS = list(zip(ROUTE, ROUTE[1:])) + [("w52527662", "w1034687989"), ("w52527662", "w1212176124")] + [("w179235237", "w50690291")]
 OWN_M, HALF, JOIN_M, GRADE, SPAN_DZ = 0.30, 3.5, 0.06, 0.05, (7.75, 8.20)
 FORM = "world-harness/deck-profile"
 FIELDS = {"format", "version", "way", "line_digest", "stations", "sources"}
@@ -119,6 +120,10 @@ if BREAK and prof:
         shift("w179235237", 0, 100, -12.0)
     elif BREAK == "exit-at-upper":         # own: the TI exit put back where the build drew it (the upper road, +7 m)
         shift("w1034687989", 0, 200, 7.0)
+    elif BREAK == "east-at-upper":         # own: the lower road east of the portal read at the upper deck over it (+7.5 m)
+        shift("w1212176124", 0, 200, 7.5)
+    elif BREAK == "east-end-down1":        # own: the lower road east of the portal 1 m low past Bent 48 (its end)
+        shift("w1212176124", 100, 200, -1.0)
     else:
         sys.exit(f"unknown break {BREAK}")
 

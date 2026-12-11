@@ -25,7 +25,9 @@ const { squareOfPoints } = await lib("world-tree.mjs");
 const { NOISE_CLASSES } = await lib("roof-heights.mjs");
 
 // The eastbound lower route, on-ramp to the covered stretch (PLAN.md section 2), and the ways over it (their tops).
-export const LOWER = ["w468201421", "w661905443", "w739661211", "w50690291", "w661905446", "w179235221", "w52721870", "w50691047", "w52527662", "w1034687989"];
+// w1212176124 (2026-12-11, tunnel round 3): the lower road straight on from w52527662's end to the east viaduct
+// (w237731428), hidden under the upper deck (w497579295, w929579737): the build does not draw it without a profile.
+export const LOWER = ["w468201421", "w661905443", "w739661211", "w50690291", "w661905446", "w179235221", "w52721870", "w50691047", "w52527662", "w1034687989", "w1212176124"];
 export const UPPER = ["w1343738800", "w8921938", "w23874736", "w11415208", "w497579295", "w839972873"];
 // Ways beside the route that meet it (2026-12-10, the lead's item 3): the ramp w179235237 from the lower deck's node at
 // w739661211/w50690291 to w661905445's end, drawn as a ground road 12.3 m under that node.
