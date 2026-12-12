@@ -41,6 +41,40 @@ const alongTo = (key, other) => {
   throw new Error(`${key} shares no node with ${other}`);
 };
 const lengthOf = (key) => lineOf(key).slice(1).reduce((n, q, k) => n + Math.hypot(q[0] - lineOf(key)[k][0], q[1] - lineOf(key)[k][1]), 0);
+// The upper deck's line beside a lower way: the signed distance (left of the lower way's direction positive, as a
+// roadway's u_m: decks.mjs slabRows) from the lower way's line to the nearest upper line, every 5 m along it, its
+// median to 0.05 m. The map draws each lower way about 3.3 m beside the upper's line; the decks stack (the photos,
+// the tunnel file yb-tunnel's lower u_m 3.3), so the lower slab is drawn under the upper (the review of 2026-12-12).
+const UPPER_LINES = ["w8921938", "w23874736", "w497579295", "w11415208"];
+const besideUpper = (keys) => {
+  const us = [];
+  for (const key of keys) {
+    const l = lineOf(key);
+    for (let i = 1; i < l.length; i += 1) {
+      const [a, b] = [l[i - 1], l[i]];
+      const len = Math.hypot(b[0] - a[0], b[1] - a[1]);
+      const n = [-(b[1] - a[1]) / len, (b[0] - a[0]) / len];
+      for (let t = 0; t < len; t += 5) {
+        const p = [a[0] + (t / len) * (b[0] - a[0]), a[1] + (t / len) * (b[1] - a[1])];
+        let best = null;
+        for (const u of UPPER_LINES.map(lineOf)) {
+          for (let k = 1; k < u.length; k += 1) {
+            const [c, e] = [u[k - 1], u[k]];
+            const l2 = (e[0] - c[0]) ** 2 + (e[1] - c[1]) ** 2;
+            const tt = Math.max(0, Math.min(1, ((p[0] - c[0]) * (e[0] - c[0]) + (p[1] - c[1]) * (e[1] - c[1])) / l2));
+            const q = [c[0] + tt * (e[0] - c[0]), c[1] + tt * (e[1] - c[1])];
+            const d = Math.hypot(p[0] - q[0], p[1] - q[1]);
+            if (!best || d < best.d) best = { d, q };
+          }
+        }
+        if (best.d > 8) throw new Error(`${key}: no upper deck's line within 8 m at ${p.map(round)}: a lower way stacks under one`);
+        us.push((best.q[0] - p[0]) * n[0] + (best.q[1] - p[1]) * n[1]);
+      }
+    }
+  }
+  us.sort((x, y) => x - y);
+  return { u: Math.round(us[us.length >> 1] * 20) / 20, lo: round(us[0], 2), hi: round(us.at(-1), 2), n: us.length };
+};
 const way = (key, s) => ({ key, line_digest: lineDigest(lineOf(key)), ...(s ? { s } : {}) });
 
 // The records (NBI 2025, CA25.txt; item 8 structure number, item 51 roadway width curb to curb, item 52 deck
@@ -56,12 +90,15 @@ const EAST = 24.0; // 48 / 2: one deck of 34 0006
 // w237731428 (eastbound east span): its first 36 m are not drawn (hidden under the westbound, the build's
 // rule), so it is borne from the station after; the on-ramp w329394287 joins it at a node, where two roadways meet.
 const RAMP = alongTo("w237731428", "w329394287");
-const roadway = (id, ways, width_m, ev) => ({ id, ways, width_m, u_m: 0, thickness_m: 1, clearance_m: 4.88, colour: "#5c6070", ev,
+const roadway = (id, ways, width_m, ev, lower = false) => {
+  const b = lower ? besideUpper(ways.map((w) => w.key)) : null;
+  return { id, ways, width_m, u_m: b ? b.u : 0, thickness_m: 1, clearance_m: 4.88, colour: "#5c6070", ev,
   ev_by: {
-    u_m: "plain: on the map's line, as the build draws a deck",
+    u_m: b ? `measured: under the upper deck's line, which lies ${b.lo} to ${b.hi} m beside this lower way's map line (left positive, ${b.n} points every 5 m, the median taken); the decks stack (the photos; yb-tunnel's lower u_m 3.3)` : "plain: on the map's line, as the build draws a deck",
     thickness_m: "plain: the build's own deck slab's 1 m (decks.mjs DECK_THICKNESS_M), unchanged",
     clearance_m: "seen: the design's 16 ft (4.88 m) headroom, published for the bridge's decks (as yb-tunnel's); read and listed only",
-  } });
+  } };
+};
 const body = {
   format: "world-harness/structure", version: 1, id: "bay-bridge-decks",
   note: "The Bay Bridge's road decks at their real widths, from the US National Bridge Inventory's roadway widths (curb to curb): the west span's two stacked levels and the island's viaducts 17.7 m each, the east span's two side-by-side decks 24 m each. Roadways only: the heights are the build's plan; the tunnel is yb-tunnel's. Ways without a record (the approaches on land, the ramps) keep the build's own width.",
@@ -69,11 +106,11 @@ const body = {
   made_by: { script: "make.mjs", sha256: createHash("sha256").update(readFileSync(fileURLToPath(import.meta.url))).digest("hex") },
   roadways: [
     roadway("west-upper", [way("w8921938")], WEST, `inferred: the upper level of ${NBI["34 0003"]}; one level is half its roadway (the record's 10 lanes are 5 a level, as the map's lanes=5)`),
-    roadway("west-lower", [way("w661905446"), way("w179235221")], WEST, `inferred: the lower level of ${NBI["34 0003"]}, half its roadway; w179235221 its 9 m on to the island's viaduct (${NBI["34 0004F"]})`),
+    roadway("west-lower", [way("w661905446"), way("w179235221")], WEST, `inferred: the lower level of ${NBI["34 0003"]}, half its roadway; w179235221 its 9 m on to the island's viaduct (${NBI["34 0004F"]})`, true),
     roadway("ybi-west-upper", [way("w23874736")], WEST, `measured: ${NBI["34 0004F"]}: the record's roadway width, the westbound upper road from the tunnel`),
-    roadway("ybi-west-lower", [way("w52721870")], WEST, `inferred: ${NBI["34 0004F"]}: the eastbound lower road under it into the tunnel, as wide (the tunnel's own 17.7 m, yb-tunnel)`),
-    roadway("ybi-east-upper", [way("w497579295", [36, 80])], WEST, `measured: ${NBI["34 0004G"]}: the record's roadway width, the westbound road into the tunnel; from 36 m (the ramp w1034687989 runs beside it at its height before) to its last station short of the tunnel's east face (80 m of 81.2: at 17.7 m its slab stood under the hill beside the face, 0.25 m², the build of harness e8962fd2)`),
-    roadway("ybi-east-lower", [way("w52527662", [2, round(lengthOf("w52527662"))])], WEST, `inferred: ${NBI["34 0004G"]}: the eastbound lower road out of the tunnel under it, as wide (the tunnel's own 17.7 m); from its first station past the tunnel's east face (2 m: at 17.7 m its slab stood under the hill beside the face, 0.75 m², the build of harness e8962fd2)`),
+    roadway("ybi-west-lower", [way("w52721870")], WEST, `inferred: ${NBI["34 0004F"]}: the eastbound lower road under it into the tunnel, as wide (the tunnel's own 17.7 m, yb-tunnel)`, true),
+    roadway("ybi-east-upper", [way("w497579295", [36, round(lengthOf("w497579295"))])], WEST, `measured: ${NBI["34 0004G"]}: the record's roadway width, the westbound road into the tunnel; from 36 m (the ramp w1034687989 runs beside it at its height before)`),
+    roadway("ybi-east-lower", [way("w52527662")], WEST, `inferred: ${NBI["34 0004G"]}: the eastbound lower road out of the tunnel under it, as wide (the tunnel's own 17.7 m)`, true),
     roadway("east-westbound", [way("w236348361"), way("w236348360")], EAST, `inferred: the westbound deck of ${NBI["34 0006"]}; one deck is half its roadway`),
     roadway("east-westbound-island", [way("w929579737", [56, 338])], EAST, `inferred: the westbound deck of ${NBI["34 0006"]} over the island (the record starts at the tunnel's east portal), half its roadway; between its two ramps (w322962944 beside it at its height to 54 m, w839972873 from 340 m)`),
     roadway("east-eastbound", [way("w237731428", [38, 210])], EAST, `inferred: the eastbound deck of ${NBI["34 0006"]}, half its roadway; from its first drawn station to where the on-ramp w329394287 comes beside it at its height (212 m)`),

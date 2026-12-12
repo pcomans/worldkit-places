@@ -10,7 +10,7 @@
  },
  "made_by": {
   "script": "make.mjs",
-  "sha256": "bf3eee05fa07ecae49d3f53873aa8869c2622d3990b1e068e3ada699667ee382"
+  "sha256": "70bae16a0a0088fef5c8d2ad3728012f3a6f554ac686b86fc7d7f7f4dc58a320"
  },
  "roadways": [
   {
@@ -46,13 +46,13 @@
     }
    ],
    "width_m": 17.7,
-   "u_m": 0,
+   "u_m": 3.45,
    "thickness_m": 1,
    "clearance_m": 4.88,
    "colour": "#5c6070",
    "ev": "inferred: the lower level of 34 0003, the west span crossing (1936, 3140.5 m, 10 lanes on its two levels): roadway 35.4 m, deck 38.2 m, half its roadway; w179235221 its 9 m on to the island's viaduct (34 0004F, the island's west viaduct (1936, 80 m, 5 lanes): roadway 17.7 m, deck 19.4 m)",
    "ev_by": {
-    "u_m": "plain: on the map's line, as the build draws a deck",
+    "u_m": "measured: under the upper deck's line, which lies 3.44 to 3.46 m beside this lower way's map line (left positive, 631 points every 5 m, the median taken); the decks stack (the photos; yb-tunnel's lower u_m 3.3)",
     "thickness_m": "plain: the build's own deck slab's 1 m (decks.mjs DECK_THICKNESS_M), unchanged",
     "clearance_m": "seen: the design's 16 ft (4.88 m) headroom, published for the bridge's decks (as yb-tunnel's); read and listed only"
    }
@@ -86,13 +86,13 @@
     }
    ],
    "width_m": 17.7,
-   "u_m": 0,
+   "u_m": 3.3,
    "thickness_m": 1,
    "clearance_m": 4.88,
    "colour": "#5c6070",
    "ev": "inferred: 34 0004F, the island's west viaduct (1936, 80 m, 5 lanes): roadway 17.7 m, deck 19.4 m: the eastbound lower road under it into the tunnel, as wide (the tunnel's own 17.7 m, yb-tunnel)",
    "ev_by": {
-    "u_m": "plain: on the map's line, as the build draws a deck",
+    "u_m": "measured: under the upper deck's line, which lies 3.21 to 3.42 m beside this lower way's map line (left positive, 24 points every 5 m, the median taken); the decks stack (the photos; yb-tunnel's lower u_m 3.3)",
     "thickness_m": "plain: the build's own deck slab's 1 m (decks.mjs DECK_THICKNESS_M), unchanged",
     "clearance_m": "seen: the design's 16 ft (4.88 m) headroom, published for the bridge's decks (as yb-tunnel's); read and listed only"
    }
@@ -105,7 +105,7 @@
      "line_digest": "sha256:a0357d6d9c7dac7cd63f170a68039f0b",
      "s": [
       36,
-      80
+      81.223
      ]
     }
    ],
@@ -114,7 +114,7 @@
    "thickness_m": 1,
    "clearance_m": 4.88,
    "colour": "#5c6070",
-   "ev": "measured: 34 0004G, the island's east viaduct (2007, 106.3 m, 5 lanes): roadway 17.7 m, deck 24 m: the record's roadway width, the westbound road into the tunnel; from 36 m (the ramp w1034687989 runs beside it at its height before) to its last station short of the tunnel's east face (80 m of 81.2: at 17.7 m its slab stood under the hill beside the face, 0.25 m², the build of harness e8962fd2)",
+   "ev": "measured: 34 0004G, the island's east viaduct (2007, 106.3 m, 5 lanes): roadway 17.7 m, deck 24 m: the record's roadway width, the westbound road into the tunnel; from 36 m (the ramp w1034687989 runs beside it at its height before)",
    "ev_by": {
     "u_m": "plain: on the map's line, as the build draws a deck",
     "thickness_m": "plain: the build's own deck slab's 1 m (decks.mjs DECK_THICKNESS_M), unchanged",
@@ -126,21 +126,17 @@
    "ways": [
     {
      "key": "w52527662",
-     "line_digest": "sha256:d3570562f79a596174a907e34e23881c",
-     "s": [
-      2,
-      47.339
-     ]
+     "line_digest": "sha256:d3570562f79a596174a907e34e23881c"
     }
    ],
    "width_m": 17.7,
-   "u_m": 0,
+   "u_m": 3.35,
    "thickness_m": 1,
    "clearance_m": 4.88,
    "colour": "#5c6070",
-   "ev": "inferred: 34 0004G, the island's east viaduct (2007, 106.3 m, 5 lanes): roadway 17.7 m, deck 24 m: the eastbound lower road out of the tunnel under it, as wide (the tunnel's own 17.7 m); from its first station past the tunnel's east face (2 m: at 17.7 m its slab stood under the hill beside the face, 0.75 m², the build of harness e8962fd2)",
+   "ev": "inferred: 34 0004G, the island's east viaduct (2007, 106.3 m, 5 lanes): roadway 17.7 m, deck 24 m: the eastbound lower road out of the tunnel under it, as wide (the tunnel's own 17.7 m)",
    "ev_by": {
-    "u_m": "plain: on the map's line, as the build draws a deck",
+    "u_m": "measured: under the upper deck's line, which lies 3.34 to 3.4 m beside this lower way's map line (left positive, 10 points every 5 m, the median taken); the decks stack (the photos; yb-tunnel's lower u_m 3.3)",
     "thickness_m": "plain: the build's own deck slab's 1 m (decks.mjs DECK_THICKNESS_M), unchanged",
     "clearance_m": "seen: the design's 16 ft (4.88 m) headroom, published for the bridge's decks (as yb-tunnel's); read and listed only"
    }
