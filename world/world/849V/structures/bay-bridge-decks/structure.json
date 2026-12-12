@@ -10,7 +10,7 @@
  },
  "made_by": {
   "script": "make.mjs",
-  "sha256": "4b4fb562169b320ba33900804a10e990a79283e38730e1158a4f8e1654cdcc5e"
+  "sha256": "618dc28d8b6223fa60419703f52c9235b4bf3a4fe8d686286b634ebd361f744b"
  },
  "roadways": [
   {
@@ -102,7 +102,11 @@
    "ways": [
     {
      "key": "w497579295",
-     "line_digest": "sha256:a0357d6d9c7dac7cd63f170a68039f0b"
+     "line_digest": "sha256:a0357d6d9c7dac7cd63f170a68039f0b",
+     "s": [
+      36,
+      81.223
+     ]
     }
    ],
    "width_m": 17.7,
@@ -110,7 +114,7 @@
    "thickness_m": 1,
    "clearance_m": 4.88,
    "colour": "#5c6070",
-   "ev": "measured: 34 0004G, the island's east viaduct (2007, 106.3 m, 5 lanes): roadway 17.7 m, deck 24 m: the record's roadway width, the westbound road into the tunnel",
+   "ev": "measured: 34 0004G, the island's east viaduct (2007, 106.3 m, 5 lanes): roadway 17.7 m, deck 24 m: the record's roadway width, the westbound road into the tunnel; from 36 m (the ramp w1034687989 runs beside it at its height before)",
    "ev_by": {
     "u_m": "plain: on the map's line, as the build draws a deck",
     "thickness_m": "plain: the build's own deck slab's 1 m (decks.mjs DECK_THICKNESS_M), unchanged",
@@ -166,7 +170,11 @@
    "ways": [
     {
      "key": "w929579737",
-     "line_digest": "sha256:9e0011a0fe89bad1c379781da3598694"
+     "line_digest": "sha256:9e0011a0fe89bad1c379781da3598694",
+     "s": [
+      56,
+      338
+     ]
     }
    ],
    "width_m": 24,
@@ -174,7 +182,7 @@
    "thickness_m": 1,
    "clearance_m": 4.88,
    "colour": "#5c6070",
-   "ev": "inferred: the westbound deck of 34 0006, the east span (2013, 3512.3 m, 10 lanes on its two side-by-side decks): roadway 48 m, deck 50.2 m over the island to the viaduct (the record starts at the tunnel's east portal), half its roadway",
+   "ev": "inferred: the westbound deck of 34 0006, the east span (2013, 3512.3 m, 10 lanes on its two side-by-side decks): roadway 48 m, deck 50.2 m over the island (the record starts at the tunnel's east portal), half its roadway; between its two ramps (w322962944 beside it at its height to 54 m, w839972873 from 340 m)",
    "ev_by": {
     "u_m": "plain: on the map's line, as the build draws a deck",
     "thickness_m": "plain: the build's own deck slab's 1 m (decks.mjs DECK_THICKNESS_M), unchanged",
@@ -189,7 +197,7 @@
      "line_digest": "sha256:a6e854a7bfdfa84e8b1a74256cb01a98",
      "s": [
       38,
-      302.681
+      210
      ]
     }
    ],
@@ -198,7 +206,7 @@
    "thickness_m": 1,
    "clearance_m": 4.88,
    "colour": "#5c6070",
-   "ev": "inferred: the eastbound deck of 34 0006, the east span (2013, 3512.3 m, 10 lanes on its two side-by-side decks): roadway 48 m, deck 50.2 m, half its roadway; from its first drawn station to the on-ramp w329394287",
+   "ev": "inferred: the eastbound deck of 34 0006, the east span (2013, 3512.3 m, 10 lanes on its two side-by-side decks): roadway 48 m, deck 50.2 m, half its roadway; from its first drawn station to where the on-ramp w329394287 comes beside it at its height (212 m)",
    "ev_by": {
     "u_m": "plain: on the map's line, as the build draws a deck",
     "thickness_m": "plain: the build's own deck slab's 1 m (decks.mjs DECK_THICKNESS_M), unchanged",
@@ -222,7 +230,7 @@
    "thickness_m": 1,
    "clearance_m": 4.88,
    "colour": "#5c6070",
-   "ev": "inferred: the eastbound deck of 34 0006, the east span (2013, 3512.3 m, 10 lanes on its two side-by-side decks): roadway 48 m, deck 50.2 m, half its roadway; from the on-ramp w329394287 on",
+   "ev": "inferred: the eastbound deck of 34 0006, the east span (2013, 3512.3 m, 10 lanes on its two side-by-side decks): roadway 48 m, deck 50.2 m, half its roadway; from the on-ramp w329394287's join on",
    "ev_by": {
     "u_m": "plain: on the map's line, as the build draws a deck",
     "thickness_m": "plain: the build's own deck slab's 1 m (decks.mjs DECK_THICKNESS_M), unchanged",
@@ -235,7 +243,10 @@
   "offset_m": 0,
   "ev": "plain: the upper road's line (no parts read it)"
  },
- "crosses": [],
+ "crosses": [
+  "w1212176124",
+  "w50690291"
+ ],
  "panels": {},
  "parts": []
 }

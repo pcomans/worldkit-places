@@ -13,8 +13,8 @@ Item 51 is the roadway width curb to curb, the drivable surface; item 52 the dec
 |---|---|---|---|---|---|
 | 34 0003 | west span crossing, 1936, 3140.5 m | 10 (5 a level) | 35.4 m | 17.7 m | w8921938 (upper), w661905446 + w179235221 (lower) |
 | 34 0004F | island west viaduct, 1936, 80 m | 5 | 17.7 m | 17.7 m | w23874736 (upper), w52721870 (lower) |
-| 34 0004G | island east viaduct, 2007, 106.3 m | 5 | 17.7 m | 17.7 m | w497579295 (upper), w52527662 (lower) |
-| 34 0006 | east span, 2013, 3512.3 m | 10 (5 a deck) | 48.0 m | 24.0 m | w236348361 + w236348360, w929579737 (westbound); w237731428 (eastbound) |
+| 34 0004G | island east viaduct, 2007, 106.3 m | 5 | 17.7 m | 17.7 m | w497579295 from 36 m (upper), w52527662 (lower) |
+| 34 0006 | east span, 2013, 3512.3 m | 10 (5 a deck) | 48.0 m | 24.0 m | w236348361 + w236348360, w929579737 56-338 m (westbound); w237731428 38-210 m and from 302.7 m (eastbound) |
 
 Matched by hand: the record's point (items 16, 17) at the way's end, its length against the
 way's, its lane count against the map's lanes=5. A record over two levels or two decks gives
@@ -25,3 +25,9 @@ Not borne: the approaches on land and the ramps (no record matched to them), w12
 build lists each width step (todo.json structures[].handovers).
 
 Written by make.mjs (`node make.mjs <harness> <place.json>`).
+
+Ranges (2026-12-12, the build's two-way check, docs/STRUCTURES.md): a ramp running beside a
+borne road at its height must be borne by the same file, so the ranges stop where one does
+(w322962944, w839972873 by w929579737; w1034687989 by w497579295; w329394287 by w237731428
+from 212 m to its join at 302.7 m). Those stretches keep the build's 12 m. `crosses` lists the
+two deck ways that pass through the strips at another height (w50690291, w1212176124).

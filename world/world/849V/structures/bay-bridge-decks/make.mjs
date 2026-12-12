@@ -40,6 +40,7 @@ const alongTo = (key, other) => {
   }
   throw new Error(`${key} shares no node with ${other}`);
 };
+const lengthOf = (key) => lineOf(key).slice(1).reduce((n, q, k) => n + Math.hypot(q[0] - lineOf(key)[k][0], q[1] - lineOf(key)[k][1]), 0);
 const way = (key, s) => ({ key, line_digest: lineDigest(lineOf(key)), ...(s ? { s } : {}) });
 
 // The records (NBI 2025, CA25.txt; item 8 structure number, item 51 roadway width curb to curb, item 52 deck
@@ -71,15 +72,17 @@ const body = {
     roadway("west-lower", [way("w661905446"), way("w179235221")], WEST, `inferred: the lower level of ${NBI["34 0003"]}, half its roadway; w179235221 its 9 m on to the island's viaduct (${NBI["34 0004F"]})`),
     roadway("ybi-west-upper", [way("w23874736")], WEST, `measured: ${NBI["34 0004F"]}: the record's roadway width, the westbound upper road from the tunnel`),
     roadway("ybi-west-lower", [way("w52721870")], WEST, `inferred: ${NBI["34 0004F"]}: the eastbound lower road under it into the tunnel, as wide (the tunnel's own 17.7 m, yb-tunnel)`),
-    roadway("ybi-east-upper", [way("w497579295")], WEST, `measured: ${NBI["34 0004G"]}: the record's roadway width, the westbound road into the tunnel`),
+    roadway("ybi-east-upper", [way("w497579295", [36, round(lengthOf("w497579295"))])], WEST, `measured: ${NBI["34 0004G"]}: the record's roadway width, the westbound road into the tunnel; from 36 m (the ramp w1034687989 runs beside it at its height before)`),
     roadway("ybi-east-lower", [way("w52527662")], WEST, `inferred: ${NBI["34 0004G"]}: the eastbound lower road out of the tunnel under it, as wide (the tunnel's own 17.7 m)`),
     roadway("east-westbound", [way("w236348361"), way("w236348360")], EAST, `inferred: the westbound deck of ${NBI["34 0006"]}; one deck is half its roadway`),
-    roadway("east-westbound-island", [way("w929579737")], EAST, `inferred: the westbound deck of ${NBI["34 0006"]} over the island to the viaduct (the record starts at the tunnel's east portal), half its roadway`),
-    roadway("east-eastbound", [way("w237731428", [38, RAMP])], EAST, `inferred: the eastbound deck of ${NBI["34 0006"]}, half its roadway; from its first drawn station to the on-ramp w329394287`),
-    roadway("east-eastbound-on", [way("w237731428", [RAMP, round(lineOf("w237731428").slice(1).reduce((n, q, k) => n + Math.hypot(q[0] - lineOf("w237731428")[k][0], q[1] - lineOf("w237731428")[k][1]), 0))])], EAST, `inferred: the eastbound deck of ${NBI["34 0006"]}, half its roadway; from the on-ramp w329394287 on`),
+    roadway("east-westbound-island", [way("w929579737", [56, 338])], EAST, `inferred: the westbound deck of ${NBI["34 0006"]} over the island (the record starts at the tunnel's east portal), half its roadway; between its two ramps (w322962944 beside it at its height to 54 m, w839972873 from 340 m)`),
+    roadway("east-eastbound", [way("w237731428", [38, 210])], EAST, `inferred: the eastbound deck of ${NBI["34 0006"]}, half its roadway; from its first drawn station to where the on-ramp w329394287 comes beside it at its height (212 m)`),
+    roadway("east-eastbound-on", [way("w237731428", [RAMP, round(lengthOf("w237731428"))])], EAST, `inferred: the eastbound deck of ${NBI["34 0006"]}, half its roadway; from the on-ramp w329394287's join on`),
   ],
   frame: { roadway: "west-upper", offset_m: 0, ev: "plain: the upper road's line (no parts read it)" },
-  crosses: [], panels: {}, parts: [],
+  // Deck ways the build draws through the roadways' strips at another height: the lower approach under the
+  // upper deck's west end (w50690291), the lower road east of the tunnel under the island's westbound decks (w1212176124).
+  crosses: ["w1212176124", "w50690291"], panels: {}, parts: [],
 };
 writeFileSync(join(HERE, "structure.json"), `${JSON.stringify(body, null, 1)}\n`);
 console.log(`wrote structure.json: ${body.roadways.length} roadways; w237731428 split at ${RAMP} m`);
