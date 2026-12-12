@@ -271,6 +271,25 @@ for i, r in enumerate(rows[w]):
 R[w] = st
 
 
+# ---- the lower road straight on from w52527662's end, w1212176124 (2026-12-11, tunnel round 3): covered by the upper
+# deck (w497579295, w929579737; the build: hidden at 63 of its 64 stations, so not drawn without a profile) to the east
+# viaduct (w237731428). Nothing of it seen on its line (road.py: no class 2 within 3 m from s16 on). The same rule as
+# w52527662 carried on along the route (the owner, 2026-12-09: hidden lower-deck heights from this script): the upper
+# road over it less d, d straight from HAER's 6.32 m at the east portal through Dameron's 7.81 m at Bent 48 (163 m on),
+# the line continued past Bent 48 to the way's end (171.5 m from the portal). The upper road over it: the deck over
+# the line (class 17) from s12, before that the survey's class 2 (the upper road in its rock cut, as w52527662's).
+w = "w1212176124"
+L662 = ways["w52527662"]["length_m"]
+t12 = top(w, ground_from=0.0)
+st = []
+for i, r in enumerate(rows[w]):
+    c = L662 + r["s"]
+    d = HAER_BORE + (BENT48 - HAER_BORE) * c / BENT48_P
+    what = "the deck over it (the survey's class 17)" if "top" in r else "the upper road over it (the survey's class 2 in its rock cut)"
+    st.append([r["s"], t12[i] - d, "guess", f"covered by the upper road, nothing of it seen on its line: {what} ({t12[i]:.2f}) less {d:.2f}, w52527662's depth carried on, {c:.1f} m from the east portal: straight from {HAER_BORE} m at the portal (HAER sheet 20) through {BENT48} m at Bent 48 about {BENT48_P:.0f} m on (Dameron et al. 2015; its place inferred, +-20 m){', the line continued past it' if c > BENT48_P else ''}"])
+R[w] = st
+
+
 # ---- the TI exit, w1034687989: covered by the upper road (w497579295, w929579737, w839972873 on layer 3) to s~90,
 # then out from under it. Measured where the survey's ground is seen on its own line (road.py); before that straight
 # from w52527662's end. The deck the derive step reads over it (57.5-59.9 m) is the upper road's, 7-8 m higher.
@@ -309,6 +328,7 @@ SRC = {
     "w179235237": [],
     "w1034687989": [],
     "w52527662": ["HAER CA-32 sheet 20: 6.32 m in the tunnel (scaled).", "Dameron et al. 2015 (YBITS plan and elevation): at Bent 48 eastbound 51.339 m, westbound 59.152 m, 7.81 m apart; Bent 48 about 163 m east of the portal (world-test-plan/research-east-portal, inferred)."],
+    "w1212176124": ["Tunnel round 3, 2026-12-11: w52527662's rule carried on along the route (the owner's ruling of 2026-12-09: hidden lower-deck heights from this script, committed as profiles).", "HAER CA-32 sheet 20: 6.32 m in the tunnel (scaled).", "Dameron et al. 2015 (YBITS plan and elevation): at Bent 48 eastbound 51.339 m, westbound 59.152 m, 7.81 m apart; Bent 48 about 163 m east of the portal (world-test-plan/research-east-portal, inferred)."],
 }
 summary = {}
 for w, st in R.items():
