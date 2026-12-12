@@ -111,7 +111,9 @@ def own_surface(way, rows, road=None):
 # deck is near, 836 ground returns at 51.76 under 300 deck returns at 59.96; and it hides a way beside a deck at one
 # height, a made-up test's case, no guard separating them), and a station read as two surfaces more than 4 m apart
 # being untrusted (1,870 right readings lost; these ways' strips hold the upper deck only). The lead's call.
-HELD = {
-    "w1034687989": "its s32-101.616 read the upper deck (w929579737, w497579295, w839972873; 58.1-59.96 m) as its own: 7.1-8.2 m over the profile (build s4b); its end s101.616 reads a 60 m surface no mapped upper deck is near (round 3): a reading question, filed by the lead",
-    "w179235237": "its s16-50 read the upper deck (w1343738800; 43.2-43.9 m) as its own: 8.7-9.0 m over the profile (build s4b); s4-14 read two levels (stacked, not trusted)",
-}
+# 2026-12-12 (Board msg_fd1f3e24, harness world/ti-ramp): both let in. The harness's hidden rule now also takes a
+# reading out of the way's reach from where it lies under a deck (its clearance and the deck's thickness under the
+# top, its class's grade on a deck since) as not its own, and on a way the map tags on the ground a lower ground-class
+# reading within reach as its own: w1034687989's s32-92 and w179235237's s16-50 are hidden, w1034687989's s94-101.616
+# read its own surface (51.60-51.76, the profile's measured stations agree), so the guard passes on the real readings.
+HELD = {}
