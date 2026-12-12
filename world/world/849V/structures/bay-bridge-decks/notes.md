@@ -13,7 +13,7 @@ Item 51 is the roadway width curb to curb, the drivable surface; item 52 the dec
 |---|---|---|---|---|---|
 | 34 0003 | west span crossing, 1936, 3140.5 m | 10 (5 a level) | 35.4 m | 17.7 m | w8921938 (upper), w661905446 + w179235221 (lower) |
 | 34 0004F | island west viaduct, 1936, 80 m | 5 | 17.7 m | 17.7 m | w23874736 (upper), w52721870 (lower) |
-| 34 0004G | island east viaduct, 2007, 106.3 m | 5 | 17.7 m | 17.7 m | w497579295 from 36 m (upper), w52527662 (lower) |
+| 34 0004G | island east viaduct, 2007, 106.3 m | 5 | 17.7 m | 17.7 m | w497579295 36 to 80 m (upper), w52527662 from 2 m (lower): their last 1.2 m and first 2 m at the tunnel's east face stay at class width (at 17.7 m the slab stood under the hill beside the face) |
 | 34 0006 | east span, 2013, 3512.3 m | 10 (5 a deck) | 48.0 m | 24.0 m | w236348361 + w236348360, w929579737 56-338 m (westbound); w237731428 38-210 m and from 302.7 m (eastbound) |
 
 Matched by hand: the record's point (items 16, 17) at the way's end, its length against the
