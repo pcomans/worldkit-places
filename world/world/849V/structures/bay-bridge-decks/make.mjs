@@ -80,9 +80,9 @@ const body = {
     roadway("east-eastbound-on", [way("w237731428", [RAMP, round(lengthOf("w237731428"))])], EAST, `inferred: the eastbound deck of ${NBI["34 0006"]}, half its roadway; from the on-ramp w329394287's join on`),
   ],
   frame: { roadway: "west-upper", offset_m: 0, ev: "plain: the upper road's line (no parts read it)" },
-  // Deck ways the build draws through the roadways' strips at another height: the lower approach under the
-  // upper deck's west end (w50690291), the lower road east of the tunnel under the island's westbound decks (w1212176124).
-  crosses: ["w1212176124", "w50690291"], panels: {}, parts: [],
+  // A deck way the build draws through the roadways' strips at another height: the lower approach under the
+  // upper deck's west end (w50690291).
+  crosses: ["w50690291"], panels: {}, parts: [],
 };
 writeFileSync(join(HERE, "structure.json"), `${JSON.stringify(body, null, 1)}\n`);
 console.log(`wrote structure.json: ${body.roadways.length} roadways; w237731428 split at ${RAMP} m`);
