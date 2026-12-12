@@ -1,0 +1,251 @@
+{
+ "format": "world-harness/structure",
+ "version": 1,
+ "id": "bay-bridge-decks",
+ "note": "The Bay Bridge's road decks at their real widths, from the US National Bridge Inventory's roadway widths (curb to curb): the west span's two stacked levels and the island's viaducts 17.7 m each, the east span's two side-by-side decks 24 m each. Roadways only: the heights are the build's plan; the tunnel is yb-tunnel's. Ways without a record (the approaches on land, the ramps) keep the build's own width.",
+ "written": {
+  "model": "claude-opus-5-5",
+  "date": "2026-12-12",
+  "description": "FHWA National Bridge Inventory 2025, California (CA25.txt, SHA-256 6f9cf692...b465f5, fetched 2026-11-27): records 34 0003, 34 0004F, 34 0004G, 34 0006, matched to the map's ways by position, length and lane count; the map's ways (bridge:name San Francisco-Oakland Bay Bridge, lanes=5 each). See notes.md."
+ },
+ "made_by": {
+  "script": "make.mjs",
+  "sha256": "70bae16a0a0088fef5c8d2ad3728012f3a6f554ac686b86fc7d7f7f4dc58a320"
+ },
+ "roadways": [
+  {
+   "id": "west-upper",
+   "ways": [
+    {
+     "key": "w8921938",
+     "line_digest": "sha256:30e9640f52eb750770f68252410d75a1"
+    }
+   ],
+   "width_m": 17.7,
+   "u_m": 0,
+   "thickness_m": 1,
+   "clearance_m": 4.88,
+   "colour": "#5c6070",
+   "ev": "inferred: the upper level of 34 0003, the west span crossing (1936, 3140.5 m, 10 lanes on its two levels): roadway 35.4 m, deck 38.2 m; one level is half its roadway (the record's 10 lanes are 5 a level, as the map's lanes=5)",
+   "ev_by": {
+    "u_m": "plain: on the map's line, as the build draws a deck",
+    "thickness_m": "plain: the build's own deck slab's 1 m (decks.mjs DECK_THICKNESS_M), unchanged",
+    "clearance_m": "seen: the design's 16 ft (4.88 m) headroom, published for the bridge's decks (as yb-tunnel's); read and listed only"
+   }
+  },
+  {
+   "id": "west-lower",
+   "ways": [
+    {
+     "key": "w661905446",
+     "line_digest": "sha256:b79778c85821fc81f3952898ea073963"
+    },
+    {
+     "key": "w179235221",
+     "line_digest": "sha256:2f2d1516e8120c70ad643dcfe4902eee"
+    }
+   ],
+   "width_m": 17.7,
+   "u_m": 3.45,
+   "thickness_m": 1,
+   "clearance_m": 4.88,
+   "colour": "#5c6070",
+   "ev": "inferred: the lower level of 34 0003, the west span crossing (1936, 3140.5 m, 10 lanes on its two levels): roadway 35.4 m, deck 38.2 m, half its roadway; w179235221 its 9 m on to the island's viaduct (34 0004F, the island's west viaduct (1936, 80 m, 5 lanes): roadway 17.7 m, deck 19.4 m)",
+   "ev_by": {
+    "u_m": "measured: under the upper deck's line, which lies 3.44 to 3.46 m beside this lower way's map line (left positive, 631 points every 5 m, the median taken); the decks stack (the photos; yb-tunnel's lower u_m 3.3)",
+    "thickness_m": "plain: the build's own deck slab's 1 m (decks.mjs DECK_THICKNESS_M), unchanged",
+    "clearance_m": "seen: the design's 16 ft (4.88 m) headroom, published for the bridge's decks (as yb-tunnel's); read and listed only"
+   }
+  },
+  {
+   "id": "ybi-west-upper",
+   "ways": [
+    {
+     "key": "w23874736",
+     "line_digest": "sha256:c6a59bd9a058976f4956b86731a6f018"
+    }
+   ],
+   "width_m": 17.7,
+   "u_m": 0,
+   "thickness_m": 1,
+   "clearance_m": 4.88,
+   "colour": "#5c6070",
+   "ev": "measured: 34 0004F, the island's west viaduct (1936, 80 m, 5 lanes): roadway 17.7 m, deck 19.4 m: the record's roadway width, the westbound upper road from the tunnel",
+   "ev_by": {
+    "u_m": "plain: on the map's line, as the build draws a deck",
+    "thickness_m": "plain: the build's own deck slab's 1 m (decks.mjs DECK_THICKNESS_M), unchanged",
+    "clearance_m": "seen: the design's 16 ft (4.88 m) headroom, published for the bridge's decks (as yb-tunnel's); read and listed only"
+   }
+  },
+  {
+   "id": "ybi-west-lower",
+   "ways": [
+    {
+     "key": "w52721870",
+     "line_digest": "sha256:a02a11660af02e61eb28a943917dde5c"
+    }
+   ],
+   "width_m": 17.7,
+   "u_m": 3.3,
+   "thickness_m": 1,
+   "clearance_m": 4.88,
+   "colour": "#5c6070",
+   "ev": "inferred: 34 0004F, the island's west viaduct (1936, 80 m, 5 lanes): roadway 17.7 m, deck 19.4 m: the eastbound lower road under it into the tunnel, as wide (the tunnel's own 17.7 m, yb-tunnel)",
+   "ev_by": {
+    "u_m": "measured: under the upper deck's line, which lies 3.21 to 3.42 m beside this lower way's map line (left positive, 24 points every 5 m, the median taken); the decks stack (the photos; yb-tunnel's lower u_m 3.3)",
+    "thickness_m": "plain: the build's own deck slab's 1 m (decks.mjs DECK_THICKNESS_M), unchanged",
+    "clearance_m": "seen: the design's 16 ft (4.88 m) headroom, published for the bridge's decks (as yb-tunnel's); read and listed only"
+   }
+  },
+  {
+   "id": "ybi-east-upper",
+   "ways": [
+    {
+     "key": "w497579295",
+     "line_digest": "sha256:a0357d6d9c7dac7cd63f170a68039f0b",
+     "s": [
+      36,
+      81.223
+     ]
+    }
+   ],
+   "width_m": 17.7,
+   "u_m": 0,
+   "thickness_m": 1,
+   "clearance_m": 4.88,
+   "colour": "#5c6070",
+   "ev": "measured: 34 0004G, the island's east viaduct (2007, 106.3 m, 5 lanes): roadway 17.7 m, deck 24 m: the record's roadway width, the westbound road into the tunnel; from 36 m (the ramp w1034687989 runs beside it at its height before)",
+   "ev_by": {
+    "u_m": "plain: on the map's line, as the build draws a deck",
+    "thickness_m": "plain: the build's own deck slab's 1 m (decks.mjs DECK_THICKNESS_M), unchanged",
+    "clearance_m": "seen: the design's 16 ft (4.88 m) headroom, published for the bridge's decks (as yb-tunnel's); read and listed only"
+   }
+  },
+  {
+   "id": "ybi-east-lower",
+   "ways": [
+    {
+     "key": "w52527662",
+     "line_digest": "sha256:d3570562f79a596174a907e34e23881c"
+    }
+   ],
+   "width_m": 17.7,
+   "u_m": 3.35,
+   "thickness_m": 1,
+   "clearance_m": 4.88,
+   "colour": "#5c6070",
+   "ev": "inferred: 34 0004G, the island's east viaduct (2007, 106.3 m, 5 lanes): roadway 17.7 m, deck 24 m: the eastbound lower road out of the tunnel under it, as wide (the tunnel's own 17.7 m)",
+   "ev_by": {
+    "u_m": "measured: under the upper deck's line, which lies 3.34 to 3.4 m beside this lower way's map line (left positive, 10 points every 5 m, the median taken); the decks stack (the photos; yb-tunnel's lower u_m 3.3)",
+    "thickness_m": "plain: the build's own deck slab's 1 m (decks.mjs DECK_THICKNESS_M), unchanged",
+    "clearance_m": "seen: the design's 16 ft (4.88 m) headroom, published for the bridge's decks (as yb-tunnel's); read and listed only"
+   }
+  },
+  {
+   "id": "east-westbound",
+   "ways": [
+    {
+     "key": "w236348361",
+     "line_digest": "sha256:cb4d5ed962b07b566c1c15137ab7e64c"
+    },
+    {
+     "key": "w236348360",
+     "line_digest": "sha256:aa6316f16c262066a04c9303cd22df65"
+    }
+   ],
+   "width_m": 24,
+   "u_m": 0,
+   "thickness_m": 1,
+   "clearance_m": 4.88,
+   "colour": "#5c6070",
+   "ev": "inferred: the westbound deck of 34 0006, the east span (2013, 3512.3 m, 10 lanes on its two side-by-side decks): roadway 48 m, deck 50.2 m; one deck is half its roadway",
+   "ev_by": {
+    "u_m": "plain: on the map's line, as the build draws a deck",
+    "thickness_m": "plain: the build's own deck slab's 1 m (decks.mjs DECK_THICKNESS_M), unchanged",
+    "clearance_m": "seen: the design's 16 ft (4.88 m) headroom, published for the bridge's decks (as yb-tunnel's); read and listed only"
+   }
+  },
+  {
+   "id": "east-westbound-island",
+   "ways": [
+    {
+     "key": "w929579737",
+     "line_digest": "sha256:9e0011a0fe89bad1c379781da3598694",
+     "s": [
+      56,
+      338
+     ]
+    }
+   ],
+   "width_m": 24,
+   "u_m": 0,
+   "thickness_m": 1,
+   "clearance_m": 4.88,
+   "colour": "#5c6070",
+   "ev": "inferred: the westbound deck of 34 0006, the east span (2013, 3512.3 m, 10 lanes on its two side-by-side decks): roadway 48 m, deck 50.2 m over the island (the record starts at the tunnel's east portal), half its roadway; between its two ramps (w322962944 beside it at its height to 54 m, w839972873 from 340 m)",
+   "ev_by": {
+    "u_m": "plain: on the map's line, as the build draws a deck",
+    "thickness_m": "plain: the build's own deck slab's 1 m (decks.mjs DECK_THICKNESS_M), unchanged",
+    "clearance_m": "seen: the design's 16 ft (4.88 m) headroom, published for the bridge's decks (as yb-tunnel's); read and listed only"
+   }
+  },
+  {
+   "id": "east-eastbound",
+   "ways": [
+    {
+     "key": "w237731428",
+     "line_digest": "sha256:a6e854a7bfdfa84e8b1a74256cb01a98",
+     "s": [
+      38,
+      210
+     ]
+    }
+   ],
+   "width_m": 24,
+   "u_m": 0,
+   "thickness_m": 1,
+   "clearance_m": 4.88,
+   "colour": "#5c6070",
+   "ev": "inferred: the eastbound deck of 34 0006, the east span (2013, 3512.3 m, 10 lanes on its two side-by-side decks): roadway 48 m, deck 50.2 m, half its roadway; from its first drawn station to where the on-ramp w329394287 comes beside it at its height (212 m)",
+   "ev_by": {
+    "u_m": "plain: on the map's line, as the build draws a deck",
+    "thickness_m": "plain: the build's own deck slab's 1 m (decks.mjs DECK_THICKNESS_M), unchanged",
+    "clearance_m": "seen: the design's 16 ft (4.88 m) headroom, published for the bridge's decks (as yb-tunnel's); read and listed only"
+   }
+  },
+  {
+   "id": "east-eastbound-on",
+   "ways": [
+    {
+     "key": "w237731428",
+     "line_digest": "sha256:a6e854a7bfdfa84e8b1a74256cb01a98",
+     "s": [
+      302.681,
+      3481.326
+     ]
+    }
+   ],
+   "width_m": 24,
+   "u_m": 0,
+   "thickness_m": 1,
+   "clearance_m": 4.88,
+   "colour": "#5c6070",
+   "ev": "inferred: the eastbound deck of 34 0006, the east span (2013, 3512.3 m, 10 lanes on its two side-by-side decks): roadway 48 m, deck 50.2 m, half its roadway; from the on-ramp w329394287's join on",
+   "ev_by": {
+    "u_m": "plain: on the map's line, as the build draws a deck",
+    "thickness_m": "plain: the build's own deck slab's 1 m (decks.mjs DECK_THICKNESS_M), unchanged",
+    "clearance_m": "seen: the design's 16 ft (4.88 m) headroom, published for the bridge's decks (as yb-tunnel's); read and listed only"
+   }
+  }
+ ],
+ "frame": {
+  "roadway": "west-upper",
+  "offset_m": 0,
+  "ev": "plain: the upper road's line (no parts read it)"
+ },
+ "crosses": [
+  "w50690291"
+ ],
+ "panels": {},
+ "parts": []
+}
