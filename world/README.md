@@ -2,14 +2,15 @@
 
 The first joined place: downtown San Francisco, Treasure Island and Yerba
 Buena Island in one world (the owner, 2026-12-03 and 2026-12-04: one world,
-id `world`, name "World"). Written by hand from the two places in this
-repository at f3aba8b; the water design's piece P6
+id `world`, name "World"). Written by hand from the two places this
+repository held at f3aba8b (history: both deleted on 2026-12-12, the owner;
+`world` is the one place); the water design's piece P6
 (`world-harness-data/water-design/DESIGN.md` section 8).
 
-- `place.json`: three `areas`. `downtown` is `sf-transit-center`'s
-  `clip_polygon` as it is (with the Ferry Building rows);
-  `treasure-island` and `yerba-buena-island` are `ti-ybi-areas`'s areas as
-  they are. Origin: Treasure Island's (-122.3708, 37.8237), the tree's
+- `place.json`: three `areas`. `downtown` is the old downtown place's
+  `clip_polygon` as it was (with the Ferry Building rows);
+  `treasure-island` and `yerba-buena-island` are the old island place's
+  areas as they were. Origin: Treasure Island's (-122.3708, 37.8237), the tree's
   (world/frame.json; its piece holds [lon, lat] since projection ticket 1,
   but a tree's decks files still hold plan metres from its origin, so the
   harness keeps the check). `water_level_m` -1.07 and
