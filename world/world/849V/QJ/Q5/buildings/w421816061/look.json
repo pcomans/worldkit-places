@@ -9,7 +9,15 @@
   "model": "moonshotai/kimi-k3.1-pro",
   "date": "2026-12-10",
   "catalogue": "1.3",
-  "run_record": "sha256:bcfa956f0bed97c501572b3fc32083374847b19ba808854417df66fe722b3948"
+  "run_record": "sha256:bcfa956f0bed97c501572b3fc32083374847b19ba808854417df66fe722b3948",
+  "migrations": [
+   {
+    "from": "1.3",
+    "to": "1.4",
+    "by": "catalogue-1.3-to-1.4",
+    "date": "2026-12-13"
+   }
+  ]
  },
  "fit": {
   "outline": {
@@ -262,6 +270,30 @@
      "pick": [
       "light_grey"
      ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ],
+     "migrated": {
+      "by": "catalogue-1.3-to-1.4",
+      "marks": {
+       "pick": "not_asked"
+      },
+      "was": {}
+     }
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ],
+     "migrated": {
+      "by": "catalogue-1.3-to-1.4",
+      "marks": {
+       "pick": "not_asked"
+      },
+      "was": {}
+     }
     },
     "projections": {
      "pick": [

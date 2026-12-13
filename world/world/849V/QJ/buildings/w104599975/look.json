@@ -9,7 +9,15 @@
   "model": "gpt-6",
   "date": "2026-12-13",
   "catalogue": "1.3",
-  "run_record": "sha256:d12da2ade944c629df54715b0f8f91123d6b6d0616b992e3470c82a7824d1af2"
+  "run_record": "sha256:d12da2ade944c629df54715b0f8f91123d6b6d0616b992e3470c82a7824d1af2",
+  "migrations": [
+   {
+    "from": "1.3",
+    "to": "1.4",
+    "by": "catalogue-1.3-to-1.4",
+    "date": "2026-12-13"
+   }
+  ]
  },
  "fit": {
   "outline": {
@@ -164,6 +172,30 @@
      "pick": [
       "terracotta_orange"
      ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ],
+     "migrated": {
+      "by": "catalogue-1.3-to-1.4",
+      "marks": {
+       "pick": "not_asked"
+      },
+      "was": {}
+     }
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ],
+     "migrated": {
+      "by": "catalogue-1.3-to-1.4",
+      "marks": {
+       "pick": "not_asked"
+      },
+      "was": {}
+     }
     },
     "projections": {
      "pick": [
