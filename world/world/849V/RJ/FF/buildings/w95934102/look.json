@@ -1,0 +1,223 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w95934102",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "gpt-6",
+  "date": "2026-12-13",
+  "catalogue": "1.4",
+  "run_record": "sha256:e086cce29a656ebdd05d084f7d6e00e326aee81cc91b009b71261960389bad7c"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    12.57,
+    4.831,
+    6.969,
+    7.161,
+    7.332,
+    8.479,
+    7.247,
+    7.129,
+    7.592,
+    8.524,
+    7.487,
+    7.46,
+    7.793,
+    3.936,
+    11.542,
+    47.524
+   ],
+   "turns_deg": [
+    90.168,
+    89.857,
+    -89.864,
+    89.909,
+    90.113,
+    -90.153,
+    -89.815,
+    89.798,
+    90.148,
+    -90.201,
+    -89.698,
+    89.706,
+    90.234,
+    -90.114,
+    90.126,
+    89.787
+   ],
+   "e0_bearing_deg": 153.101
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e0",
+  "e5",
+  "e14"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "plain_utilitarian"
+     ],
+     "better_option": "A simple two-storey row of attached dwellings with horizontal siding and no bay windows."
+    },
+    "base_height": {
+     "pick": [
+      "no_distinct_base"
+     ]
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "cream"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ],
+     "better_option": "Windows have a pair of sliding panes side by side."
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "blank_wall",
+      "ordinary_windows"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "recessed"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "pitched_roof"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "equipment"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "shingle"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "mid_grey"
+     ],
+     "better_option": "The shingle fields are a muted reddish brown."
+    },
+    "roof_shape": {
+     "pick": [
+      "complex"
+     ],
+     "better_option": "One long gable spans the row with three lower cross gables projecting toward the street."
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "canopy",
+      "fascia_sign"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: r328-s1.jpg, r328-s2.jpg, r328-s3.jpg. A cream row of homes has blank gable ends and paired windows between lower roofed entries."
+  }
+ ]
+}
