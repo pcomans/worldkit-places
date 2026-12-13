@@ -207,14 +207,20 @@
     },
     "roof_shape": {
      "pick": [
-      "cannot_tell"
+      "flat"
      ],
      "migrated": {
       "by": "catalogue-1.3-to-1.4",
       "marks": {
-       "pick": "not_asked"
+       "pick": "asked"
       },
-      "was": {}
+      "was": {},
+      "from": "aerial.jpg",
+      "quote": "A brown stepped deck occupies the recess beside a bank of dark roof panels.",
+      "asked": {
+       "model": "gpt-6",
+       "date": "2026-12-13"
+      }
      }
     },
     "ridge_axis": {
@@ -224,9 +230,15 @@
      "migrated": {
       "by": "catalogue-1.3-to-1.4",
       "marks": {
-       "pick": "not_asked"
+       "pick": "asked"
       },
-      "was": {}
+      "was": {},
+      "from": "aerial.jpg",
+      "quote": "The darker strip and panel edges show no meeting slopes.",
+      "asked": {
+       "model": "gpt-6",
+       "date": "2026-12-13"
+      }
      }
     },
     "projections": {

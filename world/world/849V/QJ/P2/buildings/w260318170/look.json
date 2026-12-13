@@ -169,14 +169,20 @@
     },
     "roof_shape": {
      "pick": [
-      "cannot_tell"
+      "flat"
      ],
      "migrated": {
       "by": "catalogue-1.3-to-1.4",
       "marks": {
-       "pick": "not_asked"
+       "pick": "asked"
       },
-      "was": {}
+      "was": {},
+      "from": "aerial.jpg",
+      "quote": "A narrow grey deck has open surface around several rectangular openings and groups of fans.",
+      "asked": {
+       "model": "gpt-6",
+       "date": "2026-12-13"
+      }
      }
     },
     "ridge_axis": {
@@ -186,9 +192,15 @@
      "migrated": {
       "by": "catalogue-1.3-to-1.4",
       "marks": {
-       "pick": "not_asked"
+       "pick": "asked"
       },
-      "was": {}
+      "was": {},
+      "from": "aerial.jpg",
+      "quote": "No visible change of slope runs along the openings.",
+      "asked": {
+       "model": "gpt-6",
+       "date": "2026-12-13"
+      }
      }
     },
     "projections": {

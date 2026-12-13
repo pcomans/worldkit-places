@@ -201,14 +201,20 @@
     },
     "roof_shape": {
      "pick": [
-      "cannot_tell"
+      "flat"
      ],
      "migrated": {
       "by": "catalogue-1.3-to-1.4",
       "marks": {
-       "pick": "not_asked"
+       "pick": "asked"
       },
-      "was": {}
+      "was": {},
+      "from": "aerial.jpg",
+      "quote": "The tan deck passes from sunlight into shadow around a rectangular light and an edge recess.",
+      "asked": {
+       "model": "gpt-6",
+       "date": "2026-12-13"
+      }
      }
     },
     "ridge_axis": {
@@ -218,9 +224,15 @@
      "migrated": {
       "by": "catalogue-1.3-to-1.4",
       "marks": {
-       "pick": "not_asked"
+       "pick": "asked"
       },
-      "was": {}
+      "was": {},
+      "from": "aerial.jpg",
+      "quote": "The diagonal shadow cuts across a continuous surface with no ridge.",
+      "asked": {
+       "model": "gpt-6",
+       "date": "2026-12-13"
+      }
      }
     },
     "projections": {

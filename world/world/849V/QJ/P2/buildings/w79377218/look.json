@@ -176,14 +176,20 @@
     },
     "roof_shape": {
      "pick": [
-      "cannot_tell"
+      "flat"
      ],
      "migrated": {
       "by": "catalogue-1.3-to-1.4",
       "marks": {
-       "pick": "not_asked"
+       "pick": "asked"
       },
-      "was": {}
+      "was": {},
+      "from": "aerial.jpg",
+      "quote": "A broad white deck surrounds separate small skylights and a stepped equipment area.",
+      "asked": {
+       "model": "gpt-6",
+       "date": "2026-12-13"
+      }
      }
     },
     "ridge_axis": {
@@ -193,9 +199,15 @@
      "migrated": {
       "by": "catalogue-1.3-to-1.4",
       "marks": {
-       "pick": "not_asked"
+       "pick": "asked"
       },
-      "was": {}
+      "was": {},
+      "from": "aerial.jpg",
+      "quote": "The small pyramid by the equipment projects above the main surface without a shared ridge.",
+      "asked": {
+       "model": "gpt-6",
+       "date": "2026-12-13"
+      }
      }
     },
     "projections": {
