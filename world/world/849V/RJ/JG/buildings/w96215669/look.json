@@ -1,0 +1,231 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w96215669",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "gpt-6",
+  "date": "2026-12-13",
+  "catalogue": "1.4",
+  "run_record": "sha256:8151313902ceabb1744a4e2cb2b9e99cf87fb3b9391baa87ef791d0ee8ab3ece"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    14.361,
+    1.259,
+    14.546,
+    1.143,
+    15.096,
+    10.936,
+    3.595,
+    7.549,
+    3.132,
+    1.669,
+    3.964,
+    6.811,
+    4.327,
+    1.886,
+    3.494,
+    7.09,
+    3.958,
+    10.872
+   ],
+   "turns_deg": [
+    89.968,
+    90.751,
+    -90.759,
+    -90.951,
+    90.969,
+    90.125,
+    89.619,
+    0.216,
+    -0.085,
+    -88.22,
+    88.063,
+    0.295,
+    -0.05,
+    90.719,
+    -90.51,
+    -0.225,
+    0.075,
+    90
+   ],
+   "e0_bearing_deg": 106.984
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e6",
+  "e7",
+  "e8",
+  "e10",
+  "e11",
+  "e12",
+  "e14",
+  "e15",
+  "e16"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "plain_utilitarian"
+     ],
+     "better_option": "A simple two-storey row of dwellings has a slight upper-floor overhang and no projecting window bays."
+    },
+    "base_height": {
+     "pick": [
+      "no_distinct_base"
+     ]
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "light_grey"
+      ],
+      "better_option": "The pale siding has a distinct muted blue cast."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "wide"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ],
+     "better_option": "A vertical centre bar separates two sliding panes."
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "flush"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "pitched_roof"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "equipment"
+     ],
+     "better_option": "Small vent pipes and a dish appear above the eaves."
+    },
+    "roof_material": {
+     "pick": [
+      "shingle"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "light_grey"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "gabled"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "long_axis"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "none"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: r381-s1.jpg, r381-s2.jpg, r381-s3.jpg. A blue-grey two-storey row has white-trimmed sliding windows and dark doors under a shallow overhang."
+  }
+ ]
+}

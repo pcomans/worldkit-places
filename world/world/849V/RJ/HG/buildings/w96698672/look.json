@@ -1,0 +1,229 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w96698672",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "gpt-6",
+  "date": "2026-12-13",
+  "catalogue": "1.4",
+  "run_record": "sha256:d5fb8161ae5d4777edba2d081f04d8c180ba9025690206ebf1c093722ed0fc55"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    10.945,
+    14.286,
+    1.243,
+    14.483,
+    1.128,
+    15.035,
+    10.956,
+    4.273,
+    5.786,
+    4.263,
+    1.647,
+    3.973,
+    7.288,
+    3.833,
+    1.856,
+    3.467,
+    6.416,
+    4.545
+   ],
+   "turns_deg": [
+    90.93,
+    89.84,
+    88.952,
+    -88.893,
+    -90.069,
+    89.758,
+    90.31,
+    89.696,
+    -0.155,
+    0.079,
+    -90.155,
+    90.594,
+    -0.655,
+    0.948,
+    89.017,
+    -89.196,
+    0.012,
+    -1.014
+   ],
+   "e0_bearing_deg": 120.602
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e7",
+  "e8",
+  "e9",
+  "e11",
+  "e12",
+  "e13",
+  "e15",
+  "e16",
+  "e17"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "plain_utilitarian"
+     ],
+     "better_option": "A simple two-storey row of attached dwellings with horizontal siding and no bay windows."
+    },
+    "base_height": {
+     "pick": [
+      "no_distinct_base"
+     ]
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "light_grey"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "wide"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ],
+     "better_option": "Windows have a pair of sliding panes side by side."
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "flush"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "overhanging_eave"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "equipment"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "shingle"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "tan"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "gabled"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "long_axis"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "none"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: r453-s1.jpg, r453-s2.jpg, r453-s3.jpg. Blue-grey horizontal siding surrounds paired windows and dark blue doors under shallow eaves."
+  }
+ ]
+}
