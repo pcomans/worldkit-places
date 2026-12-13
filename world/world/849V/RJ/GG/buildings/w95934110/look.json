@@ -1,0 +1,217 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w95934110",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "gpt-6",
+  "date": "2026-12-13",
+  "catalogue": "1.4",
+  "run_record": "sha256:f5daa8bdd31be295f4d600fb8ed6db93901ca01ef13ff1d9c50eabea6e77def5"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    11.386,
+    5.663,
+    10.177,
+    5.472,
+    11.215,
+    13.798,
+    3.998,
+    3.091,
+    25.32,
+    3.92,
+    3.454,
+    13.169
+   ],
+   "turns_deg": [
+    90.206,
+    89.799,
+    -89.756,
+    -90.173,
+    90.162,
+    89.774,
+    90.208,
+    -90.055,
+    90.042,
+    89.779,
+    -89.701,
+    89.716
+   ],
+   "e0_bearing_deg": 153.75
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e0",
+  "e4",
+  "e8"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "plain_utilitarian"
+     ],
+     "better_option": "The simple residential block places a floor of dwellings over garage bays."
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "beige"
+      ],
+      "better_option": "The light plaster between the doors has a peach tint."
+     },
+     "body": {
+      "pick": [
+       "white"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "wide"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ],
+     "better_option": "Two sliding panes meet at a vertical centre bar."
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "vehicle_entry",
+      "blank_wall"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "flush"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "pitched_roof"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "equipment"
+     ],
+     "better_option": "Two satellite dishes rise above the eaves."
+    },
+    "roof_material": {
+     "pick": [
+      "shingle"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "terracotta_orange"
+     ],
+     "better_option": "The roof has a muted reddish brown tone."
+    },
+    "roof_shape": {
+     "pick": [
+      "complex"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "balconies_recessed"
+     ],
+     "better_option": "An open stair also reaches the entrance beside the garage wing."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: r335-s1.jpg, r335-s2.jpg, r335-s3.jpg. A white two-storey block has salmon garage doors, small paired windows, an exterior stair and an inset balcony."
+  }
+ ]
+}

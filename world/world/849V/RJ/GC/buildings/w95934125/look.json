@@ -1,0 +1,241 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w95934125",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "gpt-6",
+  "date": "2026-12-13",
+  "catalogue": "1.4",
+  "run_record": "sha256:90aae80c85e98e8ae6f03fd6206bfeb55443f941d4e6081884cc54bd10cee7e4"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    15.771,
+    1.365,
+    14.73,
+    1.258,
+    16.606,
+    11.563,
+    4.791,
+    7.958,
+    7.358,
+    7.942,
+    3.482,
+    1.821,
+    4.843,
+    7.353,
+    7.557,
+    7.283,
+    3.443,
+    1.863,
+    4.579,
+    7.974,
+    7.41,
+    7.952,
+    3.665,
+    11.745
+   ],
+   "turns_deg": [
+    90.192,
+    89.54,
+    -89.557,
+    -90.217,
+    90.207,
+    89.809,
+    90.155,
+    -90.15,
+    90.187,
+    89.873,
+    -89.797,
+    -90.397,
+    90.312,
+    -90.182,
+    90.166,
+    89.827,
+    -89.745,
+    89.718,
+    -89.797,
+    -90.224,
+    90.271,
+    89.718,
+    -89.788,
+    89.88
+   ],
+   "e0_bearing_deg": 152.468
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e8",
+  "e14",
+  "e20"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "plain_utilitarian"
+     ],
+     "better_option": "A two-storey residential row stands behind three open single-storey carports."
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "cream"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "open_colonnade",
+      "vehicle_entry"
+     ],
+     "better_option": "Cars park beneath open roofs on slender posts in front of the doors."
+    },
+    "main_entrance": {
+     "pick": [
+      "canopy"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "pitched_roof"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "equipment"
+     ],
+     "better_option": "Short pipes and flues project through the shingles."
+    },
+    "roof_material": {
+     "pick": [
+      "shingle"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "terracotta_orange"
+     ],
+     "better_option": "The shingles are muted brown-red."
+    },
+    "roof_shape": {
+     "pick": [
+      "gabled"
+     ],
+     "better_option": "The long main gable has three lower carport gables facing the street at right angles."
+    },
+    "ridge_axis": {
+     "pick": [
+      "long_axis"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "canopy"
+     ],
+     "better_option": "The gabled carport roofs extend out over the driveways."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: r348-s1.jpg, r348-s2.jpg, r348-s3.jpg. A pale boarded row has a reddish brown shingle roof and three open gabled carports."
+  }
+ ]
+}

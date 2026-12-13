@@ -1,0 +1,243 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w95934116",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "gpt-6",
+  "date": "2026-12-13",
+  "catalogue": "1.4",
+  "run_record": "sha256:7165867fcfad819661a55f94d77870b9a36bf4615ff397de1031975c02438172"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    15.781,
+    1.37,
+    14.74,
+    1.258,
+    16.606,
+    11.576,
+    4.795,
+    7.966,
+    7.348,
+    7.944,
+    3.477,
+    1.814,
+    4.832,
+    7.366,
+    7.551,
+    7.283,
+    3.453,
+    1.856,
+    4.569,
+    7.971,
+    7.41,
+    7.95,
+    3.669,
+    11.74
+   ],
+   "turns_deg": [
+    90.221,
+    90.006,
+    -90.024,
+    -90.197,
+    90.207,
+    89.833,
+    90.227,
+    -90.275,
+    90.256,
+    89.726,
+    -89.815,
+    -90.115,
+    90.22,
+    -90.204,
+    90.222,
+    89.728,
+    -89.837,
+    89.965,
+    -89.888,
+    -90.187,
+    90.171,
+    89.818,
+    -89.764,
+    89.707
+   ],
+   "e0_bearing_deg": 152.487
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e8",
+  "e14",
+  "e20"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "plain_utilitarian"
+     ],
+     "better_option": "A two-storey residential row stands behind three open single-storey carports."
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "light_grey"
+      ],
+      "better_option": "The pale grey boards have a blue cast."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ],
+     "better_option": "Two sliding panes meet at a vertical bar."
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "open_colonnade",
+      "vehicle_entry",
+      "ordinary_windows"
+     ],
+     "better_option": "Cars park beneath open roofs on slender posts in front of the doors."
+    },
+    "main_entrance": {
+     "pick": [
+      "canopy"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "pitched_roof"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "equipment"
+     ],
+     "better_option": "Short pipes and flues project through the shingles."
+    },
+    "roof_material": {
+     "pick": [
+      "shingle"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "light_grey"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "gabled"
+     ],
+     "better_option": "The long main gable has three lower carport gables facing the street at right angles."
+    },
+    "ridge_axis": {
+     "pick": [
+      "long_axis"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "canopy"
+     ],
+     "better_option": "The gabled carport roofs extend out over the driveways."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: r339-s1.jpg, r339-s2.jpg, r339-s3.jpg. A light blue-grey row has white window surrounds and paired entrances under shallow gabled carports."
+  }
+ ]
+}

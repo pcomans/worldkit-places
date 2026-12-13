@@ -1,0 +1,237 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w95934139",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "gpt-6",
+  "date": "2026-12-13",
+  "catalogue": "1.4",
+  "run_record": "sha256:91d8b311544e2a29f86417d987bcbbd29348aefde0f140f20451c41db4222ff3"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    7.933,
+    3.674,
+    11.715,
+    15.818,
+    1.36,
+    14.768,
+    1.261,
+    16.647,
+    11.544,
+    4.797,
+    7.947,
+    7.37,
+    7.92,
+    3.489,
+    1.814,
+    4.854,
+    7.338,
+    7.575,
+    7.267,
+    3.463,
+    1.856,
+    4.579,
+    7.951,
+    7.427
+   ],
+   "turns_deg": [
+    90.202,
+    -90.081,
+    90.091,
+    89.838,
+    90.172,
+    -90.2,
+    -89.776,
+    89.776,
+    90.214,
+    89.816,
+    -89.833,
+    89.806,
+    90.153,
+    -90.007,
+    -90.157,
+    90.008,
+    -89.85,
+    89.847,
+    90.201,
+    -90.26,
+    90.36,
+    -90.321,
+    -89.722,
+    89.722
+   ],
+   "e0_bearing_deg": 153.926
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e11",
+  "e17",
+  "e23"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "plain_utilitarian"
+     ],
+     "better_option": "A simple two-storey row of attached dwellings with horizontal siding and no bay windows."
+    },
+    "base_height": {
+     "pick": [
+      "no_distinct_base"
+     ]
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "light_grey"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ],
+     "better_option": "Windows have a pair of sliding panes side by side."
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "vehicle_entry",
+      "service_doors"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "canopy"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "pitched_roof"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "equipment"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "shingle"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "mid_grey"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "complex"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "canopy"
+     ],
+     "better_option": "Open carports with independent gables shelter the doorways."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: r358-s1.jpg, r358-s2.jpg, r358-s3.jpg. A grey row has white paired windows over three open gabled carports and a long roof with short vents."
+  }
+ ]
+}

@@ -1,0 +1,240 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w96665912",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "gpt-6",
+  "date": "2026-12-13",
+  "catalogue": "1.4",
+  "run_record": "sha256:d638f78b6b78623182638b5f6f599ebd27e2e9ab45711fecb4909394ec45b5f7"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    15.383,
+    1.072,
+    15.968,
+    1.544,
+    15.458,
+    10.705,
+    4.435,
+    8.175,
+    6.912,
+    8.123,
+    4.345,
+    1.212,
+    4.679,
+    7.917,
+    6.085,
+    8.349,
+    4.68,
+    1.531,
+    4.732,
+    8.37,
+    6.94,
+    8.891,
+    4.024,
+    10.607
+   ],
+   "turns_deg": [
+    90.219,
+    -90.203,
+    90.211,
+    89.833,
+    -89.834,
+    89.776,
+    90.256,
+    -90.308,
+    90.199,
+    89.904,
+    -89.851,
+    90.064,
+    -90.073,
+    -90.12,
+    90.167,
+    89.806,
+    -89.859,
+    -90.345,
+    90.399,
+    -90.188,
+    90.148,
+    89.864,
+    -89.816,
+    89.751
+   ],
+   "e0_bearing_deg": 153.375
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e8",
+  "e14",
+  "e20"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "plain_utilitarian"
+     ],
+     "better_option": "Two-storey housing with projecting carports on posts."
+    },
+    "base_height": {
+     "pick": [
+      "no_distinct_base"
+     ]
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "white"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "wide"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ],
+     "better_option": "Most windows have two panes side by side."
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "vehicle_entry",
+      "service_doors",
+      "ordinary_windows"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "recessed"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "pitched_roof"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "equipment"
+     ],
+     "better_option": "Multiple short vent pipes rise from the front slope."
+    },
+    "roof_material": {
+     "pick": [
+      "shingle"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "light_grey"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "complex"
+     ],
+     "better_option": "A raised vented strip runs above the long front slope and three lower stepped roof peaks point towards the street."
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "canopy"
+     ],
+     "better_option": "These are deep open-sided carports covering two parking spaces each."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: r420-s1.jpg, r420-s2.jpg, r420-s3.jpg. White horizontal siding and broad upper windows sit behind three open carports with offset roof peaks."
+  }
+ ]
+}

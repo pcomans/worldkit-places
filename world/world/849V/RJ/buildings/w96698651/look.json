@@ -1,0 +1,232 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w96698651",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "gpt-6",
+  "date": "2026-12-13",
+  "catalogue": "1.4",
+  "run_record": "sha256:70de17cda325e0b4cd3da27e52aec5827f769349d458c638bb2043fc1cb30fe3"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    16.146,
+    2.026,
+    30.059,
+    12.005,
+    4.506,
+    7.742,
+    6.315,
+    7.678,
+    9.148,
+    8.262,
+    7.061,
+    8.368,
+    3.681,
+    1.887,
+    4.297,
+    7.628,
+    6.773,
+    7.607,
+    4.42,
+    12.112
+   ],
+   "turns_deg": [
+    90.215,
+    89.843,
+    -89.844,
+    89.805,
+    90.214,
+    -90.265,
+    90.272,
+    89.781,
+    -89.792,
+    -90.201,
+    90.158,
+    89.818,
+    -89.808,
+    89.775,
+    -89.629,
+    -90.318,
+    90.153,
+    89.835,
+    -89.72,
+    89.709
+   ],
+   "e0_bearing_deg": 152.81
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e8",
+  "e10",
+  "e16"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "plain_utilitarian"
+     ],
+     "better_option": "Two-storey housing behind projecting carports."
+    },
+    "base_height": {
+     "pick": [
+      "no_distinct_base"
+     ]
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "light_grey"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ],
+     "better_option": "The windows have two panes side by side."
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows",
+      "vehicle_entry",
+      "service_doors"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "recessed"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "pitched_roof"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "equipment"
+     ],
+     "better_option": "Short vent pipes rise above the eaves."
+    },
+    "roof_material": {
+     "pick": [
+      "shingle"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "mid_grey"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "complex"
+     ],
+     "better_option": "Low carport gables run across the long main ridge."
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "canopy"
+     ],
+     "better_option": "Open parking canopies rest on slender metal posts."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: r444-s1.jpg, r444-s2.jpg, r444-s3.jpg. Pale blue-grey siding wraps the windowed row and the gable ends of its open carports."
+  }
+ ]
+}
