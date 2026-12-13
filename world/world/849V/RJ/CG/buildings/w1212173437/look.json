@@ -1,0 +1,201 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w1212173437",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "gpt-6",
+  "date": "2026-12-13",
+  "catalogue": "1.4",
+  "run_record": "sha256:f0b44a3c6eb7d2c1a7377bb8766a7b8469cbc1428f569282140b412da0b90444"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    88.958,
+    46.092,
+    107.643,
+    49.889
+   ],
+   "turns_deg": [
+    68.184,
+    89.821,
+    90.06,
+    111.936
+   ],
+   "e0_bearing_deg": 152.235
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e0",
+  "e2",
+  "e3"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "contemporary_glass"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "multi_storey"
+     ],
+     "storeys": 2,
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "brick"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "mid_grey"
+      ]
+     },
+     "body": {
+      "pick": [
+       "white"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ],
+     "better_option": "A small bottom light sits beneath a taller pane in the narrow windows."
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing",
+      "ordinary_windows",
+      "vehicle_entry",
+      "blank_wall",
+      "service_doors"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "recessed"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "plain_parapet"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "membrane"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "white"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "fascia_sign",
+      "bay_windows_glazed"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: r040-s1.jpg, r040-s3.jpg. A seven-storey white apartment block has staggered black-framed windows above grey masonry, with a projecting glass lobby bay."
+  }
+ ]
+}

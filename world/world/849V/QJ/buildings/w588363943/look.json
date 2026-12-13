@@ -1,0 +1,264 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w588363943",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "gpt-6",
+  "date": "2026-12-13",
+  "catalogue": "1.4",
+  "run_record": "sha256:e917b3494198bbfeabfbc41c9f35ffcbccf9e784babfc71387eebdcb4e666fad"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    21.373,
+    5.908,
+    2.36,
+    23.835,
+    2.378,
+    3.301,
+    25.821,
+    31.607,
+    17.085,
+    31.071,
+    26.183,
+    3.247,
+    1.62,
+    24.047,
+    2.085,
+    12.13,
+    14.59,
+    37.027,
+    7.082,
+    16.477,
+    7.252,
+    11.463
+   ],
+   "turns_deg": [
+    90.099,
+    0.041,
+    -90.179,
+    90.167,
+    90.034,
+    -90.106,
+    0.06,
+    89.96,
+    -0.023,
+    0.009,
+    90.066,
+    0.075,
+    -90.234,
+    90.143,
+    90.081,
+    -90.073,
+    0.005,
+    89.908,
+    0.023,
+    -0.03,
+    0.088,
+    -0.113
+   ],
+   "e0_bearing_deg": 171.21
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e7",
+  "e8",
+  "e9",
+  "e10",
+  "e11",
+  "e17",
+  "e18",
+  "e19",
+  "e20",
+  "e21"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "heavy_concrete"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "multi_storey"
+     ],
+     "storeys": 2,
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "exposed_concrete"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "cannot_tell"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "taupe"
+      ]
+     },
+     "body": {
+      "pick": [
+       "white"
+      ]
+     },
+     "top": {
+      "pick": [
+       "cannot_tell"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "none_blank"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "cannot_tell"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "horizontal"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "blank_wall",
+      "vehicle_entry",
+      "service_doors",
+      "large_glazing"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "flush"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "complex"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "balconies_projecting",
+      "fascia_sign"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "lower_part"
+     ]
+    }
+   },
+   "second_part_details": {
+    "wall_material": {
+     "pick": [
+      "painted_smooth"
+     ]
+    },
+    "wall_colour": {
+     "pick": [
+      "white"
+     ]
+    },
+    "window_arrangement": {
+     "pick": [
+      "punched"
+     ]
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    }
+   },
+   "confidence": "low",
+   "summary": "Seen in: r290-s1.jpg, r290-s2.jpg, r290-s3.jpg. A two-level concrete garage with brown aggregate panels and external stairs supports a plaza with white gabled units and a taller balcony tower."
+  }
+ ]
+}
