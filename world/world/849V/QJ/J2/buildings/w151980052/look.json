@@ -204,14 +204,20 @@
     },
     "roof_shape": {
      "pick": [
-      "cannot_tell"
+      "complex"
      ],
      "migrated": {
       "by": "catalogue-1.3-to-1.4",
       "marks": {
-       "pick": "not_asked"
+       "pick": "asked"
       },
-      "was": {}
+      "was": {},
+      "from": "aerial.jpg",
+      "quote": "A narrow two-tone pitched span runs across the middle between two wider low roof sections.",
+      "asked": {
+       "model": "gpt-6",
+       "date": "2026-12-13"
+      }
      }
     },
     "ridge_axis": {
@@ -221,9 +227,15 @@
      "migrated": {
       "by": "catalogue-1.3-to-1.4",
       "marks": {
-       "pick": "not_asked"
+       "pick": "asked"
       },
-      "was": {}
+      "was": {},
+      "from": "aerial.jpg",
+      "quote": "The short central crest covers only one portion of the footprint.",
+      "asked": {
+       "model": "gpt-6",
+       "date": "2026-12-13"
+      }
      }
     },
     "projections": {
