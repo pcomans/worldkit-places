@@ -1,0 +1,200 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w260282390",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "gpt-6",
+  "date": "2026-12-13",
+  "catalogue": "1.3",
+  "run_record": "sha256:dd3282d8a5d99fd42ce5b4a1a60b21a1ffcd8d7465982c5df86ecc659ad6fb07"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    0.707,
+    41.14,
+    10.499,
+    26.54,
+    26.312,
+    2.729,
+    12.676,
+    29.797,
+    7.294
+   ],
+   "turns_deg": [
+    89.957,
+    0.067,
+    89.943,
+    0.05,
+    89.898,
+    0.146,
+    -0.056,
+    89.747,
+    0.248
+   ],
+   "e0_bearing_deg": 171.377
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e2",
+  "e3",
+  "e4",
+  "e5",
+  "e6"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "deco_vertical"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "multi_storey"
+     ],
+     "storeys": 2,
+     "tall_ground_storey": true,
+     "better_option": "A tall glazed shop bay with upper lights and a row of small arches sits below the continuous piers."
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "stone_terracotta"
+      ]
+     },
+     "top": {
+      "pick": [
+       "cannot_tell"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "cream"
+      ]
+     },
+     "top": {
+      "pick": [
+       "cannot_tell"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "punched"
+      ],
+      "better_option": "Small arched openings are grouped in sets between wide solid piers."
+     },
+     "body": {
+      "pick": [
+       "vertical_strips"
+      ]
+     },
+     "top": {
+      "pick": [
+       "cannot_tell"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "vertical"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "ornate"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "membrane"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "light_grey"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "blade_sign",
+      "fascia_sign"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: m30-s1.jpg, m30-s2.jpg. A pale stone tower with strong vertical ribs, dark recessed window strips and a tall carved entrance arch."
+  }
+ ]
+}
