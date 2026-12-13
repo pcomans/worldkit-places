@@ -1,0 +1,241 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w96215667",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "gpt-6",
+  "date": "2026-12-13",
+  "catalogue": "1.4",
+  "run_record": "sha256:777750150c6e8f1d5f6b039e2a8deabe3abcd7b455685d7d88b0613f34744014"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    10.621,
+    3.966,
+    7.032,
+    3.083,
+    1.4,
+    3.885,
+    6.832,
+    3.375,
+    1.125,
+    3.292,
+    6.699,
+    3.644,
+    1.676,
+    3.791,
+    5.889,
+    4.756,
+    10.817,
+    14.456,
+    1.77,
+    13.697,
+    1.49,
+    14.207,
+    1.776,
+    13.874
+   ],
+   "turns_deg": [
+    90.175,
+    89.638,
+    0.457,
+    -1.031,
+    90.583,
+    -89.042,
+    -1.089,
+    -0.255,
+    -90.392,
+    89.866,
+    1.175,
+    -0.596,
+    90.834,
+    -90.022,
+    -0.239,
+    -0.263,
+    90.235,
+    90.033,
+    90.171,
+    -90.502,
+    -89.586,
+    89.942,
+    89.463,
+    -89.557
+   ],
+   "e0_bearing_deg": 109.092
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e1",
+  "e2",
+  "e3",
+  "e5",
+  "e6",
+  "e7",
+  "e13",
+  "e14",
+  "e15"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "plain_utilitarian"
+     ],
+     "better_option": "A simple two-storey row of attached dwellings with horizontal siding and no bay windows."
+    },
+    "base_height": {
+     "pick": [
+      "no_distinct_base"
+     ]
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "light_grey"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "wide"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ],
+     "better_option": "Windows have a pair of sliding panes side by side."
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "flush"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "pitched_roof"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "equipment"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "shingle"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "mid_grey"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "gabled"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "long_axis"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "none"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: r379-s1.jpg, r379-s2.jpg, r379-s3.jpg. Light grey horizontal siding, yellow doors and white paired windows repeat beneath stepped grey gables."
+  }
+ ]
+}
