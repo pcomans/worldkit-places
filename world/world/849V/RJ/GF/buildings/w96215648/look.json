@@ -1,0 +1,230 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w96215648",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "gpt-6",
+  "date": "2026-12-13",
+  "catalogue": "1.4",
+  "run_record": "sha256:89009e22a5e01ee20756de14a132c7c8a94cb081d526f217904815a7a91ee0e3"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    7.942,
+    7.787,
+    2.476,
+    1.577,
+    4.527,
+    7.702,
+    8.315,
+    8.194,
+    7.423,
+    7.907,
+    7.942,
+    8.231,
+    4.198,
+    11.699,
+    30.985,
+    1.671,
+    16.525,
+    12.601,
+    4.673,
+    7.772
+   ],
+   "turns_deg": [
+    90.095,
+    89.839,
+    -89.74,
+    -90.084,
+    90.054,
+    -90.186,
+    90.119,
+    89.884,
+    -89.838,
+    -90.189,
+    90.148,
+    89.844,
+    -89.933,
+    89.942,
+    90.182,
+    -90.39,
+    90.397,
+    89.786,
+    90.178,
+    -90.106
+   ],
+   "e0_bearing_deg": 153.254
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e6",
+  "e16"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "plain_utilitarian"
+     ],
+     "better_option": "A plain two-storey residential row with horizontal siding and no projecting window bays."
+    },
+    "base_height": {
+     "pick": [
+      "no_distinct_base"
+     ]
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ],
+      "better_option": "The overlapping horizontal siding is visible but the substrate cannot be identified."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "white"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "wide"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ],
+     "better_option": "Most windows have two side-by-side panes with a single vertical divider."
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "canopy"
+     ],
+     "better_option": "The doorway sits under the projecting carport roof."
+    },
+    "roofline": {
+     "pick": [
+      "pitched_roof"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "equipment"
+     ],
+     "better_option": "Only small projecting vents or flues are visible above the roof."
+    },
+    "roof_material": {
+     "pick": [
+      "shingle"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "mid_grey"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "complex"
+     ],
+     "better_option": "The main roof has a raised strip between slopes and lower carport gables cross the long direction."
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "canopy"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: r365-s2.jpg, r365-s3.jpg. A white two-storey row has horizontal siding, paired windows and a lower gabled carport."
+  }
+ ]
+}

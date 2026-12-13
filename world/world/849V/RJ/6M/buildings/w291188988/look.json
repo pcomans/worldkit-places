@@ -1,0 +1,236 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w291188988",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "gpt-6",
+  "date": "2026-12-13",
+  "catalogue": "1.4",
+  "run_record": "sha256:2f346ad6cc2de2c9ee917efd3cfd77a6ef83259dcd46acab7cf5728075895d92"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    6.495,
+    2.509,
+    11.08,
+    2.561,
+    8.695,
+    0.474,
+    6.774,
+    2.603,
+    7.308,
+    8.391,
+    8.905,
+    5.284,
+    2.85,
+    2.83,
+    3.172,
+    1.669,
+    7.25,
+    4.682,
+    1.899,
+    0.259,
+    14.443,
+    0.302,
+    3.248,
+    10.487
+   ],
+   "turns_deg": [
+    90.083,
+    90.382,
+    -92.063,
+    -89.706,
+    90.335,
+    92.888,
+    -88.266,
+    -77.163,
+    86.037,
+    90.086,
+    93,
+    -92.045,
+    72.283,
+    -87.642,
+    90.636,
+    -88.41,
+    88.447,
+    89.577,
+    90.975,
+    -96.652,
+    -84.405,
+    87.302,
+    -85.71,
+    90.033
+   ],
+   "e0_bearing_deg": 102.53
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e2",
+  "e4"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ],
+     "better_option": "A low wood-sided cottage with a cross gable and no projecting window bays."
+    },
+    "base_height": {
+     "pick": [
+      "no_distinct_base"
+     ]
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "cream"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ],
+      "better_option": "Windows are grouped tightly in short horizontal banks within the siding."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "wide"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "small_pane_grid"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "canopy"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "pitched_roof"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "equipment"
+     ],
+     "better_option": "Chimney stacks and capped flues project through the roof."
+    },
+    "roof_material": {
+     "pick": [
+      "shingle"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "tan"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "complex"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "canopy",
+      "fascia_sign"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: r189-s1.jpg, r189-s2.jpg. Cream horizontal siding and rows of divided windows run beneath intersecting pitched roofs, with a shallow canopy over the entry."
+  }
+ ]
+}
