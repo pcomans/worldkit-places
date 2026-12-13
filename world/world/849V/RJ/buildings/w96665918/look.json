@@ -1,0 +1,231 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w96665918",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "gpt-6",
+  "date": "2026-12-13",
+  "catalogue": "1.4",
+  "run_record": "sha256:cd026044be8d070064826aa1fe16fd29cabdb247cdfeaaf3e4dffd5cbdb61fab"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    6.28,
+    8.334,
+    9.423,
+    8.037,
+    6.472,
+    8.026,
+    4.388,
+    1.606,
+    4.7,
+    7.911,
+    6.335,
+    8.561,
+    4.634,
+    10.096,
+    15.362,
+    1.726,
+    31.483,
+    11.178,
+    4.591,
+    7.989
+   ],
+   "turns_deg": [
+    90.095,
+    89.897,
+    -89.856,
+    -90.134,
+    90.179,
+    89.783,
+    -89.806,
+    -90.376,
+    90.38,
+    -90.141,
+    90.164,
+    89.795,
+    -89.904,
+    89.86,
+    90.247,
+    -90.351,
+    90.343,
+    89.82,
+    90.242,
+    -90.235
+   ],
+   "e0_bearing_deg": 152.978
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e4",
+  "e19"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "plain_utilitarian"
+     ],
+     "better_option": "Two-storey housing with projecting open carports."
+    },
+    "base_height": {
+     "pick": [
+      "no_distinct_base"
+     ]
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "white"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "wide"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ],
+     "better_option": "Two large panes sit side by side."
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "vehicle_entry",
+      "blank_wall"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "flush"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "pitched_roof"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "equipment"
+     ],
+     "better_option": "Short flues and vents emerge from the front roof slope."
+    },
+    "roof_material": {
+     "pick": [
+      "shingle"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "terracotta_orange"
+     ],
+     "better_option": "A muted reddish brown covers both the main roof and carports."
+    },
+    "roof_shape": {
+     "pick": [
+      "complex"
+     ],
+     "better_option": "A raised central strip runs along the main roof and the lower carport ridges run across it."
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "canopy"
+     ],
+     "better_option": "The roof projections are supported on posts above driveways."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: r423-s2.jpg, r423-s3.jpg. White horizontal siding and paired windows rise behind open carports with stepped roof peaks."
+  }
+ ]
+}
