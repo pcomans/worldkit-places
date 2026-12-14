@@ -173,3 +173,65 @@ The preview still reported road widths, passage and deck clearance
 and road-ground conflicts. Inspect the drive report separately,
 particularly at the landing, transitions and ramps. The 3-cell
 canopy test was a separate build.
+
+### Crossing verification, 14 December 2026
+
+The wider daylight preview exported 3,891 tiles across 181 cells, including
+55 sea cells. The bridge had 216 groups and 729,852 triangles before
+clipping. The island structure had 29 parts and 39,100 triangles. No part
+reported paths outside coverage. This preview predates the last hidden
+profile and flange adjustments. The native captures use the updated
+lighting from worldkit 2d77e396, with unknown ground displayed as #788678.
+The side bracing and overhead steel follow the lower-deck photographs.
+Check the upper arch and two rows of fittings looking west into the bore,
+the crossed hangers on the east span and the canopy openings from Oakland.
+The roadway furniture, planting, island buildings and distant skyline
+remain simplified. The water ends at the edge of the selected cells.
+
+The lower approach used to lose wheel contact east of the tunnel. Its
+covered profile now blends from station 54 to a curve through the
+published 51.339 m lower level at Bent 48. The station is inferred.
+The viaduct joins at 51.45 m. Regenerating the profile from the survey
+readings reproduced the file and lower-deck/check.py passed.
+
+For the physics check, use the native RaycastCar at 60 fixed frames per
+second. A temporary driver follows the joined directional motorway map
+lines at up to 19 m/s, choosing the continuation with the most lanes.
+Sample each map segment in equal steps of at most one metre, excluding
+its last point. Spawn on the selected level, aim twelve samples ahead
+and drive with steering and throttle. After the first second record
+resets, speed and consecutive physics frames with no grounded wheel.
+The car uses the game's physics and streamed collisions.
+
+The driving preview used 65 cells and 1,411 tiles. Both previews used
+ungraded terrain and omitted the separate grade-dependent Bryant pier
+and its decision. Terrain and barriers were exported before the rendering
+update. The 65-cell run reports 22 validation failures after export
+(two coarse ground checks, three widths, ten crossings and seven ground
+intrusions). The 181-cell run reports 23 (three widths, ten crossings,
+ten ground intrusions). The automated drive report separately flags
+width, step and continuity problems at merges and stacked roadways.
+A successful drive only establishes a traversable line in each direction.
+The graded build stopped at tile 17/42018/93080 where a service alley
+by a basin moved terrain 0.269 m from the reference, outside the 0.15 m
+bound. Keep this check in place.
+
+On this route the eastbound run from w661905446 to the interchange
+covered 10.73 km and the westbound return to w8921938 covered 10.52 km.
+Both finished with zero resets and zero airborne frames after launch.
+Minimum speeds were 18.44 and 18.42 m/s respectively.
+
+Check overhead room separately. In the exported T0 tiles sample the
+borne centreline every metre or less, offset to the authored roadway,
+and extend out to 8 m either way at 0.5 m intervals. Compare each
+same-level deck surface with the overhead pieces and slab undersides.
+Do not count a different deck as the road where a strip narrows.
+The three upper approach girders originally left only 4.43 m near
+the east portal. Expose just their lower flanges under the metre-thick
+slab where the roads converge. This final change is visual only.
+The six-cell island rebuild on the integrated harness exported 132 tiles.
+The minimum sampled clearance on these approaches was 4.98 m eastbound
+and 5.89 m westbound against the 4.88 m target. Its build verdict still
+lists 16 failures (two coarse ground checks, three widths, ten crossings
+and a ramp intrusion). These samples exclude off-deck points and do
+not certify the width or vertical clearance of every ramp.

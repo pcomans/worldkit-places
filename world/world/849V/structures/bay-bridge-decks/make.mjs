@@ -261,7 +261,10 @@ for(let i=0;i<6;i++){
 for(const [id,a,b] of [["ybi-west-upper",0,131.77],["ybi-west-lower",0,117.19],["ybi-east-upper",36,81.21],["ybi-east-lower",0,47.33]]){
   frame(id);
   finish(a,b,8.85,false,id.endsWith("lower"));
-  for(const u of [-7,0,7])strip("approach-girder",[1.2,0.84],steel,3,a,b,u,-1.35);
+  // Where the stacked roads converge, only the bottom flange is
+  // exposed below the 1 m upper slab. Keep the lower road's full room.
+  const upper=id.endsWith("upper");
+  for(const u of [-7,0,7])strip("approach-girder",[1.2,upper?0.2:0.84],steel,3,a,b,u,upper?-1.08:-1.35);
 }
 // East crossing. Work in each carriageway's own stationing. Their
 // separation changes on the curve so transfer stations by projection.
