@@ -1,0 +1,208 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w124890324",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "deepseek/deepseek-v4.1-flash",
+  "date": "2026-12-14",
+  "catalogue": "1.4",
+  "run_record": "sha256:6bf5dc495c971115293b43c9069ba8d4b010ebcec8c5082356c7c87707051058"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    4.644,
+    1.138,
+    1.555,
+    1.068,
+    8.755,
+    7.186,
+    16.716,
+    3.512,
+    1.756,
+    3.736
+   ],
+   "turns_deg": [
+    90.155,
+    89.443,
+    -89.582,
+    -90.14,
+    90.183,
+    89.84,
+    90.197,
+    89.709,
+    90.138,
+    -89.943
+   ],
+   "e0_bearing_deg": 134.834
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e5"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ],
+     "note": "The painted stucco and the modern roll-down shopfront replace the board siding and traditional shopfront, but the low two-storey bay-fronted front under a flat top reads as a Victorian/Edwardian bay-fronted building."
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "terracotta_orange"
+      ],
+      "better_option": "The walls are a salmon/coral pink, pinker and lighter than terracotta orange."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "service_doors",
+      "large_glazing"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "recessed"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "plain_parapet"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "fascia_sign"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "low",
+   "summary": "Seen in: r064-dt1-o.jpg. A narrow two-storey salmon-pink stucco building with two projecting upper-storey bay windows over a roll-shuttered shopfront."
+  }
+ ]
+}
