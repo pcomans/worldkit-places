@@ -1,0 +1,204 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w291188937",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-14",
+  "catalogue": "1.4",
+  "run_record": "sha256:11c0d21b0a2fdea2bac73fd858caa2f39abe206c39a2bddeb357dbcd2b668ad3"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    13.757,
+    10.014,
+    3.335,
+    3.331,
+    7.272,
+    3.238,
+    3.138,
+    10.105
+   ],
+   "turns_deg": [
+    90.444,
+    89.641,
+    90.692,
+    -90.992,
+    90.47,
+    89.575,
+    -89.25,
+    89.42
+   ],
+   "e0_bearing_deg": 157.019
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e2",
+  "e4"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ],
+     "better_option": "Traditional clapboard house with a columned porch."
+    },
+    "base_height": {
+     "pick": [
+      "no_distinct_base"
+     ]
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "white"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ],
+     "better_option": "The sash windows include decorative diamond panes."
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "canopy"
+     ],
+     "better_option": "A covered porch beneath a balcony shelters the entrance."
+    },
+    "roofline": {
+     "pick": [
+      "pitched_roof"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "equipment"
+     ],
+     "better_option": "A brick chimney is visible at the left roof edge."
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "balconies_projecting"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: r179-s2.jpg. A white clapboard house has a columned entrance porch with a railed balcony and diamond-patterned glazing above the door upstairs."
+  }
+ ]
+}
