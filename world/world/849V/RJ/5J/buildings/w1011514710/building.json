@@ -1,0 +1,609 @@
+{
+ "format": "worldkit/building",
+ "version": 1,
+ "key": {
+  "map_id": "w1011514710",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "codex",
+  "date": "2026-12-13",
+  "description": "Yerba Buena Island tank group, revision 1"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    3.933,
+    3.941,
+    3.948,
+    3.958,
+    3.954,
+    3.953,
+    3.868,
+    3.851,
+    3.859,
+    3.852,
+    3.859,
+    3.86,
+    3.865,
+    3.871,
+    3.87,
+    3.863,
+    3.864,
+    3.946,
+    3.941
+   ],
+   "turns_deg": [
+    19.309,
+    19.263,
+    19.141,
+    19.223,
+    19.054,
+    19.272,
+    18.85,
+    18.717,
+    18.769,
+    18.94,
+    18.728,
+    18.874,
+    18.861,
+    18.66,
+    18.746,
+    18.636,
+    18.672,
+    19.157,
+    19.127
+   ],
+   "e0_bearing_deg": 172.152,
+   "ev": "measured: joined footprint"
+  },
+  "members": [],
+  "stands_on": "ground",
+  "base": {
+   "elevation_m": 75.097,
+   "ev": "measured: the lowest survey ground along the outline (the build's groundProfile)"
+  }
+ },
+ "frame": {
+  "origin": "e0.start",
+  "u_along": [
+   "e0"
+  ]
+ },
+ "volumes": [
+  {
+   "kind": "prism",
+   "id": "foot",
+   "plan": {
+    "footprint": {
+     "u": [
+      null,
+      null
+     ],
+     "v": [
+      null,
+      null
+     ]
+    }
+   },
+   "z": [
+    0,
+    0.18
+   ],
+   "swatch": "metal_sheet.1",
+   "ev": "inferred: profile and spacing from May 2026 regional aerial mosaic and r002 overhead proportions"
+  },
+  {
+   "kind": "prism",
+   "id": "drum",
+   "plan": {
+    "footprint": {
+     "u": [
+      null,
+      null
+     ],
+     "v": [
+      null,
+      null
+     ]
+    }
+   },
+   "z": [
+    0.18,
+    11.983
+   ],
+   "swatch": "painted_smooth.9",
+   "ev": "measured: joined outline and survey 2023-04-20 lid elevation, less inferred rim and toe"
+  },
+  {
+   "kind": "prism",
+   "id": "rim",
+   "plan": {
+    "polygon": [
+     [
+      -0.0173,
+      -0.1047
+     ],
+     [
+      3.9506,
+      -0.1047
+     ],
+     [
+      7.704,
+      1.207
+     ],
+     [
+      10.8254,
+      3.6814
+     ],
+     [
+      12.9636,
+      7.0541
+     ],
+     [
+      13.8826,
+      10.9359
+     ],
+     [
+      13.469,
+      14.9027
+     ],
+     [
+      11.8318,
+      18.4454
+     ],
+     [
+      9.1566,
+      21.2625
+     ],
+     [
+      5.7102,
+      23.0727
+     ],
+     [
+      1.8689,
+      23.6653
+     ],
+     [
+      -1.9657,
+      22.9921
+     ],
+     [
+      -5.3776,
+      21.1138
+     ],
+     [
+      -8.0025,
+      18.2299
+     ],
+     [
+      -9.569,
+      14.6521
+     ],
+     [
+      -9.9026,
+      10.7618
+     ],
+     [
+      -8.9772,
+      6.9761
+     ],
+     [
+      -6.8878,
+      3.6847
+     ],
+     [
+      -3.7693,
+      1.2099
+     ]
+    ]
+   },
+   "z": [
+    11.983,
+    12.058
+   ],
+   "swatch": "metal_sheet.0",
+   "ev": "inferred: profile and spacing from May 2026 regional aerial mosaic and r002 overhead proportions"
+  },
+  {
+   "kind": "prism",
+   "id": "lid",
+   "plan": {
+    "polygon": [
+     [
+      0.0181,
+      0.1097
+     ],
+     [
+      3.9143,
+      0.1097
+     ],
+     [
+      7.6,
+      1.3978
+     ],
+     [
+      10.665,
+      3.8275
+     ],
+     [
+      12.7645,
+      7.1392
+     ],
+     [
+      13.6669,
+      10.951
+     ],
+     [
+      13.2608,
+      14.8462
+     ],
+     [
+      11.6532,
+      18.3249
+     ],
+     [
+      9.0263,
+      21.0911
+     ],
+     [
+      5.6421,
+      22.8686
+     ],
+     [
+      1.8702,
+      23.4505
+     ],
+     [
+      -1.8951,
+      22.7894
+     ],
+     [
+      -5.2454,
+      20.9451
+     ],
+     [
+      -7.8229,
+      18.1132
+     ],
+     [
+      -9.3611,
+      14.6001
+     ],
+     [
+      -9.6887,
+      10.7801
+     ],
+     [
+      -8.78,
+      7.0627
+     ],
+     [
+      -6.7283,
+      3.8307
+     ],
+     [
+      -3.6661,
+      1.4006
+     ]
+    ]
+   },
+   "z": [
+    12.058,
+    12.123
+   ],
+   "swatch": "painted_smooth.9",
+   "ev": "inferred: profile and spacing from May 2026 regional aerial mosaic and r002 overhead proportions"
+  },
+  {
+   "kind": "prism",
+   "id": "curb0",
+   "plan": {
+    "polygon": [
+     [
+      3.4486,
+      11.684
+     ],
+     [
+      1.1068,
+      13.0278
+     ],
+     [
+      0.4349,
+      11.8569
+     ],
+     [
+      2.7767,
+      10.5131
+     ]
+    ]
+   },
+   "z": [
+    12.123,
+    12.333
+   ],
+   "swatch": "metal_sheet.2",
+   "ev": "inferred: profile and spacing from May 2026 regional aerial mosaic and r002 overhead proportions"
+  },
+  {
+   "kind": "prism",
+   "id": "cover0",
+   "plan": {
+    "polygon": [
+     [
+      3.3258,
+      11.6507
+     ],
+     [
+      1.1401,
+      12.9049
+     ],
+     [
+      0.5578,
+      11.8901
+     ],
+     [
+      2.7435,
+      10.6359
+     ]
+    ]
+   },
+   "z": [
+    12.333,
+    12.443
+   ],
+   "swatch": "metal_sheet.1",
+   "ev": "inferred: profile and spacing from May 2026 regional aerial mosaic and r002 overhead proportions"
+  },
+  {
+   "kind": "prism",
+   "id": "curb1",
+   "plan": {
+    "polygon": [
+     [
+      5.352,
+      4.4524
+     ],
+     [
+      3.9642,
+      5.2488
+     ],
+     [
+      2.2223,
+      2.213
+     ],
+     [
+      3.61,
+      1.4167
+     ]
+    ]
+   },
+   "z": [
+    12.123,
+    12.333
+   ],
+   "swatch": "metal_sheet.2",
+   "ev": "inferred: profile and spacing from May 2026 regional aerial mosaic and r002 overhead proportions"
+  },
+  {
+   "kind": "prism",
+   "id": "cover1",
+   "plan": {
+    "polygon": [
+     [
+      5.2291,
+      4.4192
+     ],
+     [
+      3.9975,
+      5.1259
+     ],
+     [
+      2.3451,
+      2.2463
+     ],
+     [
+      3.5768,
+      1.5396
+     ]
+    ]
+   },
+   "z": [
+    12.333,
+    12.443
+   ],
+   "swatch": "metal_sheet.1",
+   "ev": "inferred: profile and spacing from May 2026 regional aerial mosaic and r002 overhead proportions"
+  },
+  {
+   "kind": "prism",
+   "id": "curb2",
+   "plan": {
+    "polygon": [
+     [
+      -4.1462,
+      9.4991
+     ],
+     [
+      -6.6615,
+      10.9424
+     ],
+     [
+      -7.4579,
+      9.5547
+     ],
+     [
+      -4.9425,
+      8.1114
+     ]
+    ]
+   },
+   "z": [
+    12.123,
+    12.333
+   ],
+   "swatch": "metal_sheet.2",
+   "ev": "inferred: profile and spacing from May 2026 regional aerial mosaic and r002 overhead proportions"
+  },
+  {
+   "kind": "prism",
+   "id": "cover2",
+   "plan": {
+    "polygon": [
+     [
+      -4.2691,
+      9.4658
+     ],
+     [
+      -6.6283,
+      10.8196
+     ],
+     [
+      -7.335,
+      9.588
+     ],
+     [
+      -4.9758,
+      8.2342
+     ]
+    ]
+   },
+   "z": [
+    12.333,
+    12.443
+   ],
+   "swatch": "metal_sheet.1",
+   "ev": "inferred: profile and spacing from May 2026 regional aerial mosaic and r002 overhead proportions"
+  },
+  {
+   "kind": "prism",
+   "id": "curb3",
+   "plan": {
+    "polygon": [
+     [
+      11.286,
+      14.1909
+     ],
+     [
+      8.1635,
+      15.9826
+     ],
+     [
+      6.7202,
+      13.4673
+     ],
+     [
+      9.8426,
+      11.6756
+     ]
+    ]
+   },
+   "z": [
+    12.123,
+    12.333
+   ],
+   "swatch": "metal_sheet.2",
+   "ev": "inferred: profile and spacing from May 2026 regional aerial mosaic and r002 overhead proportions"
+  },
+  {
+   "kind": "prism",
+   "id": "cover3",
+   "plan": {
+    "polygon": [
+     [
+      11.1631,
+      14.1576
+     ],
+     [
+      8.1968,
+      15.8598
+     ],
+     [
+      6.843,
+      13.5006
+     ],
+     [
+      9.8094,
+      11.7985
+     ]
+    ]
+   },
+   "z": [
+    12.333,
+    12.443
+   ],
+   "swatch": "metal_sheet.1",
+   "ev": "inferred: profile and spacing from May 2026 regional aerial mosaic and r002 overhead proportions"
+  },
+  {
+   "kind": "stack",
+   "id": "south",
+   "centre": [
+    4.7538,
+    16.6709
+   ],
+   "ev": "inferred: profile and spacing from May 2026 regional aerial mosaic and r002 overhead proportions",
+   "stages": [
+    {
+     "id": "ventsouth",
+     "plan": {
+      "round": 0.92
+     },
+     "z": [
+      12.123,
+      12.523
+     ],
+     "swatch": "metal_sheet.2",
+     "ev": "inferred: profile and spacing from May 2026 regional aerial mosaic and r002 overhead proportions"
+    },
+    {
+     "id": "topsouth",
+     "plan": {
+      "round": 1.13
+     },
+     "z": [
+      12.523,
+      12.653
+     ],
+     "swatch": "metal_sheet.0",
+     "ev": "inferred: profile and spacing from May 2026 regional aerial mosaic and r002 overhead proportions"
+    }
+   ]
+  },
+  {
+   "kind": "stack",
+   "id": "north",
+   "centre": [
+    -0.8702,
+    6.8699
+   ],
+   "ev": "inferred: profile and spacing from May 2026 regional aerial mosaic and r002 overhead proportions",
+   "stages": [
+    {
+     "id": "ventnorth",
+     "plan": {
+      "round": 0.92
+     },
+     "z": [
+      12.123,
+      12.523
+     ],
+     "swatch": "metal_sheet.2",
+     "ev": "inferred: profile and spacing from May 2026 regional aerial mosaic and r002 overhead proportions"
+    },
+    {
+     "id": "topnorth",
+     "plan": {
+      "round": 1.13
+     },
+     "z": [
+      12.523,
+      12.653
+     ],
+     "swatch": "metal_sheet.0",
+     "ev": "inferred: profile and spacing from May 2026 regional aerial mosaic and r002 overhead proportions"
+    }
+   ]
+  }
+ ]
+}
