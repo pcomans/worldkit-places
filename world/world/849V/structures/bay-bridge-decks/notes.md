@@ -119,7 +119,11 @@ Match the crop as well as the camera pose.
 The September 2026 view at 37.8248763, -122.3121416, heading 270°,
 pitch 2°, vertical field 75°, shows the open toll canopy, sign fascia
 and several grouped traffic lanes. The canopy is mapped as w52529616.
-The roadway and roof here use the normal map import.
+The road uses the normal map import. With no mapped height, the
+roof needed an authored building file. Its plan follows the map, its
+base the Alameda ground. The soffit height and framing are estimates.
+The plaza test checked the four mapped motorway passages against
+both distance models.
 
 The west tower axes follow the mapped supports at 356.4, 1060.7,
 1817.9 and 2521.9 m along the upper way. The truss depth, chords,
@@ -146,3 +150,20 @@ available. Check the visible level at each end before reusing medians.
 Run `node make.mjs <harness checkout> <place.json>` beside this file.
 The generated groups carry separate distance limits for silhouette,
 framing, rails and fine work. Night lighting is deferred.
+
+### Daylight preview checks
+
+A 43-cell ungraded preview included all 158 groups, 51,006 paths and
+723,432 member triangles before clipping. In the exported level-zero
+tiles, sample the four main map lines at 0.25 m intervals, beginning
+0.125 m in. Follow the nearest upward-facing deck surface in elevation
+from the known starting level. All 51,479 samples found a slab. The
+largest change between neighbours on any one line was 0.019 m.
+This check does not span way boundaries. At the island overlap near
+station 121 m on w237731428, the drive report jumped to an upper
+surface about 8.58 m higher. The lower surface continues through it.
+
+The preview still reported road widths, passage and deck clearance
+and road-ground conflicts. Inspect the drive report separately,
+particularly at the landing, transitions and ramps. The 3-cell
+canopy test was a separate build.
