@@ -1,0 +1,273 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w260320986",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-14",
+  "catalogue": "1.4",
+  "run_record": "sha256:2df54588be45b60a3b045b226b853e25421bfb8e8b5c70c4fe741dcef880b2e2"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    28.215,
+    1.74,
+    1.083,
+    1.011,
+    3.183,
+    0.913,
+    0.787,
+    1.655,
+    1.165,
+    1.516,
+    1.885,
+    1.445,
+    0.641,
+    0.383,
+    3.113,
+    3.088,
+    1.18,
+    24.02,
+    34.434,
+    67.389,
+    0.296,
+    0.828,
+    0.389,
+    1.45,
+    0.347,
+    0.576,
+    0.638,
+    3.388,
+    0.766,
+    0.426,
+    0.574,
+    0.597,
+    0.293,
+    3.818,
+    0.293,
+    1.295,
+    0.509,
+    6.665,
+    0.658,
+    0.882,
+    0.478,
+    13.031
+   ],
+   "turns_deg": [
+    90.237,
+    24.011,
+    21.724,
+    20.122,
+    -64.147,
+    -90.32,
+    21.569,
+    23.413,
+    17.645,
+    27.078,
+    26.704,
+    27.825,
+    19.113,
+    16.313,
+    -90.543,
+    -48.387,
+    29.037,
+    18.349,
+    89.785,
+    90.201,
+    18.339,
+    25.977,
+    22.508,
+    23.002,
+    -89.399,
+    37.969,
+    21.849,
+    29.855,
+    1.404,
+    0.475,
+    33.471,
+    19.751,
+    33.768,
+    -90.103,
+    -89.897,
+    43.673,
+    28.294,
+    20.556,
+    -88.889,
+    30.106,
+    17.767,
+    39.792
+   ],
+   "e0_bearing_deg": 134.571
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e0",
+  "e16",
+  "e17",
+  "e41"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "postmodern_clad"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "white"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "grid_infill"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "wide"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "blank_wall",
+      "service_doors"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "none"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "membrane"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "white"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "balconies_recessed"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: r160-s1.jpg, r160-s2.jpg, r160-s3.jpg. Rounded white bays and recessed balconies sit above a plain vented ground floor."
+  }
+ ]
+}
