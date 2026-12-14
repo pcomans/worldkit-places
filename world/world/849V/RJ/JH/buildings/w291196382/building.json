@@ -1,0 +1,1635 @@
+{
+ "format": "worldkit/building",
+ "version": 1,
+ "key": {
+  "map_id": "w291196382",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "codex",
+  "date": "2026-12-13",
+  "description": "Treasure Island treatment works, estimated details, revision 1"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    28.228,
+    9.622,
+    28.229,
+    9.623
+   ],
+   "turns_deg": [
+    90.215,
+    89.78,
+    90.219,
+    89.786
+   ],
+   "e0_bearing_deg": 151.782,
+   "ev": "measured: joined footprint"
+  },
+  "members": [],
+  "stands_on": "ground",
+  "base": {
+   "elevation_m": 2.444,
+   "ev": "measured: the lowest survey ground along the outline (the build's groundProfile)"
+  }
+ },
+ "frame": {
+  "origin": "e0.start",
+  "u_along": [
+   "e0"
+  ]
+ },
+ "volumes": [
+  {
+   "id": "base0",
+   "kind": "prism",
+   "plan": {
+    "polygon": [
+     [
+      0,
+      1.03
+     ],
+     [
+      1.46,
+      1.03
+     ],
+     [
+      1.46,
+      9.6221
+     ],
+     [
+      0,
+      9.6221
+     ]
+    ]
+   },
+   "z": [
+    0,
+    2.36
+   ],
+   "swatch": "exposed_concrete.3",
+   "ev": "inferred: r252 aerial proportions and B23 height profile, approximate thickness"
+  },
+  {
+   "id": "edge0",
+   "kind": "prism",
+   "plan": {
+    "polygon": [
+     [
+      0,
+      1.03
+     ],
+     [
+      1.46,
+      1.03
+     ],
+     [
+      1.46,
+      9.6221
+     ],
+     [
+      0,
+      9.6221
+     ]
+    ]
+   },
+   "z": [
+    2.36,
+    2.5
+   ],
+   "swatch": "exposed_concrete.0",
+   "ev": "inferred: r252 aerial proportions and B23 height profile, approximate thickness"
+  },
+  {
+   "id": "base1",
+   "kind": "prism",
+   "plan": {
+    "polygon": [
+     [
+      4.27,
+      1.03
+     ],
+     [
+      4.95,
+      1.03
+     ],
+     [
+      4.95,
+      9.6221
+     ],
+     [
+      4.27,
+      9.6221
+     ]
+    ]
+   },
+   "z": [
+    0,
+    2.36
+   ],
+   "swatch": "exposed_concrete.3",
+   "ev": "inferred: r252 aerial proportions and B23 height profile, approximate thickness"
+  },
+  {
+   "id": "edge1",
+   "kind": "prism",
+   "plan": {
+    "polygon": [
+     [
+      4.27,
+      1.03
+     ],
+     [
+      4.95,
+      1.03
+     ],
+     [
+      4.95,
+      9.6221
+     ],
+     [
+      4.27,
+      9.6221
+     ]
+    ]
+   },
+   "z": [
+    2.36,
+    2.5
+   ],
+   "swatch": "exposed_concrete.0",
+   "ev": "inferred: r252 aerial proportions and B23 height profile, approximate thickness"
+  },
+  {
+   "id": "base2",
+   "kind": "prism",
+   "plan": {
+    "polygon": [
+     [
+      1.46,
+      1.03
+     ],
+     [
+      4.27,
+      1.03
+     ],
+     [
+      4.27,
+      2.01
+     ],
+     [
+      1.46,
+      2.01
+     ]
+    ]
+   },
+   "z": [
+    0,
+    2.36
+   ],
+   "swatch": "exposed_concrete.3",
+   "ev": "inferred: r252 aerial proportions and B23 height profile, approximate thickness"
+  },
+  {
+   "id": "edge2",
+   "kind": "prism",
+   "plan": {
+    "polygon": [
+     [
+      1.46,
+      1.03
+     ],
+     [
+      4.27,
+      1.03
+     ],
+     [
+      4.27,
+      2.01
+     ],
+     [
+      1.46,
+      2.01
+     ]
+    ]
+   },
+   "z": [
+    2.36,
+    2.5
+   ],
+   "swatch": "exposed_concrete.0",
+   "ev": "inferred: r252 aerial proportions and B23 height profile, approximate thickness"
+  },
+  {
+   "id": "base3",
+   "kind": "prism",
+   "plan": {
+    "polygon": [
+     [
+      1.46,
+      5.3
+     ],
+     [
+      4.27,
+      5.3
+     ],
+     [
+      4.27,
+      5.84
+     ],
+     [
+      1.46,
+      5.84
+     ]
+    ]
+   },
+   "z": [
+    0,
+    2.36
+   ],
+   "swatch": "exposed_concrete.3",
+   "ev": "inferred: r252 aerial proportions and B23 height profile, approximate thickness"
+  },
+  {
+   "id": "edge3",
+   "kind": "prism",
+   "plan": {
+    "polygon": [
+     [
+      1.46,
+      5.3
+     ],
+     [
+      4.27,
+      5.3
+     ],
+     [
+      4.27,
+      5.84
+     ],
+     [
+      1.46,
+      5.84
+     ]
+    ]
+   },
+   "z": [
+    2.36,
+    2.5
+   ],
+   "swatch": "exposed_concrete.0",
+   "ev": "inferred: r252 aerial proportions and B23 height profile, approximate thickness"
+  },
+  {
+   "id": "base4",
+   "kind": "prism",
+   "plan": {
+    "polygon": [
+     [
+      1.46,
+      9.2421
+     ],
+     [
+      4.27,
+      9.2421
+     ],
+     [
+      4.27,
+      9.6221
+     ],
+     [
+      1.46,
+      9.6221
+     ]
+    ]
+   },
+   "z": [
+    0,
+    2.36
+   ],
+   "swatch": "exposed_concrete.3",
+   "ev": "inferred: r252 aerial proportions and B23 height profile, approximate thickness"
+  },
+  {
+   "id": "edge4",
+   "kind": "prism",
+   "plan": {
+    "polygon": [
+     [
+      1.46,
+      9.2421
+     ],
+     [
+      4.27,
+      9.2421
+     ],
+     [
+      4.27,
+      9.6221
+     ],
+     [
+      1.46,
+      9.6221
+     ]
+    ]
+   },
+   "z": [
+    2.36,
+    2.5
+   ],
+   "swatch": "exposed_concrete.0",
+   "ev": "inferred: r252 aerial proportions and B23 height profile, approximate thickness"
+  },
+  {
+   "id": "base5",
+   "kind": "prism",
+   "plan": {
+    "polygon": [
+     [
+      8,
+      1.03
+     ],
+     [
+      9.94,
+      1.03
+     ],
+     [
+      9.94,
+      9.6221
+     ],
+     [
+      8,
+      9.6221
+     ]
+    ]
+   },
+   "z": [
+    0,
+    2.36
+   ],
+   "swatch": "exposed_concrete.3",
+   "ev": "inferred: r252 aerial proportions and B23 height profile, approximate thickness"
+  },
+  {
+   "id": "edge5",
+   "kind": "prism",
+   "plan": {
+    "polygon": [
+     [
+      8,
+      1.03
+     ],
+     [
+      9.94,
+      1.03
+     ],
+     [
+      9.94,
+      9.6221
+     ],
+     [
+      8,
+      9.6221
+     ]
+    ]
+   },
+   "z": [
+    2.36,
+    2.5
+   ],
+   "swatch": "exposed_concrete.0",
+   "ev": "inferred: r252 aerial proportions and B23 height profile, approximate thickness"
+  },
+  {
+   "id": "base6",
+   "kind": "prism",
+   "plan": {
+    "polygon": [
+     [
+      4.95,
+      1.03
+     ],
+     [
+      8,
+      1.03
+     ],
+     [
+      8,
+      2.01
+     ],
+     [
+      4.95,
+      2.01
+     ]
+    ]
+   },
+   "z": [
+    0,
+    2.36
+   ],
+   "swatch": "exposed_concrete.3",
+   "ev": "inferred: r252 aerial proportions and B23 height profile, approximate thickness"
+  },
+  {
+   "id": "edge6",
+   "kind": "prism",
+   "plan": {
+    "polygon": [
+     [
+      4.95,
+      1.03
+     ],
+     [
+      8,
+      1.03
+     ],
+     [
+      8,
+      2.01
+     ],
+     [
+      4.95,
+      2.01
+     ]
+    ]
+   },
+   "z": [
+    2.36,
+    2.5
+   ],
+   "swatch": "exposed_concrete.0",
+   "ev": "inferred: r252 aerial proportions and B23 height profile, approximate thickness"
+  },
+  {
+   "id": "base7",
+   "kind": "prism",
+   "plan": {
+    "polygon": [
+     [
+      4.95,
+      5.3
+     ],
+     [
+      8,
+      5.3
+     ],
+     [
+      8,
+      5.84
+     ],
+     [
+      4.95,
+      5.84
+     ]
+    ]
+   },
+   "z": [
+    0,
+    2.36
+   ],
+   "swatch": "exposed_concrete.3",
+   "ev": "inferred: r252 aerial proportions and B23 height profile, approximate thickness"
+  },
+  {
+   "id": "edge7",
+   "kind": "prism",
+   "plan": {
+    "polygon": [
+     [
+      4.95,
+      5.3
+     ],
+     [
+      8,
+      5.3
+     ],
+     [
+      8,
+      5.84
+     ],
+     [
+      4.95,
+      5.84
+     ]
+    ]
+   },
+   "z": [
+    2.36,
+    2.5
+   ],
+   "swatch": "exposed_concrete.0",
+   "ev": "inferred: r252 aerial proportions and B23 height profile, approximate thickness"
+  },
+  {
+   "id": "base8",
+   "kind": "prism",
+   "plan": {
+    "polygon": [
+     [
+      4.95,
+      9.2421
+     ],
+     [
+      8,
+      9.2421
+     ],
+     [
+      8,
+      9.6221
+     ],
+     [
+      4.95,
+      9.6221
+     ]
+    ]
+   },
+   "z": [
+    0,
+    2.36
+   ],
+   "swatch": "exposed_concrete.3",
+   "ev": "inferred: r252 aerial proportions and B23 height profile, approximate thickness"
+  },
+  {
+   "id": "edge8",
+   "kind": "prism",
+   "plan": {
+    "polygon": [
+     [
+      4.95,
+      9.2421
+     ],
+     [
+      8,
+      9.2421
+     ],
+     [
+      8,
+      9.6221
+     ],
+     [
+      4.95,
+      9.6221
+     ]
+    ]
+   },
+   "z": [
+    2.36,
+    2.5
+   ],
+   "swatch": "exposed_concrete.0",
+   "ev": "inferred: r252 aerial proportions and B23 height profile, approximate thickness"
+  },
+  {
+   "id": "base9",
+   "kind": "prism",
+   "plan": {
+    "polygon": [
+     [
+      11.74,
+      1.03
+     ],
+     [
+      12.71,
+      1.03
+     ],
+     [
+      12.71,
+      9.6221
+     ],
+     [
+      11.74,
+      9.6221
+     ]
+    ]
+   },
+   "z": [
+    0,
+    2.36
+   ],
+   "swatch": "exposed_concrete.3",
+   "ev": "inferred: r252 aerial proportions and B23 height profile, approximate thickness"
+  },
+  {
+   "id": "edge9",
+   "kind": "prism",
+   "plan": {
+    "polygon": [
+     [
+      11.74,
+      1.03
+     ],
+     [
+      12.71,
+      1.03
+     ],
+     [
+      12.71,
+      9.6221
+     ],
+     [
+      11.74,
+      9.6221
+     ]
+    ]
+   },
+   "z": [
+    2.36,
+    2.5
+   ],
+   "swatch": "exposed_concrete.0",
+   "ev": "inferred: r252 aerial proportions and B23 height profile, approximate thickness"
+  },
+  {
+   "id": "base10",
+   "kind": "prism",
+   "plan": {
+    "polygon": [
+     [
+      9.94,
+      1.03
+     ],
+     [
+      11.74,
+      1.03
+     ],
+     [
+      11.74,
+      2.01
+     ],
+     [
+      9.94,
+      2.01
+     ]
+    ]
+   },
+   "z": [
+    0,
+    2.36
+   ],
+   "swatch": "exposed_concrete.3",
+   "ev": "inferred: r252 aerial proportions and B23 height profile, approximate thickness"
+  },
+  {
+   "id": "edge10",
+   "kind": "prism",
+   "plan": {
+    "polygon": [
+     [
+      9.94,
+      1.03
+     ],
+     [
+      11.74,
+      1.03
+     ],
+     [
+      11.74,
+      2.01
+     ],
+     [
+      9.94,
+      2.01
+     ]
+    ]
+   },
+   "z": [
+    2.36,
+    2.5
+   ],
+   "swatch": "exposed_concrete.0",
+   "ev": "inferred: r252 aerial proportions and B23 height profile, approximate thickness"
+  },
+  {
+   "id": "base11",
+   "kind": "prism",
+   "plan": {
+    "polygon": [
+     [
+      9.94,
+      5.3
+     ],
+     [
+      11.74,
+      5.3
+     ],
+     [
+      11.74,
+      5.84
+     ],
+     [
+      9.94,
+      5.84
+     ]
+    ]
+   },
+   "z": [
+    0,
+    2.36
+   ],
+   "swatch": "exposed_concrete.3",
+   "ev": "inferred: r252 aerial proportions and B23 height profile, approximate thickness"
+  },
+  {
+   "id": "edge11",
+   "kind": "prism",
+   "plan": {
+    "polygon": [
+     [
+      9.94,
+      5.3
+     ],
+     [
+      11.74,
+      5.3
+     ],
+     [
+      11.74,
+      5.84
+     ],
+     [
+      9.94,
+      5.84
+     ]
+    ]
+   },
+   "z": [
+    2.36,
+    2.5
+   ],
+   "swatch": "exposed_concrete.0",
+   "ev": "inferred: r252 aerial proportions and B23 height profile, approximate thickness"
+  },
+  {
+   "id": "base12",
+   "kind": "prism",
+   "plan": {
+    "polygon": [
+     [
+      9.94,
+      9.2421
+     ],
+     [
+      11.74,
+      9.2421
+     ],
+     [
+      11.74,
+      9.6221
+     ],
+     [
+      9.94,
+      9.6221
+     ]
+    ]
+   },
+   "z": [
+    0,
+    2.36
+   ],
+   "swatch": "exposed_concrete.3",
+   "ev": "inferred: r252 aerial proportions and B23 height profile, approximate thickness"
+  },
+  {
+   "id": "edge12",
+   "kind": "prism",
+   "plan": {
+    "polygon": [
+     [
+      9.94,
+      9.2421
+     ],
+     [
+      11.74,
+      9.2421
+     ],
+     [
+      11.74,
+      9.6221
+     ],
+     [
+      9.94,
+      9.6221
+     ]
+    ]
+   },
+   "z": [
+    2.36,
+    2.5
+   ],
+   "swatch": "exposed_concrete.0",
+   "ev": "inferred: r252 aerial proportions and B23 height profile, approximate thickness"
+  },
+  {
+   "id": "base13",
+   "kind": "prism",
+   "plan": {
+    "polygon": [
+     [
+      15.67,
+      1.03
+     ],
+     [
+      16.88,
+      1.03
+     ],
+     [
+      16.88,
+      9.6221
+     ],
+     [
+      15.67,
+      9.6221
+     ]
+    ]
+   },
+   "z": [
+    0,
+    2.36
+   ],
+   "swatch": "exposed_concrete.3",
+   "ev": "inferred: r252 aerial proportions and B23 height profile, approximate thickness"
+  },
+  {
+   "id": "edge13",
+   "kind": "prism",
+   "plan": {
+    "polygon": [
+     [
+      15.67,
+      1.03
+     ],
+     [
+      16.88,
+      1.03
+     ],
+     [
+      16.88,
+      9.6221
+     ],
+     [
+      15.67,
+      9.6221
+     ]
+    ]
+   },
+   "z": [
+    2.36,
+    2.5
+   ],
+   "swatch": "exposed_concrete.0",
+   "ev": "inferred: r252 aerial proportions and B23 height profile, approximate thickness"
+  },
+  {
+   "id": "base14",
+   "kind": "prism",
+   "plan": {
+    "polygon": [
+     [
+      12.71,
+      1.03
+     ],
+     [
+      15.67,
+      1.03
+     ],
+     [
+      15.67,
+      2.01
+     ],
+     [
+      12.71,
+      2.01
+     ]
+    ]
+   },
+   "z": [
+    0,
+    2.36
+   ],
+   "swatch": "exposed_concrete.3",
+   "ev": "inferred: r252 aerial proportions and B23 height profile, approximate thickness"
+  },
+  {
+   "id": "edge14",
+   "kind": "prism",
+   "plan": {
+    "polygon": [
+     [
+      12.71,
+      1.03
+     ],
+     [
+      15.67,
+      1.03
+     ],
+     [
+      15.67,
+      2.01
+     ],
+     [
+      12.71,
+      2.01
+     ]
+    ]
+   },
+   "z": [
+    2.36,
+    2.5
+   ],
+   "swatch": "exposed_concrete.0",
+   "ev": "inferred: r252 aerial proportions and B23 height profile, approximate thickness"
+  },
+  {
+   "id": "base15",
+   "kind": "prism",
+   "plan": {
+    "polygon": [
+     [
+      12.71,
+      5.3
+     ],
+     [
+      15.67,
+      5.3
+     ],
+     [
+      15.67,
+      5.84
+     ],
+     [
+      12.71,
+      5.84
+     ]
+    ]
+   },
+   "z": [
+    0,
+    2.36
+   ],
+   "swatch": "exposed_concrete.3",
+   "ev": "inferred: r252 aerial proportions and B23 height profile, approximate thickness"
+  },
+  {
+   "id": "edge15",
+   "kind": "prism",
+   "plan": {
+    "polygon": [
+     [
+      12.71,
+      5.3
+     ],
+     [
+      15.67,
+      5.3
+     ],
+     [
+      15.67,
+      5.84
+     ],
+     [
+      12.71,
+      5.84
+     ]
+    ]
+   },
+   "z": [
+    2.36,
+    2.5
+   ],
+   "swatch": "exposed_concrete.0",
+   "ev": "inferred: r252 aerial proportions and B23 height profile, approximate thickness"
+  },
+  {
+   "id": "base16",
+   "kind": "prism",
+   "plan": {
+    "polygon": [
+     [
+      12.71,
+      9.2421
+     ],
+     [
+      15.67,
+      9.2421
+     ],
+     [
+      15.67,
+      9.6221
+     ],
+     [
+      12.71,
+      9.6221
+     ]
+    ]
+   },
+   "z": [
+    0,
+    2.36
+   ],
+   "swatch": "exposed_concrete.3",
+   "ev": "inferred: r252 aerial proportions and B23 height profile, approximate thickness"
+  },
+  {
+   "id": "edge16",
+   "kind": "prism",
+   "plan": {
+    "polygon": [
+     [
+      12.71,
+      9.2421
+     ],
+     [
+      15.67,
+      9.2421
+     ],
+     [
+      15.67,
+      9.6221
+     ],
+     [
+      12.71,
+      9.6221
+     ]
+    ]
+   },
+   "z": [
+    2.36,
+    2.5
+   ],
+   "swatch": "exposed_concrete.0",
+   "ev": "inferred: r252 aerial proportions and B23 height profile, approximate thickness"
+  },
+  {
+   "id": "base17",
+   "kind": "prism",
+   "plan": {
+    "polygon": [
+     [
+      18.97,
+      1.03
+     ],
+     [
+      24.77,
+      1.03
+     ],
+     [
+      24.77,
+      9.6221
+     ],
+     [
+      18.97,
+      9.6221
+     ]
+    ]
+   },
+   "z": [
+    0,
+    2.36
+   ],
+   "swatch": "exposed_concrete.3",
+   "ev": "inferred: r252 aerial proportions and B23 height profile, approximate thickness"
+  },
+  {
+   "id": "edge17",
+   "kind": "prism",
+   "plan": {
+    "polygon": [
+     [
+      18.97,
+      1.03
+     ],
+     [
+      24.77,
+      1.03
+     ],
+     [
+      24.77,
+      9.6221
+     ],
+     [
+      18.97,
+      9.6221
+     ]
+    ]
+   },
+   "z": [
+    2.36,
+    2.5
+   ],
+   "swatch": "exposed_concrete.0",
+   "ev": "inferred: r252 aerial proportions and B23 height profile, approximate thickness"
+  },
+  {
+   "id": "base18",
+   "kind": "prism",
+   "plan": {
+    "polygon": [
+     [
+      16.88,
+      1.03
+     ],
+     [
+      18.97,
+      1.03
+     ],
+     [
+      18.97,
+      2.01
+     ],
+     [
+      16.88,
+      2.01
+     ]
+    ]
+   },
+   "z": [
+    0,
+    2.36
+   ],
+   "swatch": "exposed_concrete.3",
+   "ev": "inferred: r252 aerial proportions and B23 height profile, approximate thickness"
+  },
+  {
+   "id": "edge18",
+   "kind": "prism",
+   "plan": {
+    "polygon": [
+     [
+      16.88,
+      1.03
+     ],
+     [
+      18.97,
+      1.03
+     ],
+     [
+      18.97,
+      2.01
+     ],
+     [
+      16.88,
+      2.01
+     ]
+    ]
+   },
+   "z": [
+    2.36,
+    2.5
+   ],
+   "swatch": "exposed_concrete.0",
+   "ev": "inferred: r252 aerial proportions and B23 height profile, approximate thickness"
+  },
+  {
+   "id": "base19",
+   "kind": "prism",
+   "plan": {
+    "polygon": [
+     [
+      16.88,
+      5.3
+     ],
+     [
+      18.97,
+      5.3
+     ],
+     [
+      18.97,
+      5.84
+     ],
+     [
+      16.88,
+      5.84
+     ]
+    ]
+   },
+   "z": [
+    0,
+    2.36
+   ],
+   "swatch": "exposed_concrete.3",
+   "ev": "inferred: r252 aerial proportions and B23 height profile, approximate thickness"
+  },
+  {
+   "id": "edge19",
+   "kind": "prism",
+   "plan": {
+    "polygon": [
+     [
+      16.88,
+      5.3
+     ],
+     [
+      18.97,
+      5.3
+     ],
+     [
+      18.97,
+      5.84
+     ],
+     [
+      16.88,
+      5.84
+     ]
+    ]
+   },
+   "z": [
+    2.36,
+    2.5
+   ],
+   "swatch": "exposed_concrete.0",
+   "ev": "inferred: r252 aerial proportions and B23 height profile, approximate thickness"
+  },
+  {
+   "id": "base20",
+   "kind": "prism",
+   "plan": {
+    "polygon": [
+     [
+      16.88,
+      9.2421
+     ],
+     [
+      18.97,
+      9.2421
+     ],
+     [
+      18.97,
+      9.6221
+     ],
+     [
+      16.88,
+      9.6221
+     ]
+    ]
+   },
+   "z": [
+    0,
+    2.36
+   ],
+   "swatch": "exposed_concrete.3",
+   "ev": "inferred: r252 aerial proportions and B23 height profile, approximate thickness"
+  },
+  {
+   "id": "edge20",
+   "kind": "prism",
+   "plan": {
+    "polygon": [
+     [
+      16.88,
+      9.2421
+     ],
+     [
+      18.97,
+      9.2421
+     ],
+     [
+      18.97,
+      9.6221
+     ],
+     [
+      16.88,
+      9.6221
+     ]
+    ]
+   },
+   "z": [
+    2.36,
+    2.5
+   ],
+   "swatch": "exposed_concrete.0",
+   "ev": "inferred: r252 aerial proportions and B23 height profile, approximate thickness"
+  },
+  {
+   "id": "base21",
+   "kind": "prism",
+   "plan": {
+    "polygon": [
+     [
+      26.23,
+      1.03
+     ],
+     [
+      28.2278,
+      1.03
+     ],
+     [
+      28.2278,
+      9.6221
+     ],
+     [
+      26.23,
+      9.6221
+     ]
+    ]
+   },
+   "z": [
+    0,
+    2.36
+   ],
+   "swatch": "exposed_concrete.3",
+   "ev": "inferred: r252 aerial proportions and B23 height profile, approximate thickness"
+  },
+  {
+   "id": "edge21",
+   "kind": "prism",
+   "plan": {
+    "polygon": [
+     [
+      26.23,
+      1.03
+     ],
+     [
+      28.2278,
+      1.03
+     ],
+     [
+      28.2278,
+      9.6221
+     ],
+     [
+      26.23,
+      9.6221
+     ]
+    ]
+   },
+   "z": [
+    2.36,
+    2.5
+   ],
+   "swatch": "exposed_concrete.0",
+   "ev": "inferred: r252 aerial proportions and B23 height profile, approximate thickness"
+  },
+  {
+   "id": "base22",
+   "kind": "prism",
+   "plan": {
+    "polygon": [
+     [
+      24.77,
+      1.03
+     ],
+     [
+      26.23,
+      1.03
+     ],
+     [
+      26.23,
+      2.01
+     ],
+     [
+      24.77,
+      2.01
+     ]
+    ]
+   },
+   "z": [
+    0,
+    2.36
+   ],
+   "swatch": "exposed_concrete.3",
+   "ev": "inferred: r252 aerial proportions and B23 height profile, approximate thickness"
+  },
+  {
+   "id": "edge22",
+   "kind": "prism",
+   "plan": {
+    "polygon": [
+     [
+      24.77,
+      1.03
+     ],
+     [
+      26.23,
+      1.03
+     ],
+     [
+      26.23,
+      2.01
+     ],
+     [
+      24.77,
+      2.01
+     ]
+    ]
+   },
+   "z": [
+    2.36,
+    2.5
+   ],
+   "swatch": "exposed_concrete.0",
+   "ev": "inferred: r252 aerial proportions and B23 height profile, approximate thickness"
+  },
+  {
+   "id": "base23",
+   "kind": "prism",
+   "plan": {
+    "polygon": [
+     [
+      24.77,
+      5.3
+     ],
+     [
+      26.23,
+      5.3
+     ],
+     [
+      26.23,
+      5.84
+     ],
+     [
+      24.77,
+      5.84
+     ]
+    ]
+   },
+   "z": [
+    0,
+    2.36
+   ],
+   "swatch": "exposed_concrete.3",
+   "ev": "inferred: r252 aerial proportions and B23 height profile, approximate thickness"
+  },
+  {
+   "id": "edge23",
+   "kind": "prism",
+   "plan": {
+    "polygon": [
+     [
+      24.77,
+      5.3
+     ],
+     [
+      26.23,
+      5.3
+     ],
+     [
+      26.23,
+      5.84
+     ],
+     [
+      24.77,
+      5.84
+     ]
+    ]
+   },
+   "z": [
+    2.36,
+    2.5
+   ],
+   "swatch": "exposed_concrete.0",
+   "ev": "inferred: r252 aerial proportions and B23 height profile, approximate thickness"
+  },
+  {
+   "id": "base24",
+   "kind": "prism",
+   "plan": {
+    "polygon": [
+     [
+      24.77,
+      9.2421
+     ],
+     [
+      26.23,
+      9.2421
+     ],
+     [
+      26.23,
+      9.6221
+     ],
+     [
+      24.77,
+      9.6221
+     ]
+    ]
+   },
+   "z": [
+    0,
+    2.36
+   ],
+   "swatch": "exposed_concrete.3",
+   "ev": "inferred: r252 aerial proportions and B23 height profile, approximate thickness"
+  },
+  {
+   "id": "edge24",
+   "kind": "prism",
+   "plan": {
+    "polygon": [
+     [
+      24.77,
+      9.2421
+     ],
+     [
+      26.23,
+      9.2421
+     ],
+     [
+      26.23,
+      9.6221
+     ],
+     [
+      24.77,
+      9.6221
+     ]
+    ]
+   },
+   "z": [
+    2.36,
+    2.5
+   ],
+   "swatch": "exposed_concrete.0",
+   "ev": "inferred: r252 aerial proportions and B23 height profile, approximate thickness"
+  },
+  {
+   "id": "terminal",
+   "kind": "prism",
+   "plan": {
+    "polygon": [
+     [
+      26.23,
+      1.03
+     ],
+     [
+      28.2278,
+      1.03
+     ],
+     [
+      28.2278,
+      9.6221
+     ],
+     [
+      26.23,
+      9.6221
+     ]
+    ]
+   },
+   "z": [
+    2.5,
+    3.27
+   ],
+   "swatch": "metal_sheet.2",
+   "ev": "inferred: r252 aerial proportions and B23 height profile, approximate thickness"
+  },
+  {
+   "id": "cover0",
+   "kind": "prism",
+   "plan": {
+    "polygon": [
+     [
+      19.44,
+      2.12
+     ],
+     [
+      22.86,
+      2.12
+     ],
+     [
+      22.86,
+      5.18
+     ],
+     [
+      19.44,
+      5.18
+     ]
+    ]
+   },
+   "z": [
+    2.5,
+    2.68
+   ],
+   "swatch": "exposed_concrete.3",
+   "ev": "guess: r252 simplified mechanical detail and finish from overhead context"
+  },
+  {
+   "id": "cover1",
+   "kind": "prism",
+   "plan": {
+    "polygon": [
+     [
+      19.44,
+      5.82
+     ],
+     [
+      22.86,
+      5.82
+     ],
+     [
+      22.86,
+      8.88
+     ],
+     [
+      19.44,
+      8.88
+     ]
+    ]
+   },
+   "z": [
+    2.5,
+    2.68
+   ],
+   "swatch": "exposed_concrete.3",
+   "ev": "guess: r252 simplified mechanical detail and finish from overhead context"
+  }
+ ]
+}
