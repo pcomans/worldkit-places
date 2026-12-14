@@ -41,3 +41,75 @@ u_m 0 a 17.7 m lower slab stood 1.55 m past the tunnel hole's half width (10.7 m
 2026-12-12, Board msg_5882fb32_4). Where a lower roadway hands over to a way it does not bear (the SF approach
 w661905443, the island's w1212176124), that way is drawn at its class width on its own line.
 
+## Full crossing study, 2026-12-14
+
+### What the place covers
+
+At revision 2c0a814, both western deck centrelines and the short island
+viaduct ranges fit inside the place. The west water corridor already
+contains 25 sea cells. East of the island the two mapped carriageways
+together cross at least 14 missing level-16 cells. Each crosses 13 and
+they share 12. This is a lower bound for streaming the full structure.
+
+To reproduce, take each roadway's way keys and station ranges from
+`structure.json`. Walk the projected map lines at intervals of 0.2 m
+or less. Collect distinct `gridIdAt` results where `deckInPlace` is false
+using the place's land and sea cells. This measures centreline coverage
+only. The missing cells at each grid row were
+
+| Row | Columns inclusive |
+| --- | --- |
+| 46536 | 20987–20988 |
+| 46537 | 20988–20993 |
+| 46538 | 20992–20997 |
+
+Check the full width, cable and path extents, approach roads and sightlines
+before choosing the final boundary. The long ways reach Oakland even
+though the current map extract lacks coverage around them. Extend the
+extract and classify the cells before filling water. The Oakland landing
+needs shore and ground. An empty water tile there would erase the land.
+
+### Drawings and field checks
+
+- **West crossing.** Use the [Coast Guard plan and elevation](https://www.navcen.uscg.gov/sites/default/files/pdf/bridges/publicNotices/D11_PN11-165-25_SFOBB_Modification.pdf#page=4)
+  for the relative positions of the anchorages and piers. Separate
+  existing conditions from proposed fender work. The historic
+  [structural assembly](https://www.loc.gov/resource/hhh.ca1352.sheet/?sp=7)
+  and [connection details](https://www.loc.gov/resource/hhh.ca1352.sheet/?sp=9)
+  explain how the suspension system, truss and stacked roadways meet.
+  Verify present-day bracing, barriers and road use against the photos.
+- **Yerba Buena.** Compare the [tunnel drawing](https://www.loc.gov/resource/hhh.ca1352.sheet/?sp=13)
+  with both ends of the existing `yb-tunnel`. Check the transition from
+  the lower truss through the portal from a driver's eye height. Preserve
+  the lower roadway offsets described above.
+- **East crossing.** The [MTC plan and elevation](https://files.mtc.ca.gov/library/pub/28860.pdf#page=20)
+  separates the island transition, suspension span, Skyway and Oakland
+  approach. Use the [enlarged drawing](https://files.mtc.ca.gov/library/pub/28602.pdf#page=187)
+  to follow the cable and deck alignments. [TYLin's design account](https://www.tylin.com/work/projects/san-francisco-oakland-bay-bridge-new-east-span)
+  identifies four shafts within the single 525 ft tower and a continuous
+  cable looping below the west end. The twin viaducts carry an outboard
+  walking and cycling path. Check its ends against the
+  [MTC trail map](https://mtc.ca.gov/digital-library/3341-bay-bridge-trail-map).
+
+### Repeatable views
+
+Street View via Browserbase. These are the returned cameras, in degrees.
+Pitch is upward from horizontal. September 2026 unless indicated. All
+imagery stays outside the place and the game.
+
+| Latitude | Longitude | Heading | Pitch | Visible feature |
+| --- | --- | --- | --- | --- |
+| 37.8042786 | -122.3714378 | 220.2 | 13 | Upper deck, main cables, paired hangers and X-braced towers |
+| 37.7919732 | -122.3844172 | 40.3 | 0 | Lower deck, repeating floor beams, perforated diagonals and rails |
+| 37.8076353 | -122.3676162 | 40.8 | 5 | Truss to island approach, drainage and overhead signage |
+| 37.8190869 | -122.3503257 | 247.8 | 22 | Sign gantry and distant east tower, partly obscured |
+| 37.8217446 | -122.3319944 | 259.6 | 5 | Skyway median, lighting masts and parapets |
+| 37.8218613 | -122.3269291 | 82.1 | 0 | Oakland touchdown, fence and palms, October 2026 |
+| 37.8169647 | -122.3558727 | 230.2 | 19 | White east tower, inclined hanger groups and cable bands |
+| 37.8021938 | -122.3734499 | 221.8 | 19 | Lower level facing traffic, stringers and underside bracing |
+| 37.7903139 | -122.3887110 | 51.5 | 10 | West elevation, tower openings and truss depth, April 2025 |
+
+The second tower request landed on the lower level. Verify which deck is
+visible from the actual frame before using a camera for alignment.
+All nine views use a 75° vertical field of view.
+Match the crop as well as the camera pose.
