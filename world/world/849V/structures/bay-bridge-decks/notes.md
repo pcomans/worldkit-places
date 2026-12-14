@@ -144,7 +144,13 @@ The two profiles under `849V/decks` preserve exposed 2023 LiDAR returns.
 The first 166 m on the eastbound side run beneath or next to another
 level. The hidden start is estimated. Eastern grades beyond the flight
 coverage interpolate drawing-based controls to the Alameda ground
-at the two landings. Replace those estimates when deck returns become
+at the two landings. The bare-earth returns at the mapped deck ends
+(2.88 and 3.69 m) fall several metres below the approach pavement.
+A drive at 19 m/s jumped at that step. Use the crest about 10 m inland
+and continue its grade over the omitted part of the abutment. This gives
+estimated deck ends of 7.87 and 7.94 m. The harness carries the decks
+on to meet the roads. Paired webs taper into the shallow box so they
+remain below the outside lanes. Replace those estimates when deck returns become
 available. Check the visible level at each end before reusing medians.
 
 Run `node make.mjs <harness checkout> <place.json>` beside this file.

@@ -94,12 +94,12 @@ const body = {
   parts: [{
     id: "bore", kind: "tube", s: [0, round(length(upper))], along: "upper",
     section: { kind: "box", inner_width_m: round(OUTER_WIDTH - 2 * WALL), wall_m: WALL, invert_m: INVERT },
-    levels: [{ roadway: "lower", clear_m: CLEARANCE }, { roadway: "upper", clear_m: upperClear, top: { roof_m: ROOF } }],
+    levels: [{ roadway: "lower", clear_m: 5.32 }, { roadway: "upper", clear_m: upperClear, top: { roof_m: ROOF } }],
     sides: { left: [{ s: [0, round(length(upper))], is: "wall" }], right: [{ s: [0, round(length(upper))], is: "wall" }] },
     ends: { start: { portal: portal("inferred: cast headwall from September 2026 approach, fitted around the existing bore", ["w643588094"]) }, end: { portal: portal("inferred: west headwall repeats the east face, with mapped wall replacement", ["w643588092"]) } },
     colour: "#8f8b84", inner_colour: "#6e6a64",
     ev: "guess: a box for the bore's arch, 23 m wide and 18 m high overall (the owner, 2026-12-09), its walls 0.8 m, its invert and roof 1.0 m; the upper level's room the rest of the height",
-    ev_by: { "levels.0.clear_m": "inferred: the lower deck's room, its 16 ft headroom, the slab between it and the upper deck what is left of HAER's 6.32 m" },
+    ev_by: { "levels.0.clear_m": "inferred: 5.32 m to the underside with exposed framing below, retaining the 4.88 m traffic envelope within HAER's 6.32 m separation" },
   }],
 };
 // September 2026 photographs show separate lighting arrangements for the
@@ -160,17 +160,17 @@ for (const [level,road] of [["upper",upper],["lower",lower]]) {
       span("edge",[0.16,0.014],"#f9f6e6",1,a,b,side*8.52,0.02);
       span("liner",[0.14,hi?4.1:4.86],hi?porcelain:"#a19b88",2,a,b,side*10.58,hi?2.02:2.43);
       span("service",[0.14,0.115],metal,1,a,b,side*10.45,3.24);
-      span("channel",[0.36,0.16],metal,2,a,b,side*(hi?6.55:7.18),hi?6.88:4.98);
+      span("channel",[0.36,0.16],metal,2,a,b,side*(hi?6.55:7.18),hi?6.88:5.09);
       if(hi)for(const d of [0.18,0.5,0.82]){
         const c=a+(b-a)*d;
         span("lamp",[0.24,0.11],lens,1,c-.26,c+.26,side*6.55,6.76);
       }
     }
     if(!hi){
-      bar("beam",[0.41,0.18],metal,2,[[a,-10.5,4.98],[a,10.5,4.98]]);
+      bar("beam",[0.41,0.33],metal,2,[[a,-10.5,5.17],[a,10.5,5.17]]);
       for(const u of [-7.18,-3.6,0,3.6,7.18]){
-        span("stringer",[0.21,0.12],"#574f4a",1,a,b,u,5.02);
-        span("fixture",[0.42,0.074],lens,1,a+1.88,a+2.4,u,4.92);
+        span("stringer",[0.21,0.28],"#574f4a",1,a,b,u,5.19);
+        span("fixture",[0.42,0.074],lens,1,a+1.88,a+2.4,u,5.02);
       }
     }
   }

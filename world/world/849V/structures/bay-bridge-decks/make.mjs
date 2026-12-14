@@ -359,6 +359,39 @@ for(const sign of sides){
   member("return",0.78,white,4,[[3004,outer,0.65],[3006,outer,-2],[3007,outer-sign*2,-5],[3007,axis,-5]]);
 }
 
+// The eastern approach has three terraces and a fenced cap over
+// the portal. Keep the flanking walls beyond both carriageways.
+frame("ybi-east-upper");
+source="September 2026 east portal observation in yb-tunnel/notes.md";
+const mouth=81.22;
+for(const side of sides){
+  for(let j=0;j<3;j++) {
+    const u=side*(12.5+2.1*j), a=mouth-[19,15,10][j],h=[1.2,3.6,7.9][j];
+    const c=["#91887a","#9d978c","#aea698"][j];
+    line("terrace"+j,[2.22,h+2],c,2,[a,u,(h-2)/2],[mouth,u,(h-2)/2]);
+    line("coping"+j,[2.34,0.13],stone,2,[a,u,h],[mouth,u,h]);
+    run(a,mouth,4,(s,t)=>line("form"+j,[0.045,0.045],"#676460",1,[s,u-side*1.11,0],[s,u-side*1.11,h]));
+  }
+  const axis=side*13.72;
+  line("pier",[4.8,4.32],"#a69e91",3,[mouth-2.4,axis,-2],[mouth-2.4,axis,16.94]);
+  line("pier-cap",[5.14,4.65],stone,2,[mouth-2.4,axis,16.94],[mouth-2.4,axis,17.3]);
+  line("recess",[0.07,0.07],shadow,1,[mouth-4.82,side*11.71,3.65],[mouth-4.82,side*11.71,16.93]);
+  for(let j=0;j<5;j++){
+    const a=mouth-4.88-j*2.85;
+    line("wing",[0.78,4.7],"#a5a097",2,[a,side*15.52,10.05],[a,side*15.52,14.75]);
+    line("wing-panel",[0.64,7.32],"#aaa395",2,[a-2.85,side*15.52,10.95],[a,side*15.52,10.95]);
+    line("wing-rail",[0.31,0.21],pale,2,[a-2.85,side*15.52,14.94],[a,side*15.52,14.94]);
+  }
+}
+for(let j=-2;j<=2;j++){
+  const u=4.1*j;
+  line("cast-joint",[0.047,0.046],"#736f68",1,[mouth-1.06,u,10.6-0.045*u*u],[mouth-1.06,u,16.9]);
+}
+for(let j=-6;j<=6;j++){
+  line("rail-post",[0.13,0.12],pale,1,[mouth-0.7,j*1.81,17],[mouth-0.7,j*1.81,17.8]);
+}
+line("top-rail",[0.31,0.21],pale,2,[mouth-0.7,-11.6,17.8],[mouth-0.7,11.6,17.8]);
+
 body.parts = Array.from(batches.values());
 const base = JSON.stringify({...body,parts:[]},null,1);
 const parts = body.parts.map(p => JSON.stringify(p)).join(",\n  ");

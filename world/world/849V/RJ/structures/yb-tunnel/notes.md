@@ -55,7 +55,12 @@ in degrees with a 75° field of view. Keep the images private.
 The arch follows a sampled parabola inside the structural box. Sections,
 spacing, colours and offsets of the fixtures, curbs and stripes are visual
 estimates. Both sets of details follow their own shifted road centres.
-The structural floor profiles and collision shell retain their dimensions.
+The first preview hid the lower framing above the concrete soffit.
+The underside of the concrete now sits 5.32 m above the lower deck.
+Exposed beams and fixtures occupy the space below it, above the
+4.88 m clearance envelope. The road profiles stay fixed. The eastern
+terraces, coping, flanking panels and rail posts follow the upper
+approach in the adjacent bridge generator.
 
 **The map's headwalls: design (review F3, the lead, 2026-12-10).** The map
 draws each portal's headwall as a `barrier=retaining_wall` across the road at
