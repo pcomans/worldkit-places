@@ -1,0 +1,371 @@
+{
+ "format": "worldkit/building",
+ "version": 1,
+ "key": {
+  "map_id": "w864160248",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-13",
+  "description": "Open bank shelter. notes.md revision 1."
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    9.401,
+    6.408,
+    9.401,
+    4.928,
+    1.472
+   ],
+   "turns_deg": [
+    89.7,
+    90.044,
+    90.004,
+    89.924,
+    0.327
+   ],
+   "e0_bearing_deg": 177.262,
+   "ev": "measured: joined map footprint, every corner"
+  },
+  "members": [],
+  "stands_on": "ground",
+  "base": {
+   "elevation_m": 4.286,
+   "ev": "measured: the lowest survey ground along the outline (the build's groundProfile)"
+  }
+ },
+ "frame": {
+  "origin": "e0.start",
+  "u_along": [
+   "e0"
+  ]
+ },
+ "volumes": [
+  {
+   "kind": "solid",
+   "id": "shelter",
+   "vertices": [
+    [
+     0.06,
+     2.1,
+     2.9
+    ],
+    [
+     0.06,
+     6.33,
+     2.9
+    ],
+    [
+     9.34,
+     6.33,
+     2.9
+    ],
+    [
+     9.34,
+     2.1,
+     2.9
+    ],
+    [
+     9.34,
+     6.33,
+     3.50906
+    ],
+    [
+     0.06,
+     6.33,
+     3.50906
+    ],
+    [
+     0.06,
+     2.1,
+     3.1622
+    ],
+    [
+     9.34,
+     2.1,
+     3.1622
+    ]
+   ],
+   "triangles": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     3,
+     0,
+     2
+    ],
+    [
+     4,
+     5,
+     6
+    ],
+    [
+     4,
+     6,
+     7
+    ],
+    [
+     7,
+     6,
+     0
+    ],
+    [
+     7,
+     0,
+     3
+    ],
+    [
+     4,
+     7,
+     3
+    ],
+    [
+     4,
+     3,
+     2
+    ],
+    [
+     5,
+     4,
+     2
+    ],
+    [
+     5,
+     2,
+     1
+    ],
+    [
+     6,
+     5,
+     1
+    ],
+    [
+     6,
+     1,
+     0
+    ]
+   ],
+   "swatch": "painted_smooth.1",
+   "parts": [
+    {
+     "id": "field0",
+     "swatch": "painted_smooth.5",
+     "ranges": [
+      [
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "id": "field1",
+     "swatch": "metal_sheet.2",
+     "ranges": [
+      [
+       2,
+       2
+      ]
+     ]
+    },
+    {
+     "id": "field2",
+     "swatch": "painted_smooth.0",
+     "ranges": [
+      [
+       4,
+       8
+      ]
+     ]
+    }
+   ],
+   "far": "bounds",
+   "made_by": "make.mjs sha256:b1b0ca46ca93189f9ff1132216731ca75c95af42f4cd8df1c4eae4997107d9e4",
+   "ev": "inferred: measured roof patch over open space. See notes.md for uncertainties."
+  },
+  {
+   "kind": "prism",
+   "id": "post1",
+   "plan": {
+    "polygon": [
+     [
+      0.36,
+      2.4
+     ],
+     [
+      0.58,
+      2.4
+     ],
+     [
+      0.58,
+      2.62
+     ],
+     [
+      0.36,
+      2.62
+     ]
+    ]
+   },
+   "z": [
+    0,
+    2.9
+   ],
+   "swatch": "metal_sheet.3",
+   "ev": "inferred: post pattern, position and diameter estimated"
+  },
+  {
+   "kind": "prism",
+   "id": "post2",
+   "plan": {
+    "polygon": [
+     [
+      0.36,
+      5.81
+     ],
+     [
+      0.58,
+      5.81
+     ],
+     [
+      0.58,
+      6.029999999999999
+     ],
+     [
+      0.36,
+      6.029999999999999
+     ]
+    ]
+   },
+   "z": [
+    0,
+    2.9
+   ],
+   "swatch": "metal_sheet.3",
+   "ev": "inferred: post pattern, position and diameter estimated"
+  },
+  {
+   "kind": "prism",
+   "id": "post3",
+   "plan": {
+    "polygon": [
+     [
+      4.59,
+      2.4
+     ],
+     [
+      4.81,
+      2.4
+     ],
+     [
+      4.81,
+      2.62
+     ],
+     [
+      4.59,
+      2.62
+     ]
+    ]
+   },
+   "z": [
+    0,
+    2.9
+   ],
+   "swatch": "metal_sheet.3",
+   "ev": "inferred: post pattern, position and diameter estimated"
+  },
+  {
+   "kind": "prism",
+   "id": "post4",
+   "plan": {
+    "polygon": [
+     [
+      4.59,
+      5.81
+     ],
+     [
+      4.81,
+      5.81
+     ],
+     [
+      4.81,
+      6.029999999999999
+     ],
+     [
+      4.59,
+      6.029999999999999
+     ]
+    ]
+   },
+   "z": [
+    0,
+    2.9
+   ],
+   "swatch": "metal_sheet.3",
+   "ev": "inferred: post pattern, position and diameter estimated"
+  },
+  {
+   "kind": "prism",
+   "id": "post5",
+   "plan": {
+    "polygon": [
+     [
+      8.82,
+      2.4
+     ],
+     [
+      9.040000000000001,
+      2.4
+     ],
+     [
+      9.040000000000001,
+      2.62
+     ],
+     [
+      8.82,
+      2.62
+     ]
+    ]
+   },
+   "z": [
+    0,
+    2.9
+   ],
+   "swatch": "metal_sheet.3",
+   "ev": "inferred: post pattern, position and diameter estimated"
+  },
+  {
+   "kind": "prism",
+   "id": "post6",
+   "plan": {
+    "polygon": [
+     [
+      8.82,
+      5.81
+     ],
+     [
+      9.040000000000001,
+      5.81
+     ],
+     [
+      9.040000000000001,
+      6.029999999999999
+     ],
+     [
+      8.82,
+      6.029999999999999
+     ]
+    ]
+   },
+   "z": [
+    0,
+    2.9
+   ],
+   "swatch": "metal_sheet.3",
+   "ev": "inferred: post pattern, position and diameter estimated"
+  }
+ ]
+}
