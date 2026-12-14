@@ -118,7 +118,7 @@ const body = {
   frame: { roadway: "west-upper", offset_m: 0, ev: "plain: the upper road's line" },
   // A deck way the build draws through the roadways' strips at another height: the lower approach under the
   // upper deck's west end (w50690291).
-  crosses: ["w50690291"], panels: {}, parts: [],
+  crosses: ["w50690291","w237731428"], panels: {}, parts: [],
 };
 // Local dimensions are in metres. Each path uses station along its own map
 // way, offset to the left of its drawn road, and height above its surface.

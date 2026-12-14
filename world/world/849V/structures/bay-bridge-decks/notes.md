@@ -30,7 +30,7 @@ Ranges (2026-12-12, the build's two-way check, docs/STRUCTURES.md): a ramp runni
 borne road at its height must be borne by the same file, so the ranges stop where one does
 (w322962944, w839972873 by w929579737; w1034687989 by w497579295; w329394287 by w237731428
 from 212 m to its join at 302.7 m). Those stretches keep the build's 12 m. `crosses` lists the
-deck way that passes through the strips at another height (w50690291).
+deck ways that pass through the strips at another height (w50690291 and the restored lower section of w237731428).
 
 ## The lower decks under the upper (u_m)
 
