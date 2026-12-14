@@ -1,0 +1,287 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "r133351",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "deepseek/deepseek-v4.1-flash",
+  "date": "2026-12-14",
+  "catalogue": "1.4",
+  "run_record": "sha256:bf620e4daa5bbf91f6cfcd44c59b0038cd29ebc7d7dd8ad317a2e582fdc369f6"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    45.226,
+    11.973,
+    6.095,
+    2.498,
+    0.768,
+    18.327,
+    7.482,
+    7.576,
+    24.426,
+    9.649,
+    14.059,
+    3.171,
+    12.194,
+    6.037,
+    11.336,
+    6.106,
+    15.802,
+    10.767,
+    4.461,
+    16.779,
+    11.008,
+    6.135,
+    9.988,
+    25.101,
+    9.759,
+    6.064,
+    11.271,
+    16.822,
+    4.3,
+    10.797,
+    17.105,
+    6.071,
+    11.302,
+    6.102,
+    10.917,
+    3.351,
+    14.17,
+    17.233,
+    40.023,
+    25.152
+   ],
+   "turns_deg": [
+    90.282,
+    -0.002,
+    -90.851,
+    89.966,
+    -90.685,
+    91.394,
+    89.768,
+    -88.932,
+    89.107,
+    89.153,
+    -89.021,
+    -88.284,
+    87.757,
+    -89.723,
+    90.534,
+    89.133,
+    -90.048,
+    90.131,
+    -88.531,
+    -90.102,
+    88.96,
+    90.095,
+    -89.808,
+    89.808,
+    89.873,
+    -88.469,
+    89.396,
+    88.905,
+    -90.169,
+    -88.182,
+    88.804,
+    -89.281,
+    88.688,
+    90.981,
+    -90.453,
+    90.151,
+    -90.148,
+    -89.781,
+    -0.006,
+    89.591
+   ],
+   "e0_bearing_deg": 151.83
+  },
+  "courtyards": [
+   [
+    [
+     50.906,
+     -41.434
+    ],
+    [
+     60.248,
+     -36.595
+    ],
+    [
+     65.495,
+     -46.639
+    ],
+    [
+     56.154,
+     -51.479
+    ]
+   ]
+  ],
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e7",
+  "e10",
+  "e14"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "plain_utilitarian"
+     ],
+     "note": "A single-storey painted retail box with big display windows and no period ornament; closest to the plain utilitarian family."
+    },
+    "base_height": {
+     "pick": [
+      "no_distinct_base"
+     ]
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "white"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "wide"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "coloured"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing",
+      "blank_wall"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "plain_parapet"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "membrane"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "light_grey"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "none"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "some_windows"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: c11-s1.jpg, c11-s2-o.jpg. A plain one-storey retail box with cream painted walls, large blue-framed windows in a solid wall, long blank white stretches, and a flat top."
+  }
+ ]
+}
