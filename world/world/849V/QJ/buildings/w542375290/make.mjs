@@ -1,4 +1,5 @@
 // Rebuild the building file with the matching WorldKit checkout and OSM extract.
+// Source paths.local.sh to set WH_GODOT before running the generator.
 // node make.mjs <harness-root> <world.osm.pbf> [output-file]
 // The input snapshot is pinned so a moved outline can't silently refit the model.
 import fs from "node:fs";
@@ -70,7 +71,7 @@ const raw = {
   format: "worldkit/building",
   version: 1,
   key,
-  written: { model: "GPT-6", date: "2026-12-13", description: "description.md, second architectural study" },
+  written: { model: "GPT-6", date: "2026-12-14", description: "description.md, type study" },
   fit: {
     outline: {
       lengths_m: edges.map((e) => round(e[1])),
@@ -394,11 +395,37 @@ let bays = features.filter(
     /^Salesforce Transit Center Bay \d+$/.test(f.properties.name) &&
     Number(f.id.slice(1)) < 6000000000,
 );
-for (let f of bays) {
-  let [x, y] = xy(f.geometry.coordinates);
-  y = y > 0 ? 11 : -8;
-  box(x - 0.54, y - 0.025, 20.12, x + 0.54, y + 0.325, 20.56);
+// Shape all signs together. Only the generator needs the font.
+const { fontOutlines, lettering } = await load("hero-lettering");
+const title = "SALESFORCE TRANSIT CENTER";
+const numbers = bays.map((f) => f.properties.name.split(" ").at(-1));
+if (bays.length !== 36 || new Set(numbers).size !== 36) throw Error("Review changed bay assignments");
+const outlines = fontOutlines([title, ...numbers]);
+const ranges = [];
+for (const [i, f] of bays.entries()) {
+  const [x, y] = xy(f.geometry.coordinates);
+  // The two rows face each other across the island. The board back is
+  // the placement plane and its front is split along the digit outlines.
+  const sign = y > 0 ? 1 : -1;
+  const plate = lettering(outlines.get(numbers[i]), {
+    height: 0.3,
+    depth: 0.35,
+    board: [1.08, 0.44],
+    tolerance: 0.0045,
+  });
+  ranges.push([v.triangles.length, plate.inkCount]);
+  mesh(
+    plate.positions.map(([u, h, d]) => [x + sign * u, (sign > 0 ? 11.325 : -8.025) - sign * d, 20.34 + h]),
+    plate.triangles,
+  );
 }
+v.parts = [{ id: "bay-numbers", swatch: white, ranges }];
+part("entry-name", white, "inferred: raised station identification with approximate Open Sans lettering");
+const nameplate = lettering(outlines.get(title), { height: 0.7, depth: 0.072, tolerance: 0.0055 });
+mesh(
+  nameplate.positions.map(([u, h, d]) => [281.4 - u, 22.139 + d, 9.52 + h]),
+  nameplate.triangles,
+);
 part("bay-stems", dark);
 for (let f of bays) {
   let [x, y] = xy(f.geometry.coordinates);
@@ -431,11 +458,17 @@ function ribbon(start, end, z, Z, a, b, w) {
   // Approximate the long narrow trim by chords. Test both inner and outer
   // vertices to keep the cross section aligned at the ends of each curve.
   const sections = seq(end - start + 1, (k) => section((start + k) % 226).reverse());
-  const tol = v.id.startsWith("park-") ? 0.25 : v.id === "cornice" ? 0.085 : 0;
+  const tol = v.id.startsWith("park-") ? 0.35 : end - start > 150 ? 0.24 : 0;
   function retain(i, j) {
     if (!tol) return sections.slice(i, j);
     let m = -1,
       max = tol;
+    // Keep the original anchor at each expansion joint.
+    if (v.id === "upper-screen") {
+      for (let k = i + 1; k < j; k++) {
+        if (((start + k) % 226) % 4 === 0) return [...retain(i, k), ...retain(k, j)];
+      }
+    }
     for (let k = i + 1; k < j; k++)
       for (let t = 0; t < 4; t++) {
         const [x, y] = sections[i][t],
@@ -475,7 +508,7 @@ part("ramp-reveals", dark, "inferred: returned panel ends at the ramp opening");
 for (let x of [6.45, 27.4]) box(x, -20.65, D + 0.01, x + 0.39, -19.9, 23.18);
 part("expansion-joints", dark);
 for (let i = 0; i < 226; i += 4)
-  if ((i < 105 || i > 111) && (i < 120 || i > 124)) rail(skinPoint(i, 16.36, 0.53), skinPoint(i, 24.55, 0.21), 0.044);
+  if ((i < 105 || i > 111) && (i < 120 || i > 124)) rail(skinPoint(i, 16.36, 0.53), skinPoint(i, 24.55, 0.21), 0.044, 3);
 part("park-edges", "glass.5");
 ribbon(125, 346, R + 0.006, R + 1.28, 0.65, 0.65, 0.115);
 v.parts = [{ id: "rail-cap", swatch: dark, ranges: seq((v.triangles.length - 4) / 8, (i) => [4 + i * 8, 2]) }];
@@ -589,68 +622,6 @@ for (let [x, X, y, Y, z] of [
   [257, 278, 1, 7, R],
 ]) {
   for (let b of [y - 0.05, Y + 0.05]) box(x, b, z, X, b + 0.067, z + 1.08);
-}
-// Applied entrance type and enamel bay identifiers. Lettering is a set
-// of raised three-sided strokes. All glyphs face the arriving passenger.
-const alpha = {
-  A: "062046 1434",
-  C: "401001051646",
-  E: "40000646 0333",
-  F: "400006 0333",
-  I: "0040 2026 0646",
-  L: "000646",
-  N: "06004640",
-  O: "103041453616050110",
-  R: "06003041423303 2346",
-  S: "400003434606",
-  T: "0040 2026",
-};
-function lettering(text, x, y, z, h, sign) {
-  const unit = h / 6,
-    advance = unit * 6.7;
-  let depth = 0;
-  for (let [i, ch] of [...text].entries()) {
-    for (let line of (alpha[ch] || "").split(" ")) {
-      const pt = (j) => [
-        x + sign * ((i - (text.length - 1) / 2) * advance + (Number(line[j]) - 2) * unit),
-        y,
-        z + (3 - Number(line[j + 1])) * unit,
-      ];
-      for (let j = 2; j < line.length; j += 2) {
-        let a = pt(j - 2),
-          b = pt(j);
-        a[1] = b[1] = y + 0.003 * (depth++ % 5);
-        rail(a, b, unit * 0.64, 3);
-      }
-    }
-  }
-}
-part("entry-name", white, "inferred: station identification on the entrance fascia, approximate lettering");
-lettering("SALESFORCE TRANSIT CENTER", 281.4, 22.164, 9.52, 0.63, -1);
-part("bay-numbers", white, "measured: bay digits from mapped pole names, inferred raised segment style");
-const digits = ["abcdef", "bc", "abdeg", "abcdg", "bcfg", "acdfg", "acdefg", "abc", "abcdefg", "abcdfg"];
-const strokes = {
-  a: [-3, 6, 3, 6],
-  b: [3, 6, 3, 0],
-  c: [3, 0, 3, -6],
-  d: [-3, -6, 3, -6],
-  e: [-3, -6, -3, 0],
-  f: [-3, 6, -3, 0],
-  g: [-3, 0, 3, 0],
-};
-for (let f of bays) {
-  const [x, y] = xy(f.geometry.coordinates),
-    s = y > 0 ? 1 : -1;
-  const number = f.properties.name.split(" ").at(-1);
-  for (const [i, d] of [...number].entries()) {
-    const mid = x + s * (i - (number.length - 1) * 0.5) * 0.26;
-    for (let k of digits[d]) {
-      const [a, b, c, e] = strokes[k];
-      const p = (u, w) => [mid + s * u * 0.024, s > 0 ? 10.961 : -7.661, 20.34 + w * 0.024];
-      const gap = 0.05;
-      rail(p(a + (c - a) * gap, b + (e - b) * gap), p(c + (a - c) * gap, e + (b - e) * gap), 0.031, 3);
-    }
-  }
 }
 // Low ribs follow the street below the bus deck. Keep all new attachments
 // exclusively above the graded headroom or behind the street edge.

@@ -31,3 +31,11 @@ From the harness root, set BUILDING to the absolute path of this directory and T
 source paths.local.sh
 node tools/machine-lock.mjs run --name=terminal-walk -- "$WH_GODOT" --headless --fixed-fps 60 --path game --script "$BUILDING/walk.gd" -- --world=real --world-file="$TILESET" --at-lat=37.789652953106 --at-lon=-122.39659261258083 --exact-start
 ```
+
+## Lettering pass, 14 December 2026
+
+The generator shapes the name and all 36 mapped bay numbers together using Godot 4.7.2's Open Sans SemiBold at 48 px with 2 px tracking. The face, spacing and thickness approximate station signage. They are not a survey of the original typeface. At the entrance the raised name is 700 mm high with a 72 mm extrusion. Each 300 mm bay number is inlaid on its green face with a shared white swatch. The two rows face in opposite directions toward the island. No fonts, strings or new node types are shipped in the tiles.
+
+For the same triangle budget, the long screen and cornice runs allow chord deviations up to 24 cm, and roof edge trim up to 35 cm. The upper screen retains the anchors at the expansion joints. The mapped slab outlines and opening constraints stay fixed. Review both sides of the boarding island and check the letter counters and shadows from the entrance plaza.
+
+To regenerate, source the matching harness's paths.local.sh, then run the command at the top of make.mjs. The included building.json is sufficient to build and play.
