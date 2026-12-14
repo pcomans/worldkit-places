@@ -1,0 +1,97 @@
+{
+  "format": "world-harness/piece",
+  "version": 2,
+  "id": "exit-2b-bryant-pier",
+  "note": "One photographed pier beneath the Harrison Street exit at the parking lot of 340 Bryant. No terrain edits. Placement and dimensions are a visual fit to the curved ramp.",
+  "footprint": [
+    [-122.392747365, 37.783959112],
+    [-122.392717898, 37.783962406],
+    [-122.392722051, 37.78398578],
+    [-122.392751518, 37.783982486]
+  ],
+  "max_move_m": 0,
+  "ground": [],
+  "solids": [
+    {
+      "name": "pedestal",
+      "colour": "#aca99e",
+      "prism": {
+        "ring": [
+          [-122.392744018, 37.783961579],
+          [-122.392721974, 37.783964043],
+          [-122.392720428, 37.783965672],
+          [-122.392723345, 37.783982087],
+          [-122.392725398, 37.783983314],
+          [-122.392747442, 37.783980849],
+          [-122.392748988, 37.783979221],
+          [-122.392746072, 37.783962805]
+        ],
+        "bottom": 18.56,
+        "top": 20.77
+      },
+      "evidence": {
+        "seen": {
+          "source": "Street View from Sterling Street and along Bryant Street at 340 Bryant",
+          "date": "2026-09",
+          "shows": "Broad concrete base rising above the parked cars at the edge of the lot.",
+          "inferred": "Footprint and visible base height relative to the cars. The lower edge extends into the survey terrain.",
+          "settle": "A measured footprint and a broadside photo including the pavement, plinth and deck joint."
+        }
+      }
+    },
+    {
+      "name": "plinth step",
+      "colour": "#c1beb1",
+      "prism": {
+        "ring": [
+          [-122.392743052, 37.783962597],
+          [-122.392723257, 37.78396481],
+          [-122.392721712, 37.783966438],
+          [-122.392724311, 37.783981069],
+          [-122.392726364, 37.783982296],
+          [-122.392746159, 37.783980083],
+          [-122.392747705, 37.783978454],
+          [-122.392745105, 37.783963823]
+        ],
+        "bottom": 20.77,
+        "top": 21.18
+      },
+      "evidence": {
+        "seen": {
+          "source": "Street View from Sterling Street and along Bryant Street at 340 Bryant",
+          "date": "2026-09",
+          "shows": "A shallow second step below the straight shaft.",
+          "inferred": "Its setback and height from the shaft width.",
+          "settle": "A measured footprint and a broadside photo including the pavement, plinth and deck joint."
+        }
+      }
+    },
+    {
+      "name": "chamfered concrete shaft",
+      "colour": "#bab8b0",
+      "prism": {
+        "ring": [
+          [-122.392741989, 37.783963717],
+          [-122.392724669, 37.783965653],
+          [-122.392723123, 37.783967281],
+          [-122.392725374, 37.78397995],
+          [-122.392727427, 37.783981176],
+          [-122.392744747, 37.78397924],
+          [-122.392746293, 37.783977611],
+          [-122.392744043, 37.783964943]
+        ],
+        "bottom": 21.18,
+        "top": 31.57
+      },
+      "evidence": {
+        "seen": {
+          "source": "Street View from Sterling Street and along Bryant Street at 340 Bryant",
+          "date": "2026-09",
+          "shows": "Light concrete shaft with narrow corner reveals, running straight up into the curved deck.",
+          "inferred": "Position and section from the street views and the middle of the surveyed deck strip. The top fits the underside of the planned slab.",
+          "settle": "A measured footprint and a broadside photo including the pavement, plinth and deck joint."
+        }
+      }
+    }
+  ]
+}
