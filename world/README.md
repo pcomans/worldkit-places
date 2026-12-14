@@ -1,13 +1,44 @@
 # world
 
-The first joined place: downtown San Francisco, Treasure Island and Yerba
+## Oakland and the Bay Bridge
+
+The fourth area follows the Alameda shoreline at the touchdown and
+continues through the toll plaza and MacArthur Maze. Its western edge
+follows the coastline in the recorded map. Trimming the small headland
+at longitude -122.330 would omit a tile the bridge needs.
+
+Use the harness with per-area terrain and structure members. Fetch the
+recorded Northern California snapshot as in docs/FETCH.md. Keep the
+default terrain in `data/terrain.tif` and the separate Alameda County
+2021 export in `data/terrain-oakland.tif`. Both are NAVD88. The Oakland
+survey covers the landing, plaza and interchange. The original point
+cloud and `survey.json` describe only the San Francisco acquisition.
+
+This extension used the existing default raster and the fetcher's
+Oakland export. See `sources.json` under `terrain.areas.oakland` for
+the 16 requests and 74,077 seam comparisons. The largest difference
+was 0.0002 m. The joined map was cut again from the same verified PBF
+using the recorded command and the updated clip, then sealed with the
+harness's clipGeoJson. Its SHA-256 is
+`c5ad005095fb7cd7fceaa1ccaad7cc3d849282a75fc864be95bb8e325a16c51a`.
+The merged catalog adds 425 buildings.
+
+The expanded sea area has 55 sea cells. Four other candidates away
+from the centre lines remain undecided and are omitted. The bridge
+uses the existing island tunnel and two new east-span profiles.
+See [bridge evidence](world/849V/structures/bay-bridge-decks/notes.md)
+for the measured and estimated portions.
+
+## Original build history
+
+The original joined place: downtown San Francisco, Treasure Island and Yerba
 Buena Island in one world (the owner, 2026-12-03 and 2026-12-04: one world,
 id `world`, name "World"). Written by hand from the two places this
 repository held at f3aba8b (history: both deleted on 2026-12-12, the owner;
 `world` is the one place); the water design's piece P6
 (`world-harness-data/water-design/DESIGN.md` section 8).
 
-- `place.json`: three `areas`. `downtown` is the old downtown place's
+- `place.json`: the original three `areas`. `downtown` is the old downtown place's
   `clip_polygon` as it was (with the Ferry Building rows);
   `treasure-island` and `yerba-buena-island` are the old island place's
   areas as they were. Origin: Treasure Island's (-122.3708, 37.8237), the tree's
@@ -15,7 +46,7 @@ repository held at f3aba8b (history: both deleted on 2026-12-12, the owner;
   but a tree's decks files still hold plan metres from its origin, so the
   harness keeps the check). `water_level_m` -1.07 and
   `terrain_survey` CA_SanFrancisco_B23, as both places state.
-- `sea_area` (bridge step S2, harness branch `world/sea-cells`): one ring
+- The original `sea_area` (bridge step S2, harness branch `world/sea-cells`): one ring
   on the halving grid's lines (each corner 1e-7 degree outward, so every
   cell is taken in whole) round the Bay Bridge's west span between
   downtown and Yerba Buena Island: 25 grid cells off the land, all sea
@@ -28,7 +59,7 @@ repository held at f3aba8b (history: both deleted on 2026-12-12, the owner;
   `man_made=pier`) and the air-gap station stand in it as parts of the
   bridge (owner, 2026-12-09: "On the bridge = bridge"); they are not
   drawn.
-- `data/world.osm.pbf` and `data/clip.geojson` (not in Git): the map
+- The original `data/world.osm.pbf` and `data/clip.geojson` (not in Git): the map
   extract was re-cut to the outline and the sea area by running the
   fetch's recorded command by hand, because the fetch tool has no map-only
   path (it always downloads the terrain again). The command is the one
@@ -41,7 +72,7 @@ repository held at f3aba8b (history: both deleted on 2026-12-12, the owner;
   unchanged: same snapshot, same command. The extract's SHA-256 is
   `1d45192f53376dba8af62d14ae49b3bbd2b46d62fd4ccbe1acda2b27c2e0bacc` (822087 bytes) and the record's `d675a3527885e5b16b5ffb669e1e3cf7086e73d103d8588e3f4cb05eeb7bfc5a`. The terrain and the point
   cloud are the fetch's as before.
-- `sources.json`, `ATTRIBUTION.md` and `catalog.json`: the fetch's record
+- The original `sources.json`, `ATTRIBUTION.md` and `catalog.json`: the fetch's record
   and skeleton building catalog (harness 1bae8bcb, 2026-12-05), unchanged:
   the map snapshot norcal-261117 (the snapshot both places were built from
   and the one the world tree's map ids refer to), the terrain and the

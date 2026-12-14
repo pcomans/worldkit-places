@@ -113,3 +113,36 @@ The second tower request landed on the lower level. Verify which deck is
 visible from the actual frame before using a camera for alignment.
 All nine views use a 75° vertical field of view.
 Match the crop as well as the camera pose.
+
+## Daylight bridge, 2026-12-14
+
+The September 2026 view at 37.8248763, -122.3121416, heading 270°,
+pitch 2°, vertical field 75°, shows the open toll canopy, sign fascia
+and several grouped traffic lanes. The canopy is mapped as w52529616.
+The roadway and roof here use the normal map import.
+
+The west tower axes follow the mapped supports at 356.4, 1060.7,
+1817.9 and 2521.9 m along the upper way. The truss depth, chords,
+stiffeners, bracing, parapets, lighting, cable curves, caissons and
+anchorage envelopes are drawing and photo fits. The steel tower tops
+rise about 78 m from the roadway.
+
+The east tower follows w237735191, about 21 m left of the westbound
+axis at station 2864.2. Four shafts rise to a common saddle. The
+385 m and 140 m spans use paired inclined hangers and a cable return
+beneath the short side. The twin boxes follow separate map lines.
+Skyway supports are an architectural fit to the drawing's typical
+160 m span, not individual survey measurements. This spacing is local
+to the authored structure. The general freeway pass still requires
+mapped supports.
+
+The two profiles under `849V/decks` preserve exposed 2023 LiDAR returns.
+The first 166 m on the eastbound side run beneath or next to another
+level. The hidden start is estimated. Eastern grades beyond the flight
+coverage interpolate drawing-based controls to the Alameda ground
+at the two landings. Replace those estimates when deck returns become
+available. Check the visible level at each end before reusing medians.
+
+Run `node make.mjs <harness checkout> <place.json>` beside this file.
+The generated groups carry separate distance limits for silhouette,
+framing, rails and fine work. Night lighting is deferred.
