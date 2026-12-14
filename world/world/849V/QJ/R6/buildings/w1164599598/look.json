@@ -1,0 +1,235 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w1164599598",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-14",
+  "catalogue": "1.4",
+  "run_record": "sha256:fe6d59f75fa705e185a0377eb0de497d58d5bb4f6db612775d0ccfcdcb535522"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    0.389,
+    0.39,
+    0.386,
+    0.397,
+    0.387,
+    0.392,
+    0.932,
+    0.734,
+    0.397,
+    0.424,
+    0.421,
+    0.424,
+    0.422,
+    0.431,
+    0.429,
+    0.419,
+    1.707,
+    0.428,
+    0.419,
+    0.389
+   ],
+   "turns_deg": [
+    17.078,
+    19.913,
+    16.442,
+    17.816,
+    19.772,
+    16.409,
+    13.682,
+    0.478,
+    22.602,
+    19.039,
+    20.642,
+    18.193,
+    20.875,
+    18.744,
+    20.492,
+    19.665,
+    18.303,
+    21.293,
+    19.054,
+    19.508
+   ],
+   "e0_bearing_deg": 165.571
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e1",
+  "e2",
+  "e3",
+  "e4",
+  "e5",
+  "e6",
+  "e7"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "plain_utilitarian"
+     ],
+     "better_option": "This is a small freestanding ornamental street kiosk with rounded ends."
+    },
+    "base_height": {
+     "pick": [
+      "no_distinct_base"
+     ]
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "metal_sheet"
+      ],
+      "better_option": "The curved green metal has a fine perforated screen pattern."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "green"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "none_blank"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "none"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "none"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "none"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "none"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "blank_wall"
+     ],
+     "better_option": "A display panel occupies part of the curved enclosure."
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "overhanging_eave"
+     ],
+     "better_option": "The projecting cap has gold bands and two small finials."
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "metal"
+     ],
+     "better_option": "The small green cap appears smooth without visible seams."
+    },
+    "roof_colour": {
+     "pick": [
+      "green"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "other"
+     ],
+     "better_option": "The cap curves gently over a capsule-shaped plan."
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "fascia_sign"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: r032-o.jpg. A compact green kiosk has rounded perforated walls, a display panel, gold trim and a shallow projecting cap."
+  }
+ ]
+}
