@@ -1,0 +1,195 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w260288450",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "deepseek/deepseek-v4.1-flash",
+  "date": "2026-12-14",
+  "catalogue": "1.4",
+  "run_record": "sha256:2b805d736ba5fda188b3b9a3f6e5872c4450d28d3c41da7e2fa7d88e196bde01"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    6.148,
+    21.416,
+    6.025,
+    21.271
+   ],
+   "turns_deg": [
+    89.059,
+    91.267,
+    90.09,
+    89.583
+   ],
+   "e0_bearing_deg": 171.601
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e2"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "plain_utilitarian"
+     ],
+     "note": "A plain two-storey commercial box with a painted/stuccoed face, a big shopfront and no styling details, whose family the catalogue forces me to place at plain_utilitarian rather than masonry_block."
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "light_grey"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ],
+      "better_option": "The upper storey shows single separate windows in a broad plain wall, which is what punched describes, although only part of the upper front and one window are fully visible."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "flush"
+     ],
+     "better_option": "A plain glass door sits in the line of the shopfront beside the big shop window, with no visible surround or canopy."
+    },
+    "roofline": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "membrane"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "green"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "none"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "low",
+   "summary": "Seen in: r152-dt1-o.jpg. A plain two-storey grey building whose short east end faces the street, with a large shopfront at pavement level and separate windows above under a plain top."
+  }
+ ]
+}
