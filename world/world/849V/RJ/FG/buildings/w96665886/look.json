@@ -1,0 +1,213 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w96665886",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-14",
+  "catalogue": "1.4",
+  "run_record": "sha256:620f32e06162099ea24305acbcbd8d33cb50030b1f97005057f1cfe38fdba44d"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    13.778,
+    2.778,
+    2.754,
+    2.287,
+    3.38,
+    11.786,
+    26.595,
+    12.312,
+    3.826,
+    1.837,
+    2.867,
+    2.695
+   ],
+   "turns_deg": [
+    90.373,
+    89.777,
+    -89.849,
+    90.075,
+    -90.156,
+    89.959,
+    90.179,
+    89.809,
+    90.253,
+    -90.018,
+    89.894,
+    -90.297
+   ],
+   "e0_bearing_deg": 151.902
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e4",
+  "e6"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "plain_utilitarian"
+     ],
+     "better_option": "Two-storey housing with a pair of balcony recesses."
+    },
+    "base_height": {
+     "pick": [
+      "no_distinct_base"
+     ]
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "cream"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ],
+     "better_option": "Two panes sit side by side."
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows",
+      "blank_wall"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "pitched_roof"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "shingle"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "terracotta_orange"
+     ],
+     "better_option": "Muted red brown."
+    },
+    "roof_shape": {
+     "pick": [
+      "complex"
+     ],
+     "better_option": "A long ridge joins shorter crossing slopes on the opposite side from the balconies."
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "balconies_recessed"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "some_windows"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: r402-s1.jpg, r402-s2.jpg. The long cream wall has a wide blank middle and small windows beside recessed upper balconies."
+  }
+ ]
+}
