@@ -1,0 +1,209 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w73348851",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "deepseek/deepseek-v4.1-flash",
+  "date": "2026-12-14",
+  "catalogue": "1.4",
+  "run_record": "sha256:fc49a8371c174d7bc4134aa39f88a37b5362a701d0c2dcda0d35579c3eb90c36"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    5.69,
+    45.907,
+    3.953,
+    47.714,
+    4.238,
+    7.045,
+    2.455,
+    44.26,
+    28.844,
+    21.331
+   ],
+   "turns_deg": [
+    90.214,
+    -0.013,
+    -0.015,
+    89.813,
+    90.244,
+    -0.062,
+    -90.246,
+    90.258,
+    89.787,
+    0.02
+   ],
+   "e0_bearing_deg": 135.249
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e7",
+  "e8",
+  "e9"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "late_modern"
+     ],
+     "note": "A taut flush skin of dark mirror-like glass in the same plane as smooth stone and metal panels, with a flat plain top and no ornament; only the street storey is treated apart."
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": true
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "smooth_panel"
+      ]
+     },
+     "body": {
+      "pick": [
+       "glass"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "charcoal"
+      ]
+     },
+     "body": {
+      "pick": [
+       "light_grey"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "curtain_wall"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "full_height"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "mirror"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing",
+      "service_doors",
+      "blank_wall"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "flush"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "membrane"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "light_grey"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "none"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: p08-s1-o.jpg, p08-s2-o.jpg, p08-s3.jpg. A dark reflective glass box with a polished dark-grey stone street base, louvre banks for the mechanical levels and floor-to-ceiling lobby glazing."
+  }
+ ]
+}

@@ -1,0 +1,223 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "r15336268",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "deepseek/deepseek-v4.1-flash",
+  "date": "2026-12-14",
+  "catalogue": "1.4",
+  "run_record": "sha256:99585863e5b5fd52a4c98b9dbe4d3d1d255a0410c826a60c6628431ecd2b6331"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    24.915,
+    24.915,
+    34.405,
+    49.829,
+    24.528,
+    3.413,
+    6.463
+   ],
+   "turns_deg": [
+    90.24,
+    -0.002,
+    89.789,
+    90.213,
+    89.799,
+    -0.063,
+    0.024
+   ],
+   "e0_bearing_deg": 134.309
+  },
+  "courtyards": [
+   [
+    [
+     18.374,
+     6.226
+    ],
+    [
+     21.562,
+     9.39
+    ],
+    [
+     42.225,
+     -11.299
+    ],
+    [
+     39.038,
+     -14.463
+    ]
+   ]
+  ],
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e0",
+  "e1",
+  "e2"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "masonry_block"
+     ],
+     "note": "The main body reads as a solid masonry-clad block with separate upright windows and a distinct base; the south-west face shows brick above a stone base."
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "stone_terracotta"
+      ]
+     },
+     "body": {
+      "pick": [
+       "stone_terracotta"
+      ],
+      "better_option": "The upper body is brick on the entrance face while the street face reads as smooth stone, so one material id cannot cover both faces."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "cream"
+      ]
+     },
+     "body": {
+      "pick": [
+       "cream"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing",
+      "vehicle_entry"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "plain_parapet"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "membrane"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "mid_grey"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "none"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "some_windows"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: c01-s1.jpg, c01-s2-o.jpg, c01-s3-o.jpg. An eight-storey masonry-clad commercial block with a stone base, punched windows in a regular grid, large ground-floor glazing with a parking entry, and a brick-and-stone treatment on the entrance face."
+  }
+ ]
+}

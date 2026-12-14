@@ -1,0 +1,256 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "r2011984",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "deepseek/deepseek-v4.1-flash",
+  "date": "2026-12-14",
+  "catalogue": "1.4",
+  "run_record": "sha256:071838fde93f7ae6f760f1431f6f5c0f5c90d540db6f65cad0a9f9a81f650d8a"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    48.062,
+    62.648,
+    7.474,
+    6.646,
+    23.611,
+    14.353,
+    16.236,
+    70.557
+   ],
+   "turns_deg": [
+    89.894,
+    89.793,
+    90.2,
+    89.753,
+    -89.758,
+    -85.708,
+    84.888,
+    90.938
+   ],
+   "e0_bearing_deg": 135.209
+  },
+  "courtyards": [
+   [
+    [
+     20.232,
+     -3.574
+    ],
+    [
+     24.114,
+     0.244
+    ],
+    [
+     27.354,
+     -3.019
+    ],
+    [
+     29.714,
+     -0.7
+    ],
+    [
+     32.593,
+     -3.608
+    ],
+    [
+     43.448,
+     7.059
+    ],
+    [
+     40.561,
+     9.978
+    ],
+    [
+     42.938,
+     12.309
+    ],
+    [
+     39.707,
+     15.572
+    ],
+    [
+     43.845,
+     19.645
+    ],
+    [
+     60.608,
+     2.741
+    ],
+    [
+     37.004,
+     -20.479
+    ]
+   ]
+  ],
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e0",
+  "e1",
+  "e7"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "postmodern_clad"
+     ],
+     "note": "Thin flat stucco skin with glass bay stacks over a base and an arcade, an 1980s-2000s pastiche of older motifs rather than real masonry."
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "cream"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "dark_tinted"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "vertical"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing",
+      "open_colonnade"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "plain_parapet"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "membrane"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "light_grey"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_glazed"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "cannot_tell"
+     ]
+    }
+   },
+   "confidence": "low",
+   "summary": "Seen in: c04-s2.jpg, c04-s1-o.jpg, c04-s3-o.jpg. A seven-storey cream stucco apartment block with stacked projecting bay windows over an arcaded, dark-glazed ground floor, topped by a plain parapet."
+  }
+ ]
+}

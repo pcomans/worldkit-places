@@ -1,0 +1,236 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w256062980",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "deepseek/deepseek-v4.1-flash",
+  "date": "2026-12-14",
+  "catalogue": "1.4",
+  "run_record": "sha256:e3bb3b63f46c0335ffa8fc85a8035c2fae8185ff86b8b211e7aaa40f152cecbe"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    2.744,
+    1.368,
+    2.931,
+    2.589,
+    2.818,
+    15.166,
+    1.639,
+    11.882,
+    6.242,
+    11.873,
+    2.278,
+    5.975,
+    4.208,
+    4.32,
+    1.908,
+    6.646,
+    1.436,
+    8.084,
+    1.741,
+    9.402,
+    8.792,
+    10.93,
+    2.16,
+    6.197
+   ],
+   "turns_deg": [
+    90.173,
+    -90.03,
+    90.022,
+    0.097,
+    -90.158,
+    90.11,
+    -90.15,
+    90.123,
+    0.036,
+    89.776,
+    90.281,
+    -90.275,
+    90.267,
+    -0.169,
+    -90.095,
+    90.163,
+    -90.219,
+    90.2,
+    -90.355,
+    90.375,
+    -0.002,
+    89.822,
+    90.121,
+    -90.111
+   ],
+   "e0_bearing_deg": 135.089
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e19",
+  "e20"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "postmodern_clad"
+     ],
+     "note": "The main body is a thin, plain pale panel skin with separate windows and a flat top, while the street storey is a differently coloured painted base, so the clad-block family fits best."
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "body": {
+      "pick": [
+       "smooth_panel"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "green"
+      ],
+      "better_option": "A light blue-green (teal) paint, bluer and brighter than the palette greens."
+     },
+     "body": {
+      "pick": [
+       "cream"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "wide"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "vehicle_entry",
+      "service_doors"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "membrane"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "light_grey"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "balconies_recessed"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "low",
+   "summary": "Seen in: p07-s1-o.jpg. An eight-storey apartment block of pale cream concrete panels with separate windows and recessed balconies, over a teal-painted ground storey with a garage entry."
+  }
+ ]
+}
