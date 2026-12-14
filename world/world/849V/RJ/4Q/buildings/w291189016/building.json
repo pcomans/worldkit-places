@@ -1,0 +1,209 @@
+{
+ "format": "worldkit/building",
+ "version": 1,
+ "key": {
+  "map_id": "w291189016",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-13",
+  "description": "Yerba Buena Island light station, private description revision 1"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    3.257,
+    2.564,
+    3.257,
+    2.564
+   ],
+   "turns_deg": [
+    90.581,
+    89.419,
+    90.581,
+    89.419
+   ],
+   "e0_bearing_deg": 89.419,
+   "ev": "measured: mapped November outline"
+  },
+  "members": [],
+  "stands_on": "ground",
+  "base": {
+   "elevation_m": 20.974,
+   "ev": "measured: the lowest survey ground along the outline (the build's groundProfile)"
+  }
+ },
+ "frame": {
+  "origin": "e0.start",
+  "u_along": [
+   "e0"
+  ]
+ },
+ "volumes": [
+  {
+   "id": "base",
+   "kind": "prism",
+   "plan": {
+    "footprint": {
+     "u": [
+      null,
+      null
+     ],
+     "v": [
+      null,
+      null
+     ]
+    }
+   },
+   "z": [
+    0,
+    0.17
+   ],
+   "swatch": "exposed_concrete.1",
+   "ev": "inferred: low one-storey concrete oil house in National Register section 7 and south photo of 9 October 2023, estimated total 2.6 m"
+  },
+  {
+   "id": "walls",
+   "kind": "prism",
+   "plan": {
+    "footprint": {
+     "u": [
+      null,
+      null
+     ],
+     "v": [
+      null,
+      null
+     ]
+    }
+   },
+   "z": [
+    0.17,
+    2.4
+   ],
+   "swatch": "exposed_concrete.0",
+   "ev": "inferred: low one-storey concrete oil house in National Register section 7 and south photo of 9 October 2023, estimated total 2.6 m"
+  },
+  {
+   "id": "eave",
+   "kind": "prism",
+   "plan": {
+    "polygon": [
+     [
+      -0.106702,
+      -0.083326
+     ],
+     [
+      3.362181,
+      -0.083326
+     ],
+     [
+      3.389847,
+      2.647194
+     ],
+     [
+      -0.079036,
+      2.647194
+     ]
+    ]
+   },
+   "z": [
+    2.4,
+    2.54
+   ],
+   "swatch": "painted_smooth.0",
+   "ev": "inferred: low one-storey concrete oil house in National Register section 7 and south photo of 9 October 2023, estimated total 2.6 m"
+  },
+  {
+   "id": "cap",
+   "kind": "prism",
+   "plan": {
+    "polygon": [
+     [
+      -0.106702,
+      -0.083326
+     ],
+     [
+      3.362181,
+      -0.083326
+     ],
+     [
+      3.389847,
+      2.647194
+     ],
+     [
+      -0.079036,
+      2.647194
+     ]
+    ]
+   },
+   "z": [
+    2.54,
+    2.6
+   ],
+   "swatch": "painted_smooth.7",
+   "ev": "inferred: low one-storey concrete oil house in National Register section 7 and south photo of 9 October 2023, estimated total 2.6 m"
+  },
+  {
+   "id": "surround",
+   "kind": "prism",
+   "plan": {
+    "polygon": [
+     [
+      3.336681,
+      0.741232
+     ],
+     [
+      3.347623,
+      1.821177
+     ],
+     [
+      3.275627,
+      1.821906
+     ],
+     [
+      3.264685,
+      0.741962
+     ]
+    ]
+   },
+   "z": [
+    0,
+    2.2
+   ],
+   "swatch": "frame.1",
+   "ev": "inferred: National Register iron door, gray panel on tower-facing side in Coast Guard 571, opening size approximate"
+  },
+  {
+   "id": "door",
+   "kind": "prism",
+   "plan": {
+    "polygon": [
+     [
+      3.395539,
+      0.82564
+     ],
+     [
+      3.404759,
+      1.735594
+     ],
+     [
+      3.346762,
+      1.736181
+     ],
+     [
+      3.337542,
+      0.826228
+     ]
+    ]
+   },
+   "z": [
+    0.16,
+    2.11
+   ],
+   "swatch": "metal_sheet.2",
+   "ev": "inferred: National Register iron door, gray panel on tower-facing side in Coast Guard 571, opening size approximate"
+  }
+ ]
+}
