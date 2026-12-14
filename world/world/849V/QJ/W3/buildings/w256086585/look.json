@@ -1,0 +1,205 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w256086585",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-14",
+  "catalogue": "1.4",
+  "run_record": "sha256:66b2d87b5264e85f96b19143fe1b2b9e6a2f37d903f1492d55595e9ba01911a9"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    2.846,
+    2.757,
+    2.161,
+    3.071,
+    11.181,
+    0.438,
+    10.385,
+    11.187
+   ],
+   "turns_deg": [
+    90.117,
+    -0.049,
+    0.241,
+    -0.208,
+    89.966,
+    89.96,
+    0.083,
+    89.89
+   ],
+   "e0_bearing_deg": 170.577
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e5",
+  "e6"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "plain_utilitarian"
+     ],
+     "better_option": "The pavilion appears to be a fabric enclosure."
+    },
+    "base_height": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "cannot_tell"
+      ]
+     },
+     "body": {
+      "pick": [
+       "smooth_panel"
+      ],
+      "better_option": "Dark blue fabric frames clear side panels."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "cannot_tell"
+      ]
+     },
+     "body": {
+      "pick": [
+       "navy"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "cannot_tell"
+      ]
+     },
+     "body": {
+      "pick": [
+       "grid_infill"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "wide"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "pitched_roof"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "bare"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "membrane"
+     ],
+     "better_option": "The pyramid has smooth, taut blue roof planes."
+    },
+    "roof_colour": {
+     "pick": [
+      "charcoal"
+     ],
+     "better_option": "The overhead roof is a saturated dark blue."
+    },
+    "roof_shape": {
+     "pick": [
+      "hipped"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "canopy",
+      "fascia_sign"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "low",
+   "summary": "Seen in: r147-o.jpg. A blue pyramidal canopy covers a pavilion with broad clear panels and a dark blue sign panel."
+  }
+ ]
+}
