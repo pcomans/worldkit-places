@@ -9,7 +9,15 @@
   "model": "gpt-6",
   "date": "2026-12-13",
   "catalogue": "1.4",
-  "run_record": "sha256:9f718cc00c4b6a5efa7ff97aee6354f58e149942017deed444c92db1c4312bac"
+  "run_record": "sha256:9f718cc00c4b6a5efa7ff97aee6354f58e149942017deed444c92db1c4312bac",
+  "migrations": [
+   {
+    "by": "catalogue-1.4-to-1.5",
+    "from": "1.4",
+    "to": "1.5",
+    "date": "2026-12-13"
+   }
+  ]
  },
  "fit": {
   "outline": {
@@ -40,9 +48,22 @@
    "answers": {
     "family": {
      "pick": [
-      "plain_utilitarian"
+      "row_housing"
      ],
-     "better_option": "A simple two-storey row of attached dwellings with horizontal siding and no bay windows."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "family.better_option",
+      "quote": "A simple two-storey row of attached dwellings with horizontal siding and no bay windows.",
+      "was": {
+       "pick": [
+        "plain_utilitarian"
+       ],
+       "better_option": "A simple two-storey row of attached dwellings with horizontal siding and no bay windows."
+      }
+     }
     },
     "base_height": {
      "pick": [

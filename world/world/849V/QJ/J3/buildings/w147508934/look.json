@@ -9,7 +9,15 @@
   "model": "gpt-6.3-astra",
   "date": "2026-12-14",
   "catalogue": "1.4",
-  "run_record": "sha256:56dfcd02cacdf95f059e6e598a9fb001f6a7e3dbd30f10b2e3bd1f5cc210fe7c"
+  "run_record": "sha256:56dfcd02cacdf95f059e6e598a9fb001f6a7e3dbd30f10b2e3bd1f5cc210fe7c",
+  "migrations": [
+   {
+    "by": "catalogue-1.4-to-1.5",
+    "from": "1.4",
+    "to": "1.5",
+    "date": "2026-12-13"
+   }
+  ]
  },
  "fit": {
   "outline": {
@@ -123,9 +131,22 @@
     },
     "window_panes": {
      "pick": [
-      "few_lights"
+      "paired"
      ],
-     "better_option": "A vertical bar divides each opening into two lights."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "window_panes.better_option",
+      "quote": "A vertical bar divides each opening into two lights.",
+      "was": {
+       "pick": [
+        "few_lights"
+       ],
+       "better_option": "A vertical bar divides each opening into two lights."
+      }
+     }
     },
     "frame_colour": {
      "pick": [

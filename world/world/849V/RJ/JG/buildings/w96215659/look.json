@@ -9,7 +9,15 @@
   "model": "gpt-6",
   "date": "2026-12-14",
   "catalogue": "1.4",
-  "run_record": "sha256:ba6a8c563ddc5ba89e0fb8b34c2135f55d9eac5d65e2e940696db983a13d5a54"
+  "run_record": "sha256:ba6a8c563ddc5ba89e0fb8b34c2135f55d9eac5d65e2e940696db983a13d5a54",
+  "migrations": [
+   {
+    "by": "catalogue-1.4-to-1.5",
+    "from": "1.4",
+    "to": "1.5",
+    "date": "2026-12-13"
+   }
+  ]
  },
  "fit": {
   "outline": {
@@ -75,9 +83,22 @@
    "answers": {
     "family": {
      "pick": [
-      "plain_utilitarian"
+      "row_housing"
      ],
-     "better_option": "A simple residential row has a slight continuous upper-floor overhang."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "family.better_option",
+      "quote": "A simple residential row has a slight continuous upper-floor overhang.",
+      "was": {
+       "pick": [
+        "plain_utilitarian"
+       ],
+       "better_option": "A simple residential row has a slight continuous upper-floor overhang."
+      }
+     }
     },
     "base_height": {
      "pick": [
@@ -109,9 +130,22 @@
      },
      "body": {
       "pick": [
-       "light_grey"
+       "blue_grey"
       ],
-      "better_option": "The light grey boards have a muted blue cast."
+      "migrated": {
+       "by": "catalogue-1.4-to-1.5",
+       "marks": {
+        "pick": "inferred"
+       },
+       "from": "wall_colour.body.better_option",
+       "quote": "The light grey boards have a muted blue cast.",
+       "was": {
+        "pick": [
+         "light_grey"
+        ],
+        "better_option": "The light grey boards have a muted blue cast."
+       }
+      }
      },
      "top": {
       "pick": [
@@ -143,9 +177,22 @@
     },
     "window_panes": {
      "pick": [
-      "few_lights"
+      "paired"
      ],
-     "better_option": "A vertical bar divides each window into two side-by-side panes."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "window_panes.better_option",
+      "quote": "A vertical bar divides each window into two side-by-side panes.",
+      "was": {
+       "pick": [
+        "few_lights"
+       ],
+       "better_option": "A vertical bar divides each window into two side-by-side panes."
+      }
+     }
     },
     "frame_colour": {
      "pick": [

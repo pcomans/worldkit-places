@@ -9,7 +9,15 @@
   "model": "gpt-6.3-astra",
   "date": "2026-12-14",
   "catalogue": "1.4",
-  "run_record": "sha256:7d003efbcc418e7a63a2cc575173f91c7f53163e92db3c9b1e573d931d241c88"
+  "run_record": "sha256:7d003efbcc418e7a63a2cc575173f91c7f53163e92db3c9b1e573d931d241c88",
+  "migrations": [
+   {
+    "by": "catalogue-1.4-to-1.5",
+    "from": "1.4",
+    "to": "1.5",
+    "date": "2026-12-13"
+   }
+  ]
  },
  "fit": {
   "outline": {
@@ -121,9 +129,22 @@
     },
     "window_panes": {
      "pick": [
-      "few_lights"
+      "paired"
      ],
-     "better_option": "One vertical divider separates two side-by-side panes."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "window_panes.better_option",
+      "quote": "One vertical divider separates two side-by-side panes.",
+      "was": {
+       "pick": [
+        "few_lights"
+       ],
+       "better_option": "One vertical divider separates two side-by-side panes."
+      }
+     }
     },
     "frame_colour": {
      "pick": [
@@ -162,9 +183,22 @@
     },
     "rooftop_features": {
      "pick": [
-      "equipment"
+      "vents"
      ],
-     "better_option": "Several small vent pipes rise just above the roof edge."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "rooftop_features.better_option",
+      "quote": "Several small vent pipes rise just above the roof edge.",
+      "was": {
+       "pick": [
+        "equipment"
+       ],
+       "better_option": "Several small vent pipes rise just above the roof edge."
+      }
+     }
     },
     "roof_material": {
      "pick": [

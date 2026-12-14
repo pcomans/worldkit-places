@@ -22,6 +22,12 @@
     "to": "1.4",
     "by": "catalogue-1.3-to-1.4",
     "date": "2026-12-13"
+   },
+   {
+    "by": "catalogue-1.4-to-1.5",
+    "from": "1.4",
+    "to": "1.5",
+    "date": "2026-12-13"
    }
   ]
  },
@@ -120,9 +126,22 @@
     },
     "window_panes": {
      "pick": [
-      "few_lights"
+      "paired"
      ],
-     "better_option": "Each opening holds two tall panes side by side, a pair of casements."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "window_panes.better_option",
+      "quote": "Each opening holds two tall panes side by side, a pair of casements.",
+      "was": {
+       "pick": [
+        "few_lights"
+       ],
+       "better_option": "Each opening holds two tall panes side by side, a pair of casements."
+      }
+     }
     },
     "frame_colour": {
      "pick": [

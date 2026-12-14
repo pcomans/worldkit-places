@@ -9,7 +9,15 @@
   "model": "gpt-6",
   "date": "2026-12-13",
   "catalogue": "1.4",
-  "run_record": "sha256:fe3111dc0d7051089cc27df495574acca63a28ff33f53255263a8048533690ad"
+  "run_record": "sha256:fe3111dc0d7051089cc27df495574acca63a28ff33f53255263a8048533690ad",
+  "migrations": [
+   {
+    "by": "catalogue-1.4-to-1.5",
+    "from": "1.4",
+    "to": "1.5",
+    "date": "2026-12-13"
+   }
+  ]
  },
  "fit": {
   "outline": {
@@ -70,9 +78,22 @@
    "answers": {
     "family": {
      "pick": [
-      "plain_utilitarian"
+      "row_housing"
      ],
-     "better_option": "A plain two-storey residential row with horizontal siding and no projecting window bays."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "family.better_option",
+      "quote": "A plain two-storey residential row with horizontal siding and no projecting window bays.",
+      "was": {
+       "pick": [
+        "plain_utilitarian"
+       ],
+       "better_option": "A plain two-storey residential row with horizontal siding and no projecting window bays."
+      }
+     }
     },
     "base_height": {
      "pick": [
@@ -138,9 +159,22 @@
     },
     "window_panes": {
      "pick": [
-      "few_lights"
+      "paired"
      ],
-     "better_option": "Most windows have two side-by-side panes with a single vertical divider."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "window_panes.better_option",
+      "quote": "Most windows have two side-by-side panes with a single vertical divider.",
+      "was": {
+       "pick": [
+        "few_lights"
+       ],
+       "better_option": "Most windows have two side-by-side panes with a single vertical divider."
+      }
+     }
     },
     "frame_colour": {
      "pick": [
@@ -179,9 +213,22 @@
     },
     "rooftop_features": {
      "pick": [
-      "equipment"
+      "vents"
      ],
-     "better_option": "Only small projecting vents or flues are visible above the roof."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "rooftop_features.better_option",
+      "quote": "Only small projecting vents or flues are visible above the roof.",
+      "was": {
+       "pick": [
+        "equipment"
+       ],
+       "better_option": "Only small projecting vents or flues are visible above the roof."
+      }
+     }
     },
     "roof_material": {
      "pick": [

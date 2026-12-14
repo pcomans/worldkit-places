@@ -9,7 +9,15 @@
   "model": "gpt-6.3-astra",
   "date": "2026-12-14",
   "catalogue": "1.4",
-  "run_record": "sha256:1c5b37af54b8d458cc918ebecc257efa610ca0ac8c7d681364fa36374fac3122"
+  "run_record": "sha256:1c5b37af54b8d458cc918ebecc257efa610ca0ac8c7d681364fa36374fac3122",
+  "migrations": [
+   {
+    "by": "catalogue-1.4-to-1.5",
+    "from": "1.4",
+    "to": "1.5",
+    "date": "2026-12-13"
+   }
+  ]
  },
  "fit": {
   "outline": {
@@ -126,9 +134,22 @@
     },
     "window_panes": {
      "pick": [
-      "few_lights"
+      "paired"
      ],
-     "better_option": "A vertical bar separates two sliding panes."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "window_panes.better_option",
+      "quote": "A vertical bar separates two sliding panes.",
+      "was": {
+       "pick": [
+        "few_lights"
+       ],
+       "better_option": "A vertical bar separates two sliding panes."
+      }
+     }
     },
     "frame_colour": {
      "pick": [

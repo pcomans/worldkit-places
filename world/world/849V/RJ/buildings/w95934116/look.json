@@ -9,7 +9,15 @@
   "model": "gpt-6",
   "date": "2026-12-13",
   "catalogue": "1.4",
-  "run_record": "sha256:7165867fcfad819661a55f94d77870b9a36bf4615ff397de1031975c02438172"
+  "run_record": "sha256:7165867fcfad819661a55f94d77870b9a36bf4615ff397de1031975c02438172",
+  "migrations": [
+   {
+    "by": "catalogue-1.4-to-1.5",
+    "from": "1.4",
+    "to": "1.5",
+    "date": "2026-12-13"
+   }
+  ]
  },
  "fit": {
   "outline": {
@@ -81,9 +89,22 @@
    "answers": {
     "family": {
      "pick": [
-      "plain_utilitarian"
+      "row_housing"
      ],
-     "better_option": "A two-storey residential row stands behind three open single-storey carports."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "family.better_option",
+      "quote": "A two-storey residential row stands behind three open single-storey carports.",
+      "was": {
+       "pick": [
+        "plain_utilitarian"
+       ],
+       "better_option": "A two-storey residential row stands behind three open single-storey carports."
+      }
+     }
     },
     "base_height": {
      "pick": [
@@ -116,9 +137,22 @@
      },
      "body": {
       "pick": [
-       "light_grey"
+       "blue_grey"
       ],
-      "better_option": "The pale grey boards have a blue cast."
+      "migrated": {
+       "by": "catalogue-1.4-to-1.5",
+       "marks": {
+        "pick": "inferred"
+       },
+       "from": "wall_colour.body.better_option",
+       "quote": "The pale grey boards have a blue cast.",
+       "was": {
+        "pick": [
+         "light_grey"
+        ],
+        "better_option": "The pale grey boards have a blue cast."
+       }
+      }
      },
      "top": {
       "pick": [
@@ -150,9 +184,22 @@
     },
     "window_panes": {
      "pick": [
-      "few_lights"
+      "paired"
      ],
-     "better_option": "Two sliding panes meet at a vertical bar."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "window_panes.better_option",
+      "quote": "Two sliding panes meet at a vertical bar.",
+      "was": {
+       "pick": [
+        "few_lights"
+       ],
+       "better_option": "Two sliding panes meet at a vertical bar."
+      }
+     }
     },
     "frame_colour": {
      "pick": [
@@ -194,9 +241,22 @@
     },
     "rooftop_features": {
      "pick": [
-      "equipment"
+      "vents"
      ],
-     "better_option": "Short pipes and flues project through the shingles."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "rooftop_features.better_option",
+      "quote": "Short pipes and flues project through the shingles.",
+      "was": {
+       "pick": [
+        "equipment"
+       ],
+       "better_option": "Short pipes and flues project through the shingles."
+      }
+     }
     },
     "roof_material": {
      "pick": [

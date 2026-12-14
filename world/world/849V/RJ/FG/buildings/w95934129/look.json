@@ -9,7 +9,15 @@
   "model": "gpt-6",
   "date": "2026-12-13",
   "catalogue": "1.4",
-  "run_record": "sha256:12f3de6047cc0f033bd0868c2afbb5b91df3ad36b84e6b96d9233f1deddc51b3"
+  "run_record": "sha256:12f3de6047cc0f033bd0868c2afbb5b91df3ad36b84e6b96d9233f1deddc51b3",
+  "migrations": [
+   {
+    "by": "catalogue-1.4-to-1.5",
+    "from": "1.4",
+    "to": "1.5",
+    "date": "2026-12-13"
+   }
+  ]
  },
  "fit": {
   "outline": {
@@ -125,9 +133,22 @@
     },
     "window_panes": {
      "pick": [
-      "few_lights"
+      "paired"
      ],
-     "better_option": "The rectangular windows are split into two lights side by side."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "window_panes.better_option",
+      "quote": "The rectangular windows are split into two lights side by side.",
+      "was": {
+       "pick": [
+        "few_lights"
+       ],
+       "better_option": "The rectangular windows are split into two lights side by side."
+      }
+     }
     },
     "frame_colour": {
      "pick": [
@@ -177,9 +198,22 @@
     },
     "roof_colour": {
      "pick": [
-      "terracotta_orange"
+      "brown"
      ],
-     "better_option": "The roof has a muted reddish brown colour."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "roof_colour.better_option",
+      "quote": "The roof has a muted reddish brown colour.",
+      "was": {
+       "pick": [
+        "terracotta_orange"
+       ],
+       "better_option": "The roof has a muted reddish brown colour."
+      }
+     }
     },
     "roof_shape": {
      "pick": [

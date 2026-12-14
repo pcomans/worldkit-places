@@ -9,7 +9,15 @@
   "model": "gpt-6",
   "date": "2026-12-13",
   "catalogue": "1.4",
-  "run_record": "sha256:e0464e3dcefa0101fe037390afa8bc464aab94d6aa00d034c48c8464560ee435"
+  "run_record": "sha256:e0464e3dcefa0101fe037390afa8bc464aab94d6aa00d034c48c8464560ee435",
+  "migrations": [
+   {
+    "by": "catalogue-1.4-to-1.5",
+    "from": "1.4",
+    "to": "1.5",
+    "date": "2026-12-13"
+   }
+  ]
  },
  "fit": {
   "outline": {
@@ -57,9 +65,22 @@
    "answers": {
     "family": {
      "pick": [
-      "plain_utilitarian"
+      "row_housing"
      ],
-     "better_option": "A plainly finished row of two-storey homes with lap siding and shallow gables."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "family.better_option",
+      "quote": "A plainly finished row of two-storey homes with lap siding and shallow gables.",
+      "was": {
+       "pick": [
+        "plain_utilitarian"
+       ],
+       "better_option": "A plainly finished row of two-storey homes with lap siding and shallow gables."
+      }
+     }
     },
     "base_height": {
      "pick": [
@@ -124,9 +145,22 @@
     },
     "window_panes": {
      "pick": [
-      "few_lights"
+      "paired"
      ],
-     "better_option": "Two equal sliding lights sit side by side."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "window_panes.better_option",
+      "quote": "Two equal sliding lights sit side by side.",
+      "was": {
+       "pick": [
+        "few_lights"
+       ],
+       "better_option": "Two equal sliding lights sit side by side."
+      }
+     }
     },
     "frame_colour": {
      "pick": [

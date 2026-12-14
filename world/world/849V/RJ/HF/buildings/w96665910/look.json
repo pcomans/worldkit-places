@@ -9,7 +9,15 @@
   "model": "gpt-6.3-astra",
   "date": "2026-12-14",
   "catalogue": "1.4",
-  "run_record": "sha256:4e7291c18f3ec8f22a12ab52d18db63ec760cbfc497b6e594f642a28e590c60e"
+  "run_record": "sha256:4e7291c18f3ec8f22a12ab52d18db63ec760cbfc497b6e594f642a28e590c60e",
+  "migrations": [
+   {
+    "by": "catalogue-1.4-to-1.5",
+    "from": "1.4",
+    "to": "1.5",
+    "date": "2026-12-13"
+   }
+  ]
  },
  "fit": {
   "outline": {
@@ -145,9 +153,22 @@
     },
     "rooftop_features": {
      "pick": [
-      "equipment"
+      "vents"
      ],
-     "better_option": "Small vents rise from the roof."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "rooftop_features.better_option",
+      "quote": "Small vents rise from the roof.",
+      "was": {
+       "pick": [
+        "equipment"
+       ],
+       "better_option": "Small vents rise from the roof."
+      }
+     }
     },
     "roof_material": {
      "pick": [

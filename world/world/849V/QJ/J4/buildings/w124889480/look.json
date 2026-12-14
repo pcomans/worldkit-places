@@ -9,7 +9,15 @@
   "model": "gpt-6.3-astra",
   "date": "2026-12-14",
   "catalogue": "1.4",
-  "run_record": "sha256:5e6d98d6ca96d9c1ead43c883bb1559d06d01f533d79e9723c4d7264dfa7bb5a"
+  "run_record": "sha256:5e6d98d6ca96d9c1ead43c883bb1559d06d01f533d79e9723c4d7264dfa7bb5a",
+  "migrations": [
+   {
+    "by": "catalogue-1.4-to-1.5",
+    "from": "1.4",
+    "to": "1.5",
+    "date": "2026-12-13"
+   }
+  ]
  },
  "fit": {
   "outline": {
@@ -96,9 +104,22 @@
      },
      "body": {
       "pick": [
-       "mid_grey"
+       "blue_grey"
       ],
-      "better_option": "The siding is a cool blue-grey."
+      "migrated": {
+       "by": "catalogue-1.4-to-1.5",
+       "marks": {
+        "pick": "inferred"
+       },
+       "from": "wall_colour.body.better_option",
+       "quote": "The siding is a cool blue-grey.",
+       "was": {
+        "pick": [
+         "mid_grey"
+        ],
+        "better_option": "The siding is a cool blue-grey."
+       }
+      }
      },
      "top": {
       "pick": [

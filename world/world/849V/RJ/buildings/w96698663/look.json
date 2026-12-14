@@ -9,7 +9,15 @@
   "model": "gpt-6",
   "date": "2026-12-14",
   "catalogue": "1.4",
-  "run_record": "sha256:3390e951bdca06403596802c3a151ae613a6fe02c68912bed008b280ae84b2fb"
+  "run_record": "sha256:3390e951bdca06403596802c3a151ae613a6fe02c68912bed008b280ae84b2fb",
+  "migrations": [
+   {
+    "by": "catalogue-1.4-to-1.5",
+    "from": "1.4",
+    "to": "1.5",
+    "date": "2026-12-13"
+   }
+  ]
  },
  "fit": {
   "outline": {
@@ -67,9 +75,22 @@
    "answers": {
     "family": {
      "pick": [
-      "plain_utilitarian"
+      "row_housing"
      ],
-     "better_option": "Two-storey row housing with stepped fronts and horizontal siding."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "family.better_option",
+      "quote": "Two-storey row housing with stepped fronts and horizontal siding.",
+      "was": {
+       "pick": [
+        "plain_utilitarian"
+       ],
+       "better_option": "Two-storey row housing with stepped fronts and horizontal siding."
+      }
+     }
     },
     "base_height": {
      "pick": [
@@ -134,9 +155,22 @@
     },
     "window_panes": {
      "pick": [
-      "few_lights"
+      "paired"
      ],
-     "better_option": "Two panes sit side by side in a light frame."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "window_panes.better_option",
+      "quote": "Two panes sit side by side in a light frame.",
+      "was": {
+       "pick": [
+        "few_lights"
+       ],
+       "better_option": "Two panes sit side by side in a light frame."
+      }
+     }
     },
     "frame_colour": {
      "pick": [

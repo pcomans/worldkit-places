@@ -9,7 +9,15 @@
   "model": "gpt-6.3-astra",
   "date": "2026-12-14",
   "catalogue": "1.4",
-  "run_record": "sha256:e3b808b6fe2082cb4f2c24fbcce478f4a84d0a16e265d4e7f49311281d9f8d1d"
+  "run_record": "sha256:e3b808b6fe2082cb4f2c24fbcce478f4a84d0a16e265d4e7f49311281d9f8d1d",
+  "migrations": [
+   {
+    "by": "catalogue-1.4-to-1.5",
+    "from": "1.4",
+    "to": "1.5",
+    "date": "2026-12-13"
+   }
+  ]
  },
  "fit": {
   "outline": {
@@ -125,9 +133,22 @@
     },
     "window_panes": {
      "pick": [
-      "few_lights"
+      "paired"
      ],
-     "better_option": "Two adjacent panes fill each opening."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "window_panes.better_option",
+      "quote": "Two adjacent panes fill each opening.",
+      "was": {
+       "pick": [
+        "few_lights"
+       ],
+       "better_option": "Two adjacent panes fill each opening."
+      }
+     }
     },
     "frame_colour": {
      "pick": [
@@ -167,9 +188,22 @@
     },
     "rooftop_features": {
      "pick": [
-      "equipment"
+      "vents"
      ],
-     "better_option": "Short vent pipes rise near the roof junction."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "rooftop_features.better_option",
+      "quote": "Short vent pipes rise near the roof junction.",
+      "was": {
+       "pick": [
+        "equipment"
+       ],
+       "better_option": "Short vent pipes rise near the roof junction."
+      }
+     }
     },
     "roof_material": {
      "pick": [

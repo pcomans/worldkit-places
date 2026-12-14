@@ -9,7 +9,15 @@
   "model": "gpt-6",
   "date": "2026-12-13",
   "catalogue": "1.4",
-  "run_record": "sha256:dd7b5ce246a46f042b6a7c4ed2b0b7154100d5a9b68581187b44dd21d313f298"
+  "run_record": "sha256:dd7b5ce246a46f042b6a7c4ed2b0b7154100d5a9b68581187b44dd21d313f298",
+  "migrations": [
+   {
+    "by": "catalogue-1.4-to-1.5",
+    "from": "1.4",
+    "to": "1.5",
+    "date": "2026-12-13"
+   }
+  ]
  },
  "fit": {
   "outline": {
@@ -131,9 +139,22 @@
     },
     "window_panes": {
      "pick": [
-      "few_lights"
+      "paired"
      ],
-     "better_option": "Two sliding panes are placed side by side."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "window_panes.better_option",
+      "quote": "Two sliding panes are placed side by side.",
+      "was": {
+       "pick": [
+        "few_lights"
+       ],
+       "better_option": "Two sliding panes are placed side by side."
+      }
+     }
     },
     "frame_colour": {
      "pick": [

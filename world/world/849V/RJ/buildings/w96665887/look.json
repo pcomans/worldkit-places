@@ -9,7 +9,15 @@
   "model": "gpt-6",
   "date": "2026-12-13",
   "catalogue": "1.4",
-  "run_record": "sha256:647182e86760007237df4d2362709fa87146e06c7b93ea5dd753ac40c5a0c9e9"
+  "run_record": "sha256:647182e86760007237df4d2362709fa87146e06c7b93ea5dd753ac40c5a0c9e9",
+  "migrations": [
+   {
+    "by": "catalogue-1.4-to-1.5",
+    "from": "1.4",
+    "to": "1.5",
+    "date": "2026-12-13"
+   }
+  ]
  },
  "fit": {
   "outline": {
@@ -48,9 +56,22 @@
    "answers": {
     "family": {
      "pick": [
-      "plain_utilitarian"
+      "row_housing"
      ],
-     "better_option": "A simple two-storey residential row with horizontal siding and offset gables."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "family.better_option",
+      "quote": "A simple two-storey residential row with horizontal siding and offset gables.",
+      "was": {
+       "pick": [
+        "plain_utilitarian"
+       ],
+       "better_option": "A simple two-storey residential row with horizontal siding and offset gables."
+      }
+     }
     },
     "base_height": {
      "pick": [
@@ -115,9 +136,22 @@
     },
     "window_panes": {
      "pick": [
-      "few_lights"
+      "paired"
      ],
-     "better_option": "Several windows have two large panes side by side."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "window_panes.better_option",
+      "quote": "Several windows have two large panes side by side.",
+      "was": {
+       "pick": [
+        "few_lights"
+       ],
+       "better_option": "Several windows have two large panes side by side."
+      }
+     }
     },
     "frame_colour": {
      "pick": [

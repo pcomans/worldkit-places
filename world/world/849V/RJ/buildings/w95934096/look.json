@@ -9,7 +9,15 @@
   "model": "gpt-6.3-astra",
   "date": "2026-12-14",
   "catalogue": "1.4",
-  "run_record": "sha256:55753ed69cfbaa73c5f55bd8d31cb033fb4a7350f440639aba05bd9277e4db1c"
+  "run_record": "sha256:55753ed69cfbaa73c5f55bd8d31cb033fb4a7350f440639aba05bd9277e4db1c",
+  "migrations": [
+   {
+    "by": "catalogue-1.4-to-1.5",
+    "from": "1.4",
+    "to": "1.5",
+    "date": "2026-12-13"
+   }
+  ]
  },
  "fit": {
   "outline": {
@@ -124,9 +132,22 @@
     },
     "window_panes": {
      "pick": [
-      "few_lights"
+      "paired"
      ],
-     "better_option": "Two panes meet at a vertical bar."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "window_panes.better_option",
+      "quote": "Two panes meet at a vertical bar.",
+      "was": {
+       "pick": [
+        "few_lights"
+       ],
+       "better_option": "Two panes meet at a vertical bar."
+      }
+     }
     },
     "frame_colour": {
      "pick": [
@@ -166,9 +187,22 @@
     },
     "rooftop_features": {
      "pick": [
-      "equipment"
+      "vents"
      ],
-     "better_option": "Short vent pipes rise just above the roof."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "rooftop_features.better_option",
+      "quote": "Short vent pipes rise just above the roof.",
+      "was": {
+       "pick": [
+        "equipment"
+       ],
+       "better_option": "Short vent pipes rise just above the roof."
+      }
+     }
     },
     "roof_material": {
      "pick": [
@@ -177,9 +211,22 @@
     },
     "roof_colour": {
      "pick": [
-      "terracotta_orange"
+      "brown"
      ],
-     "better_option": "The weathered shingles are muted reddish brown."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "roof_colour.better_option",
+      "quote": "The weathered shingles are muted reddish brown.",
+      "was": {
+       "pick": [
+        "terracotta_orange"
+       ],
+       "better_option": "The weathered shingles are muted reddish brown."
+      }
+     }
     },
     "roof_shape": {
      "pick": [

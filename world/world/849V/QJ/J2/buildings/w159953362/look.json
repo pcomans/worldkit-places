@@ -22,6 +22,12 @@
     "to": "1.4",
     "by": "catalogue-1.3-to-1.4",
     "date": "2026-12-13"
+   },
+   {
+    "by": "catalogue-1.4-to-1.5",
+    "from": "1.4",
+    "to": "1.5",
+    "date": "2026-12-13"
    }
   ]
  },
@@ -185,21 +191,34 @@
     },
     "roof_colour": {
      "pick": [
-      "tan"
+      "brown"
      ],
-     "better_option": "The roof is actually a dark weathered brown, rather than the lighter tan listed.",
      "migrated": {
-      "by": "catalogue-1.2-to-1.3",
+      "by": "catalogue-1.4-to-1.5",
       "marks": {
-       "pick": "asked"
+       "pick": "inferred"
       },
-      "from": "aerial.jpg",
-      "quote": "Mostly dark brown with lighter weathered patches.",
-      "asked": {
-       "model": "moonshotai/kimi-k3.1-pro",
-       "date": "2026-12-10"
-      },
-      "was": {}
+      "from": "roof_colour.better_option",
+      "quote": "The roof is actually a dark weathered brown, rather than the lighter tan listed.",
+      "was": {
+       "pick": [
+        "tan"
+       ],
+       "better_option": "The roof is actually a dark weathered brown, rather than the lighter tan listed.",
+       "migrated": {
+        "by": "catalogue-1.2-to-1.3",
+        "marks": {
+         "pick": "asked"
+        },
+        "from": "aerial.jpg",
+        "quote": "Mostly dark brown with lighter weathered patches.",
+        "asked": {
+         "model": "moonshotai/kimi-k3.1-pro",
+         "date": "2026-12-10"
+        },
+        "was": {}
+       }
+      }
      }
     },
     "roof_shape": {

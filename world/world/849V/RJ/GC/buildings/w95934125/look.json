@@ -9,7 +9,15 @@
   "model": "gpt-6",
   "date": "2026-12-13",
   "catalogue": "1.4",
-  "run_record": "sha256:90aae80c85e98e8ae6f03fd6206bfeb55443f941d4e6081884cc54bd10cee7e4"
+  "run_record": "sha256:90aae80c85e98e8ae6f03fd6206bfeb55443f941d4e6081884cc54bd10cee7e4",
+  "migrations": [
+   {
+    "by": "catalogue-1.4-to-1.5",
+    "from": "1.4",
+    "to": "1.5",
+    "date": "2026-12-13"
+   }
+  ]
  },
  "fit": {
   "outline": {
@@ -81,9 +89,22 @@
    "answers": {
     "family": {
      "pick": [
-      "plain_utilitarian"
+      "row_housing"
      ],
-     "better_option": "A two-storey residential row stands behind three open single-storey carports."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "family.better_option",
+      "quote": "A two-storey residential row stands behind three open single-storey carports.",
+      "was": {
+       "pick": [
+        "plain_utilitarian"
+       ],
+       "better_option": "A two-storey residential row stands behind three open single-storey carports."
+      }
+     }
     },
     "base_height": {
      "pick": [
@@ -191,9 +212,22 @@
     },
     "rooftop_features": {
      "pick": [
-      "equipment"
+      "vents"
      ],
-     "better_option": "Short pipes and flues project through the shingles."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "rooftop_features.better_option",
+      "quote": "Short pipes and flues project through the shingles.",
+      "was": {
+       "pick": [
+        "equipment"
+       ],
+       "better_option": "Short pipes and flues project through the shingles."
+      }
+     }
     },
     "roof_material": {
      "pick": [
@@ -202,9 +236,22 @@
     },
     "roof_colour": {
      "pick": [
-      "terracotta_orange"
+      "brown"
      ],
-     "better_option": "The shingles are muted brown-red."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "roof_colour.better_option",
+      "quote": "The shingles are muted brown-red.",
+      "was": {
+       "pick": [
+        "terracotta_orange"
+       ],
+       "better_option": "The shingles are muted brown-red."
+      }
+     }
     },
     "roof_shape": {
      "pick": [

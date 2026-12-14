@@ -9,7 +9,15 @@
   "model": "gpt-6.3-astra",
   "date": "2026-12-14",
   "catalogue": "1.4",
-  "run_record": "sha256:771144ca11203bbb16743de15607dd9b7e6ebaff948b62ad969a1a40e24fcd03"
+  "run_record": "sha256:771144ca11203bbb16743de15607dd9b7e6ebaff948b62ad969a1a40e24fcd03",
+  "migrations": [
+   {
+    "by": "catalogue-1.4-to-1.5",
+    "from": "1.4",
+    "to": "1.5",
+    "date": "2026-12-13"
+   }
+  ]
  },
  "fit": {
   "outline": {
@@ -114,9 +122,22 @@
     },
     "window_panes": {
      "pick": [
-      "few_lights"
+      "paired"
      ],
-     "better_option": "Two panes sit side by side in a light frame."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "window_panes.better_option",
+      "quote": "Two panes sit side by side in a light frame.",
+      "was": {
+       "pick": [
+        "few_lights"
+       ],
+       "better_option": "Two panes sit side by side in a light frame."
+      }
+     }
     },
     "frame_colour": {
      "pick": [
@@ -170,9 +191,22 @@
     },
     "roof_shape": {
      "pick": [
-      "gabled"
+      "stepped_gable"
      ],
-     "better_option": "The two slopes meet along a ridge that steps with the offsets in the row."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "roof_shape.better_option",
+      "quote": "The two slopes meet along a ridge that steps with the offsets in the row.",
+      "was": {
+       "pick": [
+        "gabled"
+       ],
+       "better_option": "The two slopes meet along a ridge that steps with the offsets in the row."
+      }
+     }
     },
     "ridge_axis": {
      "pick": [

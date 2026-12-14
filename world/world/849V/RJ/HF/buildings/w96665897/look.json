@@ -9,7 +9,15 @@
   "model": "gpt-6.3-astra",
   "date": "2026-12-14",
   "catalogue": "1.4",
-  "run_record": "sha256:a6fd1f6e37f8d95ff803a9854fb0b142eba66fd6f13c7a3028a1d4c32d1d54fc"
+  "run_record": "sha256:a6fd1f6e37f8d95ff803a9854fb0b142eba66fd6f13c7a3028a1d4c32d1d54fc",
+  "migrations": [
+   {
+    "by": "catalogue-1.4-to-1.5",
+    "from": "1.4",
+    "to": "1.5",
+    "date": "2026-12-13"
+   }
+  ]
  },
  "fit": {
   "outline": {
@@ -39,9 +47,22 @@
    "answers": {
     "family": {
      "pick": [
-      "plain_utilitarian"
+      "row_housing"
      ],
-     "better_option": "A row of two-storey attached homes shares a continuous roof."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "family.better_option",
+      "quote": "A row of two-storey attached homes shares a continuous roof.",
+      "was": {
+       "pick": [
+        "plain_utilitarian"
+       ],
+       "better_option": "A row of two-storey attached homes shares a continuous roof."
+      }
+     }
     },
     "base_height": {
      "pick": [
@@ -73,9 +94,22 @@
      },
      "body": {
       "pick": [
-       "light_grey"
+       "blue_grey"
       ],
-      "better_option": "The pale siding has a distinct blue-grey cast."
+      "migrated": {
+       "by": "catalogue-1.4-to-1.5",
+       "marks": {
+        "pick": "inferred"
+       },
+       "from": "wall_colour.body.better_option",
+       "quote": "The pale siding has a distinct blue-grey cast.",
+       "was": {
+        "pick": [
+         "light_grey"
+        ],
+        "better_option": "The pale siding has a distinct blue-grey cast."
+       }
+      }
      },
      "top": {
       "pick": [
@@ -108,9 +142,22 @@
     },
     "window_panes": {
      "pick": [
-      "few_lights"
+      "paired"
      ],
-     "better_option": "Two sliding panes sit side by side."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "window_panes.better_option",
+      "quote": "Two sliding panes sit side by side.",
+      "was": {
+       "pick": [
+        "few_lights"
+       ],
+       "better_option": "Two sliding panes sit side by side."
+      }
+     }
     },
     "frame_colour": {
      "pick": [

@@ -9,7 +9,15 @@
   "model": "gpt-6.3-astra",
   "date": "2026-12-14",
   "catalogue": "1.4",
-  "run_record": "sha256:189c67f8cc22496d576b8f1f05c4b8037b287f107e0b8df602d6dcddb0b25634"
+  "run_record": "sha256:189c67f8cc22496d576b8f1f05c4b8037b287f107e0b8df602d6dcddb0b25634",
+  "migrations": [
+   {
+    "by": "catalogue-1.4-to-1.5",
+    "from": "1.4",
+    "to": "1.5",
+    "date": "2026-12-13"
+   }
+  ]
  },
  "fit": {
   "outline": {
@@ -64,9 +72,22 @@
    "answers": {
     "family": {
      "pick": [
-      "plain_utilitarian"
+      "row_housing"
      ],
-     "better_option": "A simple residential row stands behind two open single-storey carports."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "family.better_option",
+      "quote": "A simple residential row stands behind two open single-storey carports.",
+      "was": {
+       "pick": [
+        "plain_utilitarian"
+       ],
+       "better_option": "A simple residential row stands behind two open single-storey carports."
+      }
+     }
     },
     "base_height": {
      "pick": [
@@ -132,9 +153,22 @@
     },
     "window_panes": {
      "pick": [
-      "few_lights"
+      "paired"
      ],
-     "better_option": "A vertical bar divides two sliding panes."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "window_panes.better_option",
+      "quote": "A vertical bar divides two sliding panes.",
+      "was": {
+       "pick": [
+        "few_lights"
+       ],
+       "better_option": "A vertical bar divides two sliding panes."
+      }
+     }
     },
     "frame_colour": {
      "pick": [
@@ -176,9 +210,22 @@
     },
     "rooftop_features": {
      "pick": [
-      "equipment"
+      "vents"
      ],
-     "better_option": "Small vents and pipes project from the roof."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "rooftop_features.better_option",
+      "quote": "Small vents and pipes project from the roof.",
+      "was": {
+       "pick": [
+        "equipment"
+       ],
+       "better_option": "Small vents and pipes project from the roof."
+      }
+     }
     },
     "roof_material": {
      "pick": [

@@ -9,7 +9,15 @@
   "model": "gpt-6",
   "date": "2026-12-13",
   "catalogue": "1.4",
-  "run_record": "sha256:64e7e90db886f0b2043543c8b12d1d66e4b02b106d3f116463a4ea3dbef98362"
+  "run_record": "sha256:64e7e90db886f0b2043543c8b12d1d66e4b02b106d3f116463a4ea3dbef98362",
+  "migrations": [
+   {
+    "by": "catalogue-1.4-to-1.5",
+    "from": "1.4",
+    "to": "1.5",
+    "date": "2026-12-13"
+   }
+  ]
  },
  "fit": {
   "outline": {
@@ -48,9 +56,22 @@
    "answers": {
     "family": {
      "pick": [
-      "plain_utilitarian"
+      "row_housing"
      ],
-     "better_option": "A simple two-storey row of attached dwellings with horizontal siding and no bay windows."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "family.better_option",
+      "quote": "A simple two-storey row of attached dwellings with horizontal siding and no bay windows.",
+      "was": {
+       "pick": [
+        "plain_utilitarian"
+       ],
+       "better_option": "A simple two-storey row of attached dwellings with horizontal siding and no bay windows."
+      }
+     }
     },
     "base_height": {
      "pick": [
@@ -115,9 +136,22 @@
     },
     "window_panes": {
      "pick": [
-      "few_lights"
+      "paired"
      ],
-     "better_option": "Windows have a pair of sliding panes side by side."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "window_panes.better_option",
+      "quote": "Windows have a pair of sliding panes side by side.",
+      "was": {
+       "pick": [
+        "few_lights"
+       ],
+       "better_option": "Windows have a pair of sliding panes side by side."
+      }
+     }
     },
     "frame_colour": {
      "pick": [

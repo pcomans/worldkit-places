@@ -9,7 +9,15 @@
   "model": "gpt-6.3-astra",
   "date": "2026-12-14",
   "catalogue": "1.4",
-  "run_record": "sha256:620f32e06162099ea24305acbcbd8d33cb50030b1f97005057f1cfe38fdba44d"
+  "run_record": "sha256:620f32e06162099ea24305acbcbd8d33cb50030b1f97005057f1cfe38fdba44d",
+  "migrations": [
+   {
+    "by": "catalogue-1.4-to-1.5",
+    "from": "1.4",
+    "to": "1.5",
+    "date": "2026-12-13"
+   }
+  ]
  },
  "fit": {
   "outline": {
@@ -123,9 +131,22 @@
     },
     "window_panes": {
      "pick": [
-      "few_lights"
+      "paired"
      ],
-     "better_option": "Two panes sit side by side."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "window_panes.better_option",
+      "quote": "Two panes sit side by side.",
+      "was": {
+       "pick": [
+        "few_lights"
+       ],
+       "better_option": "Two panes sit side by side."
+      }
+     }
     },
     "frame_colour": {
      "pick": [
@@ -175,9 +196,22 @@
     },
     "roof_colour": {
      "pick": [
-      "terracotta_orange"
+      "brown"
      ],
-     "better_option": "Muted red brown."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "roof_colour.better_option",
+      "quote": "Muted red brown.",
+      "was": {
+       "pick": [
+        "terracotta_orange"
+       ],
+       "better_option": "Muted red brown."
+      }
+     }
     },
     "roof_shape": {
      "pick": [

@@ -9,7 +9,15 @@
   "model": "gpt-6.3-astra",
   "date": "2026-12-14",
   "catalogue": "1.4",
-  "run_record": "sha256:7477d5bf0b9f28757f133099df4d92905750c66862e4ae53ea3feb3009a627c0"
+  "run_record": "sha256:7477d5bf0b9f28757f133099df4d92905750c66862e4ae53ea3feb3009a627c0",
+  "migrations": [
+   {
+    "by": "catalogue-1.4-to-1.5",
+    "from": "1.4",
+    "to": "1.5",
+    "date": "2026-12-13"
+   }
+  ]
  },
  "fit": {
   "outline": {
@@ -124,9 +132,22 @@
     },
     "window_panes": {
      "pick": [
-      "few_lights"
+      "paired"
      ],
-     "better_option": "Two sliding panes sit side by side."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "window_panes.better_option",
+      "quote": "Two sliding panes sit side by side.",
+      "was": {
+       "pick": [
+        "few_lights"
+       ],
+       "better_option": "Two sliding panes sit side by side."
+      }
+     }
     },
     "frame_colour": {
      "pick": [

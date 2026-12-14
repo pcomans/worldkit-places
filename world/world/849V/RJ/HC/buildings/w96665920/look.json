@@ -9,7 +9,15 @@
   "model": "gpt-6.3-astra",
   "date": "2026-12-14",
   "catalogue": "1.4",
-  "run_record": "sha256:450decc0494e5448a738d9d0658f4934ba2acf4ede8eff28cb4a97c335d4db76"
+  "run_record": "sha256:450decc0494e5448a738d9d0658f4934ba2acf4ede8eff28cb4a97c335d4db76",
+  "migrations": [
+   {
+    "by": "catalogue-1.4-to-1.5",
+    "from": "1.4",
+    "to": "1.5",
+    "date": "2026-12-13"
+   }
+  ]
  },
  "fit": {
   "outline": {
@@ -80,9 +88,22 @@
      },
      "body": {
       "pick": [
-       "light_grey"
+       "blue_grey"
       ],
-      "better_option": "The siding is a cool blue-grey."
+      "migrated": {
+       "by": "catalogue-1.4-to-1.5",
+       "marks": {
+        "pick": "inferred"
+       },
+       "from": "wall_colour.body.better_option",
+       "quote": "The siding is a cool blue-grey.",
+       "was": {
+        "pick": [
+         "light_grey"
+        ],
+        "better_option": "The siding is a cool blue-grey."
+       }
+      }
      },
      "top": {
       "pick": [
@@ -154,9 +175,22 @@
     },
     "rooftop_features": {
      "pick": [
-      "equipment"
+      "vents"
      ],
-     "better_option": "Small vents project above the roof."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "rooftop_features.better_option",
+      "quote": "Small vents project above the roof.",
+      "was": {
+       "pick": [
+        "equipment"
+       ],
+       "better_option": "Small vents project above the roof."
+      }
+     }
     },
     "roof_material": {
      "pick": [

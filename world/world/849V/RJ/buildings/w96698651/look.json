@@ -9,7 +9,15 @@
   "model": "gpt-6",
   "date": "2026-12-13",
   "catalogue": "1.4",
-  "run_record": "sha256:70de17cda325e0b4cd3da27e52aec5827f769349d458c638bb2043fc1cb30fe3"
+  "run_record": "sha256:70de17cda325e0b4cd3da27e52aec5827f769349d458c638bb2043fc1cb30fe3",
+  "migrations": [
+   {
+    "by": "catalogue-1.4-to-1.5",
+    "from": "1.4",
+    "to": "1.5",
+    "date": "2026-12-13"
+   }
+  ]
  },
  "fit": {
   "outline": {
@@ -140,9 +148,22 @@
     },
     "window_panes": {
      "pick": [
-      "few_lights"
+      "paired"
      ],
-     "better_option": "The windows have two panes side by side."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "window_panes.better_option",
+      "quote": "The windows have two panes side by side.",
+      "was": {
+       "pick": [
+        "few_lights"
+       ],
+       "better_option": "The windows have two panes side by side."
+      }
+     }
     },
     "frame_colour": {
      "pick": [
@@ -183,9 +204,22 @@
     },
     "rooftop_features": {
      "pick": [
-      "equipment"
+      "vents"
      ],
-     "better_option": "Short vent pipes rise above the eaves."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "rooftop_features.better_option",
+      "quote": "Short vent pipes rise above the eaves.",
+      "was": {
+       "pick": [
+        "equipment"
+       ],
+       "better_option": "Short vent pipes rise above the eaves."
+      }
+     }
     },
     "roof_material": {
      "pick": [

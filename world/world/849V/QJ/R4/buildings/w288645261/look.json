@@ -9,7 +9,15 @@
   "model": "gpt-6",
   "date": "2026-12-13",
   "catalogue": "1.4",
-  "run_record": "sha256:f89ad4a1790cd40f7cf503426e0cbe7f3e111c611cbcf5dee70912cbc8fd958b"
+  "run_record": "sha256:f89ad4a1790cd40f7cf503426e0cbe7f3e111c611cbcf5dee70912cbc8fd958b",
+  "migrations": [
+   {
+    "by": "catalogue-1.4-to-1.5",
+    "from": "1.4",
+    "to": "1.5",
+    "date": "2026-12-13"
+   }
+  ]
  },
  "fit": {
   "outline": {
@@ -253,9 +261,22 @@
     },
     "roof_colour": {
      "pick": [
-      "tan"
+      "brown"
      ],
-     "better_option": "The dominant warm brown surface includes a green section on one edge."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "roof_colour.better_option",
+      "quote": "The dominant warm brown surface includes a green section on one edge.",
+      "was": {
+       "pick": [
+        "tan"
+       ],
+       "better_option": "The dominant warm brown surface includes a green section on one edge."
+      }
+     }
     },
     "roof_shape": {
      "pick": [

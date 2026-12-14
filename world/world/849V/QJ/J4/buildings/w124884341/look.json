@@ -9,7 +9,15 @@
   "model": "gpt-6.3-astra",
   "date": "2026-12-14",
   "catalogue": "1.4",
-  "run_record": "sha256:a195ed07f40ec6e41a609f49887785d113a1f309e94be54f6b0102963c4c9d4f"
+  "run_record": "sha256:a195ed07f40ec6e41a609f49887785d113a1f309e94be54f6b0102963c4c9d4f",
+  "migrations": [
+   {
+    "by": "catalogue-1.4-to-1.5",
+    "from": "1.4",
+    "to": "1.5",
+    "date": "2026-12-13"
+   }
+  ]
  },
  "fit": {
   "outline": {
@@ -124,9 +132,22 @@
     },
     "window_panes": {
      "pick": [
-      "few_lights"
+      "paired"
      ],
-     "better_option": "A narrow vertical divider splits each opening in two."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "window_panes.better_option",
+      "quote": "A narrow vertical divider splits each opening in two.",
+      "was": {
+       "pick": [
+        "few_lights"
+       ],
+       "better_option": "A narrow vertical divider splits each opening in two."
+      }
+     }
     },
     "frame_colour": {
      "pick": [

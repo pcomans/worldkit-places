@@ -9,7 +9,15 @@
   "model": "gpt-6",
   "date": "2026-12-13",
   "catalogue": "1.4",
-  "run_record": "sha256:734b39115b4545ae3053b5499b03de574836b16050043853483f2dda88e35201"
+  "run_record": "sha256:734b39115b4545ae3053b5499b03de574836b16050043853483f2dda88e35201",
+  "migrations": [
+   {
+    "by": "catalogue-1.4-to-1.5",
+    "from": "1.4",
+    "to": "1.5",
+    "date": "2026-12-13"
+   }
+  ]
  },
  "fit": {
   "outline": {
@@ -125,9 +133,22 @@
     },
     "window_panes": {
      "pick": [
-      "few_lights"
+      "paired"
      ],
-     "better_option": "A vertical bar separates two side-by-side panes."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "window_panes.better_option",
+      "quote": "A vertical bar separates two side-by-side panes.",
+      "was": {
+       "pick": [
+        "few_lights"
+       ],
+       "better_option": "A vertical bar separates two side-by-side panes."
+      }
+     }
     },
     "frame_colour": {
      "pick": [
@@ -167,9 +188,22 @@
     },
     "rooftop_features": {
      "pick": [
-      "equipment"
+      "vents"
      ],
-     "better_option": "Small vent pipes project above the shingles."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "rooftop_features.better_option",
+      "quote": "Small vent pipes project above the shingles.",
+      "was": {
+       "pick": [
+        "equipment"
+       ],
+       "better_option": "Small vent pipes project above the shingles."
+      }
+     }
     },
     "roof_material": {
      "pick": [
@@ -178,9 +212,22 @@
     },
     "roof_colour": {
      "pick": [
-      "terracotta_orange"
+      "brown"
      ],
-     "better_option": "The roof is a muted reddish brown."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "roof_colour.better_option",
+      "quote": "The roof is a muted reddish brown.",
+      "was": {
+       "pick": [
+        "terracotta_orange"
+       ],
+       "better_option": "The roof is a muted reddish brown."
+      }
+     }
     },
     "roof_shape": {
      "pick": [

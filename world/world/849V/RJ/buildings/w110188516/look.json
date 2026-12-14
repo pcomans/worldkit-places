@@ -9,7 +9,15 @@
   "model": "gpt-6",
   "date": "2026-12-13",
   "catalogue": "1.4",
-  "run_record": "sha256:2ccfaa218ab517d067aa10fc0308ed4018042cd20b5ea198057a3102c5fd5a4e"
+  "run_record": "sha256:2ccfaa218ab517d067aa10fc0308ed4018042cd20b5ea198057a3102c5fd5a4e",
+  "migrations": [
+   {
+    "by": "catalogue-1.4-to-1.5",
+    "from": "1.4",
+    "to": "1.5",
+    "date": "2026-12-13"
+   }
+  ]
  },
  "fit": {
   "outline": {
@@ -144,9 +152,22 @@
     },
     "window_panes": {
      "pick": [
-      "few_lights"
+      "paired"
      ],
-     "better_option": "Most small openings have two side-by-side panes, with a longer row at one end."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "window_panes.better_option",
+      "quote": "Most small openings have two side-by-side panes, with a longer row at one end.",
+      "was": {
+       "pick": [
+        "few_lights"
+       ],
+       "better_option": "Most small openings have two side-by-side panes, with a longer row at one end."
+      }
+     }
     },
     "frame_colour": {
      "pick": [

@@ -9,7 +9,15 @@
   "model": "gpt-6",
   "date": "2026-12-13",
   "catalogue": "1.4",
-  "run_record": "sha256:10e93512468eec14ec9e2b615b0d5747089b70e2ecc983a0b63a52c7bafb571a"
+  "run_record": "sha256:10e93512468eec14ec9e2b615b0d5747089b70e2ecc983a0b63a52c7bafb571a",
+  "migrations": [
+   {
+    "by": "catalogue-1.4-to-1.5",
+    "from": "1.4",
+    "to": "1.5",
+    "date": "2026-12-13"
+   }
+  ]
  },
  "fit": {
   "outline": {
@@ -125,9 +133,22 @@
     },
     "window_panes": {
      "pick": [
-      "few_lights"
+      "paired"
      ],
-     "better_option": "Two panes slide side by side."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "window_panes.better_option",
+      "quote": "Two panes slide side by side.",
+      "was": {
+       "pick": [
+        "few_lights"
+       ],
+       "better_option": "Two panes slide side by side."
+      }
+     }
     },
     "frame_colour": {
      "pick": [
@@ -178,9 +199,22 @@
     },
     "roof_colour": {
      "pick": [
-      "mid_grey"
+      "brown"
      ],
-     "better_option": "Brown shingles have a muted mauve cast."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "roof_colour.better_option",
+      "quote": "Brown shingles have a muted mauve cast.",
+      "was": {
+       "pick": [
+        "mid_grey"
+       ],
+       "better_option": "Brown shingles have a muted mauve cast."
+      }
+     }
     },
     "roof_shape": {
      "pick": [

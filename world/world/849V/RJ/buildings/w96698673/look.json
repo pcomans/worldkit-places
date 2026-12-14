@@ -9,7 +9,15 @@
   "model": "gpt-6",
   "date": "2026-12-13",
   "catalogue": "1.4",
-  "run_record": "sha256:77b29db334178b30fecbdd60f152c1bb3f10a9764b1c62b3840a700895e99dca"
+  "run_record": "sha256:77b29db334178b30fecbdd60f152c1bb3f10a9764b1c62b3840a700895e99dca",
+  "migrations": [
+   {
+    "by": "catalogue-1.4-to-1.5",
+    "from": "1.4",
+    "to": "1.5",
+    "date": "2026-12-13"
+   }
+  ]
  },
  "fit": {
   "outline": {
@@ -57,9 +65,22 @@
    "answers": {
     "family": {
      "pick": [
-      "plain_utilitarian"
+      "row_housing"
      ],
-     "better_option": "A simple two-storey row of dwellings has a slight upper-floor overhang and no projecting window bays."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "family.better_option",
+      "quote": "A simple two-storey row of dwellings has a slight upper-floor overhang and no projecting window bays.",
+      "was": {
+       "pick": [
+        "plain_utilitarian"
+       ],
+       "better_option": "A simple two-storey row of dwellings has a slight upper-floor overhang and no projecting window bays."
+      }
+     }
     },
     "base_height": {
      "pick": [
@@ -124,9 +145,22 @@
     },
     "window_panes": {
      "pick": [
-      "few_lights"
+      "paired"
      ],
-     "better_option": "A vertical centre bar separates two sliding panes."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "window_panes.better_option",
+      "quote": "A vertical centre bar separates two sliding panes.",
+      "was": {
+       "pick": [
+        "few_lights"
+       ],
+       "better_option": "A vertical centre bar separates two sliding panes."
+      }
+     }
     },
     "frame_colour": {
      "pick": [
@@ -165,9 +199,22 @@
     },
     "rooftop_features": {
      "pick": [
-      "equipment"
+      "vents"
      ],
-     "better_option": "Rows of small vent stacks rise through the roof."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "rooftop_features.better_option",
+      "quote": "Rows of small vent stacks rise through the roof.",
+      "was": {
+       "pick": [
+        "equipment"
+       ],
+       "better_option": "Rows of small vent stacks rise through the roof."
+      }
+     }
     },
     "roof_material": {
      "pick": [

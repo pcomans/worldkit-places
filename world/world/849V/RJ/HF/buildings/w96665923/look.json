@@ -9,7 +9,15 @@
   "model": "gpt-6",
   "date": "2026-12-13",
   "catalogue": "1.4",
-  "run_record": "sha256:5055944e0ceb781acd6090fc1e814f0e86baa39ce5a6aaba27db31a6890a60d2"
+  "run_record": "sha256:5055944e0ceb781acd6090fc1e814f0e86baa39ce5a6aaba27db31a6890a60d2",
+  "migrations": [
+   {
+    "by": "catalogue-1.4-to-1.5",
+    "from": "1.4",
+    "to": "1.5",
+    "date": "2026-12-13"
+   }
+  ]
  },
  "fit": {
   "outline": {
@@ -107,9 +115,22 @@
     },
     "window_panes": {
      "pick": [
-      "few_lights"
+      "paired"
      ],
-     "better_option": "Two panes sit side by side in each opening."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "window_panes.better_option",
+      "quote": "Two panes sit side by side in each opening.",
+      "was": {
+       "pick": [
+        "few_lights"
+       ],
+       "better_option": "Two panes sit side by side in each opening."
+      }
+     }
     },
     "frame_colour": {
      "pick": [
@@ -149,9 +170,22 @@
     },
     "rooftop_features": {
      "pick": [
-      "equipment"
+      "vents"
      ],
-     "better_option": "Small pipes emerge from the roof above the long wall."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "rooftop_features.better_option",
+      "quote": "Small pipes emerge from the roof above the long wall.",
+      "was": {
+       "pick": [
+        "equipment"
+       ],
+       "better_option": "Small pipes emerge from the roof above the long wall."
+      }
+     }
     },
     "roof_material": {
      "pick": [

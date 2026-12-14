@@ -9,7 +9,15 @@
   "model": "gpt-6",
   "date": "2026-12-13",
   "catalogue": "1.4",
-  "run_record": "sha256:aa77641c6e7e8d0b7e3aa8cc365f66e987fb12a2e41eb730c55765e4ab2b02b3"
+  "run_record": "sha256:aa77641c6e7e8d0b7e3aa8cc365f66e987fb12a2e41eb730c55765e4ab2b02b3",
+  "migrations": [
+   {
+    "by": "catalogue-1.4-to-1.5",
+    "from": "1.4",
+    "to": "1.5",
+    "date": "2026-12-13"
+   }
+  ]
  },
  "fit": {
   "outline": {
@@ -120,9 +128,22 @@
     },
     "window_panes": {
      "pick": [
-      "few_lights"
+      "paired"
      ],
-     "better_option": "A central vertical bar divides each window pair."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "window_panes.better_option",
+      "quote": "A central vertical bar divides each window pair.",
+      "was": {
+       "pick": [
+        "few_lights"
+       ],
+       "better_option": "A central vertical bar divides each window pair."
+      }
+     }
     },
     "frame_colour": {
      "pick": [
@@ -161,9 +182,22 @@
     },
     "rooftop_features": {
      "pick": [
-      "equipment"
+      "vents"
      ],
-     "better_option": "Small vent caps rise through the pitched roof."
+     "migrated": {
+      "by": "catalogue-1.4-to-1.5",
+      "marks": {
+       "pick": "inferred"
+      },
+      "from": "rooftop_features.better_option",
+      "quote": "Small vent caps rise through the pitched roof.",
+      "was": {
+       "pick": [
+        "equipment"
+       ],
+       "better_option": "Small vent caps rise through the pitched roof."
+      }
+     }
     },
     "roof_material": {
      "pick": [
