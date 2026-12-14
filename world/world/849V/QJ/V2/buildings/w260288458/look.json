@@ -1,0 +1,199 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w260288458",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-14",
+  "catalogue": "1.4",
+  "run_record": "sha256:47d78777ca8e40b2d313ed4d0635dade502ab841425ca575b5494ec002d7bf2e"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    14.008,
+    23.066,
+    1.541,
+    16.735,
+    12.42,
+    18.121,
+    21.689
+   ],
+   "turns_deg": [
+    90.092,
+    89.918,
+    89.947,
+    -89.939,
+    90.053,
+    89.811,
+    0.118
+   ],
+   "e0_bearing_deg": 170.305
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e0"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "masonry_block"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "cannot_tell"
+      ]
+     },
+     "body": {
+      "pick": [
+       "stone_terracotta"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "cannot_tell"
+      ]
+     },
+     "body": {
+      "pick": [
+       "light_grey"
+      ],
+      "better_option": "The pale grey columns and recessed panels have a soft green cast."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "cannot_tell"
+      ]
+     },
+     "body": {
+      "pick": [
+       "grid_infill"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "wide"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ],
+     "better_option": "Each broad group contains several individual sash windows."
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "vertical"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "ornate"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "fire_escape"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "cannot_tell"
+     ]
+    }
+   },
+   "confidence": "low",
+   "summary": "Seen in: r154-s1.jpg. Paired pale columns divide broad window groups behind a central steel fire escape."
+  }
+ ]
+}
