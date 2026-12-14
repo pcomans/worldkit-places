@@ -368,14 +368,15 @@ for (let x of [65, 176]) {
   }
   box(x - 0.2, -2.61, D + 0.14, x - 0.03, 0.35, D + 1.18);
 }
+const liftStarts = [94, 196, 239, 303, 410];
 part("lift-towers", slate, "guess: lift stand-ins aligned to terminal access groups");
-for (let x of [94, 196, 239, 303, 410]) box(x, 7.1, x == 410 ? 10.8 : 3.21, x + 3.7, 10.5, R + 3.68);
+for (const x of liftStarts) box(x, 7.1, x == 410 ? 10.8 : 3.21, x + 3.7, 10.5, R + 3.68);
 part("lift-doors", "metal_sheet.1", "guess: paired sliding doors");
-for (let x of [94, 196, 239, 303, 410])
+for (const x of liftStarts)
   for (let h of [D + 0.14, R, ...(x == 303 ? [G] : x == 410 ? [] : [M])])
     for (let d of [0.66, 1.88]) box(x + d, 7.01, h, x + d + 1.17, 7.095, h + 2.55);
 part("lift-caps", white);
-for (let x of [94, 196, 239, 303, 410]) box(x - 0.33, 6.75, R + 3.68, x + 4, 10.84, R + 3.93);
+for (const x of liftStarts) box(x - 0.33, 6.75, R + 3.68, x + 4, 10.84, R + 3.93);
 part("entry-aprons", floor, "inferred: street heights sampled from terrain");
 slab(
   rect(266, 22, 300, 25.4),
@@ -699,6 +700,8 @@ console.log(
 // Fixture centres in the same station coordinates as the surrounding solids.
 // Downlights keep the island and storefront wash below their slabs.
 raw.lights = [];
+// Move the grid row clear of the lift doors wherever it crosses a shaft.
+const gridY = (x, y) => y >= 7.01 && y <= 10.5 && liftStarts.some((u) => x >= u && x <= u + 3.7) ? 5.8 : y;
 function lamp(x, y, z, energy, range_m, cone_deg, zone, rgb = [255, 232, 204]) {
   raw.lights.push({
     at: [round(x - 420), round(y - 26), round(z - base)], energy, range_m, rgb,
@@ -719,11 +722,11 @@ for (const angle of seq(6, i => i * tau / 6))
   lamp(A + 6 * Math.cos(angle), B + 6 * Math.sin(angle), 12.6, 1.3, 10, null, "light column accents", [234, 244, 255]);
 for (let x = 44; x < 400; x += 13)
   for (const y of [-5.2, 8.2])
-    if (Math.hypot(x - A, y - B) > 10) lamp(x, y, 24.6, 5.2, 12, 66, "bus island lighting", [255, 244, 225]);
+    if (Math.hypot(x - A, y - B) > 10) lamp(x, gridY(x, y), 24.6, 5.2, 12, 66, "bus island lighting", [255, 244, 225]);
 for (const [start, end] of [[36, 98], [115, 208]]) {
   for (let x = start + 5; x < end; x += 11) {
     for (const y of [-12.8, 15.3]) lamp(x, y, 10.33, 2.3, 9, 68, "retail arcade");
-    for (const y of [-6, 9]) lamp(x, y, 15.65, 2.1, 8, 66, "western gallery");
+    for (const y of [-6, 9]) lamp(x, gridY(x, y), 15.65, 2.1, 8, 66, "western gallery");
   }
 }
 for (let x = 345; x < 416; x += 14)
