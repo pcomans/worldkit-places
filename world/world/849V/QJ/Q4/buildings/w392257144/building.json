@@ -1,0 +1,1554 @@
+{
+ "format": "worldkit/building",
+ "version": 1,
+ "key": {
+  "map_id": "w392257144",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-13",
+  "description": "The Crossing at East Cut. Two and three bay shelters. White membrane and painted metal inferred from January 2023 through September 2026 street views."
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    3.128,
+    3.131,
+    3.207,
+    3.231,
+    5.134,
+    12.582,
+    5.142
+   ],
+   "turns_deg": [
+    98.878,
+    -17.529,
+    16.12,
+    -14.421,
+    96.85,
+    90.237,
+    89.865
+   ],
+   "e0_bearing_deg": 130.76,
+   "ev": "measured: mapped outline"
+  },
+  "members": [],
+  "stands_on": "ground",
+  "base": {
+   "elevation_m": 4.376,
+   "ev": "measured: joined roof datum less mapped height"
+  }
+ },
+ "frame": {
+  "origin": "e5.start",
+  "u_along": [
+   "e5"
+  ]
+ },
+ "volumes": [
+  {
+   "kind": "solid",
+   "id": "cover",
+   "vertices": [
+    [
+     12.594328,
+     5.141933,
+     4.91
+    ],
+    [
+     9.50306,
+     4.666547,
+     4.833586
+    ],
+    [
+     6.408323,
+     5.14489,
+     4.905733
+    ],
+    [
+     3.227452,
+     4.735505,
+     4.839532
+    ],
+    [
+     0.021249,
+     5.13414,
+     4.899178
+    ],
+    [
+     0,
+     0,
+     4.099409
+    ],
+    [
+     12.582204,
+     0,
+     4.109024
+    ],
+    [
+     12.594328,
+     5.141933,
+     5
+    ],
+    [
+     9.50306,
+     4.666547,
+     4.923586
+    ],
+    [
+     6.408323,
+     5.14489,
+     4.995733
+    ],
+    [
+     3.227452,
+     4.735505,
+     4.929532
+    ],
+    [
+     0.021249,
+     5.13414,
+     4.989178
+    ],
+    [
+     0,
+     0,
+     4.189409
+    ],
+    [
+     12.582204,
+     0,
+     4.199024
+    ]
+   ],
+   "triangles": [
+    [
+     12,
+     13,
+     7
+    ],
+    [
+     5,
+     0,
+     6
+    ],
+    [
+     12,
+     7,
+     8
+    ],
+    [
+     5,
+     1,
+     0
+    ],
+    [
+     12,
+     8,
+     9
+    ],
+    [
+     5,
+     2,
+     1
+    ],
+    [
+     12,
+     9,
+     10
+    ],
+    [
+     5,
+     3,
+     2
+    ],
+    [
+     12,
+     10,
+     11
+    ],
+    [
+     5,
+     4,
+     3
+    ],
+    [
+     0,
+     1,
+     8
+    ],
+    [
+     0,
+     8,
+     7
+    ],
+    [
+     1,
+     2,
+     9
+    ],
+    [
+     1,
+     9,
+     8
+    ],
+    [
+     2,
+     3,
+     10
+    ],
+    [
+     2,
+     10,
+     9
+    ],
+    [
+     3,
+     4,
+     11
+    ],
+    [
+     3,
+     11,
+     10
+    ],
+    [
+     4,
+     5,
+     12
+    ],
+    [
+     4,
+     12,
+     11
+    ],
+    [
+     5,
+     6,
+     13
+    ],
+    [
+     5,
+     13,
+     12
+    ],
+    [
+     6,
+     0,
+     7
+    ],
+    [
+     6,
+     7,
+     13
+    ]
+   ],
+   "swatch": "painted_smooth.0",
+   "far": "footprint",
+   "made_by": "tools/lib/forked-shelter.mjs sha256:2c96b535cca2010f80bc86ef1b77163d5e32be14a4800aeabdae5d46897ac46b",
+   "ev": "inferred: fitted outline, supplied high edge and skillion plane with estimated sheet thickness"
+  },
+  {
+   "kind": "stack",
+   "id": "post0",
+   "centre": [
+    0.52,
+    2.38
+   ],
+   "ev": "inferred: round supports, forked arms and rail with estimated sections and spacing",
+   "stages": [
+    {
+     "id": "shaft0",
+     "plan": {
+      "round": 0.36
+     },
+     "z": [
+      0,
+      4.490543
+     ],
+     "swatch": "metal_sheet.0",
+     "ev": "inferred: round supports, forked arms and rail with estimated sections and spacing"
+    }
+   ]
+  },
+  {
+   "kind": "solid",
+   "id": "rib0",
+   "vertices": [
+    [
+     0.595,
+     0.08,
+     3.972268
+    ],
+    [
+     0.595,
+     4.902129,
+     4.723418
+    ],
+    [
+     0.445,
+     4.902129,
+     4.723418
+    ],
+    [
+     0.445,
+     0.08,
+     3.972268
+    ],
+    [
+     0.595,
+     0.08,
+     4.122268
+    ],
+    [
+     0.595,
+     4.902129,
+     4.873418
+    ],
+    [
+     0.445,
+     4.902129,
+     4.873418
+    ],
+    [
+     0.445,
+     0.08,
+     4.122268
+    ]
+   ],
+   "triangles": [
+    [
+     4,
+     5,
+     6
+    ],
+    [
+     4,
+     6,
+     7
+    ],
+    [
+     0,
+     2,
+     1
+    ],
+    [
+     0,
+     3,
+     2
+    ],
+    [
+     0,
+     1,
+     5
+    ],
+    [
+     0,
+     5,
+     4
+    ],
+    [
+     1,
+     2,
+     6
+    ],
+    [
+     1,
+     6,
+     5
+    ],
+    [
+     2,
+     3,
+     7
+    ],
+    [
+     2,
+     7,
+     6
+    ],
+    [
+     3,
+     0,
+     4
+    ],
+    [
+     3,
+     4,
+     7
+    ]
+   ],
+   "swatch": "metal_sheet.0",
+   "far": "none",
+   "made_by": "tools/lib/forked-shelter.mjs sha256:2c96b535cca2010f80bc86ef1b77163d5e32be14a4800aeabdae5d46897ac46b",
+   "ev": "inferred: round supports, forked arms and rail with estimated sections and spacing"
+  },
+  {
+   "kind": "solid",
+   "id": "front0",
+   "vertices": [
+    [
+     0.4625,
+     2.305,
+     3.475543
+    ],
+    [
+     0.4625,
+     0.66,
+     4.012616
+    ],
+    [
+     0.5775,
+     0.66,
+     4.012616
+    ],
+    [
+     0.5775,
+     2.305,
+     3.475543
+    ],
+    [
+     0.4625,
+     2.305,
+     3.600543
+    ],
+    [
+     0.4625,
+     0.66,
+     4.137616
+    ],
+    [
+     0.5775,
+     0.66,
+     4.137616
+    ],
+    [
+     0.5775,
+     2.305,
+     3.600543
+    ]
+   ],
+   "triangles": [
+    [
+     4,
+     5,
+     6
+    ],
+    [
+     4,
+     6,
+     7
+    ],
+    [
+     0,
+     2,
+     1
+    ],
+    [
+     0,
+     3,
+     2
+    ],
+    [
+     0,
+     1,
+     5
+    ],
+    [
+     0,
+     5,
+     4
+    ],
+    [
+     1,
+     2,
+     6
+    ],
+    [
+     1,
+     6,
+     5
+    ],
+    [
+     2,
+     3,
+     7
+    ],
+    [
+     2,
+     7,
+     6
+    ],
+    [
+     3,
+     0,
+     4
+    ],
+    [
+     3,
+     4,
+     7
+    ]
+   ],
+   "swatch": "metal_sheet.0",
+   "far": "none",
+   "made_by": "tools/lib/forked-shelter.mjs sha256:2c96b535cca2010f80bc86ef1b77163d5e32be14a4800aeabdae5d46897ac46b",
+   "ev": "inferred: round supports, forked arms and rail with estimated sections and spacing"
+  },
+  {
+   "kind": "solid",
+   "id": "back0",
+   "vertices": [
+    [
+     0.5775,
+     2.455,
+     3.475543
+    ],
+    [
+     0.5775,
+     4.462129,
+     4.604879
+    ],
+    [
+     0.4625,
+     4.462129,
+     4.604879
+    ],
+    [
+     0.4625,
+     2.455,
+     3.475543
+    ],
+    [
+     0.5775,
+     2.455,
+     3.600543
+    ],
+    [
+     0.5775,
+     4.462129,
+     4.729879
+    ],
+    [
+     0.4625,
+     4.462129,
+     4.729879
+    ],
+    [
+     0.4625,
+     2.455,
+     3.600543
+    ]
+   ],
+   "triangles": [
+    [
+     4,
+     5,
+     6
+    ],
+    [
+     4,
+     6,
+     7
+    ],
+    [
+     0,
+     2,
+     1
+    ],
+    [
+     0,
+     3,
+     2
+    ],
+    [
+     0,
+     1,
+     5
+    ],
+    [
+     0,
+     5,
+     4
+    ],
+    [
+     1,
+     2,
+     6
+    ],
+    [
+     1,
+     6,
+     5
+    ],
+    [
+     2,
+     3,
+     7
+    ],
+    [
+     2,
+     7,
+     6
+    ],
+    [
+     3,
+     0,
+     4
+    ],
+    [
+     3,
+     4,
+     7
+    ]
+   ],
+   "swatch": "metal_sheet.0",
+   "far": "none",
+   "made_by": "tools/lib/forked-shelter.mjs sha256:2c96b535cca2010f80bc86ef1b77163d5e32be14a4800aeabdae5d46897ac46b",
+   "ev": "inferred: round supports, forked arms and rail with estimated sections and spacing"
+  },
+  {
+   "kind": "stack",
+   "id": "post1",
+   "centre": [
+    6.291102,
+    2.38
+   ],
+   "ev": "inferred: round supports, forked arms and rail with estimated sections and spacing",
+   "stages": [
+    {
+     "id": "shaft1",
+     "plan": {
+      "round": 0.36
+     },
+     "z": [
+      0,
+      4.494953
+     ],
+     "swatch": "metal_sheet.0",
+     "ev": "inferred: round supports, forked arms and rail with estimated sections and spacing"
+    }
+   ]
+  },
+  {
+   "kind": "solid",
+   "id": "rib1",
+   "vertices": [
+    [
+     6.366102,
+     0.08,
+     3.976678
+    ],
+    [
+     6.366102,
+     4.959803,
+     4.736813
+    ],
+    [
+     6.216102,
+     4.959803,
+     4.736813
+    ],
+    [
+     6.216102,
+     0.08,
+     3.976678
+    ],
+    [
+     6.366102,
+     0.08,
+     4.126678
+    ],
+    [
+     6.366102,
+     4.959803,
+     4.886813
+    ],
+    [
+     6.216102,
+     4.959803,
+     4.886813
+    ],
+    [
+     6.216102,
+     0.08,
+     4.126678
+    ]
+   ],
+   "triangles": [
+    [
+     4,
+     5,
+     6
+    ],
+    [
+     4,
+     6,
+     7
+    ],
+    [
+     0,
+     2,
+     1
+    ],
+    [
+     0,
+     3,
+     2
+    ],
+    [
+     0,
+     1,
+     5
+    ],
+    [
+     0,
+     5,
+     4
+    ],
+    [
+     1,
+     2,
+     6
+    ],
+    [
+     1,
+     6,
+     5
+    ],
+    [
+     2,
+     3,
+     7
+    ],
+    [
+     2,
+     7,
+     6
+    ],
+    [
+     3,
+     0,
+     4
+    ],
+    [
+     3,
+     4,
+     7
+    ]
+   ],
+   "swatch": "metal_sheet.0",
+   "far": "none",
+   "made_by": "tools/lib/forked-shelter.mjs sha256:2c96b535cca2010f80bc86ef1b77163d5e32be14a4800aeabdae5d46897ac46b",
+   "ev": "inferred: round supports, forked arms and rail with estimated sections and spacing"
+  },
+  {
+   "kind": "solid",
+   "id": "front1",
+   "vertices": [
+    [
+     6.233602,
+     2.305,
+     3.479953
+    ],
+    [
+     6.233602,
+     0.66,
+     4.017026
+    ],
+    [
+     6.348602,
+     0.66,
+     4.017026
+    ],
+    [
+     6.348602,
+     2.305,
+     3.479953
+    ],
+    [
+     6.233602,
+     2.305,
+     3.604953
+    ],
+    [
+     6.233602,
+     0.66,
+     4.142026
+    ],
+    [
+     6.348602,
+     0.66,
+     4.142026
+    ],
+    [
+     6.348602,
+     2.305,
+     3.604953
+    ]
+   ],
+   "triangles": [
+    [
+     4,
+     5,
+     6
+    ],
+    [
+     4,
+     6,
+     7
+    ],
+    [
+     0,
+     2,
+     1
+    ],
+    [
+     0,
+     3,
+     2
+    ],
+    [
+     0,
+     1,
+     5
+    ],
+    [
+     0,
+     5,
+     4
+    ],
+    [
+     1,
+     2,
+     6
+    ],
+    [
+     1,
+     6,
+     5
+    ],
+    [
+     2,
+     3,
+     7
+    ],
+    [
+     2,
+     7,
+     6
+    ],
+    [
+     3,
+     0,
+     4
+    ],
+    [
+     3,
+     4,
+     7
+    ]
+   ],
+   "swatch": "metal_sheet.0",
+   "far": "none",
+   "made_by": "tools/lib/forked-shelter.mjs sha256:2c96b535cca2010f80bc86ef1b77163d5e32be14a4800aeabdae5d46897ac46b",
+   "ev": "inferred: round supports, forked arms and rail with estimated sections and spacing"
+  },
+  {
+   "kind": "solid",
+   "id": "back1",
+   "vertices": [
+    [
+     6.348602,
+     2.455,
+     3.479953
+    ],
+    [
+     6.348602,
+     4.519803,
+     4.618273
+    ],
+    [
+     6.233602,
+     4.519803,
+     4.618273
+    ],
+    [
+     6.233602,
+     2.455,
+     3.479953
+    ],
+    [
+     6.348602,
+     2.455,
+     3.604953
+    ],
+    [
+     6.348602,
+     4.519803,
+     4.743273
+    ],
+    [
+     6.233602,
+     4.519803,
+     4.743273
+    ],
+    [
+     6.233602,
+     2.455,
+     3.604953
+    ]
+   ],
+   "triangles": [
+    [
+     4,
+     5,
+     6
+    ],
+    [
+     4,
+     6,
+     7
+    ],
+    [
+     0,
+     2,
+     1
+    ],
+    [
+     0,
+     3,
+     2
+    ],
+    [
+     0,
+     1,
+     5
+    ],
+    [
+     0,
+     5,
+     4
+    ],
+    [
+     1,
+     2,
+     6
+    ],
+    [
+     1,
+     6,
+     5
+    ],
+    [
+     2,
+     3,
+     7
+    ],
+    [
+     2,
+     7,
+     6
+    ],
+    [
+     3,
+     0,
+     4
+    ],
+    [
+     3,
+     4,
+     7
+    ]
+   ],
+   "swatch": "metal_sheet.0",
+   "far": "none",
+   "made_by": "tools/lib/forked-shelter.mjs sha256:2c96b535cca2010f80bc86ef1b77163d5e32be14a4800aeabdae5d46897ac46b",
+   "ev": "inferred: round supports, forked arms and rail with estimated sections and spacing"
+  },
+  {
+   "kind": "stack",
+   "id": "post2",
+   "centre": [
+    12.062204,
+    2.38
+   ],
+   "ev": "inferred: round supports, forked arms and rail with estimated sections and spacing",
+   "stages": [
+    {
+     "id": "shaft2",
+     "plan": {
+      "round": 0.36
+     },
+     "z": [
+      0,
+      4.499363
+     ],
+     "swatch": "metal_sheet.0",
+     "ev": "inferred: round supports, forked arms and rail with estimated sections and spacing"
+    }
+   ]
+  },
+  {
+   "kind": "solid",
+   "id": "rib2",
+   "vertices": [
+    [
+     12.137204,
+     0.08,
+     3.981088
+    ],
+    [
+     12.137204,
+     4.890101,
+     4.730365
+    ],
+    [
+     11.987204,
+     4.890101,
+     4.730365
+    ],
+    [
+     11.987204,
+     0.08,
+     3.981088
+    ],
+    [
+     12.137204,
+     0.08,
+     4.131088
+    ],
+    [
+     12.137204,
+     4.890101,
+     4.880365
+    ],
+    [
+     11.987204,
+     4.890101,
+     4.880365
+    ],
+    [
+     11.987204,
+     0.08,
+     4.131088
+    ]
+   ],
+   "triangles": [
+    [
+     4,
+     5,
+     6
+    ],
+    [
+     4,
+     6,
+     7
+    ],
+    [
+     0,
+     2,
+     1
+    ],
+    [
+     0,
+     3,
+     2
+    ],
+    [
+     0,
+     1,
+     5
+    ],
+    [
+     0,
+     5,
+     4
+    ],
+    [
+     1,
+     2,
+     6
+    ],
+    [
+     1,
+     6,
+     5
+    ],
+    [
+     2,
+     3,
+     7
+    ],
+    [
+     2,
+     7,
+     6
+    ],
+    [
+     3,
+     0,
+     4
+    ],
+    [
+     3,
+     4,
+     7
+    ]
+   ],
+   "swatch": "metal_sheet.0",
+   "far": "none",
+   "made_by": "tools/lib/forked-shelter.mjs sha256:2c96b535cca2010f80bc86ef1b77163d5e32be14a4800aeabdae5d46897ac46b",
+   "ev": "inferred: round supports, forked arms and rail with estimated sections and spacing"
+  },
+  {
+   "kind": "solid",
+   "id": "front2",
+   "vertices": [
+    [
+     12.004704,
+     2.305,
+     3.484363
+    ],
+    [
+     12.004704,
+     0.66,
+     4.021436
+    ],
+    [
+     12.119704,
+     0.66,
+     4.021436
+    ],
+    [
+     12.119704,
+     2.305,
+     3.484363
+    ],
+    [
+     12.004704,
+     2.305,
+     3.609363
+    ],
+    [
+     12.004704,
+     0.66,
+     4.146436
+    ],
+    [
+     12.119704,
+     0.66,
+     4.146436
+    ],
+    [
+     12.119704,
+     2.305,
+     3.609363
+    ]
+   ],
+   "triangles": [
+    [
+     4,
+     5,
+     6
+    ],
+    [
+     4,
+     6,
+     7
+    ],
+    [
+     0,
+     2,
+     1
+    ],
+    [
+     0,
+     3,
+     2
+    ],
+    [
+     0,
+     1,
+     5
+    ],
+    [
+     0,
+     5,
+     4
+    ],
+    [
+     1,
+     2,
+     6
+    ],
+    [
+     1,
+     6,
+     5
+    ],
+    [
+     2,
+     3,
+     7
+    ],
+    [
+     2,
+     7,
+     6
+    ],
+    [
+     3,
+     0,
+     4
+    ],
+    [
+     3,
+     4,
+     7
+    ]
+   ],
+   "swatch": "metal_sheet.0",
+   "far": "none",
+   "made_by": "tools/lib/forked-shelter.mjs sha256:2c96b535cca2010f80bc86ef1b77163d5e32be14a4800aeabdae5d46897ac46b",
+   "ev": "inferred: round supports, forked arms and rail with estimated sections and spacing"
+  },
+  {
+   "kind": "solid",
+   "id": "back2",
+   "vertices": [
+    [
+     12.119704,
+     2.455,
+     3.484363
+    ],
+    [
+     12.119704,
+     4.450101,
+     4.611826
+    ],
+    [
+     12.004704,
+     4.450101,
+     4.611826
+    ],
+    [
+     12.004704,
+     2.455,
+     3.484363
+    ],
+    [
+     12.119704,
+     2.455,
+     3.609363
+    ],
+    [
+     12.119704,
+     4.450101,
+     4.736826
+    ],
+    [
+     12.004704,
+     4.450101,
+     4.736826
+    ],
+    [
+     12.004704,
+     2.455,
+     3.609363
+    ]
+   ],
+   "triangles": [
+    [
+     4,
+     5,
+     6
+    ],
+    [
+     4,
+     6,
+     7
+    ],
+    [
+     0,
+     2,
+     1
+    ],
+    [
+     0,
+     3,
+     2
+    ],
+    [
+     0,
+     1,
+     5
+    ],
+    [
+     0,
+     5,
+     4
+    ],
+    [
+     1,
+     2,
+     6
+    ],
+    [
+     1,
+     6,
+     5
+    ],
+    [
+     2,
+     3,
+     7
+    ],
+    [
+     2,
+     7,
+     6
+    ],
+    [
+     3,
+     0,
+     4
+    ],
+    [
+     3,
+     4,
+     7
+    ]
+   ],
+   "swatch": "metal_sheet.0",
+   "far": "none",
+   "made_by": "tools/lib/forked-shelter.mjs sha256:2c96b535cca2010f80bc86ef1b77163d5e32be14a4800aeabdae5d46897ac46b",
+   "ev": "inferred: round supports, forked arms and rail with estimated sections and spacing"
+  },
+  {
+   "kind": "solid",
+   "id": "spine",
+   "vertices": [
+    [
+     0.45,
+     2.3125,
+     3.505489
+    ],
+    [
+     12.132204,
+     2.3125,
+     3.514416
+    ],
+    [
+     12.132204,
+     2.4475,
+     3.514416
+    ],
+    [
+     0.45,
+     2.4475,
+     3.505489
+    ],
+    [
+     0.45,
+     2.3125,
+     3.695489
+    ],
+    [
+     12.132204,
+     2.3125,
+     3.704416
+    ],
+    [
+     12.132204,
+     2.4475,
+     3.704416
+    ],
+    [
+     0.45,
+     2.4475,
+     3.695489
+    ]
+   ],
+   "triangles": [
+    [
+     4,
+     5,
+     6
+    ],
+    [
+     4,
+     6,
+     7
+    ],
+    [
+     0,
+     2,
+     1
+    ],
+    [
+     0,
+     3,
+     2
+    ],
+    [
+     0,
+     1,
+     5
+    ],
+    [
+     0,
+     5,
+     4
+    ],
+    [
+     1,
+     2,
+     6
+    ],
+    [
+     1,
+     6,
+     5
+    ],
+    [
+     2,
+     3,
+     7
+    ],
+    [
+     2,
+     7,
+     6
+    ],
+    [
+     3,
+     0,
+     4
+    ],
+    [
+     3,
+     4,
+     7
+    ]
+   ],
+   "swatch": "metal_sheet.0",
+   "far": "none",
+   "made_by": "tools/lib/forked-shelter.mjs sha256:2c96b535cca2010f80bc86ef1b77163d5e32be14a4800aeabdae5d46897ac46b",
+   "ev": "inferred: round supports, forked arms and rail with estimated sections and spacing"
+  },
+  {
+   "kind": "solid",
+   "id": "lip",
+   "vertices": [
+    [
+     0.31,
+     0.002,
+     4.008967
+    ],
+    [
+     12.272204,
+     0.002,
+     4.018108
+    ],
+    [
+     12.272204,
+     0.092,
+     4.018108
+    ],
+    [
+     0.31,
+     0.092,
+     4.008967
+    ],
+    [
+     0.31,
+     0.002,
+     4.123967
+    ],
+    [
+     12.272204,
+     0.002,
+     4.133108
+    ],
+    [
+     12.272204,
+     0.092,
+     4.133108
+    ],
+    [
+     0.31,
+     0.092,
+     4.123967
+    ]
+   ],
+   "triangles": [
+    [
+     4,
+     5,
+     6
+    ],
+    [
+     4,
+     6,
+     7
+    ],
+    [
+     0,
+     2,
+     1
+    ],
+    [
+     0,
+     3,
+     2
+    ],
+    [
+     0,
+     1,
+     5
+    ],
+    [
+     0,
+     5,
+     4
+    ],
+    [
+     1,
+     2,
+     6
+    ],
+    [
+     1,
+     6,
+     5
+    ],
+    [
+     2,
+     3,
+     7
+    ],
+    [
+     2,
+     7,
+     6
+    ],
+    [
+     3,
+     0,
+     4
+    ],
+    [
+     3,
+     4,
+     7
+    ]
+   ],
+   "swatch": "metal_sheet.0",
+   "far": "none",
+   "made_by": "tools/lib/forked-shelter.mjs sha256:2c96b535cca2010f80bc86ef1b77163d5e32be14a4800aeabdae5d46897ac46b",
+   "ev": "inferred: round supports, forked arms and rail with estimated sections and spacing"
+  }
+ ]
+}
