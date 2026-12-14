@@ -21,7 +21,7 @@ One transportation outline, 226 edges, 24 mapped parts in the joined world. The 
 - Use the matching harness branch for the swatches and road clearance test. The street entrance is at 37.789626, −122.396632. Head southeast through the columns, turn southwest before the light column, then use the three switchback flights. The middle flight goes northeast to the passenger island. The final flight goes northeast to the roof.
 - The two exterior busway decks w377918797 and w616216465 arrive at 17.63 m and 17.62 m. The island roadway is at 17.64 m. Leave a wide opening in the upper screen with the bottom of its fascia at 23.18 m. Keep both ramp corridors clear in both meshes. The automatic street-level passage check excludes elevated busways.
 - The mapped park connector w1375817014 above the busway has no trusted deck elevation in this build. The walkable circuit stays on the roof. The external ramps have separate drive-check step warnings away from the portal. No road data was changed.
-- The metal, concrete, stone and terrazzo swatches use FAL. The engine renders glass as opaque in this assembly. Retail displays suggest depth, with static doors and no tenant access. The frontage carries raised letters and all 36 boarding poles display their mapped numbers. The information screens still lack timetable text.
+- The metal, concrete, stone and terrazzo swatches use FAL. The first assembly rendered glass as opaque. Retail displays suggest depth, with static doors and no tenant access. The frontage carries raised letters and all 36 boarding poles display their mapped numbers. The information screens still lack timetable text.
 
 ## Repeat the walk
 
@@ -39,3 +39,19 @@ The generator shapes the name and all 36 mapped bay numbers together using Godot
 For the same triangle budget, the long screen and cornice runs allow chord deviations up to 24 cm, and roof edge trim up to 35 cm. The upper screen retains the anchors at the expansion joints. The mapped slab outlines and opening constraints stay fixed. Review both sides of the boarding island and check the letter counters and shadows from the entrance plaza.
 
 To regenerate, source the matching harness's paths.local.sh, then run the command at the top of make.mjs. The included building.json is sufficient to build and play.
+
+
+## Glazing and lighting, 14 December 2026
+
+The hall upper windows, atrium guards, perimeter parapet glazing, roof
+lanterns and central dome use clear glass. Eight new panes enclose the
+display cabinets between the sills and fascia. Keep the dark lining behind
+the tenant shells and information displays. The western and eastern roof
+lanterns retain the existing roof slab below them. The central dome opens
+onto the full-height void.
+
+The 226 local lights are a proposed design. Their energy, colour, positions
+and spacing are inferred. The hall grid follows the sixteen modelled strip
+diffusers. The perimeter fixtures illuminate the retail arcade, galleries,
+east plaza and island. Omnidirectional accents pick up the centrepiece and
+the raised name. Additional fixtures wash the two street crossings, ceiling and bay numbers. The building remains static, with no tenant access.
