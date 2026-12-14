@@ -1,0 +1,202 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w111322535",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-14",
+  "catalogue": "1.4",
+  "run_record": "sha256:29b40a2412f1e9ae4a77135bf5b5b6a1387df9808f9325e696cdf78fb604b58c"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    12.239,
+    12.707,
+    1.715,
+    7.536,
+    15.772,
+    7.503,
+    1.827,
+    12.735
+   ],
+   "turns_deg": [
+    90.223,
+    89.787,
+    -89.987,
+    90.008,
+    90.166,
+    89.777,
+    90.06,
+    -90.034
+   ],
+   "e0_bearing_deg": 152.265
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e0"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "plain_utilitarian"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "no_distinct_base"
+     ]
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "metal_sheet"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "cream"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "none_blank"
+      ],
+      "better_option": "Two narrow metal-covered openings sit low in the wall beneath a high ventilation grille."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "none"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "none"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "none"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "none"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "service_doors",
+      "blank_wall"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "flush"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "plain_parapet"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "gravel_or_pavers"
+     ],
+     "better_option": "A dark mottled deck covers the front block and a white ribbed roof covers the rear."
+    },
+    "roof_colour": {
+     "pick": [
+      "mid_grey"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "fascia_sign"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: r024-s1.jpg. A cream ribbed metal wall has a high louver, narrow screened openings and a plain door at right."
+  }
+ ]
+}
