@@ -1,0 +1,224 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w96698663",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "gpt-6",
+  "date": "2026-12-14",
+  "catalogue": "1.4",
+  "run_record": "sha256:3390e951bdca06403596802c3a151ae613a6fe02c68912bed008b280ae84b2fb"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    9.863,
+    42.69,
+    9.661,
+    4.009,
+    5.917,
+    3.766,
+    2.145,
+    4.292,
+    6.659,
+    4.168,
+    1.943,
+    2.903,
+    7.23,
+    3.747
+   ],
+   "turns_deg": [
+    90.104,
+    89.715,
+    90.255,
+    89.25,
+    0.425,
+    0.432,
+    -89.523,
+    89.624,
+    -0.196,
+    -0.826,
+    91.307,
+    -90.481,
+    -0.524,
+    0.437
+   ],
+   "e0_bearing_deg": 121.028
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e3",
+  "e4",
+  "e5",
+  "e7",
+  "e8",
+  "e9",
+  "e11",
+  "e12",
+  "e13"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "plain_utilitarian"
+     ],
+     "better_option": "Two-storey row housing with stepped fronts and horizontal siding."
+    },
+    "base_height": {
+     "pick": [
+      "no_distinct_base"
+     ]
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "light_grey"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "wide"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ],
+     "better_option": "Two panes sit side by side in a light frame."
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "recessed"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "pitched_roof"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "equipment"
+     ],
+     "better_option": "Vent pipes, a satellite dish and a slim antenna stand above the roof."
+    },
+    "roof_material": {
+     "pick": [
+      "shingle"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "terracotta_orange"
+     ],
+     "better_option": "Muted burgundy red."
+    },
+    "roof_shape": {
+     "pick": [
+      "gabled"
+     ],
+     "better_option": "Two slopes meet on a long ridge, with a deeper front slope over the projecting middle section."
+    },
+    "ridge_axis": {
+     "pick": [
+      "long_axis"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "none"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: r451-s1.jpg, r451-s2.jpg, r451-s3.jpg. White doors and alternating wide and small windows sit below a long pitched roof on a two-storey row clad in pale siding."
+  }
+ ]
+}

@@ -1,0 +1,229 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w96215688",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "gpt-6",
+  "date": "2026-12-14",
+  "catalogue": "1.4",
+  "run_record": "sha256:45e8d090bb157d97375c23fff176debf1f6c66e69b90c2c61628c970a48dfc77"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    14.288,
+    1.688,
+    15.089,
+    1.895,
+    14.415,
+    10.918,
+    4.661,
+    5.986,
+    3.652,
+    1.279,
+    5.061,
+    6.869,
+    2.563,
+    1.135,
+    3.973,
+    7.303,
+    3.733,
+    10.992
+   ],
+   "turns_deg": [
+    90.111,
+    -90.102,
+    90.092,
+    89.703,
+    -89.678,
+    89.851,
+    90.146,
+    -0.073,
+    0.098,
+    89.835,
+    -89.873,
+    -0.022,
+    -0.062,
+    -89.929,
+    90.052,
+    -0.072,
+    0.04,
+    89.881
+   ],
+   "e0_bearing_deg": 165.804
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e6",
+  "e7",
+  "e8",
+  "e10",
+  "e11",
+  "e12",
+  "e14",
+  "e15",
+  "e16"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "plain_utilitarian"
+     ],
+     "better_option": "A simple two-storey row of attached dwellings with horizontal siding and no bay windows."
+    },
+    "base_height": {
+     "pick": [
+      "no_distinct_base"
+     ]
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "light_grey"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "wide"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ],
+     "better_option": "Windows have a pair of sliding panes side by side."
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "flush"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "pitched_roof"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "equipment"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "shingle"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "light_grey"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "gabled"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "long_axis"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "none"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: r393-s1.jpg, r393-s2.jpg, r393-s3.jpg. The stepped grey row has burgundy doors with sidelights, white sliding windows and a long ridge with vents."
+  }
+ ]
+}

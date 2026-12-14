@@ -1,0 +1,232 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w96215659",
+  "snapshot": "2026-11-17"
+ },
+ "written": {
+  "model": "gpt-6",
+  "date": "2026-12-14",
+  "catalogue": "1.4",
+  "run_record": "sha256:ba6a8c563ddc5ba89e0fb8b34c2135f55d9eac5d65e2e940696db983a13d5a54"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    1.851,
+    2.643,
+    7.164,
+    4.614,
+    10.927,
+    14.298,
+    1.233,
+    14.487,
+    1.145,
+    14.997,
+    10.928,
+    3.678,
+    6.609,
+    4,
+    1.763,
+    3.631,
+    6.902,
+    4.553
+   ],
+   "turns_deg": [
+    89.8,
+    -89.492,
+    -0.204,
+    -1.168,
+    90.779,
+    90.033,
+    89.913,
+    -89.881,
+    -89.816,
+    89.895,
+    89.851,
+    89.764,
+    0.453,
+    -0.233,
+    -90.014,
+    91.147,
+    -1.535,
+    0.708
+   ],
+   "e0_bearing_deg": 92.416
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e1",
+  "e2",
+  "e3",
+  "e11",
+  "e12",
+  "e13",
+  "e15",
+  "e16",
+  "e17"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "plain_utilitarian"
+     ],
+     "better_option": "A simple residential row has a slight continuous upper-floor overhang."
+    },
+    "base_height": {
+     "pick": [
+      "no_distinct_base"
+     ]
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "light_grey"
+      ],
+      "better_option": "The light grey boards have a muted blue cast."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "wide"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ],
+     "better_option": "A vertical bar divides each window into two side-by-side panes."
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "flush"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "overhanging_eave"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "equipment"
+     ],
+     "better_option": "A small dish appears above the eave."
+    },
+    "roof_material": {
+     "pick": [
+      "shingle"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "tan"
+     ],
+     "better_option": "The visible roof planes are a warm grey-brown."
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "none"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: r374-s1.jpg, r374-s2.jpg, r374-s3.jpg. Blue-grey horizontal siding wraps a two-storey row with burgundy doors and white-framed sliding windows."
+  }
+ ]
+}
