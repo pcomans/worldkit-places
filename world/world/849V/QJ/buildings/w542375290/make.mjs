@@ -70,7 +70,7 @@ const raw = {
   format: "worldkit/building",
   version: 1,
   key,
-  written: { model: "GPT-6", date: "2026-12-13", description: "description.md, first architectural study" },
+  written: { model: "GPT-6", date: "2026-12-13", description: "description.md, second architectural study" },
   fit: {
     outline: {
       lengths_m: edges.map((e) => round(e[1])),
@@ -184,10 +184,17 @@ const perimeter = outline.slice().reverse();
 const west = [65, 176].map((x) => rect(x, x === 65 ? -2.7 : -2.73, x + 15, 0.4));
 const flight = rect(245, -6, 260, 0),
   upper = rect(257, 1, 278, 7);
+function soffit() {
+  const bands = [];
+  for (let [i, t] of v.triangles.entries()) if (t.every((j) => v.vertices[j][2] === v.vertices[0][2])) bands.push([i, 1]);
+  v.parts = [{ id: "fluted-underside", swatch: "metal_sheet.17", ranges: bands }];
+}
 part("deck", shell, "measured: OSM boundary and survey w377918797, inferred section thickness and voids", "footprint");
 slab(perimeter, 16.32, D, [hall, flight, ...west]);
-part("garden-plate", stone, "inferred: stepped roof survey and park loop", "footprint");
+soffit();
+part("garden-plate", "stone_terracotta.17", "inferred: stepped roof survey and park loop", "footprint");
 slab(perimeter, 25.28, R, [parkEye, upper]);
+soffit();
 part("island", floor, "inferred: 511 station map and surveyed bay locations", "bounds");
 slab(
   [
@@ -235,17 +242,17 @@ for (const z of [-9.8, -2.45, 2.8]) box(8, -19, z - 0.65, 424, 23, z);
 for (let y of [-19.48, 23.01]) box(7.98, y, -10.47, 424.02, y + 0.46, 2.83);
 for (let x of [7.5, 424.03]) box(x, -19.45, -10.46, x + 0.47, 23.45, 2.82);
 part("trainbox-grid", "exposed_concrete.2", "guess: schematic structural bays");
-for (let x = 16; x < 420; x += 16) for (let y of [-10, 14]) box(x, y, -10, x + 1.25, y + 1.25, 2.6);
+for (let x = 16; x < 420; x += 32) for (let y of [-10, 14]) box(x, y, -10, x + 1.25, y + 1.25, 2.6);
 part("undercroft", white);
 for (let x of [18, 49, 70, 90, 125, 145, 175, 198, 242, 264, 290, 312])
   for (let sign of [-1, 1]) {
     const y = 2 + sign * 16.4;
-    rail([x, y, 3], [x, y, 16.3], 0.76, 8);
+    rail([x, y, 3], [x, y, 16.3], 0.76, 6);
     rail([x, y, 6.93], [x, 2 + sign * 23, 16.29], 0.54, 6);
   }
 part("platform-piers", metal);
 for (let x = 46; x < 400; x += 18)
-  if (x < 240 || x > 317) for (let y of [-6.7, 10]) rail([x, y, 17.76], [x, y, 25.31], 0.47, 8);
+  if (x < 240 || x > 317) for (let y of [-6.7, 10]) rail([x, y, 17.76], [x, y, 25.31], 0.47, 6);
 part("hall-crown", metal, "inferred: TJPA Light Column section, tapered radial structure");
 const point = (r, z, t) => [A + r * Math.cos(t), B + r * Math.sin(t), z];
 for (let i = 0; i < 16; i++) {
@@ -277,7 +284,7 @@ for (const [r, z] of [
   [7.2, 24.22],
   [8.64, 28.02],
 ])
-  hoop(r, z, 0.24, 0.17);
+  hoop(r, z, 0.24, 0.17, r < 5 ? 16 : 24);
 part("skylight", clear);
 loft(
   [
@@ -309,15 +316,27 @@ for (let [r, z] of [
 function flightRun(id, x, X, y, h, H) {
   const dz = (H - h) / (X - x),
     s = (u) => h + (u - x) * dz;
-  part(id + "-walk", slate);
+  part(id + "-walk", "metal_sheet.17");
   slab(rect(Math.min(x, X), y, Math.max(x, X), y + 2.6), (u) => s(u) - 0.31, s);
   part(id + "-steps", metal);
   let n = Math.round(Math.abs(H - h) / 0.176);
-  for (let i = 0; i < n; i++) {
+  // One sawtooth profile per flight avoids the internal end faces of
+  // individual treads. Rotate the extrusion from the floor into section.
+  const path = [
+    [x, h - 0.1],
+    [X, H - 0.1],
+  ];
+  for (let i = n; i > 0; i--) {
     let u = x + ((X - x) * i) / n,
       d = (X - x) / n;
-    box(Math.min(u, u + d) + 0.006, y + 0.02, s(u) - 0.08, Math.max(u, u + d) - 0.006, y + 0.71, s(u + d));
+    path.push([u, s(u)], [u - d, s(u)]);
   }
+  slab(X > x ? path : path.reverse(), -y - 0.71, -y - 0.02);
+  v.vertices = v.vertices.map(([a, b, c]) => [
+    round(a + (a + 420 - (x + X) / 2) * -0.001),
+    round(-(c + base) - 26),
+    round(b + 26 - base),
+  ]);
   part(id + "-rails", dark);
   for (let j of [y, y + 2.6]) {
     rail([x, j, h + 1], [X, j, H + 1], 0.085);
@@ -364,10 +383,10 @@ part("hall-frame", metal);
 for (let y of [-17.87, 21.86]) for (let x = 237.8; x < 317; x += 4) rail([x, y, G], [x, y, 16.31], 0.137);
 part("transoms", dark);
 for (let y of [-17.68, 21.67]) for (let z of [9.47, 12.71, 15.82]) box(237.9, y, z, 317.7, y + 0.12, z + 0.105);
-part("clerestory", clear);
+part("clerestory", "glass.0");
 for (let y of [-17.73, 21.81]) box(237.94, y, 9.6, 317.64, y + 0.05, 15.78);
 part("lobby-inlay", gold);
-for (let r of [3, 6.5, 10.3]) hoop(r, G + 0.002, 0.008, 0.044);
+for (let r of [3, 6.5, 10.3]) hoop(r, G + 0.002, 0.008, 0.044, r < 5 ? 20 : 32);
 part("bay-markers", "painted_smooth.9", "inferred: OSM mapped boarding poles");
 let bays = features.filter(
   (f) =>
@@ -409,7 +428,29 @@ function ribbon(start, end, z, Z, a, b, w) {
   const section = (j) => [skinPoint(j, z, a), skinPoint(j, z, a + w), skinPoint(j, Z, b + w), skinPoint(j, Z, b)];
 
   // Path clockwise, inner vector is right. Reverse so ring normal follows path.
-  loft(seq(end - start + 1, (k) => section((start + k) % 226).reverse()));
+  // Approximate the long narrow trim by chords. Test both inner and outer
+  // vertices to keep the cross section aligned at the ends of each curve.
+  const sections = seq(end - start + 1, (k) => section((start + k) % 226).reverse());
+  const tol = v.id.startsWith("park-") ? 0.25 : v.id === "cornice" ? 0.085 : 0;
+  function retain(i, j) {
+    if (!tol) return sections.slice(i, j);
+    let m = -1,
+      max = tol;
+    for (let k = i + 1; k < j; k++)
+      for (let t = 0; t < 4; t++) {
+        const [x, y] = sections[i][t],
+          [X, Y] = sections[j][t],
+          [u, w] = sections[k][t];
+        const f = Math.min(1, Math.max(0, ((u - x) * (X - x) + (w - y) * (Y - y)) / ((X - x) ** 2 + (Y - y) ** 2)));
+        const err = Math.hypot(u - x - (X - x) * f, w - y - (Y - y) * f);
+        if (err > max) {
+          max = err;
+          m = k;
+        }
+      }
+    return m < 0 ? [sections[i]] : [...retain(i, m), ...retain(m, j)];
+  }
+  loft([...retain(0, sections.length - 1), sections.at(-1)]);
 }
 part("veil", "metal_sheet.16", "inferred: metal screen along mapped scallops", "footprint");
 for (let [i, j] of [
@@ -435,10 +476,9 @@ for (let x of [6.45, 27.4]) box(x, -20.65, D + 0.01, x + 0.39, -19.9, 23.18);
 part("expansion-joints", dark);
 for (let i = 0; i < 226; i += 4)
   if ((i < 105 || i > 111) && (i < 120 || i > 124)) rail(skinPoint(i, 16.36, 0.53), skinPoint(i, 24.55, 0.21), 0.044);
-part("park-rail", dark);
-ribbon(125, 346, R + 1.19, R + 1.28, 0.34, 0.34, 0.15);
-part("park-edges", clear);
-ribbon(125, 346, R + 0.006, R + 1.18, 0.38, 0.38, 0.074);
+part("park-edges", "glass.5");
+ribbon(125, 346, R + 0.006, R + 1.28, 0.65, 0.65, 0.115);
+v.parts = [{ id: "rail-cap", swatch: dark, ranges: seq((v.triangles.length - 4) / 8, (i) => [4 + i * 8, 2]) }];
 part("beds", "stone_terracotta.6", "guess: unplanted raised bed profiles");
 for (let [x, y, r, b] of [
   [42, -6, 29, 7],
@@ -454,13 +494,13 @@ for (let [x, y, r, b] of [
       [r, b, R + 0.39],
       [r * 0.89, b * 0.83, R + 0.68],
       [r * 0.58, b * 0.54, R + 1.33],
-    ].map(([a, c, z]) => circle(x, y, a, 18, c).map((p) => [...p, z])),
+    ].map(([a, c, z]) => circle(x, y, a, 14, c).map((p) => [...p, z])),
   );
 }
 part("amphitheatre", oak, "inferred: western stepped seating");
 for (let j = 0; j < 6; j++) {
   let r = 7 + j * 1.34;
-  const arc = (a) => seq(15, (i) => [31 + a * Math.cos(2.11 + i * 0.146), 6 + a * Math.sin(2.11 + i * 0.146)]);
+  const arc = (a) => seq(11, (i) => [31 + a * Math.cos(2.11 + i * 0.2044), 6 + a * Math.sin(2.11 + i * 0.2044)]);
   slab([...arc(r + 1.32), ...arc(r).reverse()], R + 0.01, R + 0.36 * (j + 1));
 }
 part("water-channel", slate);
@@ -482,7 +522,7 @@ for (let [x, r] of [
   );
 part("girders", white);
 for (let x of [238, 242, 263, 268, 273, 278, 282, 305, 311, 315]) {
-  for (let y of [-16.2, 16.4]) rail([x, y, G], [x, y, 16.33], 0.48, 8);
+  for (let y of [-16.2, 16.4]) rail([x, y, G], [x, y, 16.33], 0.48, 6);
 }
 part("ceiling-fins", metal);
 for (let i = 0; i < 28; i++) {
@@ -497,7 +537,7 @@ part("hall-tiles", "smooth_panel.8", "inferred: contrasting floor medallions in 
 for (let x of [268, 274, 280, 304])
   for (let y of [-11, -4, 4, 12]) if (Math.hypot(x - A, y - B) > 11.5) slab(circle(x, y, 1.16, 10), G + 0.001, G + 0.009);
 part("seats", oak);
-for (let x of [268, 277, 304]) for (let y of [-12.9, 13]) box(x, y, G + 0.015, x + 3, y + 0.73, G + 0.53);
+for (let x of [268, 277, 304]) for (let y of [-12.9, 13]) box(x, y, G + 0.39, x + 3, y + 0.73, G + 0.53);
 part("gallery-balustrade", dark);
 for (let [x, X] of [
   [36, 98],
@@ -509,7 +549,7 @@ for (let [x, X] of [
 }
 part("plaza-shade", metal, "guess: louvres at east transit plaza");
 for (let i = 0; i < 20; i++) box(344, -18 + 2 * i, 15.72, 420, -17.84 + 2 * i, 16.31);
-part("promenade", floor, "inferred: perimeter loop, unplanted");
+part("promenade", "stone_terracotta.17", "inferred: perimeter loop, unplanted");
 slab(
   [
     [7, -12],
@@ -541,7 +581,7 @@ for (let i = 0; i < 24; i++) box(67 + 13 * i, 20.62, R + 0.22, 68.5 + 13 * i, 21
 part("reveal", navy, "inferred: fascia behind the hall wayfinding");
 box(265.1, 21.89, 9.01, 297.7, 22.14, 10.03);
 part("arrival-posts", dark, "inferred: entrance bollards at the covered frontage");
-for (let x = 241; x < 317; x += 3.6) if (x < 266 || x > 300) rail([x, 22.52, 4.76], [x, 22.52, 6.35], 0.119, 6);
+for (let x = 241; x < 317; x += 4.8) if (x < 266 || x > 300) rail([x, 22.52, 4.76], [x, 22.52, 6.35], 0.119, 6);
 part("stairs-guard", dark);
 for (let [x, X, y, Y, z] of [
   [245, 260, -6, 0, M],
@@ -550,6 +590,134 @@ for (let [x, X, y, Y, z] of [
 ]) {
   for (let b of [y - 0.05, Y + 0.05]) box(x, b, z, X, b + 0.067, z + 1.08);
 }
+// Applied entrance type and enamel bay identifiers. Lettering is a set
+// of raised three-sided strokes. All glyphs face the arriving passenger.
+const alpha = {
+  A: "062046 1434",
+  C: "401001051646",
+  E: "40000646 0333",
+  F: "400006 0333",
+  I: "0040 2026 0646",
+  L: "000646",
+  N: "06004640",
+  O: "103041453616050110",
+  R: "06003041423303 2346",
+  S: "400003434606",
+  T: "0040 2026",
+};
+function lettering(text, x, y, z, h, sign) {
+  const unit = h / 6,
+    advance = unit * 6.7;
+  let depth = 0;
+  for (let [i, ch] of [...text].entries()) {
+    for (let line of (alpha[ch] || "").split(" ")) {
+      const pt = (j) => [
+        x + sign * ((i - (text.length - 1) / 2) * advance + (Number(line[j]) - 2) * unit),
+        y,
+        z + (3 - Number(line[j + 1])) * unit,
+      ];
+      for (let j = 2; j < line.length; j += 2) {
+        let a = pt(j - 2),
+          b = pt(j);
+        a[1] = b[1] = y + 0.003 * (depth++ % 5);
+        rail(a, b, unit * 0.64, 3);
+      }
+    }
+  }
+}
+part("entry-name", white, "inferred: station identification on the entrance fascia, approximate lettering");
+lettering("SALESFORCE TRANSIT CENTER", 281.4, 22.164, 9.52, 0.63, -1);
+part("bay-numbers", white, "measured: bay digits from mapped pole names, inferred raised segment style");
+const digits = ["abcdef", "bc", "abdeg", "abcdg", "bcfg", "acdfg", "acdefg", "abc", "abcdefg", "abcdfg"];
+const strokes = {
+  a: [-3, 6, 3, 6],
+  b: [3, 6, 3, 0],
+  c: [3, 0, 3, -6],
+  d: [-3, -6, 3, -6],
+  e: [-3, -6, -3, 0],
+  f: [-3, 6, -3, 0],
+  g: [-3, 0, 3, 0],
+};
+for (let f of bays) {
+  const [x, y] = xy(f.geometry.coordinates),
+    s = y > 0 ? 1 : -1;
+  const number = f.properties.name.split(" ").at(-1);
+  for (const [i, d] of [...number].entries()) {
+    const mid = x + s * (i - (number.length - 1) * 0.5) * 0.26;
+    for (let k of digits[d]) {
+      const [a, b, c, e] = strokes[k];
+      const p = (u, w) => [mid + s * u * 0.024, s > 0 ? 10.961 : -7.661, 20.34 + w * 0.024];
+      const gap = 0.05;
+      rail(p(a + (c - a) * gap, b + (e - b) * gap), p(c + (a - c) * gap, e + (b - e) * gap), 0.031, 3);
+    }
+  }
+}
+// Low ribs follow the street below the bus deck. Keep all new attachments
+// exclusively above the graded headroom or behind the street edge.
+part("fremont-liners", metal, "inferred: parallel white baffles over Fremont, September street panorama");
+for (let i = 0; i < 26; i++) {
+  const x = 318.94 + i * 1.11;
+  box(x, -21.6, 12.24, x + 0.17, 22.34, 16.315);
+}
+part("fremont-lintels", dark);
+for (let y of [-18, -8, 2, 12, 21]) box(318.77, y, 12.93, 347.12, y + 0.15, 13.24);
+part("fremont-braces", white, "inferred: inclined perimeter members flanking Fremont");
+for (let [x, y, dir] of [
+  [325.6, -15, -1],
+  [325.6, 16, -1],
+  [342.5, 16, 1],
+]) {
+  rail([x, y, 3.25], [x, y, 10.25], 0.635, 8);
+  rail([x, y, 9.73], [x + dir * 3.63, y, 16.23], 0.52, 8);
+  rail([x, y, 9.73], [x - dir * 3.63, y, 16.23], 0.505, 8);
+}
+part("light-column-web", metal, "inferred: radial diagonal ties between the collector hoops");
+for (let i = 0; i < 16; i++) {
+  const t = (tau * i) / 16;
+  rail(point(5.98, 21.16, t), point(7.38, 24.32, t + tau / 16), 0.094);
+  rail(point(7.38, 24.32, t + tau / 16), point(8.57, 28.07, t), 0.097);
+}
+part("recessed-strips", "smooth_panel.1", "inferred: linear luminaire housings between ceiling fins");
+for (let y of [-12.84, -8.99, 11.5, 15.38]) box(264, y, 15.96, 305.9, y + 0.42, 16.3);
+part("diffusers", "painted_smooth.1");
+for (let y of [-12.84, -8.99, 11.5, 15.38])
+  for (let x of [264.25, 274.65, 285.05, 295.45]) box(x, y + 0.075, 15.92, x + 10.03, y + 0.34, 15.959);
+part("escalator-cheeks", "metal_sheet.1");
+for (const [x, X, y, h, H] of [
+  [260, 245, -5.8, G, M],
+  [245, 260, -2.9, M, D + 0.14],
+  [257, 278, 2.7, D + 0.14, R],
+]) {
+  for (let d of [y + 0.085, y + 2.42]) {
+    let slope = (u) => h + ((u - x) * (H - h)) / (X - x);
+    slab(
+      rect(Math.min(x, X) + 0.04, d, Math.max(x, X) - 0.04, d + 0.105),
+      (u) => slope(u) + 0.023,
+      (u) => slope(u) + 0.82,
+    );
+  }
+}
+part("seat-feet", dark);
+for (let x of [268, 277, 304])
+  for (let y of [-12.9, 13]) for (let k of [0.24, 2.58]) box(x + k, y + 0.09, G + 0.002, x + k + 0.15, y + 0.64, G + 0.385);
+part("landing-combs", "painted_smooth.3", "inferred: contrasting comb plates at the three escalator landings");
+for (let [x, y, h, dir] of [
+  [260, -5.8, G, 1],
+  [245, -5.8, M, -1],
+  [245, -2.9, M, -1],
+  [260, -2.9, D + 0.14, 1],
+  [257, 2.7, D + 0.14, -1],
+  [278, 2.7, R, 1],
+]) {
+  const u = x + dir * 0.2;
+  box(Math.min(x, u) + 0.008, y + 0.1, h + 0.001, Math.max(x, u) - 0.008, y + 2.5, h + 0.012);
+}
+part("frame-bases", dark, "inferred: dark plinths on the hall uprights");
+for (const x of [238, 242, 263, 268, 273, 278, 282, 305, 311, 315])
+  for (const y of [-16.2, 16.4]) rail([x, y, G + 0.004], [x, y, G + 0.35], 0.52, 6);
+part("inset-handrails", slate);
+for (const y of [-6.13, 0.17]) rail([245, y, M + 1.13], [260, y, M + 1.13], 0.063);
+
 console.log(
   "total",
   raw.volumes.reduce((s, v) => s + v.triangles.length, 0),
