@@ -289,13 +289,17 @@ for(const [id,i,a,b] of [
   const piers=Array.from({length:15},(_,k)=>239+160*k);
   const depth=s=>s<220?1.1+s/110:s>2460?3.45:3.3+2.8*Math.pow(Math.cos((s-239)*Math.PI/160),4);
   run(0,3058,8,(s,t)=>{
-    const z=depth((s+t)/2);
     const x=sOf(s), y=sOf(t);
     line("soffit",[13.6,0.55],shade,4,[x,0,-depth(s)],[y,0,-depth(t)]);
     for(const sign of sides){
       const u=sign*7;
-      line("web",[0.55,3.1],shell,4,[x,u,-depth(s)*0.52],[y,u,-depth(t)*0.52]);
-      if(z>3.4)line("haunch",[0.52,2.8],shell,3,[x,u,1.3-depth(s)],[y,u,1.3-depth(t)]);
+      // Run a pair of overlapping webs down from the slab and up
+      // from the soffit. Step the section with the available depth so
+      // neither web can emerge through a shallow landing.
+      const h=Math.ceil(Math.max(depth(s),depth(t))*2)/4;
+      const web=(tier,at)=>line("web-"+tier+"-"+Math.round(4*h),[0.55,h],shell,4,[x,u,at(s)],[y,u,at(t)]);
+      web("top",()=>-0.25-h/2);
+      web("base",k=>-depth(k)+h/2);
       line("outrigger",[0.42,0.55],shell,2,[x,u,-depth(s)+0.48],[x,sign*11.9,-0.69]);
     }
   });

@@ -20,8 +20,10 @@ the 16 requests and 74,077 seam comparisons. The largest difference
 was 0.0002 m. The joined map was cut again from the same verified PBF
 using the recorded command and the updated clip, then sealed with the
 harness's clipGeoJson. Its SHA-256 is
-`c5ad005095fb7cd7fceaa1ccaad7cc3d849282a75fc864be95bb8e325a16c51a`.
-The merged catalog adds 425 buildings.
+`d3da6f54a8495f7bef9d344b9488ddbf1f85739b168becafee9ca52b4ffc3fd4`.
+The merged catalog adds 423 buildings. North of the toll plaza the
+outline follows the highway side of the lagoon. Survey voids farther
+north fall outside the clip and its 10 m terrain margin.
 
 The expanded sea area has 55 sea cells. Four other candidates away
 from the centre lines remain undecided and are omitted. The bridge
