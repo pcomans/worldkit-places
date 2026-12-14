@@ -419,10 +419,22 @@ for (let [i, j] of [
   ribbon(i, j, 11.2, 16.25, 2.86, 0.55, 0.097);
 part("cornice", white);
 ribbon(125, 346, 24.6, 25.27, 0.19, 0.08, 0.21);
-part("upper-screen", "metal_sheet.16", "inferred: Fremont Street, September 2026, continuous perforated panels", "footprint");
-ribbon(125, 346, 16.29, 24.58, 0.55, 0.22, 0.103);
+part("upper-screen", "metal_sheet.16", "inferred: Fremont Street, September 2026, continuous perforated panels", "plan");
+ribbon(125, 331, 16.29, 24.58, 0.55, 0.22, 0.103);
+part("west-return", "metal_sheet.16", "inferred: return between the western portal and the twin ramp lanes", "plan");
+ribbon(111, 120, 16.29, 24.58, 0.55, 0.22, 0.103);
+part("ramp-header", "metal_sheet.16", "inferred: fascia spanning both surveyed ramp mouths", "bounds");
+ribbon(105, 111, 23.47, 24.58, 0.265, 0.22, 0.103);
+part("ramp-edge", white);
+ribbon(105, 111, 23.18, 23.46, 0.275, 0.265, 0.22);
+part("ramp-markings", white, "inferred: lane edge stripes continued from the twin openings into the deck");
+for (let x of [8.6, 13.45, 19.4, 24.45]) box(x, -20.86, D + 0.002, x + 0.13, -10, D + 0.009);
+for (let y of [-12.5, 15.52]) box(39, y, D + 0.002, 398, y + 0.12, D + 0.009);
+part("ramp-reveals", dark, "inferred: returned panel ends at the ramp opening");
+for (let x of [6.45, 27.4]) box(x, -20.65, D + 0.01, x + 0.39, -19.9, 23.18);
 part("expansion-joints", dark);
-for (let i = 0; i < 226; i += 4) if (i < 120 || i > 124) rail(skinPoint(i, 16.36, 0.53), skinPoint(i, 24.55, 0.21), 0.044);
+for (let i = 0; i < 226; i += 4)
+  if ((i < 105 || i > 111) && (i < 120 || i > 124)) rail(skinPoint(i, 16.36, 0.53), skinPoint(i, 24.55, 0.21), 0.044);
 part("park-rail", dark);
 ribbon(125, 346, R + 1.19, R + 1.28, 0.34, 0.34, 0.15);
 part("park-edges", clear);
@@ -547,4 +559,16 @@ const parsed = readBuildingFile(raw, "terminal");
 const fit = fitCheck(parsed, { ...key, outline: ring, members, stands_on: "ground" });
 const result = buildingFileSolids(raw, parsed, fit);
 console.log("worldkit", fit.fits, result.triangles);
+// The normal road check only sees ground passages. The bus ramps end at
+// the facade. Check a six metre wide continuation through each portal
+// above the 17.64 m slab, up to the underside of the entry fascia.
+const { checkBuildingClearance } = await load("building-clearance");
+const world = (x, y) => [ring[0][0] + (x - 420) * c - (y - 26) * s, ring[0][1] + (y - 26) * c + (x - 420) * s];
+for (const [way, x] of [
+  ["w616216465", 11],
+  ["w377918797", 22],
+]) {
+  const ribbon = [[rect(x - 3, -25, x + 3, -9).map(([a, b]) => world(a, b))]];
+  checkBuildingClearance(key.map_id, result, [{ way, n: 1, ribbon, floor_m: [D + 0.02, D + 0.02], clearance_m: 5.39 }]);
+}
 fs.writeFileSync(output || new URL("./building.json", import.meta.url), JSON.stringify(raw) + "\n");

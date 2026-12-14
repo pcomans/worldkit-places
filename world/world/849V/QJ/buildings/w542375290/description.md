@@ -15,3 +15,19 @@ One transportation outline, 226 edges, 24 mapped parts in the joined world. The 
 - Bing Images, Salesforce Transit Center San Francisco Grand Hall interior, viewed 13 December 2026. The images show the ellipse, broad radial supports and floor discs. Use the TJPA section for proportions. Source image pixels are excluded from this model and texture generation.
 - The upper gallery, store display depths, escalator positions and furniture are inferred or provisional. The bridge landings beyond the perimeter, active transport, moving equipment, tenant access and vegetation are outside this pass. The two basement shells are inaccessible by design.
 - Additional Bing Images checks on the same date for the bus deck, plaza skylights and facade detail. Freestanding dark boarding displays with green headers face the island. Light roof rims follow the undulating outer screen. Upper and lower bands turn the ends together. The geometry uses shaped bands and joints. Individual holes are approximated in the FAL material.
+
+## Play and fit checks
+
+- Use the matching harness branch for the swatches and road clearance test. The street entrance is at 37.789626, −122.396632. Head southeast through the columns, turn southwest before the light column, then use the three switchback flights. The middle flight goes northeast to the passenger island. The final flight goes northeast to the roof.
+- The two exterior busway decks w377918797 and w616216465 arrive at 17.63 m and 17.62 m. The island roadway is at 17.64 m. Leave a wide opening in the upper screen with the bottom of its fascia at 23.18 m. Keep both ramp corridors clear in both meshes. The automatic street-level passage check excludes elevated busways.
+- The mapped park connector w1375817014 above the busway has no trusted deck elevation in this build. The walkable circuit stays on the roof. The external ramps have separate drive-check step warnings away from the portal. No road data was changed.
+- The metal, concrete, stone and terrazzo swatches use FAL. The engine renders glass as opaque in this assembly. Retail displays suggest depth, with static doors and no tenant access. The current panels have no readable lettering.
+
+## Repeat the walk
+
+From the harness root, set BUILDING to the absolute path of this directory and TILESET to the local tileset.json. The exact start accounts for the distance between the car and player. The first two targets steer around the parked car. The script moves the existing player by normal walking input and checks elevation and horizontal progress. It does not exercise doors, vehicles or basement access.
+
+```sh
+source paths.local.sh
+node tools/machine-lock.mjs run --name=terminal-walk -- "$WH_GODOT" --headless --fixed-fps 60 --path game --script "$BUILDING/walk.gd" -- --world=real --world-file="$TILESET" --at-lat=37.789652953106 --at-lon=-122.39659261258083 --exact-start
+```
