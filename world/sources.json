@@ -60,6 +60,49 @@
         "chunks": [-2688,-4992,1152,1024]
       }
     },
+    "areas": {
+      "oakland": {
+        "area": {
+          "beyond_chunks_m": {
+            "east": 0,
+            "north": 144.3,
+            "south": 26.7,
+            "west": 84
+          },
+          "chunks_alone": {
+            "pieces": 1,
+            "size": [2313,811]
+          },
+          "parts": {
+            "buildings": [3541.775,-360.939,3725.695,-264.785],
+            "cells": [3372.021,-410.675,4252.444,144.291],
+            "chunks": [3456,-384,4352,0]
+          }
+        },
+        "bbox": [-122.332619261,37.8199054,-122.321249189,37.825094909],
+        "bytes": 9701594,
+        "pieces": [
+          {
+            "bbox": [-122.332619261,37.819905399,-122.321249189,37.825094909],
+            "first_column": 0,
+            "first_row": 0,
+            "size": [2524,1152]
+          }
+        ],
+        "pixel_deg": 0.0000045047827810764665,
+        "provider": "usgs-3dep",
+        "requested_at": "2026-12-15T06:08:49.701Z",
+        "seams": null,
+        "size": [2524,1152],
+        "survey": {
+          "acquisition_date": "2021-02-07",
+          "name": "CA_AlamedaCounty_2021_B21"
+        },
+        "transformation": "ESRI:108190 (WGS_1984_(ITRF00)_To_NAD_1983): the 3DEP service's own, from its NAD83 rasters to the EPSG:4326 export",
+        "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=-122.332619261,37.8199054,-122.321249189,37.825094909&bboxSR=4326&imageSR=4326&size=2524,1152&format=tiff&pixelType=F32&noData=-999999&noDataInterpretation=esriNoDataMatchAny&interpolation=RSP_BilinearInterpolation&compression=None&f=image",
+        "vertical_datum": "NAVD88"
+      }
+    },
     "bbox": [-122.401488688,37.778761778,-122.357376916,37.832993072],
     "bytes": 195977404,
     "pieces": [

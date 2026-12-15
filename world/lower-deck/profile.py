@@ -276,8 +276,27 @@ R[w] = st
 # viaduct (w237731428). Nothing of it seen on its line (road.py: no class 2 within 3 m from s16 on). The same rule as
 # w52527662 carried on along the route (the owner, 2026-12-09: hidden lower-deck heights from this script): the upper
 # road over it less d, d straight from HAER's 6.32 m at the east portal through Dameron's 7.81 m at Bent 48 (163 m on),
-# the line continued past Bent 48 to the way's end (171.5 m from the portal). The upper road over it: the deck over
+# then refit after station 54 as below. The upper road over it is the deck over
 # the line (class 17) from s12, before that the survey's class 2 (the upper road in its rock cut, as w52527662's).
+# Tie the hidden approach to the published lower-deck elevation at
+# Bent 48. The bent's station is inferred, so the fit remains a guess.
+# Blend in from the last shared ramp section. End at the neighbouring
+# viaduct grade, preserving the 2023 returns from station 166 onward.
+def bent48_fit(stations):
+    start, bend, end = 54.0, 115.661, 124.176
+    z0 = round(float(next(r[1] for r in stations if r[0] == start)), 2)
+    for row in stations:
+        s = row[0]
+        if s <= start:
+            continue
+        if s < 102:
+            z = z0 + (51.29 - z0) * (s - start) / (102 - start)
+        else:
+            # Quadratic through the three estimated stations.
+            x, b, e = s - 102, bend - 102, end - 102
+            z = 51.29 + 0.049*x*(x-e)/(b*(b-e)) + 0.16*x*(x-b)/(e*(e-b))
+        row[1:] = [z, "guess", "covered eastbound viaduct: approach to Dameron et al. Bent 48 at 51.339 m (inferred s115.661), joining the east span at 51.45 m"]
+
 w = "w1212176124"
 L662 = ways["w52527662"]["length_m"]
 t12 = top(w, ground_from=0.0)
@@ -287,6 +306,7 @@ for i, r in enumerate(rows[w]):
     d = HAER_BORE + (BENT48 - HAER_BORE) * c / BENT48_P
     what = "the deck over it (the survey's class 17)" if "top" in r else "the upper road over it (the survey's class 2 in its rock cut)"
     st.append([r["s"], t12[i] - d, "guess", f"covered by the upper road, nothing of it seen on its line: {what} ({t12[i]:.2f}) less {d:.2f}, w52527662's depth carried on, {c:.1f} m from the east portal: straight from {HAER_BORE} m at the portal (HAER sheet 20) through {BENT48} m at Bent 48 about {BENT48_P:.0f} m on (Dameron et al. 2015; its place inferred, +-20 m){', the line continued past it' if c > BENT48_P else ''}"])
+bent48_fit(st)
 R[w] = st
 
 

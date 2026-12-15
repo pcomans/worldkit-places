@@ -37,10 +37,30 @@ reads it.
 invert and roof 1.0 m; the decks' slabs 17.7 m wide (58 ft) and 0.4 m thick;
 the lower's slab drawn 3.3 m to the side of its map line (`u_m`), under the
 upper's, as the map draws the lower way about that far off the upper's line;
-the stand-in faces (26 m wide, 9 m under the upper road to 17 m over it, 1 m
-deep, orange until the artist's faces come). Dated photos of the east portal's
-face: world-harness-data scratch/bridge-s5/photos (the west's outer face not
-found).
+the backing faces (26 m wide, 9 m under the upper road to 17 m over it,
+1 m deep).
+
+**Daylight finish, 2026-12-14.** September 2026 Street View observations
+via Browserbase, listed as latitude, longitude, bearing and upward pitch
+in degrees with a 75° field of view. Keep the images private.
+
+- 37.8104264, -122.3648604, 206.1°, +5°. The east approach gives the
+  stepped concrete arch, paired square piers, cap and upper railing.
+  The west face repeats this treatment by inference.
+- 37.8091646, -122.3662083, 44.1°, +2°. The upper room has a pale tiled
+  lining, a curved ceiling and two continuous rows of lights.
+- 37.8086858, -122.3664946, 22.3°, +7°. The lower room has exposed
+  steel beams, longitudinal members and separate ceiling fixtures.
+
+The arch follows a sampled parabola inside the structural box. Sections,
+spacing, colours and offsets of the fixtures, curbs and stripes are visual
+estimates. Both sets of details follow their own shifted road centres.
+The first preview hid the lower framing above the concrete soffit.
+The underside of the concrete now sits 5.32 m above the lower deck.
+Exposed beams and fixtures occupy the space below it, above the
+4.88 m clearance envelope. The road profiles stay fixed. The eastern
+terraces, coping, flanking panels and rail posts follow the upper
+approach in the adjacent bridge generator.
 
 **The map's headwalls: design (review F3, the lead, 2026-12-10).** The map
 draws each portal's headwall as a `barrier=retaining_wall` across the road at

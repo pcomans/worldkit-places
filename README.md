@@ -28,8 +28,14 @@ its id.
 - Built worlds: tiles, chunk records, build folders, Godot exports, logs.
 - Pictures of any kind: reference photos, Street View captures,
   screenshots, imagery. The world tree refuses an image too.
-- Anything large (keep every file under 1 MB), and any key, token or
-  personal detail.
+- Keys, tokens and personal details.
+
+Keep an authored asset together regardless of file size. For a hero
+building or structure that needs unrestricted detail, set
+`"geometry_budget": "unlimited"` in its `building.json` or `structure.json`.
+Omit this field to retain the usual triangle limits. To find the
+exceptions in a region, run `git grep -l '"geometry_budget"'` with the
+region's world tree path after `--` as a path filter.
 
 `.gitignore` keeps the usual names out, but check what you add.
 
