@@ -90,7 +90,7 @@ const metal = "metal_sheet.15",
   white = "painted_smooth.0",
   dark = "metal_sheet.3",
   glass = "glass.1",
-  clear = "glass.4",
+  clear = "glass.6",
   slate = "smooth_panel.4",
   stone = "stone_terracotta.16",
   floor = "stone_terracotta.15",
@@ -235,6 +235,8 @@ for (const [i, x, X] of [
   for (let u = x + 2; u < X - 3; u += 8.5) for (let y of [-10.8, 12.46]) box(u, y, 7.57, u + 2.86, y + 0.36, 9.33);
   part("fascia-" + i, dark);
   for (const y of [-12.44, 14.08]) box(x - 0.1, y, 9.87, X + 0.1, y + 0.36, 10.5);
+  part("display-glass-" + i, clear, "inferred: glazing between sill and fascia in front of display cabinets");
+  for (const y of [-11.94, 13.89]) box(x + 0.02, y, i === 2 ? G + 0.81 : 7.57, X - 0.02, y + 0.04, 9.85);
   part("storefront-" + i, metal);
   for (let u = x + 0.15; u < X; u += 3.4) for (const y of [-12.14, 13.98]) box(u, y, 4.05, u + 0.11, y + 0.16, 9.86);
 }
@@ -301,7 +303,7 @@ for (let i = 0; i < 16; i++) {
   rail(point(8.69, 28.33, t), point(6.18, 29.7, t), 0.075);
   rail(point(6.19, 29.71, t), point(0.6, 30.63, t), 0.074);
 }
-part("well-guards", glass);
+part("well-guards", clear);
 for (let [r, z] of [
   [7.94, D + 0.14],
   [9.48, R],
@@ -366,14 +368,15 @@ for (let x of [65, 176]) {
   }
   box(x - 0.2, -2.61, D + 0.14, x - 0.03, 0.35, D + 1.18);
 }
+const liftStarts = [94, 196, 239, 303, 410];
 part("lift-towers", slate, "guess: lift stand-ins aligned to terminal access groups");
-for (let x of [94, 196, 239, 303, 410]) box(x, 7.1, x == 410 ? 10.8 : 3.21, x + 3.7, 10.5, R + 3.68);
+for (const x of liftStarts) box(x, 7.1, x == 410 ? 10.8 : 3.21, x + 3.7, 10.5, R + 3.68);
 part("lift-doors", "metal_sheet.1", "guess: paired sliding doors");
-for (let x of [94, 196, 239, 303, 410])
+for (const x of liftStarts)
   for (let h of [D + 0.14, R, ...(x == 303 ? [G] : x == 410 ? [] : [M])])
     for (let d of [0.66, 1.88]) box(x + d, 7.01, h, x + d + 1.17, 7.095, h + 2.55);
 part("lift-caps", white);
-for (let x of [94, 196, 239, 303, 410]) box(x - 0.33, 6.75, R + 3.68, x + 4, 10.84, R + 3.93);
+for (const x of liftStarts) box(x - 0.33, 6.75, R + 3.68, x + 4, 10.84, R + 3.93);
 part("entry-aprons", floor, "inferred: street heights sampled from terrain");
 slab(
   rect(266, 22, 300, 25.4),
@@ -384,7 +387,7 @@ part("hall-frame", metal);
 for (let y of [-17.87, 21.86]) for (let x = 237.8; x < 317; x += 4) rail([x, y, G], [x, y, 16.31], 0.137);
 part("transoms", dark);
 for (let y of [-17.68, 21.67]) for (let z of [9.47, 12.71, 15.82]) box(237.9, y, z, 317.7, y + 0.12, z + 0.105);
-part("clerestory", "glass.0");
+part("clerestory", clear);
 for (let y of [-17.73, 21.81]) box(237.94, y, 9.6, 317.64, y + 0.05, 15.78);
 part("lobby-inlay", gold);
 for (let r of [3, 6.5, 10.3]) hoop(r, G + 0.002, 0.008, 0.044, r < 5 ? 20 : 32);
@@ -432,7 +435,7 @@ for (let f of bays) {
   y = y > 0 ? 11 : -8;
   box(x - 0.48, y, D + 0.14, x + 0.48, y + 0.3, 20.12);
 }
-part("information-displays", clear, "inferred: 36 inward-facing passenger information panels at mapped bays");
+part("information-displays", "glass.4", "inferred: 36 inward-facing passenger information panels at mapped bays");
 for (let f of bays) {
   let [x, y] = xy(f.geometry.coordinates);
   y = y > 0 ? 10.967 : -7.695;
@@ -509,7 +512,7 @@ for (let x of [6.45, 27.4]) box(x, -20.65, D + 0.01, x + 0.39, -19.9, 23.18);
 part("expansion-joints", dark);
 for (let i = 0; i < 226; i += 4)
   if ((i < 105 || i > 111) && (i < 120 || i > 124)) rail(skinPoint(i, 16.36, 0.53), skinPoint(i, 24.55, 0.21), 0.044, 3);
-part("park-edges", "glass.5");
+part("park-edges", clear);
 ribbon(125, 346, R + 0.006, R + 1.28, 0.65, 0.65, 0.115);
 v.parts = [{ id: "rail-cap", swatch: dark, ranges: seq((v.triangles.length - 4) / 8, (i) => [4 + i * 8, 2]) }];
 part("beds", "stone_terracotta.6", "guess: unplanted raised bed profiles");
@@ -693,6 +696,51 @@ console.log(
   "total",
   raw.volumes.reduce((s, v) => s + v.triangles.length, 0),
 );
+
+// Fixture centres in the same station coordinates as the surrounding solids.
+// Downlights keep the island and storefront wash below their slabs.
+raw.lights = [];
+// Move the grid row clear of the lift doors wherever it crosses a shaft.
+const gridY = (x, y) => y >= 7.01 && y <= 10.5 && liftStarts.some((u) => x >= u && x <= u + 3.7) ? 5.8 : y;
+function lamp(x, y, z, energy, range_m, cone_deg, zone, rgb = [255, 232, 204]) {
+  raw.lights.push({
+    at: [round(x - 420), round(y - 26), round(z - base)], energy, range_m, rgb,
+    ...(cone_deg ? { cone_deg } : {}),
+    ev: "inferred: " + zone + ", approximate lighting design, no photometric survey",
+  });
+}
+for (const y of [-12.84, -8.99, 11.5, 15.38])
+  for (const x of [264.25, 274.65, 285.05, 295.45])
+    lamp(x + 5.015, y + 0.21, 15.62, 6.4, 16, 70, "hall diffuser");
+for (const x of [241, 251, 261, 310, 316])
+  for (const y of [-11, 2, 14])
+    lamp(x, y, 15.45, 4.2, 14, 63, "gallery and lobby");
+for (const x of [241, 254])
+  for (const y of [-12, 4, 15]) lamp(x, y, 10.48, 2.4, 8, 65, "mezzanine soffit");
+for (const x of [273, 281.4, 289.8]) lamp(x, 24.1, 11.2, 2, 7, null, "entry fascia wash");
+for (const angle of seq(6, i => i * tau / 6))
+  lamp(A + 6 * Math.cos(angle), B + 6 * Math.sin(angle), 12.6, 1.3, 10, null, "light column accents", [234, 244, 255]);
+for (let x = 44; x < 400; x += 13)
+  for (const y of [-5.2, 8.2])
+    if (Math.hypot(x - A, y - B) > 10) lamp(x, gridY(x, y), 24.6, 5.2, 12, 66, "bus island lighting", [255, 244, 225]);
+for (const [start, end] of [[36, 98], [115, 208]]) {
+  for (let x = start + 5; x < end; x += 11) {
+    for (const y of [-12.8, 15.3]) lamp(x, y, 10.33, 2.3, 9, 68, "retail arcade");
+    for (const y of [-6, 9]) lamp(x, gridY(x, y), 15.65, 2.1, 8, 66, "western gallery");
+  }
+}
+for (let x = 345; x < 416; x += 14)
+  for (const y of [-9, 10]) lamp(x, y, 15.4, 8, 18, 66, "east plaza canopy");
+
+// Low-output accents on the upper landing, entrance soffit and island.
+for (const x of [243, 256, 268, 280, 306])
+  for (const y of [-5, 7]) lamp(x, y, 14.1, 0.5, 9, null, "soffit accent", [255, 241, 224]);
+for (const x of [223, 326, 338])
+  for (const y of [-13, -3, 7, 17]) lamp(x, y, 14.5, 2.6, 16, null, "street passage wash", [246, 249, 255]);
+for (const f of bays) {
+  const [x, y] = xy(f.geometry.coordinates);
+  lamp(x, y > 0 ? 12.7 : -9.4, 21.7, 0.32, 5, null, "wayfinding accent", [255, 249, 235]);
+}
 
 const parsed = readBuildingFile(raw, "terminal");
 const fit = fitCheck(parsed, { ...key, outline: ring, members, stands_on: "ground" });
