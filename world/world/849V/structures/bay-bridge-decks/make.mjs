@@ -99,7 +99,7 @@ const roadway = (id, ways, width_m, ev, lower = false) => {
   } };
 };
 const body = {
-  format: "world-harness/structure", version: 1, id: "bay-bridge-decks",
+  format: "world-harness/structure", version: 1, id: "bay-bridge-decks", geometry_budget: "unlimited",
   note: "The Bay Bridge's road decks at their real widths, from the US National Bridge Inventory's roadway widths (curb to curb): the west span's two stacked levels and the island's viaducts 17.7 m each, the east span's two side-by-side decks 24 m each. The heights are the build's plan; the tunnel is yb-tunnel's. Ways without a record (the approaches on land, the ramps) keep the build's own width.",
   written: { model: "GPT-6", date: "2026-12-14", description: "Bridge members from drawings, dated photographs and mapped axes in notes.md. Roads from FHWA National Bridge Inventory 2025, California (CA25.txt, SHA-256 6f9cf692...b465f5, fetched 2026-11-27): records 34 0003, 34 0004F, 34 0004G, 34 0006, matched to the map's ways by position, length and lane count; the map's ways (bridge:name San Francisco-Oakland Bay Bridge, lanes=5 each). See notes.md." },
   made_by: { script: "make.mjs", sha256: createHash("sha256").update(readFileSync(fileURLToPath(import.meta.url))).digest("hex") },

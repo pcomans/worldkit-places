@@ -228,7 +228,8 @@ same-level deck surface with the overhead pieces and slab undersides.
 Do not count a different deck as the road where a strip narrows.
 The three upper approach girders originally left only 4.43 m near
 the east portal. Expose just their lower flanges under the metre-thick
-slab where the roads converge. This final change is visual only.
+slab where the roads converge. The flange meshes also collide in game.
+Both full drives preceded this change.
 The six-cell island rebuild on the integrated harness exported 132 tiles.
 The minimum sampled clearance on these approaches was 4.98 m eastbound
 and 5.89 m westbound against the 4.88 m target. Its build verdict still

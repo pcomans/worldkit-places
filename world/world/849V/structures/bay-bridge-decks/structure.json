@@ -2,6 +2,7 @@
  "format": "world-harness/structure",
  "version": 1,
  "id": "bay-bridge-decks",
+ "geometry_budget": "unlimited",
  "note": "The Bay Bridge's road decks at their real widths, from the US National Bridge Inventory's roadway widths (curb to curb): the west span's two stacked levels and the island's viaducts 17.7 m each, the east span's two side-by-side decks 24 m each. The heights are the build's plan; the tunnel is yb-tunnel's. Ways without a record (the approaches on land, the ramps) keep the build's own width.",
  "written": {
   "model": "GPT-6",
@@ -10,7 +11,7 @@
  },
  "made_by": {
   "script": "make.mjs",
-  "sha256": "8263d60fc49a35fca1cc7229bc331281590944486f8fd3bed76aaaa85a1bb6b7"
+  "sha256": "b3904f8f05c5e463339fdfd0da16185a7cac2e19f7143177862b3d7e1d4d0228"
  },
  "roadways": [
   {
