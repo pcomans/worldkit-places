@@ -116,14 +116,9 @@ Match the crop as well as the camera pose.
 
 ## Daylight bridge, 2026-12-14
 
-The September 2026 view at 37.8248763, -122.3121416, heading 270°,
-pitch 2°, vertical field 75°, shows the open toll canopy, sign fascia
-and several grouped traffic lanes. The canopy is mapped as w52529616.
-The road uses the normal map import. With no mapped height, the
-roof needed an authored building file. Its plan follows the map, its
-base the Alameda ground. The soffit height and framing are estimates.
-The plaza test checked the four mapped motorway passages against
-both distance models.
+The Oakland cut keeps the shoreline and about 430 m of approach.
+The toll plaza and interchange are deferred. The larger test area and
+its separate canopy and overpass inputs are preserved at a187202.
 
 The west tower axes follow the mapped supports at 356.4, 1060.7,
 1817.9 and 2521.9 m along the upper way. The truss depth, chords,
@@ -171,10 +166,9 @@ surface about 8.58 m higher. The lower surface continues through it.
 
 The preview still reported road widths, passage and deck clearance
 and road-ground conflicts. Inspect the drive report separately,
-particularly at the landing, transitions and ramps. The 3-cell
-canopy test was a separate build.
+particularly at the landing, transitions and ramps. The canopy test used the wider area.
 
-### Crossing verification, 14 December 2026
+### Earlier wide-area tests, 14 December 2026
 
 The wider daylight preview exported 3,891 tiles across 181 cells, including
 55 sea cells. The bridge had 216 groups and 729,852 triangles before
@@ -184,7 +178,7 @@ profile and flange adjustments. The native captures use the updated
 lighting from worldkit 2d77e396, with unknown ground displayed as #788678.
 The side bracing and overhead steel follow the lower-deck photographs.
 Check the upper arch and two rows of fittings looking west into the bore,
-the crossed hangers on the east span and the canopy openings from Oakland.
+the crossed hangers on the east span and the transition onto land from the Skyway.
 The roadway furniture, planting, island buildings and distant skyline
 remain simplified. The water ends at the edge of the selected cells.
 
@@ -212,7 +206,7 @@ intrusions). The 181-cell run reports 23 (three widths, ten crossings,
 ten ground intrusions). The automated drive report separately flags
 width, step and continuity problems at merges and stacked roadways.
 A successful drive only establishes a traversable line in each direction.
-The graded build stopped at tile 17/42018/93080 where a service alley
+The wider graded build stopped at tile 17/42018/93080 where a service alley
 by a basin moved terrain 0.269 m from the reference, outside the 0.15 m
 bound. Keep this check in place.
 

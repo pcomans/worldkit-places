@@ -1,45 +1,27 @@
 # world
 
-## Oakland and the Bay Bridge
+## Bay Bridge and Oakland touchdown
 
-The fourth area follows the Alameda shoreline at the touchdown and
-continues through the toll plaza and MacArthur Maze. Its western edge
-follows the coastline in the recorded map. Trimming the small headland
-at longitude -122.330 would omit a tile the bridge needs.
+The fourth area follows the mapped shoreline and extends about 430 m
+inland along I-80. Keep the headland near longitude -122.330 so the
+last bridge tile includes land under the abutments. The toll plaza and
+MacArthur Maze are outside this build.
 
-Use the harness with per-area terrain and structure members. Fetch the
-recorded Northern California snapshot as in docs/FETCH.md. Keep the
-default terrain in `data/terrain.tif` and the separate Alameda County
-2021 export in `data/terrain-oakland.tif`. Both are NAVD88. The Oakland
-survey covers the landing, plaza and interchange. The original point
-cloud and `survey.json` describe only the San Francisco acquisition.
+Use a harness with per-area terrain and structure members. Fetch the
+pinned Northern California snapshot as described in docs/FETCH.md.
+The combined map clip has SHA-256
+`542ee739fbc4285d97be8a42fbe4e6bdfcf412811c0113f55fdd65347b8c3aba`.
+It adds nine buildings to the original catalog.
 
-This extension used the existing default raster and the fetcher's
-Oakland export. See `sources.json` under `terrain.areas.oakland` for
-the 16 requests and 74,077 seam comparisons. The largest difference
-was 0.0002 m. The joined map was cut again from the same verified PBF
-using the recorded command and the updated clip, then sealed with the
-harness's clipGeoJson. Its SHA-256 is
-`d3da6f54a8495f7bef9d344b9488ddbf1f85739b168becafee9ca52b4ffc3fd4`.
-The merged catalog adds 423 buildings. North of the toll plaza the
-outline follows the highway side of the lagoon. Survey voids farther
-north fall outside the clip and its 10 m terrain margin.
-
-The source record combines two fetches. Its top-level harness revision
-`1bae8bcb7f85539b427c4638eb4c7d3b3f0058d7` identifies the original
-San Francisco fetch. The Alameda terrain record came from a standalone
-fetch at `16ac4d4644554eec57b8c732f24615c10734c5fb`. To check the
-combined plan from the harness, run
-`node tools/fetch_place.mjs ../worldkit-places/world/place.json --geofabrik norcal --dry-run --cache <cache>`
-with the recorded Northern California snapshot.
-
-Shellmound Street (`849V/RP/decks/w25007082/profile.json` below the
-world tree) uses USGS CA_AlamedaCo_2_2021 bridge-deck returns. At each
-2 m station and the endpoint, take the median elevation of non-withheld
-class 17 returns within 2 m of the axis and 1 m along it. The 283.205 m
-profile rises from about 6.46 m to 12.5 m and ends near 7.53 m.
-This survey measures the local overpass, independently of the authored
-Bay Bridge geometry.
+The original `data/terrain.tif`, point cloud and `survey.json` cover the
+San Francisco acquisition. The top-level harness revision in `sources.json`
+identifies that fetch. The shoreline uses `data/terrain-oakland.tif`
+from USGS CA_AlamedaCounty_2021_B21. Both surveys use NAVD88.
+The record under `terrain.areas.oakland` comes from a standalone fetch
+at `9cb6601a3fa526c91a18a9f4dcbe3cc2f790b8fb`. The combined fetch plan
+requests the same 2524 × 1152 pixel extent in one piece. To check it
+from the harness with the recorded snapshot, run
+`node tools/fetch_place.mjs ../worldkit-places/world/place.json --geofabrik norcal --dry-run --cache <cache>`.
 
 The expanded sea area has 55 sea cells. Four other candidates away
 from the centre lines remain undecided and are omitted. The bridge
