@@ -25,6 +25,22 @@ The merged catalog adds 423 buildings. North of the toll plaza the
 outline follows the highway side of the lagoon. Survey voids farther
 north fall outside the clip and its 10 m terrain margin.
 
+The source record combines two fetches. Its top-level harness revision
+`1bae8bcb7f85539b427c4638eb4c7d3b3f0058d7` identifies the original
+San Francisco fetch. The Alameda terrain record came from a standalone
+fetch at `16ac4d4644554eec57b8c732f24615c10734c5fb`. To check the
+combined plan from the harness, run
+`node tools/fetch_place.mjs ../worldkit-places/world/place.json --geofabrik norcal --dry-run --cache <cache>`
+with the recorded Northern California snapshot.
+
+Shellmound Street (`849V/RP/decks/w25007082/profile.json` below the
+world tree) uses USGS CA_AlamedaCo_2_2021 bridge-deck returns. At each
+2 m station and the endpoint, take the median elevation of non-withheld
+class 17 returns within 2 m of the axis and 1 m along it. The 283.205 m
+profile rises from about 6.46 m to 12.5 m and ends near 7.53 m.
+This survey measures the local overpass, independently of the authored
+Bay Bridge geometry.
+
 The expanded sea area has 55 sea cells. Four other candidates away
 from the centre lines remain undecided and are omitted. The bridge
 uses the existing island tunnel and two new east-span profiles.
