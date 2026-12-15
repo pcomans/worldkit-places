@@ -230,3 +230,44 @@ and 5.89 m westbound against the 4.88 m target. Its build verdict still
 lists 16 failures (two coarse ground checks, three widths, ten crossings
 and a ramp intrusion). These samples exclude off-deck points and do
 not certify the width or vertical clearance of every ramp.
+
+### Graded crossing and shoreline, 15 December 2026
+
+The final footprint retains both spans, the bore and about 430 m of
+Oakland approach. The 114-cell graded export includes the separate
+Bryant pier and 55 sea cells. It wrote 2,452 tiles. The bridge generator
+reproduced all 51,541 members from the reduced map clip. The two tunnel
+outputs also reproduced byte for byte.
+
+The earlier 7.87 and 7.94 m landing guesses met the graded ground
+before a crest. The car lost wheel contact there for up to 17 frames.
+The updated profiles use the graded approach beyond the crest as the
+tie point. Projecting the pavement at the build's 4.8% transition
+grade puts both deck ends near 8.58 m. Ease the last 24 m of each
+deck into that slope. The transitions reach 32.044 m eastbound and
+36.784 m westbound. These elevations are inferred. The measurements
+on the exposed parts of the decks are unchanged.
+
+On the joined motorway lines described above, sample indices 1335 to
+8790 eastbound and 3740 to 11265 westbound cover 7.408 and 7.477 km.
+Both drives finished without resets. Neither landing lost wheel
+contact. Westbound had continuous contact after launch. Eastbound
+the car briefly lost contact for two frames near the island exit
+where a covered deck is lifted onto graded ground. The checker lists
+a 0.341 m drop between stations 60 and 62 of w1212176124. Leave
+the terrain and road checks enabled here.
+
+The T0 scan found no gaps along the two driven deck lines. Minimum
+sampled overhead room was 4.98 m eastbound and 5.18 m westbound.
+The scan excludes other levels where a roadway narrows. It does not
+certify every lane or ramp. The drive report still flags merges,
+ambiguous stacked roads, steps, width and a side ramp clearance.
+
+The parent build with the same San Francisco and island land cells
+reported the same 21 build failures, line for line, including trail
+and ramp ground intrusions, grade, moves, a parking tag and deck
+conflicts. The larger footprint had five additional grade-change
+readings (271 versus 266), with 340 crossfall readings in each.
+The build exits nonzero. The ground mesh checks passed at all five
+levels. Daylight captures use the gameplay tint #788678 for unknown
+ground. Water stops at the edge of the exported cells.
