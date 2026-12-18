@@ -38,3 +38,7 @@ Not seen: the rear. Drawn by rule, marked guess: the front's upper windows a
 unit, a patio slider and a window on the ground storey.
 
 Omitted: plants, the blue recycling bins, house numbers.
+
+Not matched: the doors are a dark maroon (p1, p3), and the palette has no
+maroon. They are drawn in its brown (painted_smooth.12), the nearest warm
+tone, and read lighter and browner than the photos.
