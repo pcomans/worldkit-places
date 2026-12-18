@@ -20,7 +20,7 @@ Seen (p1 to p3), sizes read by the 2.03 m doors, within about 0.3 m:
 - The upper storey overhangs the ground floor at the front by about 0.45 m
   (a shadowed soffit over the doors; the downspouts jog back under it).
 - Ground storey, each unit from its outer end: a wide window (1.75 by 1.25 m), a
-  maroon door with a narrow glazed sidelight toward the party line in one
+  maroon door (painted_smooth.15) with a narrow glazed sidelight toward the party line in one
   white casing, a small window (0.9 m square).
 - At each party line on the front: a dark slatted privacy screen about
   1.15 m wide and 1.9 m tall standing 0.75 m out; a grey bin box a unit, in
@@ -38,7 +38,3 @@ Not seen: the rear. Drawn by rule, marked guess: the front's upper windows a
 unit, a patio slider and a window on the ground storey.
 
 Omitted: plants, the blue recycling bins, house numbers.
-
-Not matched: the doors are a dark maroon (p1, p3), and the palette has no
-maroon. They are drawn in its brown (painted_smooth.12), the nearest warm
-tone, and read lighter and browner than the photos.

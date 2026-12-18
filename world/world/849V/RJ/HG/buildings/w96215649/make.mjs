@@ -31,7 +31,7 @@ const NOW = {
 const CONFIG = {
   swatch: {
     siding: "wood_siding.14", trim: "painted_smooth.0", roof: "roof_shingle.2", soffit: "painted_smooth.0",
-    glass: "glass.0", blind: "painted_smooth.1", door: "painted_smooth.12", screen: "wood_siding.9",
+    glass: "glass.0", blind: "painted_smooth.1", door: "painted_smooth.15", screen: "wood_siding.9",
     bin: "wood_siding.8", stoop: "exposed_concrete.0", vent: "metal_sheet.17", lamp: "metal_sheet.3",
   },
   wall_top_m: 5.54, // the soffit at the wall (p1: 5.5 to 5.6 m by the door's 2.03 m)
