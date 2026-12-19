@@ -1,0 +1,329 @@
+{
+  "format": "worldkit/member",
+  "version": 1,
+  "key": {
+    "map_id": "w96215670",
+    "snapshot": "2026-12-15"
+  },
+  "family": {
+    "name": "housing",
+    "version": 2
+  },
+  "written": {
+    "model": "claude-opus-5-5",
+    "date": "2026-12-19",
+    "description": "1246/1397 Gateview Court: a housing family member, from its Street View photos."
+  },
+  "fit": {
+    "outline": {
+      "lengths_m": [
+        10.38,
+        14.414,
+        1.853,
+        14.069,
+        1.759,
+        13.499,
+        1.763,
+        14.943,
+        10.833,
+        4.208,
+        7.336,
+        3.214,
+        1.571,
+        3.535,
+        6.856,
+        3.494,
+        1.571,
+        3.896,
+        6.109,
+        3.763,
+        1.481,
+        3.637,
+        6.267,
+        4.563
+      ],
+      "turns_deg": [
+        89.792,
+        90.044,
+        -89.992,
+        89.909,
+        90.22,
+        -90.232,
+        -90.108,
+        90.158,
+        90.17,
+        89.745,
+        0.099,
+        0.631,
+        -90.124,
+        90.295,
+        -1.346,
+        1.115,
+        89.937,
+        -90.775,
+        -0.036,
+        0.787,
+        -90.198,
+        89.561,
+        0.331,
+        0.018
+      ],
+      "e0_bearing_deg": 108.194,
+      "ev": "measured: the map's outline, every corner"
+    },
+    "members": [],
+    "stands_on": "ground"
+  },
+  "membership": {
+    "photos": [
+      "p1: block 1 (only head-on view; carport), Street View, Apr 2019",
+      "p2: block 1 behind the carport, Street View, Mar 2025",
+      "p3: block 2, Street View, Mar 2025",
+      "p4: block 3, Street View, Mar 2025",
+      "p5: block 4, Street View, Mar 2025",
+      "p6: right end, boarded, Street View, Sep 2025",
+      "p7: roof, Street View, undated"
+    ],
+    "matches": "a two-storey town-house row of 4 stepped blocks, each two mirrored units under its own shallow gable; the upper storey overhanging the doors; doors with sidelights, slatted screens at the party lines, bin boxes: the family's first member's type, its openings a unit the same",
+    "differs": "siding wood_siding.4 where the first member's is blue-grey; the two inner upper windows of alternate blocks are small, about 0.85 m (front.variants); the world shows it as in March 2025, occupied; by September 2025 block 4's end unit is boarded with plywood"
+  },
+  "config": {
+    "row": {
+      "rear": [
+        "e1",
+        "e3",
+        "e5",
+        "e7"
+      ],
+      "front": [
+        [
+          "e21",
+          "e23"
+        ],
+        [
+          "e17",
+          "e19"
+        ],
+        [
+          "e13",
+          "e15"
+        ],
+        [
+          "e9",
+          "e11"
+        ]
+      ],
+      "ends": [
+        "e0",
+        "e8"
+      ]
+    },
+    "storeys": {
+      "wall_top_m": 5.67,
+      "overhang": {
+        "setback_m": 0.45,
+        "underside_m": 2.42
+      },
+      "ev": "measured: the survey (flown 2023-04-20) reads the eaves at 5.76 m over the ground; the soffit 0.095 m under that reading, as fitted on the family's first member; seen: p1: the upper storey overhangs the fronts as on the first member"
+    },
+    "roof": {
+      "slope": 0.266,
+      "overhang_m": 0.36,
+      "rake_m": 0.3,
+      "thickness_m": 0.15,
+      "gutter_m": 0.11,
+      "ev": "measured: the survey (flown 2023-04-20) fits a gable along the row at 14.9 degrees (roof-shapes.json; RMS 0.215 m against 0.548 m flat), slope 0.266; seen: p6: gables at its ends; p7: a grey shingle, as the first member"
+    },
+    "front": {
+      "upper": [
+        {
+          "at": 1.75,
+          "w": 1.75,
+          "sill": 4,
+          "head": 5.2
+        },
+        {
+          "at": 5.9,
+          "w": 1.75,
+          "sill": 4,
+          "head": 5.2
+        }
+      ],
+      "lower": [
+        {
+          "kind": "window",
+          "at": 1.05,
+          "w": 0.9,
+          "sill": 1.24,
+          "head": 2.14
+        },
+        {
+          "kind": "entry",
+          "at": 3.07,
+          "w": 0.92,
+          "side": 0.4,
+          "sill": 0.13,
+          "head": 2.14
+        },
+        {
+          "kind": "window",
+          "at": 5.8,
+          "w": 1.75,
+          "sill": 0.9,
+          "head": 2.14
+        }
+      ],
+      "screen": {
+        "at": 0,
+        "w": 1.15,
+        "h": 1.9,
+        "out": 0.75
+      },
+      "bins": [
+        {
+          "at": 1.8,
+          "w": 1.35,
+          "h": 1.1,
+          "d": 0.75,
+          "out": 0.15
+        },
+        {
+          "at": -1.8,
+          "w": 1.35,
+          "h": 1.1,
+          "d": 0.75,
+          "out": 0.15
+        }
+      ],
+      "ev": "seen: p1 (Apr 2019): the first member's openings a unit (p1, p2, p3, p4, p5), read off by the 2.03 m door; the small inner upper windows on alternate blocks within 0.3 m",
+      "variants": [
+        {
+          "blocks": [
+            0,
+            2
+          ],
+          "upper": [
+            {
+              "at": 1.2,
+              "w": 0.85,
+              "sill": 4.3,
+              "head": 5.2
+            },
+            {
+              "at": 5.9,
+              "w": 1.75,
+              "sill": 4,
+              "head": 5.2
+            }
+          ]
+        }
+      ]
+    },
+    "rear": {
+      "upper": [
+        {
+          "at": 1.75,
+          "w": 1.5,
+          "sill": 3.95,
+          "head": 5.15
+        },
+        {
+          "at": 5.9,
+          "w": 1.5,
+          "sill": 3.95,
+          "head": 5.15
+        }
+      ],
+      "lower": [
+        {
+          "kind": "slider",
+          "at": 4.6,
+          "w": 1.8,
+          "sill": 0.13,
+          "head": 2.14
+        },
+        {
+          "kind": "window",
+          "at": 1.6,
+          "w": 0.9,
+          "sill": 1.24,
+          "head": 2.14
+        }
+      ],
+      "ev": "guess: the rear is in no photo: the family's first member's rear, by type"
+    },
+    "ends": {
+      "walls": [
+        {
+          "edge": "e0",
+          "windows": [
+            {
+              "from_front": 1.9,
+              "w": 1.4,
+              "sill": 4,
+              "head": 5.2
+            },
+            {
+              "from_front": 1.9,
+              "w": 1.4,
+              "sill": 0.95,
+              "head": 2.14
+            }
+          ],
+          "lamps": [
+            {
+              "from_front": 3.8
+            }
+          ]
+        },
+        {
+          "edge": "e8"
+        }
+      ],
+      "ev": "seen: e0: seen in p6 (high; no small high window. Both windows boarded with plywood in Sep 2025); e8: not seen, drawn blank (a guess); positions from the front corner within about 0.5 m"
+    },
+    "details": {
+      "ev": "seen: p1: corner boards and downspouts as on the family's first member; the vents' places a guess"
+    },
+    "swatches": {
+      "siding": "wood_siding.4",
+      "trim": "painted_smooth.0",
+      "roof": "roof_shingle.2",
+      "soffit": "painted_smooth.0",
+      "glass": "glass.0",
+      "blind": "painted_smooth.1",
+      "door": "painted_smooth.15",
+      "screen": "wood_siding.9",
+      "bin": "wood_siding.8",
+      "stoop": "exposed_concrete.0",
+      "vent": "metal_sheet.17",
+      "lamp": "metal_sheet.3"
+    },
+    "blinds": {
+      "drops": [
+        0,
+        0.35,
+        1,
+        0.15,
+        0.6,
+        0,
+        0.9,
+        0.25
+      ],
+      "ev": "guess: p1 shows blinds and curtains, varied; the shares are the first member's"
+    },
+    "doors": {
+      "units": [
+        "painted_smooth.6",
+        "painted_smooth.17",
+        "painted_smooth.17",
+        "painted_smooth.17",
+        "painted_smooth.17",
+        "painted_smooth.17",
+        "painted_smooth.17",
+        "painted_smooth.17"
+      ],
+      "ev": "seen: p1, p2, p3, p4, p5 (Mar 2025): each unit's door, left to right as seen from the front, its colour the nearest swatch to the photo; units 1 and 2 are hidden by a carport in 2025: their doors as seen in Apr 2019 (charcoal, dark green)"
+    }
+  }
+}
