@@ -1,0 +1,306 @@
+{
+  "format": "worldkit/member",
+  "version": 1,
+  "key": {
+    "map_id": "w96215656",
+    "snapshot": "2026-12-15"
+  },
+  "family": {
+    "name": "housing",
+    "version": 2
+  },
+  "written": {
+    "model": "claude-opus-5-5",
+    "date": "2026-12-19",
+    "description": "1224 Bayside Drive: a housing family member, from its Street View photos."
+  },
+  "fit": {
+    "outline": {
+      "lengths_m": [
+        10.922,
+        14.374,
+        1.685,
+        15.093,
+        1.883,
+        14.482,
+        10.872,
+        14.373,
+        1.289,
+        14.575,
+        1.13,
+        14.995
+      ],
+      "turns_deg": [
+        89.795,
+        90,
+        -89.311,
+        89.509,
+        90.308,
+        -90.429,
+        90.058,
+        89.866,
+        91.201,
+        -91.169,
+        -89.482,
+        89.654
+      ],
+      "e0_bearing_deg": 152.649,
+      "ev": "measured: the map's outline, every corner"
+    },
+    "members": [],
+    "stands_on": "ground"
+  },
+  "membership": {
+    "photos": [
+      "p1: block 1 front (oblique), Street View, Mar 2025",
+      "p2: block 2 front, Street View, Mar 2025",
+      "p3: block 3 front, Street View, Mar 2025",
+      "p4: left end e6, Street View, Mar 2025",
+      "p5: right end e0, Street View, Mar 2025",
+      "p6: roof from above, Street View, undated (Google satellite, Vexcel)"
+    ],
+    "matches": "a two-storey town-house row of 3 stepped blocks, each two mirrored units under its own shallow gable; the upper storey overhanging the doors; doors with sidelights, slatted screens at the party lines, bin boxes: the family's first member's type, its openings a unit the same",
+    "differs": "roof a maroon-brown shingle; a one-storey storage shed against an end wall, outside the map's outline: NOT drawn (no attachment kind yet)"
+  },
+  "config": {
+    "row": {
+      "rear": [
+        "e1",
+        "e3",
+        "e5"
+      ],
+      "front": [
+        [
+          "e11",
+          "e11"
+        ],
+        [
+          "e9",
+          "e9"
+        ],
+        [
+          "e7",
+          "e7"
+        ]
+      ],
+      "ends": [
+        "e0",
+        "e6"
+      ]
+    },
+    "storeys": {
+      "wall_top_m": 5.58,
+      "overhang": {
+        "setback_m": 0.45,
+        "underside_m": 2.42
+      },
+      "ev": "measured: the survey (flown 2023-04-20) reads the eaves at 5.68 m over the ground; the soffit 0.095 m under that reading, as fitted on the family's first member; seen: p1: the upper storey overhangs the fronts as on the first member"
+    },
+    "roof": {
+      "slope": 0.178,
+      "overhang_m": 0.36,
+      "rake_m": 0.3,
+      "thickness_m": 0.15,
+      "gutter_m": 0.11,
+      "ev": "measured: the survey (flown 2023-04-20) reads the roof at 5.68 m at its eaves and 6.64 m at its ridge over the ground, 10.89 m deep (slope 0.178); seen: p4, p5: gables at its ends; p6: a maroon-brown shingle"
+    },
+    "front": {
+      "upper": [
+        {
+          "at": 1.75,
+          "w": 1.75,
+          "sill": 4,
+          "head": 5.2
+        },
+        {
+          "at": 5.9,
+          "w": 1.75,
+          "sill": 4,
+          "head": 5.2
+        }
+      ],
+      "lower": [
+        {
+          "kind": "window",
+          "at": 1.05,
+          "w": 0.9,
+          "sill": 1.24,
+          "head": 2.14
+        },
+        {
+          "kind": "entry",
+          "at": 3.07,
+          "w": 0.92,
+          "side": 0.4,
+          "sill": 0.13,
+          "head": 2.14
+        },
+        {
+          "kind": "window",
+          "at": 5.8,
+          "w": 1.75,
+          "sill": 0.9,
+          "head": 2.14
+        }
+      ],
+      "screen": {
+        "at": 0,
+        "w": 1.15,
+        "h": 1.9,
+        "out": 0.75
+      },
+      "bins": [
+        {
+          "at": 1.8,
+          "w": 1.35,
+          "h": 1.1,
+          "d": 0.75,
+          "out": 0.15
+        },
+        {
+          "at": -1.8,
+          "w": 1.35,
+          "h": 1.1,
+          "d": 0.75,
+          "out": 0.15
+        }
+      ],
+      "ev": "seen: p1 (Mar 2025): the first member's openings a unit (p1, p2, p3), read off by the 2.03 m door"
+    },
+    "rear": {
+      "upper": [
+        {
+          "at": 1.75,
+          "w": 1.5,
+          "sill": 3.95,
+          "head": 5.15
+        },
+        {
+          "at": 5.9,
+          "w": 1.5,
+          "sill": 3.95,
+          "head": 5.15
+        }
+      ],
+      "lower": [
+        {
+          "kind": "slider",
+          "at": 4.6,
+          "w": 1.8,
+          "sill": 0.13,
+          "head": 2.14
+        },
+        {
+          "kind": "window",
+          "at": 1.6,
+          "w": 0.9,
+          "sill": 1.24,
+          "head": 2.14
+        }
+      ],
+      "ev": "guess: the rear is in no photo: the family's first member's rear, by type"
+    },
+    "ends": {
+      "walls": [
+        {
+          "edge": "e6",
+          "windows": [
+            {
+              "from_front": 1.8,
+              "w": 1.5,
+              "sill": 4,
+              "head": 5.2
+            },
+            {
+              "from_front": 1.8,
+              "w": 1.5,
+              "sill": 0.95,
+              "head": 2.14
+            },
+            {
+              "from_front": 5.3,
+              "w": 0.7,
+              "sill": 4.55,
+              "head": 5.15
+            }
+          ],
+          "lamps": [
+            {
+              "from_front": 4.2
+            }
+          ]
+        },
+        {
+          "edge": "e0",
+          "windows": [
+            {
+              "from_front": 1.5,
+              "w": 1.4,
+              "sill": 4,
+              "head": 5.2
+            },
+            {
+              "from_front": 1.5,
+              "w": 1.4,
+              "sill": 0.95,
+              "head": 2.14
+            },
+            {
+              "from_front": 4.5,
+              "w": 0.7,
+              "sill": 4.55,
+              "head": 5.15
+            }
+          ],
+          "lamps": [
+            {
+              "from_front": 3.5
+            }
+          ]
+        }
+      ],
+      "ev": "seen: e6: seen in p4 (high (positions +-0.5 m): the 1212 e6 layout); e0: seen in p5 (medium: very oblique view behind a pine, positions +-1 m; reads as the 1212 e6 layout); positions from the front corner within about 0.5 m"
+    },
+    "details": {
+      "ev": "seen: p1: corner boards and downspouts as on the family's first member; the vents' places a guess"
+    },
+    "swatches": {
+      "siding": "wood_siding.14",
+      "trim": "painted_smooth.0",
+      "roof": "roof_shingle.8",
+      "soffit": "painted_smooth.0",
+      "glass": "glass.0",
+      "blind": "painted_smooth.1",
+      "door": "painted_smooth.15",
+      "screen": "wood_siding.9",
+      "bin": "wood_siding.8",
+      "stoop": "exposed_concrete.0",
+      "vent": "metal_sheet.17",
+      "lamp": "metal_sheet.3"
+    },
+    "blinds": {
+      "drops": [
+        0,
+        0.35,
+        1,
+        0.15,
+        0.6,
+        0,
+        0.9,
+        0.25
+      ],
+      "ev": "guess: p1 shows blinds and curtains, varied; the shares are the first member's"
+    },
+    "doors": {
+      "units": [
+        "painted_smooth.15",
+        "painted_smooth.15",
+        "painted_smooth.15",
+        "painted_smooth.15",
+        "painted_smooth.15",
+        "painted_smooth.0"
+      ],
+      "ev": "seen: p1, p2, p3 (Mar 2025): each unit's door, left to right as seen from the front, its colour the nearest swatch to the photo"
+    }
+  }
+}
