@@ -1,6 +1,6 @@
 # Shell Building
 
-The tower occupies the eastern corner of a much lower footprint. Survey returns place a low rear deck around 8 m, flanking wings at 43–45 m, shoulders near 65 m, upper setbacks at 109 m and the crown around 117 m. A narrow peak near 131 m is treated as an aerial. The model follows the vertical window ribbons between light masonry piers, the layered Bush Street entrance and the small arched openings over the shops. The crest motifs and upper arcade are simplified interpretations.
+The tower occupies the eastern corner of a much lower footprint. Survey returns place a low rear deck around 8 m, flanking wings at 43–45 m, shoulders near 65 m, upper setbacks at 109 m and the crown around 117 m. A narrow peak near 131 m is treated as an aerial. The model follows the vertical window ribbons between light masonry piers, the layered Bush Street entrance and the small arched openings over the shops. The crest motifs, rear service wings and upper arcade are simplified interpretations.
 
 ## Evidence and interpretation
 
@@ -12,4 +12,4 @@ Private street observations from Google Street View via Browserbase informed the
 - Sep 2026, 37.7914719, -122.3996663, looking 309.5° with pitch 35°.
 - Sep 2026, 37.7913221, -122.39971, looking 288.72° with pitch 35°.
 
-Secondary elevations, hardware, hidden glazing, equipment and ornament are inferred. Planes are slightly separated at joints for rendering. The far form keeps the principal stepped volumes and omits individual windows, trim, hardware and narrow poles. The near form uses closed solids with palette materials. Doors and glazing are static.
+Secondary elevations, hardware, hidden glazing, equipment and ornament are inferred. Planes are slightly separated at joints for rendering. Inferred roof membranes and capped perimeters describe the flat decks. The far form keeps the roof surfaces, principal stepped volumes and broad glazed bays. Adjacent panes may merge into larger openings at distance. Trim and hardware remain close detail. The near form uses closed solids with palette materials. Doors and glazing are static.

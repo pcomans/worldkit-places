@@ -236,6 +236,9 @@ for(let [name,p,z,Z,n,sw] of [
  })
 }
 body('high-rise',glassline,6.25,128.55,shade)
+const core=raw.volumes.find(v=>v.id==='high-rise')
+core.swatch='smooth_panel.14'
+core.parts=[{id:'recess',swatch:shade,ranges:[[0,core.triangles.length]]}]
 body('roofline',shrink(glassline,1.034),128.47,129.49,snow)
 body('membrane',shrink(glassline,.994),129.42,129.61,roof)
 sides(glassline,({i,len,block,pt})=>{
@@ -246,19 +249,19 @@ sides(glassline,({i,len,block,pt})=>{
  for(let j=0;j<slots;j++){
  let x=j*b+.038,X=(j+1)*b-.038
  let phase=angle+j*tau/slots
- let d=1.64+.82*Math.sin(phase),D=1.64+.82*Math.sin(phase+tau/slots)
- const bay=[pt(x-.012,d+.031),pt(X+.012,D+.031),pt(X+.012,-.012),pt(x-.012,-.012)]
+ let d=1.63+.49*Math.sin(angle)+.44*Math.sin(phase),D=1.63+.49*Math.sin(angle)+.44*Math.sin(phase+tau/slots)
+ d=Math.round(d*5)/5;D=Math.round(D*5)/5; const bay=[pt(x-.012,d+.031),pt(X+.012,D+.031),pt(X+.012,-.012),pt(x-.012,-.012)]
  const open=j===Math.floor(slots/2)||(j===1&&i%2===0)
- use('folded-band',snow);slab(bay,z,z+(open?.26:.91))
+ use('folded-band-'+t,snow);v.far='bounds';slab(bay,z,z+(open?.26:.91))
  if(open){
  use('balustrade',blue);slab([pt(x,d),pt(X,D),pt(X,D-.082),pt(x,d-.082)],z+.25,z+1.21)
  use('deck-caps',bright);slab([pt(x-.008,d+.025),pt(X+.008,D+.025),pt(X+.008,D-.09),pt(x-.008,d-.09)],z+1.18,z+1.27)
  }else{
- use('angled-bays',blue);slab([pt(x,d),pt(X,D),pt(X,-.032),pt(x,-.032)],z+.88,Z-.013)
+ use('angled-bays-'+t,blue);v.far='bounds';slab([pt(x,d+.031),pt(X,D+.031),pt(X,-.032),pt(x,-.032)],z+.91,Z)
  let w=(j+t)%4===0?1.49:.33
  use('folded-pier',snow);slab([pt(x+.012,d+.046),pt(x+w,d+.046+(D-d)*w/(X-x)),pt(x+w,-.013),pt(x+.012,-.026)],z+.87,Z+.032)
  let u=(x+X+w)/2,r=(d+D)/2+(D-d)*w/(2*(X-x))
- use('lights',black);block(u-.039,u+.039,z+.91,Z,r-.065,r+.06)
+ use('lights',black);block(u-.039,u+.039,z+.894,Z-.022,r-.065,r+.06)
  }
  }
  }

@@ -211,8 +211,15 @@ function split(p,x,sign){
 }
 for(let [index,[lo,hi,top]] of slices.entries()){
  let p=split(split(outline,lo,1),hi,-1)
- body('shaft'+index,'glass.0',p,10.92,top)
- part('roof'+index,grey)
+ // At distance the concrete spandrels and fins blend with glazing. Keep
+ // the near faces glazed and retain the pale mechanical screens and caps.
+ const step=[149.38,150.59,157.96,150.59,149.38][index]
+ body('shaft'+index,'smooth_panel.3',p,10.92,step)
+ v.parts=[{id:'window-wall',swatch:'glass.0',ranges:[[0,v.triangles.length]]}]
+ body('screen'+index,'exposed_concrete.1',p,step,top)
+ v.parts=[{id:'window-wall',swatch:'glass.0',ranges:[[0,v.triangles.length]]}]
+
+ part('roof'+index,white,inferred,'plan')
  slab(p,top,top+.24)
  const min= Math.min(...p.map(v=>v[1])),max=Math.max(...p.map(v=>v[1]))
  block('interior'+index,'smooth_panel.5',Math.max(lo,-12.1)+.45,Math.max(8.1,min+1.2),11.014,Math.min(hi,25)-.49,Math.min(57.51,max-1.2),top-.76)
@@ -223,7 +230,7 @@ outline.forEach((q,i)=>{
  fluted(i,q,Q,slices.find(([a,b])=>x>=a&&x<b)[2])
 })
 for(let [i,[x,z]] of [[-6.57,157.72],[.36,172.26],[11.03,172.26],[17.2,157.72]].entries()){
- let h=i===0||i===3?150.59:157.96
+ let h=i===0||i===3?150.572:157.942
  part('cheek'+i,white)
  box(x-.14,8.83,h,x+.14,58.02,z+.29)
  part('cheek-joints'+i,grey)

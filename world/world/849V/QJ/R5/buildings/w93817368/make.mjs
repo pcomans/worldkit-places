@@ -171,19 +171,21 @@ function office(id,q,Q,bottom,top,levels,material,glassType,style){
  p(material,.403,top-.311,L-.403,top-.022,-.065,.296)
  p(steel,.416,top-.102,L-.416,top+.04,-.12,.347)
 }
-const stone='stone_terracotta.15',brick='brick.1'
+const stone='stone_terracotta.15',brick='brick.3'
 body('shops',stone,outline,0,10.014)
 body('perimeter',brick,outline,10.014,27.43)
-part('roof',roof)
+part('roof',roof,inferred,'plan')
 slab(outline,27.43,27.55)
 const ringTower=rect(9.51,6.44,57.62,50.56),high=rect(11.574,8.129,56.419,45.131)
-body('terrace',brick,ringTower,27.55,45.3)
-body('tower',brick,high,45.3,68.92)
+body('terrace',brick,ringTower,27.55,45.03)
+body('terrace-roof',stone,ringTower,45.03,45.3)
+body('tower',brick,high,45.3,68.66)
+body('tower-roof',stone,high,68.66,68.92)
 body('crown',stone,rect(15.67,10.21,52.672,44.715),68.92,72.61)
 body('spine',stone,rect(25.12,45.131,44.622,60.102),45.3,64.29)
 body('spine-foot',stone,rect(25.12,50.56,44.622,60.102),27.55,45.3)
 body('lantern',stone,rect(27.92,44.83,41.36,56.89),64.29,76.42)
-body('belfry',stone,rect(29.727,45.378,39.746,54.067),76.42,82.326)
+body('belfry','smooth_panel.3',rect(29.727,45.378,39.746,54.067),76.42,82.326)
 body('cap',stone,rect(30.78,46.081,38.673,53.274),82.326,88.12)
 const cornice=(p,z,t,sw,id)=>around(id,p,({panel:P,L})=>{
  if(L<1)return
@@ -215,4 +217,27 @@ part('clerestory-coping',steel)
 box(30.66,45.95,88.181,38.784,53.425,88.332)
 part('clerestory-grid',dark)
 for(let i=0;i<9;i++)box(31.07+i*.811,46.12,88.34,31.72+i*.811,53.18,88.381)
+// Waterfront lantern. The top tier has a broad middle light and two
+// narrow returns between pale piers. The sill below it steps out.
+around('lantern-faces',rect(30.78,46.081,38.673,53.274),({L,panel:p})=>{
+ const c=L/2
+ for(const [l,r] of [[.73,1.4],[1.97,L-1.97],[L-1.4,L-.73]]){
+  p('smooth_panel.4',l,82.995,r,87.238,-.045,.058)
+  p('glass.4',l+.031,83.046,r-.031,87.188,.063,.102)
+  p(grey,l-.081,82.863,r+.081,83.023,-.033,.174)
+  for(let j=0;j<5;j++)p(dark,l+.024,83.37+j*.847,r-.024,83.43+j*.847,.074,.13)
+ }
+ for(let x of [.41,1.69,L-1.69,L-.41])p(stone,x-.202,82.597,x+.202,87.694,-.127,.196)
+ for(let x of [c-.65,c+.65])p('frame.0',x-.043,83.016,x+.043,87.189,.062,.125)
+})
+cornice(rect(29.727,45.378,39.746,54.067),82.082,.347,stone,'lantern-sill')
+cornice(rect(27.92,44.83,41.36,56.89),75.765,.652,stone,'lantern-ledge')
+const {panel:windowPanel,L:bayWidth}=facade('bayside',[44.622,60.102],[25.12,60.102])
+for(let j=0;j<2;j++){
+ let l=.791+j*12.042,r=l+5.885
+ windowPanel('smooth_panel.5',l,29.54,r,62.46,-.057,.069)
+ windowPanel('glass.0',l+.022,29.621,r-.023,62.408,.072,.115)
+ for(let i=0;i<8;i++)windowPanel(steel,l+.012,30.674+i*4.34,r-.02,30.846+i*4.34,.089,.169)
+ for(let i=0;i<4;i++)windowPanel(dark,l+.961+i*1.31,29.574,l+1.031+i*1.31,62.362,.087,.146)
+}
 parsedBuild()

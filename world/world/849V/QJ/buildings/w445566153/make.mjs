@@ -230,7 +230,7 @@ for(let t=0;t<4;t++){
  if(t===2){use('outrigger',silver);beam(x,Z-.6,X,Z-12,.48,.64)}
  })
 }
-body('crown-well',shrink(shell,.917),217.36,218.1,roof)
+body('crown-well',shrink(shell,.917).map(([x,y])=>[x,Math.min(y,30.95)]),217.36,218.1,roof)
 plant(8,26,218.02,11,4,1.36)
 plant(2.5,26,218.02,4,4,1.56)
 body('spire',rect(3.85,3.96,4.31,4.42),217.4,244.4,silver)
@@ -265,10 +265,15 @@ sides(shell,({i,len,block})=>{
 // The 2023 returns climb from the east edge toward the mast.
 const shroud=rect(2.15,1.88,33.43,25.25)
 const crest=(x,y)=>230.8-.422*x+.042*y
-part('inclined-roof',shade,'inferred: sloping envelope of upper roof returns','bounds')
-slab(shroud,216.31,crest)
-part('inclined-edge',white,'inferred: pale outline of the upper screen')
-slab(shrink(shroud,1.008),(x,y)=>crest(x,y)-.46,(x,y)=>crest(x,y)+.092)
+// Slice the continuous inclined face so its rectangular stand-ins also climb toward the mast.
+for(let i=0;i<7;i++){
+ const x=2.15+i*31.28/7,X=2.15+(i+1)*31.28/7
+ part('inclined-roof-'+i,shade,'inferred: sloping envelope of upper roof returns','bounds')
+ v.swatch=silver; v.parts=[{id:'screen',swatch:shade,ranges:[[0,12]]}]
+ slab(rect(x,1.88,X,25.25),216.31,crest)
+ part('inclined-edge-'+i,white,'inferred: pale outline of upper screen','none')
+ slab(rect(x-.083,1.79,X-.083,25.34),(x,y)=>crest(x,y)-.46,(x,y)=>crest(x,y)+.092)
+}
 sides(shroud,({i,len,block,pt})=>{
  for(let j=0,n=Math.round(len/1.51);j<n;j++){
  let x=(j+.5)*len/n,Z=crest(...pt(x,0))

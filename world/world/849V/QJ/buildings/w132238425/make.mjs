@@ -125,22 +125,32 @@ let active,cache,bed=0
 function face(name,x,y,a,ev,dz=(bed++)*.00113){
  const u=Math.cos(a),w=Math.sin(a)
  cache=new Map()
- active={name,ev,p:(X,Z,D)=>[x+u*X+w*(D+.39*dz),y+w*X-u*(D+.39*dz),Z+dz]}
+ active={name,ev,p:(X,Z,D,level=false)=>[x+u*X+w*(D+.39*dz),y+w*X-u*(D+.39*dz),Z+(level?0:dz)]}
 }
 function colour(sw){
  if(!cache.has(sw)){part(active.name+'-'+cache.size,sw,active.ev);cache.set(sw,v)}
  v=cache.get(sw)
 }
-function panel(sw,poly,d,D){
- colour(sw)
+// Retain broad window masses in the far union. A batch groups panes
+// of one bay while the near form keeps its original separated sashes.
+function panel(sw,poly,d,D,batch=null){
+ if(batch===null)colour(sw)
+ else{
+  let key='glazing-'+batch+'-'+sw.replace('.','-')
+  if(!cache.has(key)){
+   part(active.name+'-'+key,sw,active.ev,String(batch).startsWith('angle-')?'plan':'bounds')
+   cache.set(key,v)
+  }
+  v=cache.get(key)
+ }
  let n=poly.length,t=[],idx=earcut(poly.flat())
  for(let i=0;i<idx.length;i+=3){let [a,b,c]=idx.slice(i,i+3);t.push([a,c,b],[a+n,b+n,c+n])}
  for(let i=0;i<n;i++){let j=(i+1)%n;t.push([i,j,j+n],[i,j+n,i+n])}
- mesh([d,D].flatMap(h=>poly.map(([x,z])=>active.p(x,z,h))),t)
+ mesh([d,D].flatMap(h=>poly.map(([x,z])=>active.p(x,z,h,batch!==null))),t)
 }
 const strip=(sw,x,z,X,Z,d,D)=>panel(sw,rect(x,z,X,Z),d,D)
 const arc=(x,z,r,n=16)=>seq(n+1,i=>[x+r*Math.cos(i*Math.PI/n),z+r*Math.sin(i*Math.PI/n)])
-const ivory='stone_terracotta.0',sand='stone_terracotta.1',tan='stone_terracotta.2',stone='stone_terracotta.15',brick='brick.1',brown='brick.3',ash='stone_terracotta.17',frame='frame.0',brass='metal_sheet.6',black='metal_sheet.8',gray='metal_sheet.2',roof='roof.0',glass='glass.0',deep='glass.2',green='glass.1',bronze='metal_sheet.10',shade='stone_terracotta.7'
+const ivory='stone_terracotta.0',sand='stone_terracotta.1',tan='stone_terracotta.2',stone='stone_terracotta.15',brick='brick.16',brown='brick.3',ash='stone_terracotta.17',frame='frame.0',brass='metal_sheet.6',black='metal_sheet.8',gray='metal_sheet.2',roof='roof.0',glass='glass.0',deep='glass.2',green='glass.1',bronze='metal_sheet.10',shade='stone_terracotta.7'
 const inferred='inferred: 2023 roof survey and mapped footprint',extrapolated='guess: related street rhythms on unobserved walls'
 function mass(id,x,y,X,Y,z,Z,mat,far='bounds'){part(id,mat,inferred,far);box(x,y,z,X,Y,Z)}
 function sides(id,x,y,X,Y,fn){
@@ -148,8 +158,8 @@ function sides(id,x,y,X,Y,fn){
   face(id+'-'+i,u,w,i*Math.PI/2,i===1||i===3?extrapolated:undefined);fn(l,i)
  }
 }
-function windowBay(x,b,t,r,cols=1,rows=2,sw=frame,g=glass,d=0){
- strip(g,x-r,b,x+r,t,d-.038,d+.054)
+function windowBay(x,b,t,r,cols=1,rows=2,sw=frame,g=glass,d=0,batch=null){
+ panel(g,rect(x-r,b,x+r,t),d-.038,d+.054,batch)
  for(let i=0;i<=cols;i++){
   let u=x-r+i*2*r/cols,a=i===0||i===cols?.052:.026
   strip(sw,u-a,b-.018,u+a,t+.018,d-.021,d+.13)
@@ -177,10 +187,10 @@ function roofPlant(id,x,y,w,h,z,H,n){
  part(id+'-extract',black,'guess: rooftop plant details')
  for(let i=0;i<n;i++)slab(circle(x+(i+.5)*w/n,y+h*.5,Math.min(.38*w/n,.39*h),16),z+H+.06,z+H+.36)
 }
-function sash(x,b,t,r,arched,cols=6,rows=5,sw=frame,pane=glass){
+function sash(x,b,t,r,arched,cols=6,rows=5,sw=frame,pane=glass,batch=null){
  const spring=t-(arched?r:0)
  const poly=arched?[[x-r,b],[x+r,b],...arc(x,spring,r)]:rect(x-r,b,x+r,t)
- panel(pane,poly,-.05,.071)
+ panel(pane,poly,-.05,.071,batch)
  const top=dx=>spring+(arched?Math.sqrt(Math.max(0,r*r-dx*dx)):0)
  for(let i=0;i<=cols;i++){
   let a=i*2*r/cols-r,w=(i%2===0?.042:.018)
@@ -215,6 +225,15 @@ function door(x,b,t,sw=bronze,d=.22){
   strip(brass,X-.673,b+.02,X+.673,b+.18,d-.02,d+.04)
  }
 }
+// Low-slope roof membrane sits inside the masonry perimeter. Retain the
+// deck at every distance and reserve the flashing upstands for close views.
+function deck(id,x,y,X,Y,z,mat='roof_membrane.2'){
+ part('deck-'+id,mat,'guess: flat roof finish from top level of surveyed wing','bounds')
+ box(x,y,z-.055,X,Y,z+.114)
+ part('coping-'+id,'metal_sheet.20','guess: galvanized coping over perimeter')
+ for(let h of [y,Y])box(x-.057,h-.102,z-.027,X+.057,h+.102,z+.339)
+ for(let h of [x,X])box(h-.102,y+.035,z-.019,h+.102,Y-.035,z+.345)
+}
 mass('base',.29,.03,67.69,82.27,0,10.85,tan)
 mass('low',.31,.07,67.64,82.23,10.81,27.27,brick)
 mass('market',.3,.05,30.13,82.25,27.23,43.03,brick)
@@ -242,7 +261,7 @@ function facade(id,x,y,a,L,N,first=true,last=true){
  for(let j=0;j<N;j++){
   let u=.62+q*(j+.5),r=q*.407
   if(first){
-   sash(u,.182,9.39,r,true,4,4,black,deep)
+   sash(u,.182,9.39,r,true,4,4,black,deep,id==='rear-low'?null:j)
    strip('metal_sheet.18',u-r,5.16,u+r,6.21,.137,.207)
    fan(u,9.39-r,r+.08,r+.301,sand,-.07,.299)
    fan(u,9.39-r,r+.316,r+.441,ivory,-.126,.37)
@@ -263,12 +282,12 @@ function facade(id,x,y,a,L,N,first=true,last=true){
    let X=u+s*q*.25
    for(let f=first?0:4;f<(last?7:4);f++){
     let b=11.72+3.886*f
-    windowBay(X,b,b+2.239,.702,1,2,bronze,j%4===3?deep:glass)
+    windowBay(X,b,b+2.239,.702,1,2,bronze,j%4===3?deep:glass,0,first&&id!=='rear-low'?j+"-tier-"+Math.floor(f/2):null)
     strip(brown,X-.906,b-.192,X+.906,b-.063,-.111,.244)
     strip(brown,X-.827,b+2.321,X+.827,b+2.518,-.03,.078)
    }
    if(last){
-    windowBay(X,38.62,41.471,.801,2,2)
+    windowBay(X,38.62,41.471,.801,2,2,frame,glass,0,j+"-arcade")
     column(X-q*.243,38.44,41.82,.245)
    }
   }
@@ -292,5 +311,18 @@ facade('rear-south',67.61,.06,Math.PI/2,13.36,2,false,true)
 facade('court',30.13,13.46,Math.PI/2,20.94,3,false,true)
 facade('court-north',30.15,34.44,0,37.47,6,false,true)
 facade('court-south',67.57,13.46,Math.PI,37.42,6,false,true)
+deck('market',.63,.37,29.88,81.92,43.03)
+deck('south',30.24,.39,67.31,13.15,43.06)
+deck('bay',30.26,34.79,67.35,81.88,43.08)
+deck('court',30.51,13.81,67.34,34.11,27.27,'roof_gravel_or_pavers.1')
+deck('upper',1.73,12.99,13.49,75.26,47.58,'roof_membrane.1')
+deck('head',15.69,34.99,29.18,48.86,54.95)
+deck('crest',19.41,39.03,25.44,44.35,64.91)
+for(let [i,x,y] of [[1,45.72,44.997],[2,57.11,71.71]]){
+ let L=i===1?8.2:8.98
+ face('intake-'+i,x,y,0,extrapolated)
+ strip(shade,.39,43.7,L-.39,45.94,-.039,.083)
+ for(let k=0;k<13;k++)strip(gray,.42,43.83+k*.16,L-.42,43.9+k*.16,.051,.184)
+}
 
 parsedBuild()

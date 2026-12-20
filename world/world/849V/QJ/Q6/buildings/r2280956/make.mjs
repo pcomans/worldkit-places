@@ -125,22 +125,32 @@ let active,cache,bed=0
 function face(name,x,y,a,ev,dz=(bed++)*.00113){
  const u=Math.cos(a),w=Math.sin(a)
  cache=new Map()
- active={name,ev,p:(X,Z,D)=>[x+u*X+w*(D+.39*dz),y+w*X-u*(D+.39*dz),Z+dz]}
+ active={name,ev,p:(X,Z,D,level=false)=>[x+u*X+w*(D+.39*dz),y+w*X-u*(D+.39*dz),Z+(level?0:dz)]}
 }
 function colour(sw){
  if(!cache.has(sw)){part(active.name+'-'+cache.size,sw,active.ev);cache.set(sw,v)}
  v=cache.get(sw)
 }
-function panel(sw,poly,d,D){
- colour(sw)
+// Retain broad window masses in the far union. A batch groups panes
+// of one bay while the near form keeps its original separated sashes.
+function panel(sw,poly,d,D,batch=null){
+ if(batch===null)colour(sw)
+ else{
+  let key='glazing-'+batch+'-'+sw.replace('.','-')
+  if(!cache.has(key)){
+   part(active.name+'-'+key,sw,active.ev,String(batch).startsWith('angle-')?'plan':'bounds')
+   cache.set(key,v)
+  }
+  v=cache.get(key)
+ }
  let n=poly.length,t=[],idx=earcut(poly.flat())
  for(let i=0;i<idx.length;i+=3){let [a,b,c]=idx.slice(i,i+3);t.push([a,c,b],[a+n,b+n,c+n])}
  for(let i=0;i<n;i++){let j=(i+1)%n;t.push([i,j,j+n],[i,j+n,i+n])}
- mesh([d,D].flatMap(h=>poly.map(([x,z])=>active.p(x,z,h))),t)
+ mesh([d,D].flatMap(h=>poly.map(([x,z])=>active.p(x,z,h,batch!==null))),t)
 }
 const strip=(sw,x,z,X,Z,d,D)=>panel(sw,rect(x,z,X,Z),d,D)
 const arc=(x,z,r,n=16)=>seq(n+1,i=>[x+r*Math.cos(i*Math.PI/n),z+r*Math.sin(i*Math.PI/n)])
-const ivory='stone_terracotta.0',sand='stone_terracotta.1',tan='stone_terracotta.2',stone='stone_terracotta.15',brick='brick.1',brown='brick.3',ash='stone_terracotta.17',frame='frame.0',brass='metal_sheet.6',black='metal_sheet.8',gray='metal_sheet.2',roof='roof.0',glass='glass.0',deep='glass.2',green='glass.1',bronze='metal_sheet.10',shade='stone_terracotta.7'
+const ivory='stone_terracotta.0',sand='stone_terracotta.1',tan='stone_terracotta.2',stone='stone_terracotta.15',brick='brick.16',brown='brick.3',ash='stone_terracotta.17',frame='frame.0',brass='metal_sheet.6',black='metal_sheet.8',gray='metal_sheet.2',roof='roof.0',glass='glass.0',deep='glass.2',green='glass.1',bronze='metal_sheet.10',shade='stone_terracotta.7'
 const inferred='inferred: 2023 roof survey and mapped footprint',extrapolated='guess: related street rhythms on unobserved walls'
 function mass(id,x,y,X,Y,z,Z,mat,far='bounds'){part(id,mat,inferred,far);box(x,y,z,X,Y,Z)}
 function sides(id,x,y,X,Y,fn){
@@ -148,8 +158,8 @@ function sides(id,x,y,X,Y,fn){
   face(id+'-'+i,u,w,i*Math.PI/2,i===1||i===3?extrapolated:undefined);fn(l,i)
  }
 }
-function windowBay(x,b,t,r,cols=1,rows=2,sw=frame,g=glass,d=0){
- strip(g,x-r,b,x+r,t,d-.038,d+.054)
+function windowBay(x,b,t,r,cols=1,rows=2,sw=frame,g=glass,d=0,batch=null){
+ panel(g,rect(x-r,b,x+r,t),d-.038,d+.054,batch)
  for(let i=0;i<=cols;i++){
   let u=x-r+i*2*r/cols,a=i===0||i===cols?.052:.026
   strip(sw,u-a,b-.018,u+a,t+.018,d-.021,d+.13)
@@ -177,10 +187,10 @@ function roofPlant(id,x,y,w,h,z,H,n){
  part(id+'-extract',black,'guess: rooftop plant details')
  for(let i=0;i<n;i++)slab(circle(x+(i+.5)*w/n,y+h*.5,Math.min(.38*w/n,.39*h),16),z+H+.06,z+H+.36)
 }
-function sash(x,b,t,r,arched,cols=6,rows=5,sw=frame,pane=glass){
+function sash(x,b,t,r,arched,cols=6,rows=5,sw=frame,pane=glass,batch=null){
  const spring=t-(arched?r:0)
  const poly=arched?[[x-r,b],[x+r,b],...arc(x,spring,r)]:rect(x-r,b,x+r,t)
- panel(pane,poly,-.05,.071)
+ panel(pane,poly,-.05,.071,batch)
  const top=dx=>spring+(arched?Math.sqrt(Math.max(0,r*r-dx*dx)):0)
  for(let i=0;i<=cols;i++){
   let a=i*2*r/cols-r,w=(i%2===0?.042:.018)
@@ -215,9 +225,18 @@ function door(x,b,t,sw=bronze,d=.22){
   strip(brass,X-.673,b+.02,X+.673,b+.18,d-.02,d+.04)
  }
 }
+// Low-slope roof membrane sits inside the masonry perimeter. Retain the
+// deck at every distance and reserve the flashing upstands for close views.
+function deck(id,x,y,X,Y,z,mat='roof_membrane.2'){
+ part('deck-'+id,mat,'guess: flat roof finish from top level of surveyed wing','bounds')
+ box(x,y,z-.055,X,Y,z+.114)
+ part('coping-'+id,'metal_sheet.20','guess: galvanized coping over perimeter')
+ for(let h of [y,Y])box(x-.057,h-.102,z-.027,X+.057,h+.102,z+.339)
+ for(let h of [x,X])box(h-.102,y+.035,z-.019,h+.102,Y-.035,z+.345)
+}
 const buff='brick.16'
-mass('south',.02,.05,43.31,26.5,0,25.31,buff)
-mass('north',-1.05,42.83,43.45,75.67,.008,25.34,buff)
+mass('south',.02,.05,43.342,26.5,0,25.31,buff)
+mass('north',-1.05,42.83,43.372,75.67,.008,25.34,buff)
 mass('street',23.21,26.42,43.361,42.92,.011,25.32,buff)
 mass('walk',-.55,26.4,6.81,42.94,.019,25.29,buff)
 mass('shaft',-13.49,27.28,-.48,42.57,.027,48.98,buff)
@@ -225,19 +244,19 @@ mass('tower-cap',-13.78,26.99,-.19,42.86,48.94,49.33,tan)
 mass('tower-roof',-12.14,28.59,-1.81,41.34,49.26,50.32,buff)
 part('pavilion',gray,inferred,'bounds')
 loft([rect(-12.23,28.46,-1.78,41.48).map(p=>[...p,50.29]),rect(-7.44,33.44,-6.62,36.41).map(p=>[...p,52.65])])
-part('mast',gray);rail([-7,35,52.46],[-7,35,61],.089,8)
+part('mast',gray,undefined,'bounds');rail([-7,35,52.46],[-7,35,61],.089,8)
 sides('belfry',-13.49,27.28,-.48,42.57,(L,i)=>{
  moulding(L,48.94,tan)
  for(let j=0;j<4;j++){
   let x=L/2+(j-1.5)*2.14
-  sash(x,42.39,46.38,.79,true,1,2,black,deep);fan(x,45.59,.849,1.003,brown,-.01,.144)
+  sash(x,42.39,46.38,.79,true,1,2,black,deep,j);fan(x,45.59,.849,1.003,brown,-.01,.144)
   strip(buff,x-1,10.24,x-.84,41.29,-.04,.209)
   if(j===0||j===3)windowBay(x,38.87,40.58,.37,1,3)
  }
  for(let j=0;j<12;j++)fan(L/2+(j-5.5)*.72,46.99,.244,.35,buff,-.04,.131)
  for(let x of [1.35,L-1.35])strip(buff,x-.47,.03,x+.47,48.32,-.13,.228)
  let r=L*.22
- sash(L*.5,.22,8.52,r,true,5,3,black,deep);fan(L*.5,8.52-r,r+.05,r+.36,buff,-.15,.277)
+ sash(L*.5,.22,8.52,r,true,5,3,black,deep,"entry");fan(L*.5,8.52-r,r+.05,r+.36,buff,-.15,.277)
 })
 function factory(label,x,y,a,L,N,fac=true){
  face(label,x,y,a,fac?undefined:extrapolated)
@@ -248,10 +267,10 @@ function factory(label,x,y,a,L,N,fac=true){
  strip(buff,.001,25.08,L-.001,25.69,-.212,.211)
  for(let j=0;j<N;j++){
   let m=.63+(j+.5)*q,edge=j===0||j===N-1
-  if(edge)sash(m,1.17,4.32,1.037,false,4,6)
+  if(edge)sash(m,1.17,4.32,1.037,false,4,6,frame,glass,j)
   else{
    const R=Math.min(2.44,q*.396)
-   sash(m,.264,6.72,R,true,6,5,frame,j%3===2?deep:glass)
+   sash(m,.264,6.72,R,true,6,5,frame,j%3===2?deep:glass,j)
    fan(m,6.72-R,R+.066,R+.394,brown,-.016,.15)
    if(j===2||j===N-3){
     strip(frame,m-1.51,.212,m+1.51,3.39,.139,.232)
@@ -264,7 +283,7 @@ function factory(label,x,y,a,L,N,fac=true){
   let count=edge?1:2
   for(let k=0;k<count;k++)for(let f=0;f<4;f++){
    let u=m+(k-(count-1)/2)*q*.363,z=8.06+f*4.096,r=q*.135
-   sash(u,z,z+(f===3?3.51:2.713),r,f===3,fac&&f!==3?4:1,fac&&f!==3?5:2,frame,f===3?deep:glass)
+   sash(u,z,z+(f===3?3.51:2.713),r,f===3,fac&&f!==3?4:1,fac&&f!==3?5:2,frame,f===3?deep:glass,j+"-tier-"+f)
    if(f===3)fan(u,z+3.51-r,r+.033,r+.214,brown,-.062,.144)
   }
   for(let k=0;k<7;k++)fan(m+(k-3)*q/8,24.187,q*.04,q*.059,buff,-.033,.145)
@@ -307,5 +326,12 @@ for(let [i,ch] of [...'HILLS BROS COFFEE'].entries())for(let path of paths[ch]||
   panel('painted_smooth.7',[point(x,z,-.85,-1),point(X,Z,.85,-1),point(X,Z,.85,1),point(x,z,-.85,1)],d-.115,d+.11)
  }
 }
+deck('harrison',.36,.38,42.97,26.18,25.31)
+deck('bay',-.72,43.17,43.12,75.33,25.34)
+deck('street',23.52,26.77,43.02,42.58,25.32)
+deck('court',-.22,26.78,6.53,42.62,25.29)
+deck('clerestory-n',2.31,44.31,38.68,62.68,29.81,'roof_membrane.1')
+deck('clerestory-s',2.44,11.34,39.75,24.65,29.79,'roof_membrane.1')
+deck('clerestory-e',24.76,25.23,38.69,43.71,29.83,'roof_membrane.1')
 
 parsedBuild()

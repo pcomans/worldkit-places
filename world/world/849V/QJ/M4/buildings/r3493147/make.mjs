@@ -131,12 +131,23 @@ body('tower',.45,-9.68,22.21,7.08,-3.54,43.38)
 body('loggia',.69,-9.42,43.31,6.84,-3.8,46.29,dark)
 const cx=3.765,cy=-6.61
 const sq=(w,z)=>rect(cx-w,cy-w,cx+w,cy+w).map(([x,y])=>[x,y,z])
-for(let i=0;i<5;i++){
- const r=3.67-.715*i,Z=46.68+i*2.17
+for(let i=0;i<14;i++){
+ const r=3.67-3.575*i/14,Z=46.68+i*10.85/14
  part('crown-'+i,gold,undefined,'bounds')
- loft([sq(r,Z),sq(r-.712,Z+2.174)])
+ loft([sq(r,Z),sq(r-3.575/14+.003,Z+10.85/14+.004)])
 }
 const parsedBuild=()=>{
+ // Set out shadow boards and clock courses on a common centimetre grid.
+ for(const part of raw.volumes)if(part.id.includes('-panel-')){
+  for(const pt of part.vertices){
+   for(let i=0;i<2;i++)pt[i]=Math.round(pt[i]*100)/100
+   // Adjacent wings share the same backing courses behind the sill and head.
+   const datum=[1.81,4.21,5.08,6.265,8.68,9.69,10.87,13.31,14.58,15.41,17.84,19.92,22.35,24.48,26.91]
+   const level=datum.find(h=>Math.abs(h-pt[2])<.098)
+   if(level!==undefined)pt[2]=level
+   if(part.id.startsWith('dial-'))pt[2]=round(pt[2]-.003*Number(part.id.split('-')[1]))
+  }
+ }
  const parsed=readBuildingFile(raw,'Schmidt')
  const fit=fitCheck(parsed,{...key,outline:ring,courtyards,members,stands_on:'ground'})
  if(!fit.fits)throw Error(fit.failures)
@@ -155,8 +166,9 @@ function colour(sw){
  if(!cache.has(sw)){part(active.name+'-'+cache.size,sw,active.ev);cache.set(sw,v)}
  v=cache.get(sw)
 }
-function panel(sw,poly,d,D){
- colour(sw)
+function panel(sw,poly,d,D,keep=false){
+ if(keep)part(active.name+'-panel-'+raw.volumes.length,sw,active.ev,'bounds')
+ else colour(sw)
  let n=poly.length,t=[],idx=earcut(poly.flat())
  for(let i=0;i<idx.length;i+=3){let [a,b,c]=idx.slice(i,i+3);t.push([a,c,b],[a+n,b+n,c+n])}
  for(let i=0;i<n;i++){let j=(i+1)%n;t.push([i,j,j+n],[i,j+n,i+n])}
@@ -168,7 +180,7 @@ function sash(x,b,t,r,arched,cols=6,rows=5,sw=frame,pane=glass){
  const spring=t-(arched?r:0)
  const poly=arched?[[x-r,b],[x+r,b],...arc(x,spring,r)]:rect(x-r,b,x+r,t)
  // A separate shadow surface behind the glass obscures the pale masonry core.
- panel('frame.0',poly,.012,.034)
+ panel('frame.0',poly,-.077,.032,true)
  panel(pane,poly,.041,.071)
  const top=dx=>spring+(arched?Math.sqrt(Math.max(0,r*r-dx*dx)):0)
  for(let i=0;i<=cols;i++){
@@ -390,6 +402,11 @@ factory('return',75.927,-68.153,Math.PI/2,44.49,9,guess)
 function dial(z){
  const disc=(sw,r,b,B,n=64)=>panel(sw,circle(0,z,r,n),b,B)
  const rod=(sw,x,y,X,Y,b,D,r)=>{colour(sw);rail(active.p(x,y,b),active.p(X,Y,D),r,6)}
+ // Horizontal courses of the dark clock case keep the round silhouette at distance.
+ for(let j=-4;j<=4;j++){
+  const r=Math.sqrt(1.648**2-(j*.366)**2)
+  panel('metal_sheet.22',rect(-r,z+j*.366-.183,r,z+j*.366+.183),-.061,.218,true)
+ }
  disc(white,1.91,.236,.36)
  disc(steel,1.839,.337,.395)
  disc(black,1.65,.358,.412)
@@ -455,9 +472,9 @@ for(let i=0;i<4;i++){
   strip(steel,s*2.05-.09,46.095,s*2.05+.09,46.129,1.131,1.301)
  }
 }
-part('coving',cream)
+part('coving',cream,undefined,'bounds')
 loft([sq(3.31,46.256),sq(3.78,46.609)])
-part('roof-lip',bronze)
+part('roof-lip',bronze,undefined,'bounds')
 loft([sq(3.8,46.58),sq(3.8,46.745)])
 part('standing-seams',tan)
 for(let i=0;i<4;i++)for(let k=-3;k<=3;k++){
@@ -466,8 +483,9 @@ for(let i=0;i<4;i++)for(let k=-3;k<=3;k++){
  rail(pt(3.697,46.735),pt(.293,57.124),.045,6)
 }
 for(let i=0;i<4;i++)rail(sq(3.69,46.703)[i],sq(.125,57.57)[i],.073,6)
-part('mast',bronze)
+part('mast',bronze,undefined,'bounds')
 rail([cx,cy,57.01],[cx,cy,61.213],.066,10)
+part('mast-turnings',bronze)
 for(const [z,r] of [[57.56,.332],[57.94,.189],[58.34,.23],[59.18,.353],[60.26,.127],[60.75,.163]]){
  loft(seq(9,i=>{const a=(i-4)*.369;return circle(cx,cy,r*Math.cos(a),16).map(p=>[...p,z+r*Math.sin(a)])}))
 }

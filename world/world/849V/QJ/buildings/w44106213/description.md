@@ -13,4 +13,4 @@ Private street observations from Google Street View via Browserbase informed the
 - Sep 2026, 37.7928121, -122.3927118, looking 253.8° with pitch 34.5°.
 - Sep 2026, 37.7928257, -122.3937787, looking 101.3° with pitch 31.2°.
 
-Secondary elevations, hardware, hidden glazing, equipment and ornament are inferred. Planes are slightly separated at joints for rendering. The far form keeps the principal stepped volumes and omits individual windows, trim, hardware and narrow poles. The near form uses closed solids with palette materials. Doors and glazing are static.
+Secondary elevations, hardware, hidden glazing, equipment and ornament are inferred. Planes are slightly separated at joints for rendering. Inferred roof membranes and capped perimeters describe the flat decks. The far form keeps the roof surfaces, principal stepped volumes and broad glazed bays. Adjacent panes may merge into larger openings at distance. Trim and hardware remain close detail. The near form uses closed solids with palette materials. Doors and glazing are static.
