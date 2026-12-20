@@ -1,5 +1,48 @@
 # world
 
+## Downtown landmarks
+
+The individual models below use the shared WorldKit palette and the
+building file format. Use WorldKit with the architectural finish swatches
+introduced in `a04e9c3c`. Each model has a near form for level 0 and a
+simplified form for more distant tiles. The building files are the build
+inputs. Their companion scripts regenerate them from the mapped outlines.
+
+To revise one, open its folder and run the following command with absolute
+paths and the harness dependencies and osmium installed.
+
+```sh
+node make.mjs "$HARNESS" "$PLACE/data/world.osm.pbf"
+```
+
+The script checks the fit and geometry of both forms. Build the world
+afterward to check placement, terrain and passage clearances. The notes
+record which details come from observations and which are estimates.
+Photographs stay outside this repository.
+
+| Landmark | Map key | Near triangles | Far triangles |
+| --- | --- | ---: | ---: |
+| [Schmidt Lithograph Building](world/849V/QJ/M4/buildings/r3493147/description.md) | [`r3493147`](world/849V/QJ/M4/buildings/r3493147/building.json) | 110,740 | 2,040 |
+| [181 Fremont](world/849V/QJ/buildings/w445566153/description.md) | [`w445566153`](world/849V/QJ/buildings/w445566153/building.json) | 24,656 | 1,620 |
+| [MIRA](world/849V/QJ/buildings/w939499092/description.md) | [`w939499092`](world/849V/QJ/buildings/w939499092/building.json) | 73,460 | 1,028 |
+| [Hills Brothers Building](world/849V/QJ/Q6/buildings/r2280956/description.md) | [`r2280956`](world/849V/QJ/Q6/buildings/r2280956/building.json) | 147,664 | 1,140 |
+| [One Maritime Plaza](world/849V/buildings/w1177704958/description.md) | [`w1177704958`](world/849V/buildings/w1177704958/building.json) | 55,876 | 452 |
+| [Four Embarcadero Center](world/849V/QJ/W3/buildings/w616812910/description.md) | [`w616812910`](world/849V/QJ/W3/buildings/w616812910/building.json) | 47,836 | 556 |
+| [Shell Building](world/849V/buildings/w260282390/description.md) | [`w260282390`](world/849V/buildings/w260282390/building.json) | 130,568 | 536 |
+| [Southern Pacific Building](world/849V/QJ/buildings/w132238425/description.md) | [`w132238425`](world/849V/QJ/buildings/w132238425/building.json) | 226,132 | 920 |
+| [Pier 1](world/849V/QJ/buildings/w25489482/description.md) | [`w25489482`](world/849V/QJ/buildings/w25489482/building.json) | 23,272 | 260 |
+| [Park Tower at Transbay](world/849V/QJ/R4/buildings/w611390934/description.md) | [`w611390934`](world/849V/QJ/R4/buildings/w611390934/building.json) | 23,736 | 216 |
+| [Rincon Annex](world/849V/QJ/buildings/w44106213/description.md) | [`w44106213`](world/849V/QJ/buildings/w44106213/building.json) | 50,120 | 848 |
+| [2 Folsom Street](world/849V/QJ/R5/buildings/w93817368/description.md) | [`w93817368`](world/849V/QJ/R5/buildings/w93817368/building.json) | 22,884 | 518 |
+| [Millennium Tower](world/849V/QJ/R3/buildings/w72963089/description.md) | [`w72963089`](world/849V/QJ/R3/buildings/w72963089/building.json) | 27,016 | 228 |
+| [The Infinity II](world/849V/QJ/Q5/buildings/w421816061/description.md) | [`w421816061`](world/849V/QJ/Q5/buildings/w421816061/building.json) | 68,700 | 1,868 |
+| [Matson Building](world/849V/QJ/buildings/w1279504249/description.md) | [`w1279504249`](world/849V/QJ/buildings/w1279504249/building.json) | 144,212 | 736 |
+
+One Maritime Plaza shares the Golden Gateway Garage footprint. The model
+uses the garage key and includes the tower at its mapped offset. This keeps
+the two overlapping outlines in one model. Pier 1 leaves the footway
+through its northern wing open at both levels of detail.
+
 ## Bay Bridge and Oakland touchdown
 
 The fourth area follows the mapped shoreline and extends about 430 m
