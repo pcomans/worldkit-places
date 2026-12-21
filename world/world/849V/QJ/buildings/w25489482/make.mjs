@@ -295,16 +295,11 @@ for(let i=0;i<9;i++){
  for(let j=0;j<6;j++)box(x+.31,y+.193+j*2.27,7.924,x+6.592,y+2.215+j*2.27,8.107)
 }
 const letters=facade('portal-letters',[32.13,.6],[42.13,.894])
-for(let [i,code] of ['0002222101','0222 1210 0020','22020020 0111','0002222101 1120','','011210 0020'].entries()){
- if(!code)continue
- let n=0
- for(let stroke of code.split(' ')){
-  const ps=stroke.match(/../g).map(q=>[i*.602-1.718+Number(q[0])*.161,13.25+Number(q[1])*.263])
-  for(let j=1;j<ps.length;j++){
-   let [x,z]=ps[j-1],[X,Z]=ps[j]
-   letters.beam('metal_sheet.8',x+.046*(X-x),z+.046*(Z-z),X-.046*(X-x),Z-.046*(Z-z),.529+n*.004,.606+n*.004,.024)
-   n++
-  }
- }
-}
+const { fontOutlines, lettering } = await load('hero-lettering')
+const title = 'PIER 1'
+const outlines = fontOutlines([title], { tracking: 10 })
+const sign = lettering(outlines.get(title), { height: 0.535, depth: 0.077 })
+const widthScale = 3.32 / (2 * Math.max(...sign.positions.map(([x]) => x)))
+part('raised-name', black, 'inferred: raised PIER 1 capitals, approximated with Godot 4.7.2 bundled Open Sans')
+mesh(sign.positions.map(([u, h, d]) => [...letters.point(u * widthScale, .529 + d), 13.513 + h]), sign.triangles)
 parsedBuild()

@@ -9,7 +9,10 @@ simplified form for more distant tiles. The building files are the build
 inputs. Their companion scripts regenerate them from the mapped outlines.
 
 To revise one, open its folder and run the following command with absolute
-paths and the harness dependencies and osmium installed.
+paths and the harness dependencies and osmium installed. For the raised
+signs at Hills Brothers, Four Embarcadero Center and Pier 1, set
+`WH_GODOT` to Godot 4.7.2. The generators bake its bundled Open Sans
+outlines into the near geometry.
 
 ```sh
 node make.mjs "$HARNESS" "$PLACE/data/world.osm.pbf"
@@ -25,12 +28,12 @@ Photographs stay outside this repository.
 | [Schmidt Lithograph Building](world/849V/QJ/M4/buildings/r3493147/description.md) | [`r3493147`](world/849V/QJ/M4/buildings/r3493147/building.json) | 111,280 | 24,820 |
 | [181 Fremont](world/849V/QJ/buildings/w445566153/description.md) | [`w445566153`](world/849V/QJ/buildings/w445566153/building.json) | 24,800 | 1,676 |
 | [MIRA](world/849V/QJ/buildings/w939499092/description.md) | [`w939499092`](world/849V/QJ/buildings/w939499092/building.json) | 73,460 | 8,090 |
-| [Hills Brothers Building](world/849V/QJ/Q6/buildings/r2280956/description.md) | [`r2280956`](world/849V/QJ/Q6/buildings/r2280956/building.json) | 148,084 | 19,122 |
+| [Hills Brothers Building](world/849V/QJ/Q6/buildings/r2280956/description.md) | [`r2280956`](world/849V/QJ/Q6/buildings/r2280956/building.json) | 148,996 | 19,122 |
 | [One Maritime Plaza](world/849V/buildings/w1177704958/description.md) | [`w1177704958`](world/849V/buildings/w1177704958/building.json) | 55,876 | 452 |
-| [Four Embarcadero Center](world/849V/QJ/W3/buildings/w616812910/description.md) | [`w616812910`](world/849V/QJ/W3/buildings/w616812910/building.json) | 47,972 | 734 |
+| [Four Embarcadero Center](world/849V/QJ/W3/buildings/w616812910/description.md) | [`w616812910`](world/849V/QJ/W3/buildings/w616812910/building.json) | 49,056 | 734 |
 | [Shell Building](world/849V/buildings/w260282390/description.md) | [`w260282390`](world/849V/buildings/w260282390/building.json) | 144,836 | 10,008 |
 | [Southern Pacific Building](world/849V/QJ/buildings/w132238425/description.md) | [`w132238425`](world/849V/QJ/buildings/w132238425/building.json) | 226,888 | 24,500 |
-| [Pier 1](world/849V/QJ/buildings/w25489482/description.md) | [`w25489482`](world/849V/QJ/buildings/w25489482/building.json) | 23,272 | 260 |
+| [Pier 1](world/849V/QJ/buildings/w25489482/description.md) | [`w25489482`](world/849V/QJ/buildings/w25489482/building.json) | 23,364 | 260 |
 | [Park Tower at Transbay](world/849V/QJ/R4/buildings/w611390934/description.md) | [`w611390934`](world/849V/QJ/R4/buildings/w611390934/building.json) | 23,736 | 216 |
 | [Rincon Annex](world/849V/QJ/buildings/w44106213/description.md) | [`w44106213`](world/849V/QJ/buildings/w44106213/building.json) | 53,348 | 11,370 |
 | [2 Folsom Street](world/849V/QJ/R5/buildings/w93817368/description.md) | [`w93817368`](world/849V/QJ/R5/buildings/w93817368/building.json) | 24,876 | 464 |

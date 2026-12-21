@@ -131,13 +131,7 @@ function facade(id,[x,y],[X,Y]){
   v=cache.get(sw)
  }
  const panel=(sw,i,z,j,Z,d,D)=>{color(sw);slab([point(i,D),point(j,D),point(j,d),point(i,d)],z,Z)}
- function beam(sw,i,z,j,Z,d,D,r){
-  color(sw)
-  const xx=(j-i)*.013,zz=(Z-z)*.013;i+=xx;j-=xx;z+=zz;Z-=zz;let h=Math.hypot(j-i,Z-z),dx=(Z-z)*r/h,dy=(i-j)*r/h
-  let pp=[[i+dx,z+dy],[j+dx,Z+dy],[j-dx,Z-dy],[i-dx,z-dy]]
-  loft([d,D].map(o=>pp.map(([a,t])=>[...point(a,o),t])))
- }
- return {L,point,panel,beam}
+ return {L,point,panel}
 }
 function around(id,p,fn){p.forEach((q,i)=>fn(facade(id+i,q,p[(i+1)%p.length]),i))}
 function plant(id,x,y,z,n=3){
@@ -152,7 +146,7 @@ function plant(id,x,y,z,n=3){
 body('lower-lights','glass.2',outline,0,3.87)
 body('concourse',white,outline,3.87,10.92)
 const wall=[outline[18],outline[19]]
-const {panel:N,beam:B,L:length}=facade('clay',...wall)
+const {panel:N,point:clay}=facade('clay',...wall)
 N('glass.1',16,2.4,24,7,-.07,.11)
 N('metal_sheet.15',15.67,5.33,24.33,5.57,-.01,1.37)
 N('glass.4',15.81,5.252,24.19,5.38,.13,1.31)
@@ -160,14 +154,13 @@ for(let i=0;i<6;i++)N(dark,16.22+i*1.48,5.17,16.28+i*1.48,5.31,.12,1.308)
 for(let i of [1.25,8,15,24.1,31.2])N(grey,i,3.45,i+3.7-(i===15?2.9:0),8.16,.03,.61)
 for(let i of [15.39,24.12])N(white,i,.024,i+.42,5.28,.02,.6)
 for(let i=0;i<4;i++)N(steel,18.28+i*1.12,1,18.317+i*1.12,1.63,.116,.24)
-const glyphs={F:'000222 0111',O:'0002222000',U:'02002022',R:'000222210110 1120',E:'22020020 0111',M:'0002112220',B:'000222212000 0121',A:'00022220 0121',C:'22020020',D:'00021221201000',T:'0222 1210',N:'00022022'}
-const sign='FOUR EMBARCADERO CENTER'
-for(let i=0;i<sign.length;i++){
- if(sign[i]===' ')continue
- let strokeNum=0;for(let stroke of glyphs[sign[i]].split(' ')){
- strokeNum++;const pts=stroke.match(/../g).map(q=>[16.21+i*.334+Number(q[0])*.109,5.614+Number(q[1])*.156+strokeNum*.003])
- for(let k=1;k<pts.length;k++) B(steel,...pts[k-1],...pts[k],1.16+strokeNum*.021+k*.003,1.231+strokeNum*.021+k*.003,.015)
- }}
+const { fontOutlines, lettering } = await load('hero-lettering')
+const title = 'FOUR EMBARCADERO CENTER'
+const outlines = fontOutlines([title], { tracking: 6 })
+const sign = lettering(outlines.get(title), { height: 0.36, depth: 0.072 })
+const widthScale = 7.6 / (2 * Math.max(...sign.positions.map(([x]) => x)))
+part('raised-name', steel, 'inferred: raised FOUR EMBARCADERO CENTER capitals, approximated with Godot 4.7.2 bundled Open Sans')
+mesh(sign.positions.map(([u, h, d]) => [...clay(20 + u * widthScale, 1.18 + d), 5.743 + h]), sign.triangles)
 around('plinth',outline,({L,panel:p},i)=>{
  const n=Math.max(1,Math.round(L/1.36))
  p(grey,.23,.038,L-.23,.28,-.081,.081)

@@ -314,18 +314,14 @@ for(let x=2;x<41;x+=2.1){
  rail([x,61.12,29.65],[x,61.12,34.35],.08)
  rail([x,58.2,29.7],[x,61.13,34.12],.064)
 }
-const paths={H:['06 00','26 20','03 23'],I:['10 16'],L:['06 00 20'],S:['26 06 03 23 20 00'],B:['00 06 26 20 00','03 23'],R:['00 06 26 23 03 20'],O:['00 06 26 20 00'],C:['26 06 00 20'],F:['00 06 26','03 23'],E:['20 00 06 26','03 23']}
 face('letters',40.71,61.2,Math.PI)
-let stroke=0
-for(let [i,ch] of [...'HILLS BROS COFFEE'].entries())for(let path of paths[ch]||[]){
- const pts=path.split(' ').map(a=>[i*2.36+a[0]*.799,31.04+a[1]*.531])
- for(let j=1;j<pts.length;j++){
-  const [x,z]=pts[j-1],[X,Z]=pts[j],h=.162,dx=X-x,dz=Z-z,len=Math.hypot(dx,dz)
-  const point=(x,z,s,t)=>[x+h*(dx*s-dz*t)/len,z+h*(dz*s+dx*t)/len]
-  let d=.108+(stroke++)*.0009
-  panel('painted_smooth.7',[point(x,z,-.85,-1),point(X,Z,.85,-1),point(X,Z,.85,1),point(x,z,-.85,1)],d-.115,d+.11)
- }
-}
+const { fontOutlines, lettering } = await load('hero-lettering')
+const title = 'HILLS BROS COFFEE'
+const outlines = fontOutlines([title], { tracking: 5 })
+const sign = lettering(outlines.get(title), { height: 3.4, depth: 0.225 })
+const widthScale = 39.4 / (2 * Math.max(...sign.positions.map(([x]) => x)))
+part('raised-name', 'painted_smooth.7', 'inferred: raised HILLS BROS COFFEE capitals, approximated with Godot 4.7.2 bundled Open Sans')
+mesh(sign.positions.map(([u, h, d]) => active.p(20.69 + u * widthScale, 32.63 + h, .04 + d)), sign.triangles)
 deck('harrison',.36,.38,42.97,26.18,25.31)
 deck('bay',-.72,43.17,43.12,75.33,25.34)
 deck('street',23.52,26.77,43.02,42.58,25.32)
