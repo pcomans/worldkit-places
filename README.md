@@ -79,3 +79,8 @@ Nothing is downloaded without `--download` and a byte limit for that run
 folder elsewhere; Git ignores it either way. Each place's own README says
 what its data is, where it came from and anything the fetch tool cannot
 get.
+
+## Licences
+
+The place data is under the ODbL 1.0, as OpenStreetMap requires, and the
+scripts are under the MIT licence. See [LICENSE.md](LICENSE.md).
