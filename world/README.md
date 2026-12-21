@@ -1,5 +1,28 @@
 # world
 
+## San Francisco Bay water
+
+The sea area runs from the Golden Gate to the narrows between Point
+San Pablo and Point San Pedro and south to the head of the Bay. It
+follows the coastline of the pinned Northern California map. The outer
+ring includes the islands so the classifier sees their coasts. It
+skirts the surveyed San Francisco wharves to keep the land footprint
+at the same 99 grid cells. Two more surveyed piers (w1222505176 and
+w1222505177) fall within existing land cells.
+
+On the pinned map, 9,798 whole level-16 cells lie off the built land.
+The standard sea rules select 7,253, including all 55 from the bridge
+corridor. Of the 7,198 additions, 602 carry mapped objects classified
+as standing in the water. The other candidates remain unknown
+(774 shore, 340 land, 778 undecided and 653 refused).
+
+Re-cut the map with the command in `sources.json` against the same
+`norcal-261117` snapshot. Generate `data/clip.geojson` with the harness
+fetch planner's `clipGeoJson(place)` before extraction and
+`clipGeoJson(place, extractSha256)` afterward. The new map SHA-256 is
+`3390c82cd2682b8b0a97e376b54d9eaef8e71cbee18fb89e701f6a08dcad587d`.
+The terrain, point cloud and water level are unchanged.
+
 ## Downtown landmarks
 
 The individual models below use the shared WorldKit palette and the
@@ -46,7 +69,7 @@ uses the garage key and includes the tower at its mapped offset. This keeps
 the two overlapping outlines in one model. Pier 1 leaves the footway
 through its northern wing open at both levels of detail.
 
-## Bay Bridge and Oakland touchdown
+## Bay Bridge and Oakland touchdown history
 
 The fourth area follows the mapped shoreline and extends about 430 m
 inland along I-80. Keep the headland near longitude -122.330 so the
@@ -69,7 +92,7 @@ requests the same 2524 × 1152 pixel extent in one piece. To check it
 from the harness with the recorded snapshot, run
 `node tools/fetch_place.mjs ../worldkit-places/world/place.json --geofabrik norcal --dry-run --cache <cache>`.
 
-The expanded sea area has 55 sea cells. Four other candidates away
+The bridge corridor originally had 55 sea cells. Four other candidates away
 from the centre lines remain undecided and are omitted. The bridge
 uses the existing island tunnel and two new east-span profiles.
 See [bridge evidence](world/849V/structures/bay-bridge-decks/notes.md)
