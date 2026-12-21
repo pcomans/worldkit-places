@@ -1,6 +1,8 @@
 // make.mjs: the place-side generator of the building file for way w558731934
 // (the San Francisco Ferry Building), stages 1 (shape) and 2 (openings).
-// Standard library only, deterministic, no network. Run: node make.mjs
+// Run node make.mjs with HARNESS pointing to WorldKit and WH_GODOT set.
+// The roof uses Aldrich Regular 1.002 from Google Fonts (ofl/aldrich).
+// Cache Aldrich-Regular.ttf in ~/.worldkit-cache/fonts. Only generation needs it.
 // Writes building.json beside it (format "worldkit/building" version 1,
 // docs/BUILDINGS.md in the harness), its palette swatches in the file. Kept with the
 // place; the modeller's first version (which also wrote the named faces, a
@@ -27,6 +29,14 @@
 
 import { createHash } from "node:crypto";
 import { readFileSync, writeFileSync } from "node:fs";
+
+import { homedir } from "node:os";
+import { join } from "node:path";
+import { pathToFileURL } from "node:url";
+
+const harness = process.argv[2] || process.env.HARNESS;
+if (!harness) throw Error("Set HARNESS or pass the WorldKit checkout to node make.mjs");
+const { fontOutlines, lettering } = await import(pathToFileURL(join(harness, "pipeline/lib/hero-lettering.mjs")));
 
 const HERE = new URL(".", import.meta.url).pathname;
 const SCRIPT = "make.mjs";
@@ -315,7 +325,7 @@ const SURFACES = {
 };
 
 // --- Sign (stage 1) ------------------------------------------------------
-const SIGN = { d: [23.15, 23.45], letters: [18.3, 21.0], foot: 15.6, words: [["sign-san-francisco", 55, 82], ["sign-port-of", 113, 129]] };
+const SIGN = { d: [23.45, 23.75], letters: [18.3, 21.0], foot: 15.6, words: [["sign-san-francisco", "SAN FRANCISCO", 55, 82], ["sign-port-of", "PORT OF", 113, 129]] };
 
 const MARK = {
   map: "measured: map outline w558731934 at the snapshot (work/map-derived.json)",
@@ -945,36 +955,23 @@ function stage3Volumes({ north, south }) {
   S3("roof-flagpoles", mergeMeshes(poles), "inferred: 8 poles on the wings' front roof at the aerial's stations (D 3.4, u 2.2 ... 195.3, 1.35 m behind the front), tops 22 m, and 3 on the pavilion roof at the map's nodes, tops 24 m; 0.15 m thick (estimated)");
   S3("flags", mergeMeshes([...flags, flag(tc[0], tc[1], POLE.top, 2.6, 1.6, "us")]), "inferred: flags on every pole (seen c04, c02; their colours vary by date), about 1.8 x 1.2 m, the tower's US flag about 2.6 x 1.6 m (c04)");
 
-  // 9. The roof sign (D 3.5; seen c19 2025 from the bay, c04 and c02 from the
-  // plaza: white capitals on an open steel lattice): letters 2.7 m high, z
-  // 18.3-21.0, a 3 x 5 block font, facing the bay (reading toward lower u);
-  // the frame: posts about every 3 m, two rails, X bracing below the letters.
-  const FONT = {
-    P: [3, [[0, 0, 1, 5], [1, 4, 3, 5], [2, 2, 3, 4], [1, 2, 2, 3]]],
-    O: [3, [[0, 0, 1, 5], [2, 0, 3, 5], [1, 4, 2, 5], [1, 0, 2, 1]]],
-    R: [3, [[0, 0, 1, 5], [1, 4, 3, 5], [2, 3, 3, 4], [1, 2, 2, 3], [2, 0, 3, 2]]],
-    T: [3, [[0, 4, 3, 5], [1, 0, 2, 4]]],
-    F: [3, [[0, 0, 1, 5], [1, 4, 3, 5], [1, 2, 2, 3]]],
-    S: [3, [[0, 4, 3, 5], [0, 3, 1, 4], [0, 2, 3, 3], [2, 1, 3, 2], [0, 0, 3, 1]]],
-    A: [3, [[0, 0, 1, 5], [2, 0, 3, 5], [1, 4, 2, 5], [1, 2, 2, 3]]],
-    N: [4, [[0, 0, 1, 5], [3, 0, 4, 5], [1, 3, 2, 4], [2, 2, 3, 3]]],
-    C: [3, [[0, 0, 1, 5], [1, 4, 3, 5], [1, 0, 3, 1]]],
-    I: [3, [[0, 4, 3, 5], [1, 1, 2, 4], [0, 0, 3, 1]]],
-  };
-  const U = 2.7 / 5;
-  for (const [id, text, u0, u1] of [["sign-san-francisco", "SAN FRANCISCO", 55, 82], ["sign-port-of", "PORT OF", 113, 129]]) {
-    const widthU = [...text].reduce((s, ch, i) => s + (ch === " " ? 2 : FONT[ch][0]) + (i < text.length - 1 && ch !== " " && text[i + 1] !== " " ? 1 : 0), 0);
-    let start = (u0 + u1) / 2 + (widthU * U) / 2; // the first letter at the high-u end (left, seen from the bay)
+  // D 3.5, c19. The squared O and rounded corners suggest Aldrich.
+  // The two lines share the same cap height and occupy separate steel frames.
+  const font = join(homedir(), ".worldkit-cache", "fonts", "Aldrich-Regular.ttf");
+  if (createHash("sha256").update(readFileSync(font)).digest("hex") !== "bcabd8e6db3e8cb59242e8dbdef30bfd9b25be600e2e8f506618008f99138d47")
+    throw Error("Expected Aldrich Regular 1.002 for the roof sign at " + font);
+  const { words, letters: [bottom, top], d: [back, front] } = SIGN;
+  const outlines = fontOutlines(words.map(([, text]) => text), { font, tracking: 4 });
+  for (const [id, text, u0, u1] of words) {
+    const line = lettering(outlines.get(text), { height: top - bottom, depth: front - back });
+    const xs = line.positions.map(([x]) => x);
+    const scale = (u1 - u0) / (Math.max(...xs) - Math.min(...xs));
     const letters = meshBuilder();
+    // Facing the bay, the reader’s right points along decreasing u.
+    const ids = line.positions.map(([x, h, d]) => letters.vertex(W((u0 + u1) / 2 - scale * x, back + d, (bottom + top) / 2 + h)));
+    for (const tri of line.triangles) letters.triangles.push(tri.map(i => ids[i]));
+    S3(`${id}-letters`, letters, `inferred: "${text}" from c19 (2025-07-12), white raised capitals 2.7 m high, 0.3 m deep. Approximate face Aldrich Regular 1.002, Godot 4.7.2.`);
     const P = (x, y, t) => W(x, t, y);
-    [...text].forEach((ch, i) => {
-      if (ch === " ") { start -= 2 * U; return; }
-      const [w, rects] = FONT[ch];
-      // each stroke inset 5 mm: strokes of one letter may not share an edge
-      for (const [x0, y0, x1, y1] of rects) boxP(letters, P, [start - x1 * U + 0.005, start - x0 * U - 0.005], [18.3 + y0 * U + 0.005, 18.3 + y1 * U - 0.005], [23.45, 23.75], "sign-letters");
-      start -= (w + (text[i + 1] && text[i + 1] !== " " ? 1 : 0)) * U;
-    });
-    S3(`${id}-letters`, letters, `inferred: the letters "${text}" as c19 (2025-07-12) shows them from the bay, white block capitals 2.7 m high at z 18.3-21.0 (c19 ruler), a simple block font, 0.3 m deep, in front of the frame`);
     const frame = meshBuilder();
     const n = Math.max(2, Math.round((u1 - u0) / 3));
     for (let k = 0; k <= n; k += 1) { const u = u0 + ((u1 - u0) * k) / n; boxP(frame, P, [u - 0.1, u + 0.1], [15.6, 21.3], [23.2, 23.4], "sign-frame"); }

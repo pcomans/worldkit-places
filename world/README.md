@@ -167,6 +167,11 @@ repository held at f3aba8b (history: both deleted on 2026-12-12, the owner;
   footprint clips (the map's walls) and gives the front blocks and the
   front's details far stand-ins that never meet the map's outline within
   a millimetre, so harness main's sliver check passes it.
+  To regenerate the roof signs, cache [Aldrich Regular 1.002](https://github.com/google/fonts/blob/main/ofl/aldrich/Aldrich-Regular.ttf)
+  at `~/.worldkit-cache/fonts/Aldrich-Regular.ttf` and run `node make.mjs "$HARNESS"`
+  in the building folder with `WH_GODOT` set to Godot 4.7.2. The generator
+  checks the font digest and bakes the outlines into the near model.
+  The game and world builder need only the building file.
 - `world/**/decks.json`: the decks, derived for this place (26 squares,
   method 5) on harness 392665b7, from the harness, with `node
   pipeline/derive-decks.mjs <places>/world/place.json
