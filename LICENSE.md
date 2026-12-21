@@ -16,8 +16,8 @@ requires this.
 
 When you use the data, or a game or picture made from it, credit:
 
-> © OpenStreetMap contributors (<https://www.openstreetmap.org/copyright>),
-> WorldKit authors
+> © OpenStreetMap contributors (<https://www.openstreetmap.org/copyright>);
+> WorldKit by Philipp Comans (worldkit.build)
 
 Elevation and lidar come from the U.S. Geological Survey's 3D Elevation
 Program. They are in the public domain; please credit "USGS 3D Elevation
@@ -27,7 +27,7 @@ sources.
 ## Code: MIT
 
 The scripts (`*.mjs`, `*.py`, `*.gd`) are under the MIT licence,
-© The WorldKit authors. The full text is in [LICENSE-MIT](LICENSE-MIT).
+© Philipp Comans and the WorldKit contributors. The full text is in [LICENSE-MIT](LICENSE-MIT).
 
 ## Not granted
 
