@@ -1,6 +1,5 @@
 """Where the lower road's own surface is seen, per way: the one rule profile.py measures by and check.py checks by.
-From the environment artist's record of 2026-11-29 (world-harness-data/world-test-plan/artist-bay-bridge/NOTES.md,
-section 2.1, and profile.py there), on surf.py's surfaces (the horizontal surfaces under the deck over the line):
+From the environment artist's record of 2026-11-29, on surf.py's surfaces (the horizontal surfaces under the deck over the line):
 
 - the bridge's lower deck (w661905446): its road edges, seen through the gap between the upper deck's edge and the
   truss, at 7.75-8.25 m under the deck over it, 4-12.5 m either side of the line, a surface of at least 9 returns
@@ -105,8 +104,8 @@ def own_surface(way, rows, road=None):
 # these ways read the upper road's deck over them (7-9 m higher): the hidden rule does not hide them, the upper deck
 # ways' drawn half width (6 m, width_m 12) not reaching their lines there, though the survey's upper deck does.
 # profile.py writes them to <extract>/held/<way>/profile.json; check.py checks them there. The stations: build s4b's
-# refusal, 2026-12-10 (world-test-plan/bridge-s4/logs/build-s4b.log). What was tried to let them in (round 3,
-# world-test-plan/bridge-s4-hidden/, none landed): the hidden rule on the survey's measured extent of the upper deck
+# refusal, 2026-12-10. What was tried to let them in (round 3,
+# none landed): the hidden rule on the survey's measured extent of the upper deck
 # (hides w179235237's in its strip form; not w1034687989's end, s101.6, which reads a 60 m surface no mapped upper
 # deck is near, 836 ground returns at 51.76 under 300 deck returns at 59.96; and it hides a way beside a deck at one
 # height, a made-up test's case, no guard separating them), and a station read as two surfaces more than 4 m apart

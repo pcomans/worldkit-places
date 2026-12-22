@@ -1,5 +1,5 @@
-"""Horizontal surfaces under a deck, per station: the environment artist's own-surface reader of 2026-11-29
-(world-harness-data/world-test-plan/artist-bay-bridge/surf.py), unchanged in its rules, run on extract.mjs's output.
+"""Horizontal surfaces under a deck, per station: the environment artist's own-surface reader of 2026-11-29,
+unchanged in its rules, run on extract.mjs's output.
   uv run --no-project --with numpy python surf.py <extract folder> <way> [win=1.5]  -> <extract folder>/surf/<way>.json
 
 Per station s (the way's own stations, decks.mjs stationsOf: every 2 m and its end; returns within +-win m along):

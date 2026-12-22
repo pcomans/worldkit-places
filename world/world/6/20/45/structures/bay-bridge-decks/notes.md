@@ -186,7 +186,7 @@ The lower approach used to lose wheel contact east of the tunnel. Its
 covered profile now blends from station 54 to a curve through the
 published 51.339 m lower level at Bent 48. The station is inferred.
 The viaduct joins at 51.45 m. Regenerating the profile from the survey
-readings reproduced the file and lower-deck/check.py passed.
+readings reproduced the file and world/generators/bay-bridge-lower-deck/check.py passed.
 
 For the physics check, use the native RaycastCar at 60 fixed frames per
 second. A temporary driver follows the joined directional motorway map

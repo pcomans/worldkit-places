@@ -1,6 +1,6 @@
 """Bridge step S4: the hand deck profiles of the Bay Bridge's eastbound lower road, from the San Francisco on-ramp
 (w661905443) to the covered stretch east of the Yerba Buena tunnel (w52527662), written into the world tree as
-<world>/world/<square>/decks/<way>/profile.json (docs/DECKS.md, A hand deck profile; the harness reads version 1).
+<world>/world/<level>/<x>/<y>/decks/<way>/profile.json, with its frame.json and coverage.json (docs/DECKS.md, A hand deck profile; the harness reads version 1).
 
   uv run --no-project --with numpy python profile.py <places world folder> <extract folder>
 
@@ -12,7 +12,7 @@ Every station of every way gets a height and an evidence word (measured | seen |
 - measured: the road's own surface seen at the station (rules.py own_surface: the bridge deck's two road edges, or
   the merge's south strip). On the bridge the line's height is the deck over it less dz, dz the mean of the two
   sides' (each side's dz straight between its own seen stations, a 5-station median against single strays; the
-  artist's Nov 29 rule, NOTES.md 2.1).
+  artist's Nov 29 rule).
 - guess, joined: between two measured stations at most 20 m apart (the harness's JOIN_MAX_M): the deck over it
   less dz, dz straight between them.
 - guess, not seen: on the bridge where no own reading lies within 20 m: the same rule, the depth straight between
@@ -37,15 +37,16 @@ HAER_SPAN = 8.052   # HAER CA-32 sheet 5: upper road to lower road at W5 (seen; 
 HAER_VIADUCT = 7.0  # HAER: about 7.0 m on the Yerba Buena west viaduct (inferred from sheet 6 and the 1961 lowering)
 HAER_BORE = 6.32    # HAER CA-32 sheet 20: the lower road 6.32 m under the upper road in the tunnel (scaled, seen)
 BENT48 = 7.81       # Dameron et al. 2015: at Bent 48 eastbound 51.339 m, 7.81 m under westbound (seen)
-BENT48_P = 163.0    # Bent 48 about 163 m east of the east portal (research-east-portal 2.2, inferred, +-20 m)
+BENT48_P = 163.0    # Bent 48 about 163 m east of the east portal (inferred, +-20 m)
 SOURCES_COMMON = [
-    "Bridge step S4, 2026-12-10: world/lower-deck/profile.py (made_by) on surf.py's readings (world/lower-deck/surf.py, "
+    "Bridge step S4, 2026-12-10: world/generators/bay-bridge-lower-deck/profile.py (made_by) on surf.py's readings (world/generators/bay-bridge-lower-deck/surf.py, "
     "the environment artist's own-surface reader of 2026-11-29, rules unchanged) of the place's point cloud (USGS 3DEP "
-    "CA_SanFrancisco_1_B23, EPT, the fetch's record in sources.json), cut by world/lower-deck/extract.mjs along the "
+    "CA_SanFrancisco_1_B23, EPT, the fetch's record in sources.json), cut by world/generators/bay-bridge-lower-deck/extract.mjs along the "
     "build's own lines (harness world/bridge-s4).",
 ]
 
-ways = json.load(open(os.path.join(EX, "ways.json")))["ways"]
+meta = json.load(open(os.path.join(EX, "ways.json")))
+ways = meta["ways"]
 rows = {w: json.load(open(os.path.join(EX, "surf", f"{w}.json")))["rows"] for w in ways if os.path.exists(os.path.join(EX, "surf", f"{w}.json"))}
 
 
@@ -347,8 +348,8 @@ SRC = {
     "w468201421": [],
     "w179235237": [],
     "w1034687989": [],
-    "w52527662": ["HAER CA-32 sheet 20: 6.32 m in the tunnel (scaled).", "Dameron et al. 2015 (YBITS plan and elevation): at Bent 48 eastbound 51.339 m, westbound 59.152 m, 7.81 m apart; Bent 48 about 163 m east of the portal (world-test-plan/research-east-portal, inferred)."],
-    "w1212176124": ["Tunnel round 3, 2026-12-11: w52527662's rule carried on along the route (the owner's ruling of 2026-12-09: hidden lower-deck heights from this script, committed as profiles).", "HAER CA-32 sheet 20: 6.32 m in the tunnel (scaled).", "Dameron et al. 2015 (YBITS plan and elevation): at Bent 48 eastbound 51.339 m, westbound 59.152 m, 7.81 m apart; Bent 48 about 163 m east of the portal (world-test-plan/research-east-portal, inferred)."],
+    "w52527662": ["HAER CA-32 sheet 20: 6.32 m in the tunnel (scaled).", "Dameron et al. 2015 (YBITS plan and elevation): at Bent 48 eastbound 51.339 m, westbound 59.152 m, 7.81 m apart; Bent 48 about 163 m east of the portal (inferred)."],
+    "w1212176124": ["Tunnel round 3, 2026-12-11: w52527662's rule carried on along the route (the owner's ruling of 2026-12-09: hidden lower-deck heights from this script, committed as profiles).", "HAER CA-32 sheet 20: 6.32 m in the tunnel (scaled).", "Dameron et al. 2015 (YBITS plan and elevation): at Bent 48 eastbound 51.339 m, westbound 59.152 m, 7.81 m apart; Bent 48 about 163 m east of the portal (inferred)."],
 }
 summary = {}
 for w, st in R.items():
@@ -358,7 +359,7 @@ for w, st in R.items():
     if [round(q[0], 3) for q in st] != [round(x, 3) for x in ways[w]["stations"]]:
         sys.exit(f"{w}: the stations are not the way's")
     sq = ways[w]["square"]
-    folder = os.path.join(WORLD, "world", sq[:4], *[sq[i:i + 2] for i in range(4, len(sq), 2)], "decks", w)
+    folder = os.path.join(WORLD, "world", *sq.split("/"), "decks", w)
     if w in HELD:  # the build refuses it (rules.py HELD): kept out of the tree, checked where it is
         folder = os.path.join(EX, "held", w)
     os.makedirs(folder, exist_ok=True)
@@ -368,6 +369,15 @@ for w, st in R.items():
     with open(os.path.join(folder, "profile.json"), "w") as f:
         f.write("{\n" + ",\n".join([f' "{k}": {json.dumps(body[k])}' for k in ("format", "version", "way", "line_digest", "sources")]
                                   + [' "stations": [\n' + ",\n".join("  " + json.dumps(x) for x in body["stations"]) + "\n ]"]) + "\n}\n")
+    # beside it: the frame its metres are in, and the cells its line crosses when there are more than one
+    records = {"frame.json": meta["frame"], "coverage.json": ways[w]["cells"] if len(ways[w]["cells"]) > 1 else None}
+    for name, record in records.items():
+        path = os.path.join(folder, name)
+        if record is not None:
+            with open(path, "w") as f:
+                f.write(json.dumps(record, indent=2) + "\n")
+        elif os.path.exists(path):
+            sys.exit(f"{w}: {path} is there, but its line touches one cell only")
     ev = {e: sum(1 for q in st if q[2] == e) for e in ("measured", "seen", "guess")}
     summary[w] = {"stations": len(st), **ev, "z_first": body["stations"][0][1], "z_last": body["stations"][-1][1]}
     print(f"{w:12s} {len(st):5d} stations  measured {ev['measured']:4d}  seen {ev['seen']:4d}  guess {ev['guess']:4d}   z {body['stations'][0][1]:6.2f} -> {body['stations'][-1][1]:6.2f}  {os.path.relpath(folder, WORLD)}")
