@@ -1,6 +1,6 @@
 # worldkit-places
 
-The places built with the [worldkit](https://github.com/pcomans/worldkit)
+The places built with the [WorldKit](https://github.com/pcomans/worldkit-harness)
 harness. The harness holds the code and names no real place; this repository
 holds the places. Each place is one small folder at the top level, named by
 its id.
