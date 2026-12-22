@@ -8,4 +8,4 @@ The map height is 4 m. Across the roof the middle half of the 2023 survey return
 
 ## Reproduction
 
-From the world-harness root run `node path/to/make.mjs > /tmp/w96665902.json` and compare with `building.json`. The generator carries fitted dimensions and imports the common midrise-geometry.mjs from the Fourth Street gym folder at 849V/RJ/buildings/w34313544. Keep the relative paths intact.
+From the world-harness root run `node path/to/make.mjs > "$WK_SCRATCH/w96665902.json"` and compare with `building.json`. The generator carries fitted dimensions and imports the common midrise-geometry.mjs from the Fourth Street gym folder at 14/5245/11634/buildings/w34313544. Keep the relative paths intact.

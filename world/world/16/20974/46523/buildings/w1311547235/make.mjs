@@ -1,5 +1,5 @@
 // From the harness checkout run node path/to/make.mjs > candidate.json
-import {fitted} from '../../../../RJ/buildings/w34313544/midrise-geometry.mjs'
+import {fitted} from '../../../../../14/5245/11634/buildings/w34313544/midrise-geometry.mjs'
 const {P,plate,wall,rect,flat,trim,pane,grey,stone,steel,storeSolid,finish}=fitted({"map_id":"w1311547235","snapshot":"unknown","outline":[[-1864.349,-4688.006],[-1858.961,-4693.245],[-1856.724,-4691.025],[-1862.121,-4685.786]],"base":{"elevation_m":10.743,"ev":"measured: the lowest survey ground along the outline (the build's groundProfile)"},"height":{"m":6,"ev":"guess: the build's default height (no height in the map)"},"members":[],"stands_on":"ground"},'Elevated brick link',import.meta.filename)
 const top=12.8,bottom=5.2,brick='brick.0'
 plate(stone,flat(bottom),P,[],true)

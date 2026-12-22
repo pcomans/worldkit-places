@@ -1,6 +1,6 @@
 // From the harness checkout run node /path/to/make.mjs > new-building.json
 // The outline below is the joined ring for the November 2026 map.
-import {fitted} from '../../../buildings/w34313544/midrise-geometry.mjs'
+import {fitted} from '../../../../../14/5245/11634/buildings/w34313544/midrise-geometry.mjs'
 const now={"map_id": "w96665902", "snapshot": "unknown", "outline": [[169.437, 402.406], [183.19, 376.533], [199.178, 384.958], [185.435, 410.83]], "stands_on": "ground", "height": {"m": 4, "ev": "measured: the map's height tag"}, "base": {"elevation_m": 3.744, "ev": "measured: the lowest survey ground along the outline (the build's groundProfile)"}, "members": []}
 const {P, rect, trim, pane, block, vent, H, green, steel, stone, dark, white, finish}=fitted(now,"Ship Shape",import.meta.filename)
 const khaki='metal_sheet.5',edge='smooth_panel.13'

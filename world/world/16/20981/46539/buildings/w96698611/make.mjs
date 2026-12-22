@@ -1,6 +1,6 @@
 // From the harness checkout run node /path/to/make.mjs > new-building.json
 // The outline below is the joined ring for the November 2026 map.
-import {fitted} from '../../../buildings/w34313544/midrise-geometry.mjs'
+import {fitted} from '../../../../../14/5245/11634/buildings/w34313544/midrise-geometry.mjs'
 const now={"map_id": "w96698611", "snapshot": "unknown", "outline": [[-224.693, 223.74], [-224.49, 214.583], [-221.603, 214.65], [-221.409, 205.615], [-218.363, 205.681], [-218.16, 196.469], [-208.634, 196.669], [-208.66, 197.734], [-206.019, 197.79], [-205.861, 190.764], [-196.572, 190.964], [-196.775, 200.32], [-197.796, 200.298], [-197.857, 202.962], [-190.198, 203.117], [-190.4, 212.507], [-193.94, 212.43], [-194.133, 221.365], [-196.995, 221.298], [-197.188, 230.322], [-206.618, 230.111], [-206.591, 229.057], [-209.259, 229.001], [-209.417, 236.127], [-218.785, 235.927], [-218.583, 226.504], [-216.699, 226.537], [-216.646, 223.906]], "stands_on": "ground", "height": {"m": 3.686, "ev": "measured: trusted survey replacing default, including terrain lift"}, "base": {"elevation_m": 3.674, "ev": "measured: the lowest survey ground along the outline (the build's groundProfile)"}, "members": []}
 const {P, plate, wall, rect, flat, wrap, quad, storeSolid, trim, pane, door, block, steel, cream, grey, stone, white, finish}=fitted(now,"Avenue E wings",import.meta.filename)
 // Eight square roofs around the link. The low edges face outwards.

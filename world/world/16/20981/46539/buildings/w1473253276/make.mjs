@@ -1,5 +1,5 @@
 // Run from a harness checkout. The geometry helper is shared with the Fourth Street gym.
-import {fitted} from '../../../buildings/w34313544/midrise-geometry.mjs'
+import {fitted} from '../../../../../14/5245/11634/buildings/w34313544/midrise-geometry.mjs'
 const now={"map_id": "w1473253276", "snapshot": "unknown", "outline": [[-123.638, -33.809], [-122.493, -35.895], [-120.151, -34.63], [-121.287, -32.532]], "height": {"m": 6, "ev": "guess: the build's default height (no height in the map)"}, "base": {"elevation_m": 3.274, "ev": "measured: the lowest survey ground along the outline (the build's groundProfile)"}, "members": [], "stands_on": "ground"}
 const {P,raw,block,pane,rect,plate,wrap,storeSolid,white,steel,grey,stone,f,dark,finish}=fitted(now,'Avenue D booth estimate',import.meta.filename)
 const note='guess: glazing and door layout from the earlier four-sided booth study. No target street photo. Height, roof slope, projection, material and colour are approximate.'

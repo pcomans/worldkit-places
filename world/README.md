@@ -48,21 +48,21 @@ Photographs stay outside this repository.
 
 | Landmark | Map key | Near triangles | Far triangles |
 | --- | --- | ---: | ---: |
-| [Schmidt Lithograph Building](world/849V/QJ/M4/buildings/r3493147/description.md) | [`r3493147`](world/849V/QJ/M4/buildings/r3493147/building.json) | 111,280 | 24,820 |
-| [181 Fremont](world/849V/QJ/buildings/w445566153/description.md) | [`w445566153`](world/849V/QJ/buildings/w445566153/building.json) | 24,800 | 1,676 |
-| [MIRA](world/849V/QJ/buildings/w939499092/description.md) | [`w939499092`](world/849V/QJ/buildings/w939499092/building.json) | 73,460 | 8,090 |
-| [Hills Brothers Building](world/849V/QJ/Q6/buildings/r2280956/description.md) | [`r2280956`](world/849V/QJ/Q6/buildings/r2280956/building.json) | 148,996 | 19,122 |
-| [One Maritime Plaza](world/849V/buildings/w1177704958/description.md) | [`w1177704958`](world/849V/buildings/w1177704958/building.json) | 55,876 | 452 |
-| [Four Embarcadero Center](world/849V/QJ/W3/buildings/w616812910/description.md) | [`w616812910`](world/849V/QJ/W3/buildings/w616812910/building.json) | 49,056 | 734 |
-| [Shell Building](world/849V/buildings/w260282390/description.md) | [`w260282390`](world/849V/buildings/w260282390/building.json) | 144,836 | 10,008 |
-| [Southern Pacific Building](world/849V/QJ/buildings/w132238425/description.md) | [`w132238425`](world/849V/QJ/buildings/w132238425/building.json) | 226,888 | 24,500 |
-| [Pier 1](world/849V/QJ/buildings/w25489482/description.md) | [`w25489482`](world/849V/QJ/buildings/w25489482/building.json) | 23,364 | 260 |
-| [Park Tower at Transbay](world/849V/QJ/R4/buildings/w611390934/description.md) | [`w611390934`](world/849V/QJ/R4/buildings/w611390934/building.json) | 23,736 | 216 |
-| [Rincon Annex](world/849V/QJ/buildings/w44106213/description.md) | [`w44106213`](world/849V/QJ/buildings/w44106213/building.json) | 53,348 | 11,370 |
-| [2 Folsom Street](world/849V/QJ/R5/buildings/w93817368/description.md) | [`w93817368`](world/849V/QJ/R5/buildings/w93817368/building.json) | 24,876 | 464 |
-| [Millennium Tower](world/849V/QJ/R3/buildings/w72963089/description.md) | [`w72963089`](world/849V/QJ/R3/buildings/w72963089/building.json) | 27,016 | 228 |
-| [The Infinity II](world/849V/QJ/Q5/buildings/w421816061/description.md) | [`w421816061`](world/849V/QJ/Q5/buildings/w421816061/building.json) | 68,700 | 1,868 |
-| [Matson Building](world/849V/QJ/buildings/w1279504249/description.md) | [`w1279504249`](world/849V/QJ/buildings/w1279504249/building.json) | 145,880 | 25,316 |
+| [Schmidt Lithograph Building](world/14/5243/11631/buildings/r3493147/description.md) | [`r3493147`](world/14/5243/11631/buildings/r3493147/building.json) | 111,280 | 24,820 |
+| [181 Fremont](world/16/20973/46526/buildings/w445566153/description.md) | [`w445566153`](world/16/20973/46526/buildings/w445566153/building.json) | 24,800 | 1,676 |
+| [MIRA](world/15/10487/23263/buildings/w939499092/description.md) | [`w939499092`](world/15/10487/23263/buildings/w939499092/building.json) | 73,460 | 8,090 |
+| [Hills Brothers Building](world/16/20975/46526/buildings/r2280956/description.md) | [`r2280956`](world/16/20975/46526/buildings/r2280956/building.json) | 148,996 | 19,122 |
+| [One Maritime Plaza](world/13/2621/5816/buildings/w1177704958/description.md) | [`w1177704958`](world/13/2621/5816/buildings/w1177704958/building.json) | 55,876 | 452 |
+| [Four Embarcadero Center](world/15/10486/23264/buildings/w616812910/description.md) | [`w616812910`](world/15/10486/23264/buildings/w616812910/building.json) | 49,056 | 734 |
+| [Shell Building](world/16/20971/46527/buildings/w260282390/description.md) | [`w260282390`](world/16/20971/46527/buildings/w260282390/building.json) | 144,836 | 10,008 |
+| [Southern Pacific Building](world/16/20973/46528/buildings/w132238425/description.md) | [`w132238425`](world/16/20973/46528/buildings/w132238425/building.json) | 226,888 | 24,500 |
+| [Pier 1](world/14/5243/11632/buildings/w25489482/description.md) | [`w25489482`](world/14/5243/11632/buildings/w25489482/building.json) | 23,364 | 260 |
+| [Park Tower at Transbay](world/15/10486/23263/buildings/w611390934/description.md) | [`w611390934`](world/15/10486/23263/buildings/w611390934/building.json) | 23,736 | 216 |
+| [Rincon Annex](world/9/163/363/buildings/w44106213/description.md) | [`w44106213`](world/9/163/363/buildings/w44106213/building.json) | 53,348 | 11,370 |
+| [2 Folsom Street](world/15/10487/23263/buildings/w93817368/description.md) | [`w93817368`](world/15/10487/23263/buildings/w93817368/building.json) | 24,876 | 464 |
+| [Millennium Tower](world/15/10486/23263/buildings/w72963089/description.md) | [`w72963089`](world/15/10486/23263/buildings/w72963089/building.json) | 27,016 | 228 |
+| [The Infinity II](world/15/10487/23263/buildings/w421816061/description.md) | [`w421816061`](world/15/10487/23263/buildings/w421816061/building.json) | 68,700 | 1,868 |
+| [Matson Building](world/16/20972/46527/buildings/w1279504249/description.md) | [`w1279504249`](world/16/20972/46527/buildings/w1279504249/building.json) | 145,880 | 25,316 |
 
 One Maritime Plaza shares the Golden Gateway Garage footprint. The model
 uses the garage key and includes the tower at its mapped offset. This keeps
@@ -95,7 +95,7 @@ from the harness with the recorded snapshot, run
 The bridge corridor originally had 55 sea cells. Four other candidates away
 from the centre lines remain undecided and are omitted. The bridge
 uses the existing island tunnel and two new east-span profiles.
-See [bridge evidence](world/849V/structures/bay-bridge-decks/notes.md)
+See [bridge evidence](world/6/20/45/structures/bay-bridge-decks/notes.md)
 for the measured and estimated portions.
 
 ## Original build history
@@ -159,7 +159,7 @@ repository held at f3aba8b (history: both deleted on 2026-12-12, the owner;
 - `world/`: `frame.json` naming `world` and the origin; the island's piece
   `yb-east-portal` and its decision `tunnel_mouth.w50691047.end` were
   copied unchanged (same origin), and deleted in bridge step S5 (the owner,
-  2026-12-09: the tunnel's structure file `849V/RJ/structures/yb-tunnel`
+  2026-12-09: the tunnel's structure file `12/1311/2908/structures/yb-tunnel`
   draws the portals; PHP-297); the Ferry Building's building file
   `w558731934`, copied (its fit holds at the new origin: the largest edge
   difference 8.6 mm against the 50 mm tolerance), then made by its

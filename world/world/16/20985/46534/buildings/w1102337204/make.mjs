@@ -1,5 +1,5 @@
 // Reproduce from the harness checkout with node path/to/make.mjs
-import {fitted} from '../../../buildings/w34313544/midrise-geometry.mjs'
+import {fitted} from '../../../../../14/5245/11634/buildings/w34313544/midrise-geometry.mjs'
 const {P,raw,block,rect,trim,vent,door,grey,white,tin,steel,stone,wrap,quad,tri,plate,storeSolid,finish}=fitted({"map_id":"w1102337204","snapshot":"unknown","outline":[[772.263,-1476.286],[772.466,-1481.037],[775.767,-1480.904],[775.565,-1476.142]],"base":{"elevation_m":4.405,"ev":"measured: the lowest survey ground along the outline (the build's groundProfile)"},"height":{"m":6,"ev":"guess: the build's default height (no height in the map)"},"members":[],"stands_on":"ground"},'Storage tank w1102337204',import.meta.filename)
 const H=3.14,rounded=false
 const note='inferred: shape from transverse survey profile. Pale finish, stiffeners, cap and concrete support estimated within mapped outline.'

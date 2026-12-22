@@ -36,9 +36,9 @@ const [upper, lower] = [lineOf(UPPER), lineOf(LOWER)];
 // The lower level's profile: straight between its neighbours' profiled ends at the two portals (w52721870's last
 // station, the west portal; w52527662's first, the east portal), each the upper road over it less 6.32 m (HAER CA-32
 // sheet 20). Read from their files, so the three meet to the millimetre.
-const profileOf = (square, key) => JSON.parse(readFileSync(join(HERE, "../../..", square, "decks", key, "profile.json"), "utf8"));
-const west = profileOf("RJ/5M", "w52721870").stations.at(-1);
-const east = profileOf("RJ", "w52527662").stations[0];
+const profileOf = (square, key) => JSON.parse(readFileSync(join(HERE, "../../../../..", square, "decks", key, "profile.json"), "utf8"));
+const west = profileOf("16/20983/46533", "w52721870").stations.at(-1);
+const east = profileOf("16/20984/46534", "w52527662").stations[0];
 if (Math.abs(west[0] - length(lineOf("w52721870"))) > 0.01 || east[0] !== 0) throw new Error("the neighbours' profiles do not end at the tunnel's portals");
 const L = length(lower);
 const stations = [];
@@ -46,7 +46,7 @@ for (let s = 0; s < L - 1; s += 2) stations.push(s);
 stations.push(round(L));
 const profile = {
   format: "world-harness/deck-profile", version: 1, way: LOWER, line_digest: lineDigest(lower),
-  sources: [`Bridge step S5, 2026-12-10: written by world/849V/RJ/structures/yb-tunnel/make.mjs, straight between the lower road's heights at the tunnel's two portals in its neighbours' profiles (w52721870 at its end, ${west[1]}; w52527662 at its start, ${east[1]}), each the upper road over it less 6.32 m (HAER CA-32 sheet 20, scaled). Nothing of the lower road in the tunnel is read: the survey sees the hill.`],
+  sources: [`Bridge step S5, 2026-12-10: written by world/12/1311/2908/structures/yb-tunnel/make.mjs, straight between the lower road's heights at the tunnel's two portals in its neighbours' profiles (w52721870 at its end, ${west[1]}; w52527662 at its start, ${east[1]}), each the upper road over it less 6.32 m (HAER CA-32 sheet 20, scaled). Nothing of the lower road in the tunnel is read: the survey sees the hill.`],
   stations: stations.map((s) => {
     const z = round(west[1] + ((east[1] - west[1]) * s) / L, 2);
     if (s === 0) return [0, z, "seen", `the tunnel's west portal: w52721870's last station (${west[3].slice(0, 60)}...)`];

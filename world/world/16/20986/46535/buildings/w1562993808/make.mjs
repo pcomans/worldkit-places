@@ -1,5 +1,5 @@
 // Reproduce from the harness checkout with node path/to/make.mjs
-import {fitted} from '../../../buildings/w34313544/midrise-geometry.mjs'
+import {fitted} from '../../../../../14/5245/11634/buildings/w34313544/midrise-geometry.mjs'
 const {P,block,rect,trim,vent,door,grey,white,tin,steel,stone,finish}=fitted({"map_id":"w1562993808","snapshot":"unknown","outline":[[1001.605,-1121.064],[1003.418,-1124.316],[1007.16,-1122.252],[1005.346,-1118.988]],"base":{"elevation_m":3.936,"ev":"measured: the lowest survey ground along the outline (the build's groundProfile)"},"height":{"m":6,"ev":"guess: the build's default height (no height in the map)"},"members":[],"stands_on":"ground"},'Waterfront equipment enclosure',import.meta.filename)
 const H=3.1,entry=3,paired=false,publicUse=false
 block('shell',P,H,publicUse?stone:white,white,(s,i,w)=>{

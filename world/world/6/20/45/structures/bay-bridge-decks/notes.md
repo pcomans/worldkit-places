@@ -135,7 +135,7 @@ Skyway supports are an architectural fit to the drawing's typical
 to the authored structure. The general freeway pass still requires
 mapped supports.
 
-The two profiles under `849V/decks` preserve exposed 2023 LiDAR returns.
+The two profiles under `6/20/45/decks` preserve exposed 2023 LiDAR returns.
 The first 166 m on the eastbound side run beneath or next to another
 level. The hidden start is estimated. Eastern grades beyond the flight
 coverage interpolate drawing-based controls to the Alameda ground

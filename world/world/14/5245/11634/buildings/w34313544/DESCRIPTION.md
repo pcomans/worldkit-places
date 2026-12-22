@@ -8,4 +8,4 @@ The gym, west annex, north drum and east strip partition all 19 corners of the j
 
 ## Reproduction
 
-From the world-harness root run `node path/to/make.mjs > /tmp/w34313544.json` and compare with `building.json`. The generator carries fitted dimensions and imports the common midrise-geometry.mjs from the Fourth Street gym folder at 849V/RJ/buildings/w34313544. Keep the relative paths intact.
+From the world-harness root run `node path/to/make.mjs > "$WK_SCRATCH/w34313544.json"` and compare with `building.json`. The generator carries fitted dimensions and imports the common midrise-geometry.mjs from the Fourth Street gym folder at 14/5245/11634/buildings/w34313544. Keep the relative paths intact.

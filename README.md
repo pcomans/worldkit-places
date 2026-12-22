@@ -1,24 +1,21 @@
 # worldkit-places
 
-The places built with the [WorldKit](https://github.com/pcomans/worldkit-harness)
-harness. The harness holds the code and names no real place; this repository
-holds the places. Each place is one small folder at the top level, named by
-its id.
+This repository holds the authored world for the [WorldKit](https://github.com/pcomans/worldkit-harness)
+harness. See the [world inventory](world/README.md) for coverage and landmarks.
 
-## What goes in a place's folder
+## Repository layout
 
-- `place.json`, the recipe: the place's outline, origin, spawn, settings,
-  and where its data files are, as paths relative to the folder (the
-  harness's `docs/PLACE.md`).
-- What a person writes by hand: the world tree (`world/`, the decisions on
-  unsolved spots and the hand-made pieces, `docs/WORLD.md` in the harness),
-  notes, camera views for checks, the survey description the roof-height
-  and deck steps take.
-- Small records worth keeping: the fetch's `sources.json`, `ATTRIBUTION.md`
-  and `catalog.json` once a real fetch writes them (`docs/FETCH.md`), notes
-  on where the downloaded data came from, and the world tree's generated
-  lists of open spots and photos needed, which the build rewrites and which
-  are meant to be kept in Git with the tree.
+- `world/place.json` defines the build region, survey and relative data paths.
+- `world/world/<level>/<x>/<y>/` holds authored records on the global
+  halving grid. One owner contains the full feature. Neighbouring selections
+  read that same record. Each record retains its source coordinate frame.
+- `world/world/selections/world/` holds the selection frame and its generated
+  review lists. The harness describes ownership in
+  [WORLD.md](https://github.com/pcomans/worldkit-harness/blob/main/docs/WORLD.md).
+- `world/downloads.lock.json` pins survey and map files to the source record.
+  `world/ATTRIBUTION.md` records attribution.
+- `assets.lock.json` pins the [asset repository](https://github.com/pcomans/worldkit-assets)
+  by commit and checksums for the tree models and textures.
 
 ## What stays out
 
@@ -41,24 +38,19 @@ region's world tree path after `--` as a path filter.
 
 ## Building a place
 
-From a checkout of the harness, after its setup (Node, `osmium-tool`,
-`npm ci`; see its README), give it the place's recipe:
+Run these commands from the configured harness checkout. Set the two
+variables to the respective checkout roots. Check out the asset revision
+from `assets.lock.json` and materialize its Git LFS files first.
 
 ```sh
-node pipeline/build.mjs <places checkout>/<place>/place.json [output-dir]
+export WK_WORLD_ROOT=/path/to/worldkit-places
+export WK_ASSETS=/path/to/worldkit-assets
+node pipeline/build-slice.mjs "$WK_WORLD_ROOT/world/place.json" "$WK_SCRATCH/world-build" --grade
 ```
 
-That builds the chunk records (default output `build/<id>` in the harness
-checkout it is run from). The tiled build the game streams, which also reads the place's
-world tree and writes its lists back into it, is
-
-```sh
-node pipeline/build-slice.mjs <places checkout>/<place>/place.json <output-dir> --grade
-```
-
-Put the output folder outside this repository. The recipe's `osm`,
-`terrain` and `world` paths are read relative to `place.json`, so the data
-must be in the place's `data/` folder first.
+The builder verifies the selected downloads, stages the pinned assets and
+writes the tiles outside this repository. See
+[storage and cache setup](https://github.com/pcomans/worldkit-harness/blob/main/docs/WORLD_STORAGE.md).
 
 ## Getting the downloaded data again
 
@@ -69,8 +61,8 @@ and writes `sources.json`, `ATTRIBUTION.md` and `catalog.json` beside the
 recipe:
 
 ```sh
-node tools/fetch_place.mjs <places checkout>/<place>/place.json --geofabrik <region> --dry-run
-node tools/fetch_place.mjs <places checkout>/<place>/place.json --geofabrik <region> \
+node tools/fetch_place.mjs "$WK_WORLD_ROOT/world/place.json" --geofabrik <region> --dry-run
+node tools/fetch_place.mjs "$WK_WORLD_ROOT/world/place.json" --geofabrik <region> \
   --download --max-bytes <limit> [--ept <URL of the survey's ept.json>] [--cache <folder>]
 ```
 

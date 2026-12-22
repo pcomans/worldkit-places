@@ -1,5 +1,5 @@
 // From the harness checkout run node path/to/make.mjs > candidate.json
-import {fitted} from '../../../../RJ/buildings/w34313544/midrise-geometry.mjs'
+import {fitted} from '../../../../../14/5245/11634/buildings/w34313544/midrise-geometry.mjs'
 const {P,plate,wall,rect,flat,trim,grey,stone,steel,storeSolid,finish,tri,quad,mix,cream,reveal,tin,green}=fitted({"map_id":"w1311547496","snapshot":"unknown","outline":[[-2025.519,-4726.521],[-2021.874,-4730.25],[-2016.882,-4725.156],[-2020.589,-4721.393],[-2024.929,-4725.611]],"base":{"elevation_m":10.228,"ev":"measured: the lowest survey ground along the outline (the build's groundProfile)"},"height":{"m":3.652,"ev":"measured: trusted survey replacing default, including terrain lift"},"members":[],"stands_on":"ground"},'Varney Place workshop',import.meta.filename)
 const front=1,top=3.652,rise=0.65,eave=top-rise,red='metal_sheet.9',tan='metal_sheet.6'
 const boarded=false,mat=boarded?red:cream

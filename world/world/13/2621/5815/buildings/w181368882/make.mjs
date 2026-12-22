@@ -1,5 +1,5 @@
 // From the harness checkout run node path/to/make.mjs > candidate.json
-import {fitted} from '../../../../RJ/buildings/w34313544/midrise-geometry.mjs'
+import {fitted} from '../../../../../14/5245/11634/buildings/w34313544/midrise-geometry.mjs'
 const {block,P,H,steel,stone,white,blue,grey,dark,pane,vent,trim,rect,finish}=fitted({"map_id":"w181368882","snapshot":"unknown","outline":[[-2456.882,-4000.481],[-2441.704,-4015.987],[-2436.774,-4011.081],[-2451.512,-3995.076]],"base":{"elevation_m":6.987,"ev":"measured: the lowest survey ground along the outline (the build's groundProfile)"},"height":{"m":5,"ev":"measured: the map's height tag"},"members":[],"stands_on":"ground"},'Street frontage',import.meta.filename)
 block('frontage',P,H,stone,'smooth_panel.3',(s,i,w)=>{
  if(i===2||i===1){

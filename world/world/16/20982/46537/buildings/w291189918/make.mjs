@@ -1,6 +1,6 @@
 // From the harness checkout run node /path/to/make.mjs > new-building.json
 // The outline below is the joined ring for the November 2026 map.
-import {fitted} from '../../buildings/w34313544/midrise-geometry.mjs'
+import {fitted} from '../../../../../14/5245/11634/buildings/w34313544/midrise-geometry.mjs'
 const now={"map_id": "w291189918", "snapshot": "unknown", "outline": [[33.685, -475.972], [45.782, -498.67], [48.494, -497.238], [62.07, -522.7], [76.016, -515.33], [83.182, -528.794], [96.943, -521.523], [92.26, -512.733], [91.529, -513.121], [78.393, -488.481], [81.668, -486.749], [75.945, -476.016], [72.124, -478.036], [71.209, -476.327], [57.368, -483.642], [48.969, -467.892]], "stands_on": "ground", "height": {"m": 4.448, "ev": "measured: trusted survey replacing default, including terrain lift"}, "base": {"elevation_m": 3.292, "ev": "measured: the lowest survey ground along the outline (the build's groundProfile)"}, "members": []}
 const {P, plate, rect, flat, wrap, storeSolid, trim, pane, door, block, H, steel, cream, stone, dark, white, finish}=fitted(now,"Oasis",import.meta.filename)
 block('hall',P,H,cream,'painted_smooth.4',(s,i,w)=>{
