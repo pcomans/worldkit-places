@@ -1,5 +1,5 @@
 {
-  "harness": "1bae8bcb7f85539b427c4638eb4c7d3b3f0058d7",
+  "harness": "c67c983d8c88749949ccb83ec12d8a427836ee72",
   "osm": {
     "downloaded_at": "2026-11-18T20:09:45.119Z",
     "extract_command": "osmium extract --polygon data/clip.geojson --strategy smart --set-bounds --overwrite --output data/world.osm.pbf <cache>/norcal-261117.osm.pbf",
@@ -14,28 +14,53 @@
   },
   "place_id": "world",
   "point_cloud": {
-    "area_bbox": [-122.401488688,37.778761778,-122.357376916,37.832993072],
+    "area_bbox": [
+      -122.401450035,
+      37.779732897,
+      -122.321249189,
+      37.833024477
+    ],
     "area_parts": {
-      "buildings": [-122.40034049742468,37.77982750323239,-122.35902050235781,37.83174719814667],
-      "decks": [-122.40014052712779,37.77984836327353,-122.35872138954505,37.820522897834095],
-      "terrain": [-122.401488688,37.778761778,-122.357376916,37.832993072]
+      "buildings": [
+        -122.40034049986232,
+        37.77982749704552,
+        -122.32848290518487,
+        37.83174719980707
+      ],
+      "decks": [
+        -122.40013952767994,
+        37.77984947945949,
+        -122.32752161241946,
+        37.822342362614556
+      ],
+      "terrain": [
+        -122.401450035,
+        37.779732897,
+        -122.321249189,
+        37.833024477
+      ]
     },
-    "bytes": 3181987598,
+    "bytes": 3219670992,
     "credit": "U.S. Geological Survey, 3D Elevation Program (3DEP): the survey's classified lidar points, from the Entwine Point Tiles copy on the USGS 3DEP public bucket (AWS Open Data). USGS data is in the public domain; please credit \"U.S. Geological Survey, 3D Elevation Program (3DEP)\" and the survey.",
     "datum": {
       "horizontal": "NAD83(2011)",
       "max_shift_m": 0,
-      "sources": 60,
+      "sources": 70,
       "vertical": "NAVD88"
     },
-    "ept_box": [-13625671.393,4548219.243,-13620760.893,4555860.125],
+    "ept_box": [
+      -13625667.09,
+      4548356.019,
+      -13616739.173,
+      4555864.551
+    ],
     "ept_url": "https://usgs-lidar-public.s3.amazonaws.com/CA_SanFrancisco_1_B23/ept.json",
-    "fetched_at": "2026-12-05T17:32:44.980Z",
+    "fetched_at": "2026-12-20T23:38:44.925Z",
     "folder": "data/point-cloud",
-    "hierarchy_files": 172,
-    "nodes": 17589,
-    "nodes_sha256": "7d0b83c21bd3115d36d083db4becda9c8da9ef911ed62c39fb141a060ab23a53",
-    "points": 677349486,
+    "hierarchy_files": 185,
+    "nodes": 17861,
+    "nodes_sha256": "cd188cefced65f8e30456ccccc53568472d76ca596613942d2a65a01188346bb",
+    "points": 686420832,
     "provider": "usgs-3dep-ept",
     "srs": {
       "horizontal": "3857",
@@ -45,19 +70,37 @@
   "terrain": {
     "area": {
       "beyond_chunks_m": {
-        "east": 17.5,
+        "east": 19,
         "north": 0,
-        "south": 0,
+        "south": 5.5,
         "west": 0
       },
       "chunks_alone": {
         "pieces": 30,
-        "size": [9776,12074]
+        "size": [
+          9735,
+          11819
+        ]
       },
       "parts": {
-        "buildings": [-2597.538,-4883.864,1035.788,895.81],
-        "cells": [-2567.598,-4864.662,1169.488,979.612],
-        "chunks": [-2688,-4992,1152,1024]
+        "buildings": [
+          -2600.814,
+          -4869.547,
+          1037.094,
+          893.184
+        ],
+        "cells": [
+          -2570.836,
+          -4850.4,
+          1170.963,
+          976.74
+        ],
+        "chunks": [
+          -2688,
+          -4864,
+          1152,
+          1024
+        ]
       }
     },
     "areas": {
@@ -71,227 +114,505 @@
           },
           "chunks_alone": {
             "pieces": 1,
-            "size": [2313,811]
+            "size": [
+              2313,
+              811
+            ]
           },
           "parts": {
-            "buildings": [3541.775,-360.939,3725.695,-264.785],
-            "cells": [3372.021,-410.675,4252.444,144.291],
-            "chunks": [3456,-384,4352,0]
+            "buildings": [
+              3541.775,
+              -360.939,
+              3725.695,
+              -264.785
+            ],
+            "cells": [
+              3372.021,
+              -410.675,
+              4252.444,
+              144.291
+            ],
+            "chunks": [
+              3456,
+              -384,
+              4352,
+              0
+            ]
           }
         },
-        "bbox": [-122.332619261,37.8199054,-122.321249189,37.825094909],
+        "bbox": [
+          -122.332619261,
+          37.8199054,
+          -122.321249189,
+          37.825094909
+        ],
         "bytes": 9701594,
-        "sha256": "c1a4133df5c6e46d9e3f1b73129ad74c4b7f3ad8de2beae7c9415aa9b9f45402",
         "pieces": [
           {
-            "bbox": [-122.332619261,37.819905399,-122.321249189,37.825094909],
+            "bbox": [
+              -122.332619261,
+              37.819905399,
+              -122.321249189,
+              37.825094909
+            ],
             "first_column": 0,
             "first_row": 0,
-            "size": [2524,1152]
+            "size": [
+              2524,
+              1152
+            ]
           }
         ],
         "pixel_deg": 0.0000045047827810764665,
         "provider": "usgs-3dep",
-        "requested_at": "2026-12-15T06:08:49.701Z",
+        "requested_at": "2026-12-20T23:33:35.948Z",
         "seams": null,
-        "size": [2524,1152],
+        "size": [
+          2524,
+          1152
+        ],
         "survey": {
           "acquisition_date": "2021-02-07",
           "name": "CA_AlamedaCounty_2021_B21"
         },
         "transformation": "ESRI:108190 (WGS_1984_(ITRF00)_To_NAD_1983): the 3DEP service's own, from its NAD83 rasters to the EPSG:4326 export",
         "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=-122.332619261,37.8199054,-122.321249189,37.825094909&bboxSR=4326&imageSR=4326&size=2524,1152&format=tiff&pixelType=F32&noData=-999999&noDataInterpretation=esriNoDataMatchAny&interpolation=RSP_BilinearInterpolation&compression=None&f=image",
-        "vertical_datum": "NAVD88"
+        "vertical_datum": "NAVD88",
+        "sha256": "c1a4133df5c6e46d9e3f1b73129ad74c4b7f3ad8de2beae7c9415aa9b9f45402"
       }
     },
-    "bbox": [-122.401488688,37.778761778,-122.357376916,37.832993072],
-    "bytes": 474321350,
-    "sha256": "57f81a4765511b5499bfbee5e6d8cc3c8a99992c9954d088dbbc2ba11978fb46",
+    "bbox": [
+      -122.401450035,
+      37.779732897,
+      -122.357379745,
+      37.833024477
+    ],
+    "bytes": 462937774,
     "pieces": [
       {
-        "bbox": [-122.401488688,37.829372861,-122.379430556,37.832993072],
+        "bbox": [
+          -122.401450035,
+          37.829465699,
+          -122.379412638,
+          37.833024477
+        ],
         "first_column": 0,
         "first_row": 0,
-        "size": [4911,806]
+        "size": [
+          4892,
+          790
+        ]
       },
       {
-        "bbox": [-122.379435048,37.829372861,-122.357376916,37.832993072],
-        "first_column": 4910,
+        "bbox": [
+          -122.379417142,
+          37.829465699,
+          -122.357379745,
+          37.833024477
+        ],
+        "first_column": 4891,
         "first_row": 0,
-        "size": [4911,806]
+        "size": [
+          4892,
+          790
+        ]
       },
       {
-        "bbox": [-122.401488688,37.825757142,-122.379430556,37.829377353],
+        "bbox": [
+          -122.401450035,
+          37.825911425,
+          -122.379412638,
+          37.829470203
+        ],
         "first_column": 0,
-        "first_row": 805,
-        "size": [4911,806]
+        "first_row": 789,
+        "size": [
+          4892,
+          790
+        ]
       },
       {
-        "bbox": [-122.379435048,37.825757142,-122.357376916,37.829377353],
-        "first_column": 4910,
-        "first_row": 805,
-        "size": [4911,806]
+        "bbox": [
+          -122.379417142,
+          37.825911425,
+          -122.357379745,
+          37.829470203
+        ],
+        "first_column": 4891,
+        "first_row": 789,
+        "size": [
+          4892,
+          790
+        ]
       },
       {
-        "bbox": [-122.401488688,37.822141423,-122.379430556,37.825761634],
+        "bbox": [
+          -122.401450035,
+          37.822357151,
+          -122.379412638,
+          37.82591593
+        ],
         "first_column": 0,
-        "first_row": 1610,
-        "size": [4911,806]
+        "first_row": 1578,
+        "size": [
+          4892,
+          790
+        ]
       },
       {
-        "bbox": [-122.379435048,37.822141423,-122.357376916,37.825761634],
-        "first_column": 4910,
-        "first_row": 1610,
-        "size": [4911,806]
+        "bbox": [
+          -122.379417142,
+          37.822357151,
+          -122.357379745,
+          37.82591593
+        ],
+        "first_column": 4891,
+        "first_row": 1578,
+        "size": [
+          4892,
+          790
+        ]
       },
       {
-        "bbox": [-122.401488688,37.818525704,-122.379430556,37.822145915],
+        "bbox": [
+          -122.401450035,
+          37.818802878,
+          -122.379412638,
+          37.822361656
+        ],
         "first_column": 0,
-        "first_row": 2415,
-        "size": [4911,806]
+        "first_row": 2367,
+        "size": [
+          4892,
+          790
+        ]
       },
       {
-        "bbox": [-122.379435048,37.818525704,-122.357376916,37.822145915],
-        "first_column": 4910,
-        "first_row": 2415,
-        "size": [4911,806]
+        "bbox": [
+          -122.379417142,
+          37.818802878,
+          -122.357379745,
+          37.822361656
+        ],
+        "first_column": 4891,
+        "first_row": 2367,
+        "size": [
+          4892,
+          790
+        ]
       },
       {
-        "bbox": [-122.401488688,37.814909985,-122.379430556,37.818530196],
+        "bbox": [
+          -122.401450035,
+          37.815248604,
+          -122.379412638,
+          37.818807383
+        ],
         "first_column": 0,
-        "first_row": 3220,
-        "size": [4911,806]
+        "first_row": 3156,
+        "size": [
+          4892,
+          790
+        ]
       },
       {
-        "bbox": [-122.379435048,37.814909985,-122.357376916,37.818530196],
-        "first_column": 4910,
-        "first_row": 3220,
-        "size": [4911,806]
+        "bbox": [
+          -122.379417142,
+          37.815248604,
+          -122.357379745,
+          37.818807383
+        ],
+        "first_column": 4891,
+        "first_row": 3156,
+        "size": [
+          4892,
+          790
+        ]
       },
       {
-        "bbox": [-122.401488688,37.811294266,-122.379430556,37.814914477],
+        "bbox": [
+          -122.401450035,
+          37.811694331,
+          -122.379412638,
+          37.815253109
+        ],
         "first_column": 0,
-        "first_row": 4025,
-        "size": [4911,806]
+        "first_row": 3945,
+        "size": [
+          4892,
+          790
+        ]
       },
       {
-        "bbox": [-122.379435048,37.811294266,-122.357376916,37.814914477],
-        "first_column": 4910,
-        "first_row": 4025,
-        "size": [4911,806]
+        "bbox": [
+          -122.379417142,
+          37.811694331,
+          -122.357379745,
+          37.815253109
+        ],
+        "first_column": 4891,
+        "first_row": 3945,
+        "size": [
+          4892,
+          790
+        ]
       },
       {
-        "bbox": [-122.401488688,37.807678547,-122.379430556,37.811298758],
+        "bbox": [
+          -122.401450035,
+          37.808140057,
+          -122.379412638,
+          37.811698835
+        ],
         "first_column": 0,
-        "first_row": 4830,
-        "size": [4911,806]
+        "first_row": 4734,
+        "size": [
+          4892,
+          790
+        ]
       },
       {
-        "bbox": [-122.379435048,37.807678547,-122.357376916,37.811298758],
-        "first_column": 4910,
-        "first_row": 4830,
-        "size": [4911,806]
+        "bbox": [
+          -122.379417142,
+          37.808140057,
+          -122.357379745,
+          37.811698835
+        ],
+        "first_column": 4891,
+        "first_row": 4734,
+        "size": [
+          4892,
+          790
+        ]
       },
       {
-        "bbox": [-122.401488688,37.804062828,-122.379430556,37.807683039],
+        "bbox": [
+          -122.401450035,
+          37.804585783,
+          -122.379412638,
+          37.808144562
+        ],
         "first_column": 0,
-        "first_row": 5635,
-        "size": [4911,806]
+        "first_row": 5523,
+        "size": [
+          4892,
+          790
+        ]
       },
       {
-        "bbox": [-122.379435048,37.804062828,-122.357376916,37.807683039],
-        "first_column": 4910,
-        "first_row": 5635,
-        "size": [4911,806]
+        "bbox": [
+          -122.379417142,
+          37.804585783,
+          -122.357379745,
+          37.808144562
+        ],
+        "first_column": 4891,
+        "first_row": 5523,
+        "size": [
+          4892,
+          790
+        ]
       },
       {
-        "bbox": [-122.401488688,37.800447109,-122.379430556,37.80406732],
+        "bbox": [
+          -122.401450035,
+          37.80103151,
+          -122.379412638,
+          37.804590288
+        ],
         "first_column": 0,
-        "first_row": 6440,
-        "size": [4911,806]
+        "first_row": 6312,
+        "size": [
+          4892,
+          790
+        ]
       },
       {
-        "bbox": [-122.379435048,37.800447109,-122.357376916,37.80406732],
-        "first_column": 4910,
-        "first_row": 6440,
-        "size": [4911,806]
+        "bbox": [
+          -122.379417142,
+          37.80103151,
+          -122.357379745,
+          37.804590288
+        ],
+        "first_column": 4891,
+        "first_row": 6312,
+        "size": [
+          4892,
+          790
+        ]
       },
       {
-        "bbox": [-122.401488688,37.79683139,-122.379430556,37.800451601],
+        "bbox": [
+          -122.401450035,
+          37.797477236,
+          -122.379412638,
+          37.801036014
+        ],
         "first_column": 0,
-        "first_row": 7245,
-        "size": [4911,806]
+        "first_row": 7101,
+        "size": [
+          4892,
+          790
+        ]
       },
       {
-        "bbox": [-122.379435048,37.79683139,-122.357376916,37.800451601],
-        "first_column": 4910,
-        "first_row": 7245,
-        "size": [4911,806]
+        "bbox": [
+          -122.379417142,
+          37.797477236,
+          -122.357379745,
+          37.801036014
+        ],
+        "first_column": 4891,
+        "first_row": 7101,
+        "size": [
+          4892,
+          790
+        ]
       },
       {
-        "bbox": [-122.401488688,37.793215671,-122.379430556,37.796835882],
+        "bbox": [
+          -122.401450035,
+          37.793922962,
+          -122.379412638,
+          37.797481741
+        ],
         "first_column": 0,
-        "first_row": 8050,
-        "size": [4911,806]
+        "first_row": 7890,
+        "size": [
+          4892,
+          790
+        ]
       },
       {
-        "bbox": [-122.379435048,37.793215671,-122.357376916,37.796835882],
-        "first_column": 4910,
-        "first_row": 8050,
-        "size": [4911,806]
+        "bbox": [
+          -122.379417142,
+          37.793922962,
+          -122.357379745,
+          37.797481741
+        ],
+        "first_column": 4891,
+        "first_row": 7890,
+        "size": [
+          4892,
+          790
+        ]
       },
       {
-        "bbox": [-122.401488688,37.789599952,-122.379430556,37.793220163],
+        "bbox": [
+          -122.401450035,
+          37.790368689,
+          -122.379412638,
+          37.793927467
+        ],
         "first_column": 0,
-        "first_row": 8855,
-        "size": [4911,806]
+        "first_row": 8679,
+        "size": [
+          4892,
+          790
+        ]
       },
       {
-        "bbox": [-122.379435048,37.789599952,-122.357376916,37.793220163],
-        "first_column": 4910,
-        "first_row": 8855,
-        "size": [4911,806]
+        "bbox": [
+          -122.379417142,
+          37.790368689,
+          -122.357379745,
+          37.793927467
+        ],
+        "first_column": 4891,
+        "first_row": 8679,
+        "size": [
+          4892,
+          790
+        ]
       },
       {
-        "bbox": [-122.401488688,37.785984233,-122.379430556,37.789604444],
+        "bbox": [
+          -122.401450035,
+          37.786814415,
+          -122.379412638,
+          37.790373194
+        ],
         "first_column": 0,
-        "first_row": 9660,
-        "size": [4911,806]
+        "first_row": 9468,
+        "size": [
+          4892,
+          790
+        ]
       },
       {
-        "bbox": [-122.379435048,37.785984233,-122.357376916,37.789604444],
-        "first_column": 4910,
-        "first_row": 9660,
-        "size": [4911,806]
+        "bbox": [
+          -122.379417142,
+          37.786814415,
+          -122.357379745,
+          37.790373194
+        ],
+        "first_column": 4891,
+        "first_row": 9468,
+        "size": [
+          4892,
+          790
+        ]
       },
       {
-        "bbox": [-122.401488688,37.782368514,-122.379430556,37.785988725],
+        "bbox": [
+          -122.401450035,
+          37.783260142,
+          -122.379412638,
+          37.78681892
+        ],
         "first_column": 0,
-        "first_row": 10465,
-        "size": [4911,806]
+        "first_row": 10257,
+        "size": [
+          4892,
+          790
+        ]
       },
       {
-        "bbox": [-122.379435048,37.782368514,-122.357376916,37.785988725],
-        "first_column": 4910,
-        "first_row": 10465,
-        "size": [4911,806]
+        "bbox": [
+          -122.379417142,
+          37.783260142,
+          -122.357379745,
+          37.78681892
+        ],
+        "first_column": 4891,
+        "first_row": 10257,
+        "size": [
+          4892,
+          790
+        ]
       },
       {
-        "bbox": [-122.401488688,37.778761778,-122.379430556,37.782373006],
+        "bbox": [
+          -122.401450035,
+          37.779732897,
+          -122.379412638,
+          37.783264646
+        ],
         "first_column": 0,
-        "first_row": 11270,
-        "size": [4911,804]
+        "first_row": 11046,
+        "size": [
+          4892,
+          784
+        ]
       },
       {
-        "bbox": [-122.379435048,37.778761778,-122.357376916,37.782373006],
-        "first_column": 4910,
-        "first_row": 11270,
-        "size": [4911,804]
+        "bbox": [
+          -122.379417142,
+          37.779732897,
+          -122.357379745,
+          37.783264646
+        ],
+        "first_column": 4891,
+        "first_row": 11046,
+        "size": [
+          4892,
+          784
+        ]
       }
     ],
-    "pixel_deg": 0.000004491576420597607,
+    "pixel_deg": 0.0000045047827810764665,
     "provider": "usgs-3dep",
-    "requested_at": "2026-12-05T17:20:03.775Z",
+    "requested_at": "2026-12-20T23:33:17.924Z",
     "seams": [
       {
         "compared": 0,
@@ -306,20 +627,20 @@
         "piece": 2
       },
       {
-        "compared": 3727,
+        "compared": 3671,
         "max_difference_m": 0,
         "missing_mismatch": 0,
         "piece": 3
       },
       {
-        "compared": 85,
+        "compared": 111,
         "max_difference_m": 0,
         "missing_mismatch": 0,
         "piece": 4
       },
       {
-        "compared": 3634,
-        "max_difference_m": 0,
+        "compared": 3639,
+        "max_difference_m": 0.0001,
         "missing_mismatch": 0,
         "piece": 5
       },
@@ -330,8 +651,8 @@
         "piece": 6
       },
       {
-        "compared": 3483,
-        "max_difference_m": 0,
+        "compared": 3531,
+        "max_difference_m": 0.0001,
         "missing_mismatch": 0,
         "piece": 7
       },
@@ -342,7 +663,7 @@
         "piece": 8
       },
       {
-        "compared": 2603,
+        "compared": 2822,
         "max_difference_m": 0.0001,
         "missing_mismatch": 0,
         "piece": 9
@@ -354,8 +675,8 @@
         "piece": 10
       },
       {
-        "compared": 2252,
-        "max_difference_m": 0,
+        "compared": 1775,
+        "max_difference_m": 0.0001,
         "missing_mismatch": 0,
         "piece": 11
       },
@@ -366,26 +687,26 @@
         "piece": 12
       },
       {
-        "compared": 3278,
+        "compared": 3125,
         "max_difference_m": 0.0001,
         "missing_mismatch": 0,
         "piece": 13
       },
       {
-        "compared": 872,
+        "compared": 721,
         "max_difference_m": 0,
         "missing_mismatch": 0,
         "piece": 14
       },
       {
-        "compared": 2180,
-        "max_difference_m": 0.0002,
+        "compared": 2527,
+        "max_difference_m": 0.0004,
         "missing_mismatch": 0,
         "piece": 15
       },
       {
-        "compared": 1622,
-        "max_difference_m": 0.0001,
+        "compared": 1501,
+        "max_difference_m": 0.0006,
         "missing_mismatch": 0,
         "piece": 16
       },
@@ -396,31 +717,31 @@
         "piece": 17
       },
       {
-        "compared": 2351,
-        "max_difference_m": 0.0001,
+        "compared": 2219,
+        "max_difference_m": 0.0002,
         "missing_mismatch": 0,
         "piece": 18
       },
       {
-        "compared": 1025,
+        "compared": 884,
         "max_difference_m": 0,
         "missing_mismatch": 0,
         "piece": 19
       },
       {
-        "compared": 3409,
-        "max_difference_m": 0.0001,
+        "compared": 3110,
+        "max_difference_m": 0.0002,
         "missing_mismatch": 0,
         "piece": 20
       },
       {
-        "compared": 764,
+        "compared": 1049,
         "max_difference_m": 0,
         "missing_mismatch": 0,
         "piece": 21
       },
       {
-        "compared": 4442,
+        "compared": 4369,
         "max_difference_m": 0.0001,
         "missing_mismatch": 0,
         "piece": 22
@@ -432,7 +753,7 @@
         "piece": 23
       },
       {
-        "compared": 4046,
+        "compared": 3989,
         "max_difference_m": 0.0001,
         "missing_mismatch": 0,
         "piece": 24
@@ -444,8 +765,8 @@
         "piece": 25
       },
       {
-        "compared": 4216,
-        "max_difference_m": 0,
+        "compared": 4157,
+        "max_difference_m": 0.0003,
         "missing_mismatch": 0,
         "piece": 26
       },
@@ -456,8 +777,8 @@
         "piece": 27
       },
       {
-        "compared": 4387,
-        "max_difference_m": 0.0002,
+        "compared": 4324,
+        "max_difference_m": 0.0001,
         "missing_mismatch": 0,
         "piece": 28
       },
@@ -468,13 +789,17 @@
         "piece": 29
       }
     ],
-    "size": [9821,12074],
+    "size": [
+      9783,
+      11830
+    ],
     "survey": {
       "acquisition_date": "2023-04-20",
       "name": "CA_SanFrancisco_B23"
     },
     "transformation": "ESRI:108190 (WGS_1984_(ITRF00)_To_NAD_1983): the 3DEP service's own, from its NAD83 rasters to the EPSG:4326 export",
-    "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=-122.401488688,37.778761778,-122.357376916,37.832993072&bboxSR=4326&imageSR=4326&size=9821,12074&format=tiff&pixelType=F32&noData=-999999&noDataInterpretation=esriNoDataMatchAny&interpolation=RSP_BilinearInterpolation&compression=None&f=image",
-    "vertical_datum": "NAVD88"
+    "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=-122.401450035,37.779732897,-122.357379745,37.833024477&bboxSR=4326&imageSR=4326&size=9783,11830&format=tiff&pixelType=F32&noData=-999999&noDataInterpretation=esriNoDataMatchAny&interpolation=RSP_BilinearInterpolation&compression=None&f=image",
+    "vertical_datum": "NAVD88",
+    "sha256": "4b7e66d90c2b236f72efc8fbca09b03f6cd47d3cb3493ff8be4d7f8c9f2d67e2"
   }
 }
