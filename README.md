@@ -1,7 +1,42 @@
-# worldkit-places
+# WorldKit places
 
-This repository holds the authored world for the [WorldKit](https://github.com/pcomans/worldkit-harness)
-harness. See the [world inventory](world/README.md) for coverage and landmarks.
+The open data behind the WorldKit world, starting with the San Francisco Bay
+Area. It says which buildings, trees, bridges and corrections belong where,
+and how we know.
+
+**[See pictures of the world](https://worldkit.build)** ·
+[Browse the landmarks](world/README.md#downtown-landmarks) ·
+[Suggest a fix](https://github.com/pcomans/worldkit-places/issues)
+
+This repository holds data, not a game you can open. To build a world from
+it, or to start with your own town, use
+[worldkit-harness](https://github.com/pcomans/worldkit-harness).
+
+## One building, up close
+
+The [Hills Brothers Building](world/world/16/20975/46526/buildings/r2280956/description.md)
+shows how a landmark is recorded:
+
+- **Measured:** its outline comes from OpenStreetMap, and its roof heights
+  come from a 2023 lidar survey.
+- **Seen:** the window rhythm, brickwork and proportions follow dated street
+  views. No images are stored here.
+- **Guessed:** hidden sides, small hardware and ornament are inferred, and
+  the notes say so.
+
+Ordinary buildings have a shorter record, `look.json`, that picks materials
+and windows from a shared catalogue. Many of their details are estimates.
+
+## Help improve it
+
+- **Something looks wrong?** [Open an issue](https://github.com/pcomans/worldkit-places/issues)
+  with the building or street, what's wrong and how you know.
+- **Want to add your town?** Follow
+  [Model your hometown](https://github.com/pcomans/worldkit-harness/blob/main/docs/HOMETOWN.md)
+  first. When you have something you can walk through, open an issue here and
+  we'll work out how to add it.
+
+Please share only data and pictures you have the right to share.
 
 ## Repository layout
 
