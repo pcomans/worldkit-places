@@ -74,8 +74,9 @@ region's world tree path after `--` as a path filter.
 ## Building a place
 
 Run these commands from the configured harness checkout. Set the two
-variables to the respective checkout roots. Check out the asset revision
-from `assets.lock.json` and materialize its Git LFS files first.
+variables to the respective checkout roots. The build reads the asset
+revision from `assets.lock.json` out of the asset repository's history, so
+it does not matter which commit is checked out there.
 
 ```sh
 export WK_WORLD_ROOT=/path/to/worldkit-places
