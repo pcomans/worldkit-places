@@ -4,7 +4,7 @@ could not run, a break not caught, all FAIL).
 
   uv run --no-project --with numpy python check.py <places world folder> <extract folder> [--break=<name>]
 
-The profiles: <world>/world/<square>/decks/<way>/profile.json for every way in ROUTE (missing = FAIL).
+The profiles: <world>/world/<level>/<x>/<y>/decks/<way>/profile.json for every way in ROUTE (missing = FAIL).
 Checks, per way:
   form      the harness's form (format, version, fields), the way's key, its line digest and its stations exactly the
             way's own (decks.mjs stationsOf, from extract.mjs's ways.json), each with evidence and a basis in words;
@@ -28,8 +28,8 @@ Checks, per way:
             reaches 7.79-7.89 m along whole stretches (s476-538, s1522-1606, s1652-1714, s2734-2818: the road's
             edges read there, not a profile's choice), so the band became the reader's own (7.75-8.25), and the median
             over all stations (7.990 m) failed 0.06 by 0.002, so its bar became 0.10 (and its reason was given wrongly:
-            the band's half width 0.25 less half the 0.2 m crossfall is 0.15, not 0.10). The S4 review (2026-12-10,
-            scratch/review-bridge-s4/checkbreaks/check-rev.py) tightened both back: the band's top to 8.20 (the
+            the band's half width 0.25 less half the 0.2 m crossfall is 0.15, not 0.10). The S4 review (2026-12-10)
+            tightened both back: the band's top to 8.20 (the
             measured deepest is 8.13; at 8.25 its break "every guessed span station 0.1 m lower" passed) and the
             median to 0.06 over the measured stations only (the guessed ones are filled between them, no evidence);
   grade     the steepest grade over 10 m at most 5 % (a freeway's, DECKS.md road limits);
@@ -81,9 +81,15 @@ for w in ROUTE + AFTER_TUNNEL + RAMPS:
         fail(w, f"{len(found)} profile files (want exactly 1)")
         continue
     sq = ways[w]["square"]
-    want = os.path.join(WORLD, "world", sq[:4], *[sq[i:i + 2] for i in range(4, len(sq), 2)], "decks", w, "profile.json")
+    want = os.path.join(WORLD, "world", *sq.split("/"), "decks", w, "profile.json")
     if os.path.normpath(found[0]) != os.path.normpath(want):
         fail(w, f"in {found[0]}, its square's folder is {want}")
+    beside = {"frame.json": meta["frame"], "coverage.json": ways[w]["cells"] if len(ways[w]["cells"]) > 1 else None}
+    for name, want in beside.items():
+        path = os.path.join(os.path.dirname(found[0]), name)
+        have = json.load(open(path)) if os.path.exists(path) else None
+        if have != want:
+            fail(w, f"{path} is {'missing' if have is None else 'not the one its line gives'}")
     prof[w] = json.load(open(found[0]))
 
 # --- breaks, applied in memory ------------------------------------------------------------------------------------

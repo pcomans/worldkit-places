@@ -4,7 +4,7 @@
 //   node make.mjs <harness checkout> <place.json>
 //
 // Reads the place's map with the harness's own reader (the lines and their digests are the build's) and the
-// lower level's two neighbours' hand profiles (world/lower-deck, bridge step S4). Writes structure.json beside
+// lower level's two neighbours' hand profiles (world/generators/bay-bridge-lower-deck, bridge step S4). Writes structure.json beside
 // it (made_by: this script's SHA-256) and ../../decks/w50691047/profile.json. See notes.md.
 import { createHash } from "node:crypto";
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";

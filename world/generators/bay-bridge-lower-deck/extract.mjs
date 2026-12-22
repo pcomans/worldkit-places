@@ -5,7 +5,7 @@
 //   node extract.mjs <harness checkout> <place.json> <out folder> [--ways-only]
 // Writes <out>/pts.f32 (x, y, z, class per point, float32, plan metres; withheld and noise left out as the derive step
 // does) and <out>/ways.json ({ key: { line [[x, y]...], digest (decks.mjs lineDigest), length_m, stations [s...]
-// (decks.mjs stationsOf), tags, in_place [bool per station] } }), and prints what it read.
+// (decks.mjs stationsOf), tags, in_place [bool per station], cells [level/x/y...], square } }, frame), and prints what it read.
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 
@@ -21,10 +21,11 @@ const { readAsDrawn } = await lib("passages.mjs");
 const { placeLand } = await lib("piers.mjs");
 const { lineDigest, stationsOf } = await lib("decks.mjs");
 const { pointInMultiPolygon } = await lib("geometry.mjs");
-const { squareOfPoints } = await lib("world-tree.mjs");
+const { cellsTouched, FRAME_FORMAT } = await lib("world-tree.mjs");
+const { commonSquare } = await lib("quad-grid.mjs");
 const { NOISE_CLASSES } = await lib("roof-heights.mjs");
 
-// The eastbound lower route, on-ramp to the covered stretch (PLAN.md section 2), and the ways over it (their tops).
+// The eastbound lower route, on-ramp to the covered stretch, and the ways over it (their tops).
 // w1212176124 (2026-12-11, tunnel round 3): the lower road straight on from w52527662's end to the east viaduct
 // (w237731428), hidden under the upper deck (w497579295, w929579737): the build does not draw it without a profile.
 export const LOWER = ["w468201421", "w661905443", "w739661211", "w50690291", "w661905446", "w179235221", "w52721870", "w50691047", "w52527662", "w1034687989", "w1212176124"];
@@ -41,19 +42,21 @@ const mapFeatures = [...readOsmFeatures(place.osm, projection)];
 const { land: clip } = placeLand(place, projection, mapFeatures, placePath);
 const features = readAsDrawn(mapFeatures, clip).features;
 const byKey = new Map(features.filter((f) => f.line).map((f) => [f.source_key, f]));
+const frame = { format: FRAME_FORMAT, version: 1, origin: place.origin };
 const ways = {};
 for (const key of [...LOWER, ...UPPER, ...SIDE]) {
   const f = byKey.get(key);
   if (!f) throw new Error(`the map as the build reads it has no way ${key}`);
   const st = stationsOf(f.line);
+  const cells = cellsTouched(projection, { lines: [f.line] });
   ways[key] = { line: f.line, digest: lineDigest(f.line), length_m: st.at(-1).s, stations: st.map((x) => x.s), in_place: st.map((x) => pointInMultiPolygon(x.p, clip)),
-    // its folder's square: the smallest holding its line on the outline (docs/DECKS.md, A hand deck profile)
-    square: squareOfPoints(projection, st.map((x) => x.p).filter((p) => pointInMultiPolygon(p, clip))), tags: f.tags, role: LOWER.includes(key) ? "lower" : UPPER.includes(key) ? "upper" : "side" };
+    // its folder's square: the smallest holding every cell its whole line touches (as tools/migrate-world.mjs files it)
+    cells, square: commonSquare(cells), tags: f.tags, role: LOWER.includes(key) ? "lower" : UPPER.includes(key) ? "upper" : "side" };
 }
 if (WAYS_ONLY) {
   mkdirSync(OUT, { recursive: true });
   const old = JSON.parse(readFileSync(join(OUT, "ways.json"), "utf8"));
-  writeFileSync(join(OUT, "ways.json"), JSON.stringify({ ...old, ways }));
+  writeFileSync(join(OUT, "ways.json"), JSON.stringify({ ...old, frame, ways }));
   for (const [k, w] of Object.entries(ways)) console.log(k, w.square, w.digest);
   process.exit(0);
 }
@@ -107,6 +110,6 @@ for (const node of src.ept.nodes) {
 }
 mkdirSync(OUT, { recursive: true });
 writeFileSync(join(OUT, "pts.f32"), Buffer.from(buf.buffer, 0, n * 16));
-writeFileSync(join(OUT, "ways.json"), JSON.stringify({ place: place.id, harness: H, point_cloud: folder, ept_nodes_read: nodes, points_read: read, points_kept: n, ways }));
+writeFileSync(join(OUT, "ways.json"), JSON.stringify({ place: place.id, harness: H, point_cloud: folder, ept_nodes_read: nodes, points_read: read, points_kept: n, frame, ways }));
 console.log(`${nodes} of ${src.ept.nodes.length} EPT nodes read, ${read} points, ${dropped} withheld/noise, ${n} kept within ${CORRIDOR} m of ${Object.keys(ways).length} ways (${((performance.now() - started) / 1000).toFixed(1)} s)`);
 for (const [k, w] of Object.entries(ways)) console.log(k, w.role, w.tags.highway, `layer ${w.tags.layer ?? 0}`, w.tags.bridge ? "bridge" : w.tags.tunnel ? "tunnel" : "", `${w.length_m.toFixed(1)} m`, w.digest, `in place ${w.in_place.filter(Boolean).length}/${w.in_place.length}`);
