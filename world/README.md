@@ -113,8 +113,14 @@ repository held at f3aba8b (history: both deleted on 2026-12-12, the owner;
   areas as they were. Origin: Treasure Island's (-122.3708, 37.8237), the tree's
   (world/frame.json; its piece holds [lon, lat] since projection ticket 1,
   but a tree's decks files still hold plan metres from its origin, so the
-  harness keeps the check). `water_level_m` -1.07 and
-  `terrain_survey` CA_SanFrancisco_B23, as both places state.
+  harness keeps the check).
+- **Bay water heights** use NAVD88 metres. The playable sea surface
+  (`water_level_m`) is +0.969 m, the mean sea level at
+  [NOAA station 9414290](https://tidesandcurrents.noaa.gov/datums.html?datum=MSL&epoch=0&id=9414290&name=San+Francisco&units=1)
+  for the 1983–2001 epoch. This is a single reference level for the selection.
+  It does not simulate tides. The flattened water in the terrain survey
+  (`survey_water_level_m`) stays at −1.07 m for interpreting survey returns.
+  Floating docks follow the sea surface. Fixed deck heights come from survey samples.
 - The original `sea_area` (bridge step S2, harness branch `world/sea-cells`): one ring
   on the halving grid's lines (each corner 1e-7 degree outward, so every
   cell is taken in whole) round the Bay Bridge's west span between
