@@ -98,6 +98,18 @@ uses the existing island tunnel and two new east-span profiles.
 See [bridge evidence](world/6/20/45/structures/bay-bridge-decks/notes.md)
 for the measured and estimated portions.
 
+## North Oakland and Emeryville
+
+`north-oakland` (2.6 km² of Oakland round the border) and `emeryville` (all
+of Emeryville's land, 3.3 km²) follow the mapped city borders and coastline,
+and share a border of 3.8 km. North Oakland is listed first: where the two
+terrain exports overlap, its heights are read, and Emeryville fits it
+(WorldKit's docs/PARALLEL_TERRAIN.md, A town beside a town).
+
+Both read USGS CA_AlamedaCounty_2021_B21 (NAVD88), as the Oakland touchdown
+does. Buildings stand at their mapped heights, basic massing only: the point
+cloud here covers San Francisco alone.
+
 ## Original build history
 
 The original joined place: downtown San Francisco, Treasure Island and Yerba
