@@ -1285,11 +1285,14 @@ function marketVolumes(north, south, outlines) {
   block("metal_sheet.22",[-.658,199.05],[13.12,20.88],[.063,.089]);
   for(const [a,b] of [[-.64,22.67],[88.46,108.16],[173.91,199.02]])
     block("stone_terracotta.15",[a,b],[13.31,20.69],[.079,.094]);
-  for(const [a,b] of [[-8.97,9.08],[26.23,47.26]]) {
+  // The plaza rises toward the deck. Leave its slope exposed up to the
+  // surveyed deck edge. Extend the stone finish only over the level deck.
+  const pavingStart = .72;
+  for(const [a,b] of [[pavingStart,9.08],[26.23,47.26]]) {
     block("stone_terracotta.16",span(middle,8.32),[a,b],[.012,.092]);
     for(const s of [-1,1]) block(iron,span(middle+s*3.18,.154),[a+.017,b-.017],[.087,.099]);
   }
-  for(const x of [89.3,107.4]) block("stone_terracotta.16",span(x,6.5),[-8.93,9.07],[.013,.091]);
+  for(const x of [89.3,107.4]) block("stone_terracotta.16",span(x,6.5),[pavingStart,9.07],[.013,.091]);
   for(const s of [-1,1]) {
     block(iron,[-.63,199],[nave+s*3.88-.092,nave+s*3.88+.092],[.074,.101]);
     block(brass,[-.61,199],span(nave+s*3.64,.051),[.073,.098]);
