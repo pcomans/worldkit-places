@@ -110,6 +110,13 @@ Both read USGS CA_AlamedaCounty_2021_B21 (NAVD88), as the Oakland touchdown
 does. Buildings stand at their mapped heights, basic massing only: the point
 cloud here covers San Francisco alone.
 
+Their records come from a fetch of the whole place at harness 1af16eba, from
+the same `norcal-261117` snapshot. That fetch also asks for the other areas'
+terrain again over slightly different boxes and takes no point cloud, so only
+its map extract, clip and two new terrain exports are kept here; every other
+record and file hash is as it was. The wider extract holds all 615,170
+objects of the one before unchanged, and adds 68,280.
+
 ## Original build history
 
 The original joined place: downtown San Francisco, Treasure Island and Yerba
