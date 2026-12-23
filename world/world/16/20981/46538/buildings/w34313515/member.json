@@ -1,0 +1,74 @@
+{
+  "format": "worldkit/member",
+  "version": 1,
+  "key": {
+    "map_id": "w34313515",
+    "snapshot": "2026-11-17"
+  },
+  "family": {
+    "name": "stair-slab",
+    "version": 1
+  },
+  "written": {
+    "model": "gpt-6",
+    "date": "2026-12-23",
+    "description": "DESCRIPTION.md, revision 1"
+  },
+  "fit": {
+    "outline": {
+      "lengths_m": [
+        97.453,
+        12.655,
+        15.385,
+        54.826,
+        18.893,
+        54.138,
+        14.44,
+        54.146,
+        17.509,
+        54.118,
+        14.271,
+        54.105,
+        16.968,
+        67.474
+      ],
+      "turns_deg": [
+        90.197,
+        89.784,
+        90.241,
+        -90.221,
+        90.191,
+        89.81,
+        -89.788,
+        -90.217,
+        90.198,
+        89.805,
+        -89.828,
+        -90.178,
+        90.201,
+        89.805
+      ],
+      "e0_bearing_deg": 151.856,
+      "ev": "measured: exterior ring of the pinned map"
+    },
+    "stands_on": "ground",
+    "members": []
+  },
+  "membership": {
+    "photos": [
+      "p1 Google Street View 2025-09 sha256:59491fa844a16d69b2c22a7b276bd36836a1bb50bf8a92bec79df1a0c03c9b63",
+      "p2 Google Street View 2025-09 sha256:8663e1cb0d8b07823ef8b03b6205926f2068901d1ca23c79f725e1c36a6d0cb6"
+    ],
+    "matches": "Horizontal floor edges and divided glazing alternate with solid infill. An open stair interrupts all three storeys.",
+    "differs": "A low three-storey slab with white concrete floor edges projecting past the wall. Recessed dark multi-pane window groups alternate with broad pale panels. Full-height shadowed slots interrupt the upper floors and expose stair landings. Trees and fencing screen much of the base."
+  },
+  "config": {
+    "front": "e0",
+    "stairs": [
+      17.7,
+      50.7,
+      83.4
+    ],
+    "ev": "inferred: p1, proportions and colour matching from the street view"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "format": "worldkit/member",
+  "version": 1,
+  "key": {
+    "map_id": "w96215690",
+    "snapshot": "2026-11-17"
+  },
+  "family": {
+    "name": "screened-row",
+    "version": 1
+  },
+  "written": {
+    "model": "gpt-6",
+    "date": "2026-12-23",
+    "description": "DESCRIPTION.md, revision 1"
+  },
+  "fit": {
+    "outline": {
+      "lengths_m": [
+        27.32,
+        3.544,
+        13.304,
+        10.718,
+        14.624,
+        3.921,
+        25.999,
+        10.342
+      ],
+      "turns_deg": [
+        90.27,
+        89.686,
+        -89.676,
+        89.755,
+        90.243,
+        89.765,
+        -89.772,
+        89.73
+      ],
+      "e0_bearing_deg": 124.865,
+      "ev": "measured: exterior ring of the pinned map"
+    },
+    "stands_on": "ground",
+    "members": []
+  },
+  "membership": {
+    "photos": [
+      "p1 Google Street View 2019-04 sha256:e33c52001bc455206ea04853f4e889178534bd1268a5371be95276fedc153717"
+    ],
+    "matches": "A thin belt separates the two storeys. Projecting privacy walls flank the entrance zone below widely spaced window groups.",
+    "differs": "A long low two-storey elevation in warm light siding has a shallow roof with projecting white edges. Small upper sliders sit over maroon doors and rectangular privacy screens. Trees hide much of the centre and the apparent connection to the next section."
+  },
+  "config": {
+    "front": "e6",
+    "wall_m": 6.056,
+    "door": "painted_smooth.15",
+    "screen": "painted_smooth.2",
+    "siding": "wood_siding.1",
+    "roof": "roof_shingle.2",
+    "ev": "inferred: p1, proportions and colour matching from the street view"
+  }
+}

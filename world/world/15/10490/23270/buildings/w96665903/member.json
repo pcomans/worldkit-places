@@ -1,0 +1,61 @@
+{
+  "format": "worldkit/member",
+  "version": 1,
+  "key": {
+    "map_id": "w96665903",
+    "snapshot": "2026-11-17"
+  },
+  "family": {
+    "name": "screened-row",
+    "version": 1
+  },
+  "written": {
+    "model": "gpt-6",
+    "date": "2026-12-23",
+    "description": "DESCRIPTION.md, revision 1"
+  },
+  "fit": {
+    "outline": {
+      "lengths_m": [
+        10.728,
+        12.957,
+        3.573,
+        27.235,
+        10.915,
+        26.478,
+        3.395,
+        13.708
+      ],
+      "turns_deg": [
+        90.205,
+        89.753,
+        -89.783,
+        89.802,
+        90.196,
+        89.801,
+        -89.6,
+        89.627
+      ],
+      "e0_bearing_deg": 124.607,
+      "ev": "measured: exterior ring of the pinned map"
+    },
+    "stands_on": "ground",
+    "members": []
+  },
+  "membership": {
+    "photos": [
+      "p1 Google Street View 2019-04 sha256:f7484d1c88c4f6db1f1b0bd84c4a60ee0a3a87ae4e4f40dad3736a7b66f60069"
+    ],
+    "matches": "A thin belt separates the two storeys. Projecting privacy walls flank the entrance zone below widely spaced window groups.",
+    "differs": "The two-storey light-sided range has a thin horizontal division between the floors and a shallow projecting roof. Pale screen walls with a narrow trim line flank dark red entry panels. Street trees cover much of the upper wall and interrupt the view of the entrances."
+  },
+  "config": {
+    "front": "e5",
+    "wall_m": 6.038,
+    "door": "painted_smooth.15",
+    "screen": "painted_smooth.4",
+    "siding": "wood_siding.4",
+    "roof": "roof_shingle.2",
+    "ev": "inferred: p1, proportions and colour matching from the street view"
+  }
+}

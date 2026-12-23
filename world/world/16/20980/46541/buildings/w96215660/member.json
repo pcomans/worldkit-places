@@ -1,0 +1,282 @@
+{
+  "format": "worldkit/member",
+  "version": 1,
+  "key": {
+    "map_id": "w96215660",
+    "snapshot": "2026-11-17"
+  },
+  "family": {
+    "name": "housing",
+    "version": 2
+  },
+  "written": {
+    "model": "gpt-6",
+    "date": "2026-12-23",
+    "description": "DESCRIPTION.md, revision 1"
+  },
+  "fit": {
+    "outline": {
+      "lengths_m": [
+        11.017,
+        3.845,
+        6.631,
+        3.816,
+        1.675,
+        4.322,
+        7.035,
+        3.722,
+        1.939,
+        3.346,
+        6.868,
+        4.211,
+        10.929,
+        14.297,
+        1.233,
+        14.501,
+        1.145,
+        15.001
+      ],
+      "turns_deg": [
+        89.978,
+        90.077,
+        0.357,
+        -1.685,
+        -88.702,
+        90.335,
+        -0.534,
+        0.158,
+        90.079,
+        -90.385,
+        0.078,
+        0.542,
+        89.663,
+        90.263,
+        89.867,
+        -90.18,
+        -89.97,
+        90.059
+      ],
+      "e0_bearing_deg": 92.716,
+      "ev": "measured: exterior ring of the pinned map"
+    },
+    "stands_on": "ground",
+    "members": []
+  },
+  "membership": {
+    "photos": [
+      "p1 Google Street View 2025-03 sha256:8e32e5dd5ee109eddd403dea0055da6de71876c9b59f068d930d1a2a2ae1cefd"
+    ],
+    "matches": "The shallow roof steps with the paired residential units. A projecting upper floor shades the entrances.",
+    "differs": "A wide shallow roofline rises in the middle over a stepped two-storey row. White-framed windows are paired across pale grey siding. Bright blue and reddish doors punctuate the recessed ground floor. A low flat shelter on slim posts cuts across the centre, leaving the left end exposed."
+  },
+  "config": {
+    "row": {
+      "rear": [
+        "e13",
+        "e15",
+        "e17"
+      ],
+      "front": [
+        [
+          "e9",
+          "e11"
+        ],
+        [
+          "e5",
+          "e7"
+        ],
+        [
+          "e1",
+          "e3"
+        ]
+      ],
+      "ends": [
+        "e12",
+        "e0"
+      ]
+    },
+    "storeys": {
+      "wall_top_m": 5.54,
+      "overhang": {
+        "setback_m": 0.45,
+        "underside_m": 2.42
+      },
+      "ev": "inferred: p1, proportions and colour matching from the street view"
+    },
+    "roof": {
+      "slope": 0.113,
+      "overhang_m": 0.36,
+      "rake_m": 0.3,
+      "thickness_m": 0.15,
+      "gutter_m": 0.11,
+      "ev": "inferred: p1, proportions and colour matching from the street view"
+    },
+    "front": {
+      "upper": [
+        {
+          "at": 1.75,
+          "w": 1.06,
+          "sill": 4.35,
+          "head": 5.2
+        },
+        {
+          "at": 5.9,
+          "w": 1.75,
+          "sill": 4.0,
+          "head": 5.2
+        }
+      ],
+      "lower": [
+        {
+          "kind": "window",
+          "at": 1.05,
+          "w": 0.9,
+          "sill": 1.24,
+          "head": 2.14
+        },
+        {
+          "kind": "entry",
+          "at": 3.07,
+          "w": 0.92,
+          "side": 0.4,
+          "sill": 0.13,
+          "head": 2.14
+        },
+        {
+          "kind": "window",
+          "at": 5.8,
+          "w": 1.75,
+          "sill": 0.9,
+          "head": 2.14
+        }
+      ],
+      "screen": {
+        "at": 0,
+        "w": 1.15,
+        "h": 1.9,
+        "out": 0.75
+      },
+      "bins": [
+        {
+          "at": 1.8,
+          "w": 1.35,
+          "h": 1.1,
+          "d": 0.75,
+          "out": 0.15
+        },
+        {
+          "at": -1.8,
+          "w": 1.35,
+          "h": 1.1,
+          "d": 0.75,
+          "out": 0.15
+        }
+      ],
+      "ev": "inferred: p1, proportions and colour matching from the street view"
+    },
+    "rear": {
+      "upper": [
+        {
+          "at": 1.75,
+          "w": 1.5,
+          "sill": 3.95,
+          "head": 5.15
+        },
+        {
+          "at": 5.9,
+          "w": 1.5,
+          "sill": 3.95,
+          "head": 5.15
+        }
+      ],
+      "lower": [
+        {
+          "kind": "slider",
+          "at": 4.6,
+          "w": 1.8,
+          "sill": 0.13,
+          "head": 2.14
+        },
+        {
+          "kind": "window",
+          "at": 1.6,
+          "w": 0.9,
+          "sill": 1.24,
+          "head": 2.14
+        }
+      ],
+      "ev": "guess: unseen or partly hidden details follow the paired unit design"
+    },
+    "ends": {
+      "walls": [
+        {
+          "edge": "e0",
+          "windows": [
+            {
+              "from_front": 2.2,
+              "w": 1.0,
+              "sill": 4.0,
+              "head": 5.2
+            },
+            {
+              "from_front": 2.2,
+              "w": 1.0,
+              "sill": 0.95,
+              "head": 2.14
+            },
+            {
+              "from_front": 6.1,
+              "w": 0.65,
+              "sill": 4.55,
+              "head": 5.15
+            }
+          ],
+          "lamps": [
+            {
+              "from_front": 4.4
+            }
+          ]
+        },
+        {
+          "edge": "e12",
+          "lamps": [
+            {
+              "from_front": 5.435
+            }
+          ]
+        }
+      ],
+      "ev": "guess: unseen or partly hidden details follow the paired unit design"
+    },
+    "details": {
+      "ev": "guess: unseen or partly hidden details follow the paired unit design"
+    },
+    "swatches": {
+      "siding": "wood_siding.14",
+      "trim": "painted_smooth.0",
+      "roof": "roof_shingle.2",
+      "soffit": "painted_smooth.0",
+      "glass": "glass.0",
+      "blind": "painted_smooth.1",
+      "door": "painted_smooth.15",
+      "screen": "wood_siding.9",
+      "bin": "wood_siding.8",
+      "stoop": "exposed_concrete.0",
+      "vent": "metal_sheet.17",
+      "lamp": "metal_sheet.3"
+    },
+    "blinds": {
+      "drops": [
+        0,
+        0.35,
+        1,
+        0.15,
+        0.6,
+        0,
+        0.9,
+        0.25
+      ],
+      "ev": "guess: unseen or partly hidden details follow the paired unit design"
+    }
+  }
+}

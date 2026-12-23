@@ -1,0 +1,62 @@
+{
+  "format": "worldkit/member",
+  "version": 1,
+  "key": {
+    "map_id": "w96215645",
+    "snapshot": "2026-11-17"
+  },
+  "family": {
+    "name": "screened-row",
+    "version": 1
+  },
+  "written": {
+    "model": "gpt-6",
+    "date": "2026-12-23",
+    "description": "DESCRIPTION.md, revision 1"
+  },
+  "fit": {
+    "outline": {
+      "lengths_m": [
+        27.316,
+        3.544,
+        13.31,
+        10.727,
+        14.622,
+        3.925,
+        25.996,
+        10.339
+      ],
+      "turns_deg": [
+        90.228,
+        89.803,
+        -89.773,
+        89.775,
+        90.209,
+        89.76,
+        -89.749,
+        89.747
+      ],
+      "e0_bearing_deg": 124.982,
+      "ev": "measured: exterior ring of the pinned map"
+    },
+    "stands_on": "ground",
+    "members": []
+  },
+  "membership": {
+    "photos": [
+      "p1 Google Street View 2019-04 sha256:eb0ad2113cfd337f4be43d07133dc0c67486d2519bc8dac6a4f83e11dc55e962",
+      "p2 Google Street View 2019-04 sha256:568ee39e88ca27d4ec47b822c089217f45f61b404cf9c9ddc541a17ecb5771e1"
+    ],
+    "matches": "A thin belt separates the two storeys. Projecting privacy walls flank the entrance zone below widely spaced window groups.",
+    "differs": "A low two-storey run with pale horizontal boards, a thin belt between floors and a shallow sloping roof. Large pale enclosures project onto the lawn in front of darker doors. Trees break the view of the upper windows and hide the full entrance sequence."
+  },
+  "config": {
+    "front": "e6",
+    "wall_m": 6.019,
+    "door": "painted_smooth.8",
+    "screen": "painted_smooth.4",
+    "siding": "wood_siding.4",
+    "roof": "roof_shingle.2",
+    "ev": "inferred: p1, proportions and colour matching from the street view"
+  }
+}

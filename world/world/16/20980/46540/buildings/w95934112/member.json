@@ -1,0 +1,73 @@
+{
+  "format": "worldkit/member",
+  "version": 1,
+  "key": {
+    "map_id": "w95934112",
+    "snapshot": "2026-11-17"
+  },
+  "family": {
+    "name": "garage-court",
+    "version": 1
+  },
+  "written": {
+    "model": "gpt-6",
+    "date": "2026-12-23",
+    "description": "DESCRIPTION.md, revision 1"
+  },
+  "fit": {
+    "outline": {
+      "lengths_m": [
+        4.016,
+        3.089,
+        25.393,
+        3.901,
+        3.465,
+        13.131,
+        11.419,
+        5.649,
+        10.206,
+        5.461,
+        11.253,
+        13.767
+      ],
+      "turns_deg": [
+        90.173,
+        -90.166,
+        90.132,
+        89.728,
+        -89.654,
+        89.772,
+        90.139,
+        89.784,
+        -89.758,
+        -90.158,
+        90.125,
+        89.883
+      ],
+      "e0_bearing_deg": 106.21,
+      "ev": "measured: exterior ring of the pinned map"
+    },
+    "stands_on": "ground",
+    "members": []
+  },
+  "membership": {
+    "photos": [
+      "p1 Google Street View 2025-03 sha256:0b9fb9e94c153eed4b26ba65456aeddeb3ae12a78e7a44f4fa4b386720660df3",
+      "p2 Google Street View 2025-03 sha256:950087bb277a23c7e6b97562417a73f85e51cf38817a10eaecb3dc72897854bf",
+      "Rear Google Street View 2025-03 sha256:bc4665fc4ac395803a42a2e37c95698ae50b6b77f588a65bbf14c89ea6a59e2f"
+    ],
+    "matches": "Two garage wings frame the recessed residential link. The court carries the upper access stairs.",
+    "differs": "Two square cream upper fronts have small gable peaks and three sets of paired windows. Pale panel doors sit below the windows. Flights rise inward, but a tree hides the entry wall and much of the right half. An oblique view reveals a large rectangular balcony recess at the upper end."
+  },
+  "config": {
+    "front": "e6",
+    "wall_m": 5.742,
+    "roof": "roof_shingle.3",
+    "rise_m": 1.34,
+    "siding": "painted_smooth.1",
+    "garage": "painted_smooth.4",
+    "trim": "painted_smooth.0",
+    "shutters": false,
+    "ev": "inferred: p1, proportions and colour matching from the street view"
+  }
+}

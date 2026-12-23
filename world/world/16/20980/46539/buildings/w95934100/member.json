@@ -1,0 +1,71 @@
+{
+  "format": "worldkit/member",
+  "version": 1,
+  "key": {
+    "map_id": "w95934100",
+    "snapshot": "2026-11-17"
+  },
+  "family": {
+    "name": "garage-court",
+    "version": 1
+  },
+  "written": {
+    "model": "gpt-6",
+    "date": "2026-12-23",
+    "description": "DESCRIPTION.md, revision 1"
+  },
+  "fit": {
+    "outline": {
+      "lengths_m": [
+        13.138,
+        11.412,
+        5.653,
+        10.21,
+        5.465,
+        11.249,
+        13.77,
+        4.015,
+        3.086,
+        25.386,
+        3.917,
+        3.464
+      ],
+      "turns_deg": [
+        90.189,
+        89.787,
+        90.244,
+        -90.193,
+        -89.858,
+        89.836,
+        90.188,
+        89.827,
+        -89.837,
+        89.789,
+        90.216,
+        -90.189
+      ],
+      "e0_bearing_deg": 153.579,
+      "ev": "measured: exterior ring of the pinned map"
+    },
+    "stands_on": "ground",
+    "members": []
+  },
+  "membership": {
+    "photos": [
+      "p1 Google Street View 2025-03 sha256:32985de742dc172ad9b1789b8b8f115b35c423d405fe25e44034007c5303310c"
+    ],
+    "matches": "Two garage wings frame the recessed residential link. The court carries the upper access stairs.",
+    "differs": "The projecting upper walls are white beneath warm triangular gable ends and deep eaves. Grey shutters flank the paired lights. An open metal stair climbs beside the left wing toward the red-roofed middle. A vehicle hides the lower right wing."
+  },
+  "config": {
+    "front": "e1",
+    "wall_m": 5.659,
+    "roof": "roof_shingle.3",
+    "rise_m": 1.34,
+    "siding": "painted_smooth.0",
+    "garage": "painted_smooth.2",
+    "trim": "painted_smooth.3",
+    "shutters": true,
+    "ev": "inferred: p1, proportions and colour matching from the street view"
+  }
+}

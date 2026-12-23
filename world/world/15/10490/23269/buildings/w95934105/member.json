@@ -1,0 +1,71 @@
+{
+  "format": "worldkit/member",
+  "version": 1,
+  "key": {
+    "map_id": "w95934105",
+    "snapshot": "2026-11-17"
+  },
+  "family": {
+    "name": "garage-court",
+    "version": 1
+  },
+  "written": {
+    "model": "gpt-6",
+    "date": "2026-12-23",
+    "description": "DESCRIPTION.md, revision 1"
+  },
+  "fit": {
+    "outline": {
+      "lengths_m": [
+        13.763,
+        4.008,
+        3.079,
+        25.388,
+        3.912,
+        3.465,
+        13.143,
+        11.41,
+        5.658,
+        10.203,
+        5.46,
+        11.246
+      ],
+      "turns_deg": [
+        90.197,
+        89.628,
+        -89.744,
+        89.862,
+        90.225,
+        -90.185,
+        90.175,
+        89.787,
+        90.196,
+        -90.212,
+        -89.73,
+        89.801
+      ],
+      "e0_bearing_deg": 151.912,
+      "ev": "measured: exterior ring of the pinned map"
+    },
+    "stands_on": "ground",
+    "members": []
+  },
+  "membership": {
+    "photos": [
+      "p1 Google Street View 2025-03 sha256:b461f06f7124efb5fc5b16264c321fa3fb92ba6a9b48a16b438b67cd5a57cc0c"
+    ],
+    "matches": "Two garage wings frame the recessed residential link. The court carries the upper access stairs.",
+    "differs": "Each white projecting upper wall has a shallow peach gable, three pairs of lights and warm shutters. Salmon panel doors fill both ground floors. Open stairs climb along the inner flanks to the peach-coloured recessed middle."
+  },
+  "config": {
+    "front": "e7",
+    "wall_m": 5.664,
+    "roof": "roof_shingle.7",
+    "rise_m": 1.34,
+    "siding": "painted_smooth.0",
+    "garage": "painted_smooth.13",
+    "trim": "painted_smooth.3",
+    "shutters": true,
+    "ev": "inferred: p1, proportions and colour matching from the street view"
+  }
+}

@@ -1,0 +1,270 @@
+{
+  "format": "worldkit/member",
+  "version": 1,
+  "key": {
+    "map_id": "w96698643",
+    "snapshot": "2026-11-17"
+  },
+  "family": {
+    "name": "housing",
+    "version": 2
+  },
+  "written": {
+    "model": "gpt-6",
+    "date": "2026-12-23",
+    "description": "DESCRIPTION.md, revision 1"
+  },
+  "fit": {
+    "outline": {
+      "lengths_m": [
+        10.956,
+        14.342,
+        1.675,
+        15.133,
+        1.887,
+        14.466,
+        10.885,
+        14.347,
+        1.271,
+        14.544,
+        1.13,
+        15.05
+      ],
+      "turns_deg": [
+        90.175,
+        89.82,
+        -89.8,
+        89.828,
+        90.068,
+        -90.057,
+        90.18,
+        89.82,
+        90.061,
+        -90.078,
+        -90.182,
+        90.165
+      ],
+      "e0_bearing_deg": 151.802,
+      "ev": "measured: exterior ring of the pinned map"
+    },
+    "stands_on": "ground",
+    "members": []
+  },
+  "membership": {
+    "photos": [
+      "p1 Google Street View 2025-03 sha256:a3d06fa242840561bf1e82a233bf0f829c6f77850e27736c8d8627b34a1c21a4"
+    ],
+    "matches": "The shallow roof steps with the paired residential units. A projecting upper floor shades the entrances.",
+    "differs": "Three pale sections step back under a shallow grey roof, with short groups of white sliders high on the wall. A wide band of siding overhangs the lower storey, shading green doors and short windows. Low dividing screens stand between adjacent approaches."
+  },
+  "config": {
+    "row": {
+      "rear": [
+        "e7",
+        "e9",
+        "e11"
+      ],
+      "front": [
+        [
+          "e5",
+          "e5"
+        ],
+        [
+          "e3",
+          "e3"
+        ],
+        [
+          "e1",
+          "e1"
+        ]
+      ],
+      "ends": [
+        "e6",
+        "e0"
+      ]
+    },
+    "storeys": {
+      "wall_top_m": 5.54,
+      "overhang": {
+        "setback_m": 0.45,
+        "underside_m": 2.42
+      },
+      "ev": "inferred: p1, proportions and colour matching from the street view"
+    },
+    "roof": {
+      "slope": 0.099,
+      "overhang_m": 0.36,
+      "rake_m": 0.3,
+      "thickness_m": 0.15,
+      "gutter_m": 0.11,
+      "ev": "inferred: p1, proportions and colour matching from the street view"
+    },
+    "front": {
+      "upper": [
+        {
+          "at": 1.75,
+          "w": 1.06,
+          "sill": 4.35,
+          "head": 5.2
+        },
+        {
+          "at": 5.9,
+          "w": 1.75,
+          "sill": 4.0,
+          "head": 5.2
+        }
+      ],
+      "lower": [
+        {
+          "kind": "window",
+          "at": 1.05,
+          "w": 0.9,
+          "sill": 1.24,
+          "head": 2.14
+        },
+        {
+          "kind": "entry",
+          "at": 3.07,
+          "w": 0.92,
+          "side": 0.4,
+          "sill": 0.13,
+          "head": 2.14
+        },
+        {
+          "kind": "window",
+          "at": 5.8,
+          "w": 1.75,
+          "sill": 0.9,
+          "head": 2.14
+        }
+      ],
+      "screen": {
+        "at": 0,
+        "w": 1.15,
+        "h": 1.9,
+        "out": 0.75
+      },
+      "bins": [
+        {
+          "at": 1.8,
+          "w": 1.35,
+          "h": 1.1,
+          "d": 0.75,
+          "out": 0.15
+        },
+        {
+          "at": -1.8,
+          "w": 1.35,
+          "h": 1.1,
+          "d": 0.75,
+          "out": 0.15
+        }
+      ],
+      "ev": "inferred: p1, proportions and colour matching from the street view"
+    },
+    "rear": {
+      "upper": [
+        {
+          "at": 1.75,
+          "w": 1.5,
+          "sill": 3.95,
+          "head": 5.15
+        },
+        {
+          "at": 5.9,
+          "w": 1.5,
+          "sill": 3.95,
+          "head": 5.15
+        }
+      ],
+      "lower": [
+        {
+          "kind": "slider",
+          "at": 4.6,
+          "w": 1.8,
+          "sill": 0.13,
+          "head": 2.14
+        },
+        {
+          "kind": "window",
+          "at": 1.6,
+          "w": 0.9,
+          "sill": 1.24,
+          "head": 2.14
+        }
+      ],
+      "ev": "guess: unseen or partly hidden details follow the paired unit design"
+    },
+    "ends": {
+      "walls": [
+        {
+          "edge": "e0",
+          "windows": [
+            {
+              "from_front": 2.2,
+              "w": 1.0,
+              "sill": 4.0,
+              "head": 5.2
+            },
+            {
+              "from_front": 2.2,
+              "w": 1.0,
+              "sill": 0.95,
+              "head": 2.14
+            },
+            {
+              "from_front": 6.1,
+              "w": 0.65,
+              "sill": 4.55,
+              "head": 5.15
+            }
+          ],
+          "lamps": [
+            {
+              "from_front": 4.4
+            }
+          ]
+        },
+        {
+          "edge": "e6",
+          "lamps": [
+            {
+              "from_front": 5.435
+            }
+          ]
+        }
+      ],
+      "ev": "guess: unseen or partly hidden details follow the paired unit design"
+    },
+    "details": {
+      "ev": "guess: unseen or partly hidden details follow the paired unit design"
+    },
+    "swatches": {
+      "siding": "wood_siding.14",
+      "trim": "painted_smooth.0",
+      "roof": "roof_shingle.2",
+      "soffit": "painted_smooth.0",
+      "glass": "glass.0",
+      "blind": "painted_smooth.1",
+      "door": "painted_smooth.17",
+      "screen": "wood_siding.9",
+      "bin": "wood_siding.8",
+      "stoop": "exposed_concrete.0",
+      "vent": "metal_sheet.17",
+      "lamp": "metal_sheet.3"
+    },
+    "blinds": {
+      "drops": [
+        0,
+        0.35,
+        1,
+        0.15,
+        0.6,
+        0,
+        0.9,
+        0.25
+      ],
+      "ev": "guess: unseen or partly hidden details follow the paired unit design"
+    }
+  }
+}

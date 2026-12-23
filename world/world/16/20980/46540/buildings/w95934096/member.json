@@ -1,0 +1,71 @@
+{
+  "format": "worldkit/member",
+  "version": 1,
+  "key": {
+    "map_id": "w95934096",
+    "snapshot": "2026-11-17"
+  },
+  "family": {
+    "name": "garage-court",
+    "version": 1
+  },
+  "written": {
+    "model": "gpt-6",
+    "date": "2026-12-23",
+    "description": "DESCRIPTION.md, revision 1"
+  },
+  "fit": {
+    "outline": {
+      "lengths_m": [
+        4.02,
+        3.079,
+        25.404,
+        3.909,
+        3.468,
+        13.132,
+        11.421,
+        5.657,
+        10.218,
+        5.45,
+        11.253,
+        13.756
+      ],
+      "turns_deg": [
+        90.039,
+        -90.095,
+        90.189,
+        89.918,
+        -90.017,
+        89.964,
+        90.083,
+        89.948,
+        -89.913,
+        -90.145,
+        90.158,
+        89.87
+      ],
+      "e0_bearing_deg": 106.357,
+      "ev": "measured: exterior ring of the pinned map"
+    },
+    "stands_on": "ground",
+    "members": []
+  },
+  "membership": {
+    "photos": [
+      "p1 Google Street View 2025-03 sha256:3bae09826b4d77b1d76a04b7e05e2514f0741d4da9badc0b8cf78ca9e67bb641"
+    ],
+    "matches": "Two garage wings frame the recessed residential link. The court carries the upper access stairs.",
+    "differs": "Shallow front gables crown both wings, each with three short window pairs set above a continuous pale apron. A low middle roof joins the wings behind twin open stair flights. The upper wall reads cool grey against the warmer lower bays."
+  },
+  "config": {
+    "front": "e6",
+    "wall_m": 5.687,
+    "roof": "roof_shingle.3",
+    "rise_m": 1.34,
+    "siding": "painted_smooth.1",
+    "garage": "painted_smooth.4",
+    "trim": "painted_smooth.0",
+    "shutters": false,
+    "ev": "inferred: p1, proportions and colour matching from the street view"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "format": "worldkit/member",
+  "version": 1,
+  "key": {
+    "map_id": "w96215676",
+    "snapshot": "2026-11-17"
+  },
+  "family": {
+    "name": "screened-row",
+    "version": 1
+  },
+  "written": {
+    "model": "gpt-6",
+    "date": "2026-12-23",
+    "description": "DESCRIPTION.md, revision 1"
+  },
+  "fit": {
+    "outline": {
+      "lengths_m": [
+        10.741,
+        14.595,
+        3.925,
+        25.964,
+        10.361,
+        27.267,
+        3.552,
+        13.283
+      ],
+      "turns_deg": [
+        90.251,
+        89.772,
+        90.177,
+        -90.178,
+        90.263,
+        89.733,
+        90.138,
+        -90.156
+      ],
+      "e0_bearing_deg": 124.781,
+      "ev": "measured: exterior ring of the pinned map"
+    },
+    "stands_on": "ground",
+    "members": []
+  },
+  "membership": {
+    "photos": [
+      "p1 Google Street View 2019-04 sha256:467490aa227e70f5da407c720494eeeb2c0c4e937a8ffd2d616234f664cd85eb",
+      "p2 Google Street View 2019-04 sha256:0094089ab0159a3554b0f549b98c9dec21ce927ec221fe88b222246ce0458056"
+    ],
+    "matches": "A thin belt separates the two storeys. Projecting privacy walls flank the entrance zone below widely spaced window groups.",
+    "differs": "A short white two-storey block has a shallow brown roof and a largely blank gable end. Small white-framed windows sit above a continuous trim band. Green doors open beside projecting screens. A tree obstructs the inner portion of the elevation."
+  },
+  "config": {
+    "front": "e3",
+    "wall_m": 6.038,
+    "door": "painted_smooth.17",
+    "screen": "painted_smooth.4",
+    "siding": "wood_siding.0",
+    "roof": "roof_shingle.5",
+    "ev": "inferred: p1, proportions and colour matching from the street view"
+  }
+}

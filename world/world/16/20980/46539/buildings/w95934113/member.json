@@ -1,0 +1,71 @@
+{
+  "format": "worldkit/member",
+  "version": 1,
+  "key": {
+    "map_id": "w95934113",
+    "snapshot": "2026-11-17"
+  },
+  "family": {
+    "name": "garage-court",
+    "version": 1
+  },
+  "written": {
+    "model": "gpt-6",
+    "date": "2026-12-23",
+    "description": "DESCRIPTION.md, revision 1"
+  },
+  "fit": {
+    "outline": {
+      "lengths_m": [
+        13.769,
+        4.006,
+        3.082,
+        25.384,
+        3.913,
+        3.465,
+        13.142,
+        11.412,
+        5.661,
+        10.208,
+        5.453,
+        11.243
+      ],
+      "turns_deg": [
+        90.248,
+        89.719,
+        -89.641,
+        89.703,
+        90.135,
+        -90.19,
+        90.248,
+        89.792,
+        90.22,
+        -90.221,
+        -89.697,
+        89.685
+      ],
+      "e0_bearing_deg": 152.873,
+      "ev": "measured: exterior ring of the pinned map"
+    },
+    "stands_on": "ground",
+    "members": []
+  },
+  "membership": {
+    "photos": [
+      "p1 Google Street View 2025-03 sha256:e6422b4608aceaf512d1ec25b7569c3ed9d23c65bfe2a43c8d0d181896ce82a4"
+    ],
+    "matches": "Two garage wings frame the recessed residential link. The court carries the upper access stairs.",
+    "differs": "Low triangular grey gable inserts sit above beige wings with three pairs of shuttered lights apiece. Pale doors are set back under the upper walls. Metal stairs hug the facing sides of the wings, leaving the centre open to the lawn."
+  },
+  "config": {
+    "front": "e7",
+    "wall_m": 5.677,
+    "roof": "roof_shingle.7",
+    "rise_m": 1.34,
+    "siding": "painted_smooth.1",
+    "garage": "painted_smooth.4",
+    "trim": "painted_smooth.3",
+    "shutters": true,
+    "ev": "inferred: p1, proportions and colour matching from the street view"
+  }
+}

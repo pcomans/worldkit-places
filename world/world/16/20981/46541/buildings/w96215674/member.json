@@ -1,0 +1,282 @@
+{
+  "format": "worldkit/member",
+  "version": 1,
+  "key": {
+    "map_id": "w96215674",
+    "snapshot": "2026-11-17"
+  },
+  "family": {
+    "name": "housing",
+    "version": 2
+  },
+  "written": {
+    "model": "gpt-6",
+    "date": "2026-12-23",
+    "description": "DESCRIPTION.md, revision 1"
+  },
+  "fit": {
+    "outline": {
+      "lengths_m": [
+        4.047,
+        7.018,
+        3.239,
+        1.72,
+        4.197,
+        6.609,
+        4.283,
+        1.904,
+        4.046,
+        6.511,
+        3.864,
+        10.897,
+        14.303,
+        1.272,
+        14.486,
+        1.177,
+        15.015,
+        10.984
+      ],
+      "turns_deg": [
+        89.759,
+        0.679,
+        -0.381,
+        -90.706,
+        91.139,
+        -0.718,
+        0.418,
+        89.539,
+        -89.984,
+        0.249,
+        0.418,
+        89.644,
+        90.104,
+        89.902,
+        -90.09,
+        -90.456,
+        90.647,
+        89.837
+      ],
+      "e0_bearing_deg": 166.146,
+      "ev": "measured: exterior ring of the pinned map"
+    },
+    "stands_on": "ground",
+    "members": []
+  },
+  "membership": {
+    "photos": [
+      "p1 Google Street View 2025-03 sha256:58a1ec6ca302332691f9d104795bd194a8a725d698b3dbc9b78b5138a6e5b17d"
+    ],
+    "matches": "The shallow roof steps with the paired residential units. A projecting upper floor shades the entrances.",
+    "differs": "A series of shallow steps under thin white eaves divides a long grey two-storey elevation. Short and wide sliding lights alternate above red-brown entrance panels. A low dark-edged parking canopy crosses nearly the entire view, supported on narrow posts."
+  },
+  "config": {
+    "row": {
+      "rear": [
+        "e12",
+        "e14",
+        "e16"
+      ],
+      "front": [
+        [
+          "e8",
+          "e10"
+        ],
+        [
+          "e4",
+          "e6"
+        ],
+        [
+          "e0",
+          "e2"
+        ]
+      ],
+      "ends": [
+        "e11",
+        "e17"
+      ]
+    },
+    "storeys": {
+      "wall_top_m": 5.54,
+      "overhang": {
+        "setback_m": 0.45,
+        "underside_m": 2.42
+      },
+      "ev": "inferred: p1, proportions and colour matching from the street view"
+    },
+    "roof": {
+      "slope": 0.118,
+      "overhang_m": 0.36,
+      "rake_m": 0.3,
+      "thickness_m": 0.15,
+      "gutter_m": 0.11,
+      "ev": "inferred: p1, proportions and colour matching from the street view"
+    },
+    "front": {
+      "upper": [
+        {
+          "at": 1.75,
+          "w": 1.06,
+          "sill": 4.35,
+          "head": 5.2
+        },
+        {
+          "at": 5.9,
+          "w": 1.75,
+          "sill": 4.0,
+          "head": 5.2
+        }
+      ],
+      "lower": [
+        {
+          "kind": "window",
+          "at": 1.05,
+          "w": 0.9,
+          "sill": 1.24,
+          "head": 2.14
+        },
+        {
+          "kind": "entry",
+          "at": 3.07,
+          "w": 0.92,
+          "side": 0.4,
+          "sill": 0.13,
+          "head": 2.14
+        },
+        {
+          "kind": "window",
+          "at": 5.8,
+          "w": 1.75,
+          "sill": 0.9,
+          "head": 2.14
+        }
+      ],
+      "screen": {
+        "at": 0,
+        "w": 1.15,
+        "h": 1.9,
+        "out": 0.75
+      },
+      "bins": [
+        {
+          "at": 1.8,
+          "w": 1.35,
+          "h": 1.1,
+          "d": 0.75,
+          "out": 0.15
+        },
+        {
+          "at": -1.8,
+          "w": 1.35,
+          "h": 1.1,
+          "d": 0.75,
+          "out": 0.15
+        }
+      ],
+      "ev": "inferred: p1, proportions and colour matching from the street view"
+    },
+    "rear": {
+      "upper": [
+        {
+          "at": 1.75,
+          "w": 1.5,
+          "sill": 3.95,
+          "head": 5.15
+        },
+        {
+          "at": 5.9,
+          "w": 1.5,
+          "sill": 3.95,
+          "head": 5.15
+        }
+      ],
+      "lower": [
+        {
+          "kind": "slider",
+          "at": 4.6,
+          "w": 1.8,
+          "sill": 0.13,
+          "head": 2.14
+        },
+        {
+          "kind": "window",
+          "at": 1.6,
+          "w": 0.9,
+          "sill": 1.24,
+          "head": 2.14
+        }
+      ],
+      "ev": "guess: unseen or partly hidden details follow the paired unit design"
+    },
+    "ends": {
+      "walls": [
+        {
+          "edge": "e17",
+          "windows": [
+            {
+              "from_front": 2.2,
+              "w": 1.0,
+              "sill": 4.0,
+              "head": 5.2
+            },
+            {
+              "from_front": 2.2,
+              "w": 1.0,
+              "sill": 0.95,
+              "head": 2.14
+            },
+            {
+              "from_front": 6.1,
+              "w": 0.65,
+              "sill": 4.55,
+              "head": 5.15
+            }
+          ],
+          "lamps": [
+            {
+              "from_front": 4.4
+            }
+          ]
+        },
+        {
+          "edge": "e11",
+          "lamps": [
+            {
+              "from_front": 5.435
+            }
+          ]
+        }
+      ],
+      "ev": "guess: unseen or partly hidden details follow the paired unit design"
+    },
+    "details": {
+      "ev": "guess: unseen or partly hidden details follow the paired unit design"
+    },
+    "swatches": {
+      "siding": "wood_siding.14",
+      "trim": "painted_smooth.0",
+      "roof": "roof_shingle.2",
+      "soffit": "painted_smooth.0",
+      "glass": "glass.0",
+      "blind": "painted_smooth.1",
+      "door": "painted_smooth.15",
+      "screen": "wood_siding.9",
+      "bin": "wood_siding.8",
+      "stoop": "exposed_concrete.0",
+      "vent": "metal_sheet.17",
+      "lamp": "metal_sheet.3"
+    },
+    "blinds": {
+      "drops": [
+        0,
+        0.35,
+        1,
+        0.15,
+        0.6,
+        0,
+        0.9,
+        0.25
+      ],
+      "ev": "guess: unseen or partly hidden details follow the paired unit design"
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "format": "worldkit/member",
+  "version": 1,
+  "key": {
+    "map_id": "w95934130",
+    "snapshot": "2026-11-17"
+  },
+  "family": {
+    "name": "garage-court",
+    "version": 1
+  },
+  "written": {
+    "model": "gpt-6",
+    "date": "2026-12-23",
+    "description": "DESCRIPTION.md, revision 1"
+  },
+  "fit": {
+    "outline": {
+      "lengths_m": [
+        11.385,
+        5.677,
+        10.185,
+        5.479,
+        11.215,
+        13.799,
+        4.008,
+        3.094,
+        25.324,
+        3.919,
+        3.465,
+        13.175
+      ],
+      "turns_deg": [
+        90.164,
+        89.843,
+        -89.832,
+        -90.18,
+        90.194,
+        89.774,
+        90.156,
+        -90.238,
+        90.3,
+        89.78,
+        -89.809,
+        89.849
+      ],
+      "e0_bearing_deg": 153.748,
+      "ev": "measured: exterior ring of the pinned map"
+    },
+    "stands_on": "ground",
+    "members": []
+  },
+  "membership": {
+    "photos": [
+      "p1 Google Street View 2025-03 sha256:7e3760a4c301bc729a8cf9daca404e1705eba645ad67b5640bc651c767299e14"
+    ],
+    "matches": "Two garage wings frame the recessed residential link. The court carries the upper access stairs.",
+    "differs": "Shallow triangular gables sit just behind generous eaves over two matching buff fronts. Three double windows align over three broad doors per wing. Straight open stairs converge visually on the recessed wall with a pair of openings on each floor."
+  },
+  "config": {
+    "front": "e0",
+    "wall_m": 5.737,
+    "roof": "roof_shingle.7",
+    "rise_m": 1.34,
+    "siding": "painted_smooth.1",
+    "garage": "painted_smooth.2",
+    "trim": "painted_smooth.0",
+    "shutters": false,
+    "ev": "inferred: p1, proportions and colour matching from the street view"
+  }
+}

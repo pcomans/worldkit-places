@@ -1,0 +1,71 @@
+{
+  "format": "worldkit/member",
+  "version": 1,
+  "key": {
+    "map_id": "w95934117",
+    "snapshot": "2026-11-17"
+  },
+  "family": {
+    "name": "garage-court",
+    "version": 1
+  },
+  "written": {
+    "model": "gpt-6",
+    "date": "2026-12-23",
+    "description": "DESCRIPTION.md, revision 1"
+  },
+  "fit": {
+    "outline": {
+      "lengths_m": [
+        25.325,
+        3.917,
+        3.456,
+        13.173,
+        11.384,
+        5.678,
+        10.186,
+        5.469,
+        11.224,
+        13.804,
+        4.006,
+        3.089
+      ],
+      "turns_deg": [
+        90.101,
+        89.819,
+        -89.709,
+        89.738,
+        90.141,
+        89.863,
+        -89.891,
+        -90.207,
+        90.239,
+        89.823,
+        90.106,
+        -90.022
+      ],
+      "e0_bearing_deg": 154.13,
+      "ev": "measured: exterior ring of the pinned map"
+    },
+    "stands_on": "ground",
+    "members": []
+  },
+  "membership": {
+    "photos": [
+      "p1 Google Street View 2025-03 sha256:ec2493513b4ae72978b78f1ae6ded38dc3b8112f6407821694ddb1677483f718"
+    ],
+    "matches": "Two garage wings frame the recessed residential link. The court carries the upper access stairs.",
+    "differs": "The central lawn recedes between tan wings with grey garage doors and three shuttered openings above each bank. A small triangular pediment breaks each roof line. The far end of the court is partly shaded by a tree."
+  },
+  "config": {
+    "front": "e4",
+    "wall_m": 5.714,
+    "roof": "roof_shingle.3",
+    "rise_m": 1.34,
+    "siding": "painted_smooth.1",
+    "garage": "painted_smooth.2",
+    "trim": "painted_smooth.0",
+    "shutters": true,
+    "ev": "inferred: p1, proportions and colour matching from the street view"
+  }
+}
