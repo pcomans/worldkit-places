@@ -34,7 +34,7 @@ inputs. Their companion scripts regenerate them from the mapped outlines.
 To revise one, open its folder and run the following command with absolute
 paths and the harness dependencies and osmium installed. For the raised
 signs at Hills Brothers, Four Embarcadero Center and Pier 1, set
-`WH_GODOT` to Godot 4.7.2. The generators bake its bundled Open Sans
+`WH_GODOT` to Godot 4.7.2, which the lettering tool still needs for now. The generators bake its bundled Open Sans
 outlines into the near geometry.
 
 ```sh

@@ -8,7 +8,8 @@ and how we know.
 [Browse the landmarks](world/README.md#downtown-landmarks) ·
 [Suggest a fix](https://github.com/pcomans/worldkit-places/issues)
 
-This repository holds data, not a game you can open. To build a world from
+This repository holds data, not a game you can open. To walk, drive and fly
+through the world, [open it in Chrome](https://worldkit.build/play). To build a world from
 it, or to start with your own town, use
 [worldkit-harness](https://github.com/pcomans/worldkit-harness).
 
@@ -57,7 +58,7 @@ Please share only data and pictures you have the right to share.
 - Downloaded data: OpenStreetMap extracts, elevation rasters, lidar point
   clouds, aerial pictures. They go in the place's `data/` folder, which Git
   ignores, and can be fetched again from their public sources.
-- Built worlds: tiles, chunk records, build folders, Godot exports, logs.
+- Built worlds: tiles, chunk records, build folders, player exports, logs.
 - Pictures of any kind: reference photos, Street View captures,
   screenshots, imagery. The world tree refuses an image too.
 - Keys, tokens and personal details.
