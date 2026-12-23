@@ -12,7 +12,7 @@
   "written": {
     "model": "gpt-6",
     "date": "2026-12-23",
-    "description": "DESCRIPTION.md, revision 1"
+    "description": "DESCRIPTION.md, revision 2"
   },
   "fit": {
     "outline": {
@@ -278,5 +278,82 @@
       ],
       "ev": "guess: unseen or partly hidden details follow the paired unit design"
     }
-  }
+  },
+  "attachments": [
+    {
+      "kind": "detached_parking",
+      "axis": [
+        0.878351991,
+        0.478014413
+      ],
+      "offset_m": [
+        -0.4011,
+        4.7524
+      ],
+      "length_m": 12.3465,
+      "depth_m": 6.26,
+      "roof_m": 5.81086,
+      "slope": [
+        -0.0042357,
+        0.0064733
+      ],
+      "stalls": 4,
+      "pavement_m": [
+        0.53,
+        6.58,
+        1.55
+      ],
+      "ev": "inferred: p1, lidar roof plane and extent, estimated posts and paving; see DESCRIPTION.md section 1"
+    },
+    {
+      "kind": "detached_parking",
+      "axis": [
+        0.874987265,
+        0.484145935
+      ],
+      "offset_m": [
+        15.9543,
+        12.6884
+      ],
+      "length_m": 6.4178,
+      "depth_m": 6.3738,
+      "roof_m": 5.84526,
+      "slope": [
+        0.00493886,
+        -0.00667019
+      ],
+      "stalls": 2,
+      "pavement_m": [
+        0.53,
+        7.28,
+        1.55
+      ],
+      "ev": "inferred: p1, lidar roof plane and extent, estimated posts and paving; see DESCRIPTION.md section 2"
+    },
+    {
+      "kind": "detached_parking",
+      "axis": [
+        0.877468795,
+        0.479633728
+      ],
+      "offset_m": [
+        23.977,
+        17.0953
+      ],
+      "length_m": 11.9051,
+      "depth_m": 6.2637,
+      "roof_m": 5.85782,
+      "slope": [
+        0.00358647,
+        -0.00826908
+      ],
+      "stalls": 4,
+      "pavement_m": [
+        0.53,
+        7.08,
+        1.55
+      ],
+      "ev": "inferred: p1, lidar roof plane and extent, estimated posts and paving; see DESCRIPTION.md section 3"
+    }
+  ]
 }

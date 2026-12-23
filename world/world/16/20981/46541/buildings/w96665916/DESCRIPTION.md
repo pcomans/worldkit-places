@@ -1,6 +1,6 @@
 # w96665916 / 2026-11-17
 
-GPT-6 / 2026-12-23 / Revision 1
+GPT-6 / 2026-12-23 / Revision 2
 
 Seen on the street elevation, e14-e16, e10-e12, e6-e8 (p1). A grey two-storey row has a shallow pale roof and paired sliding windows at the top. A wide low parking shelter masks part of the horizontal division between floors. Bright yellow doors and white sidelights stand out against the recessed grey entry wall.
 
@@ -11,4 +11,11 @@ Seen on the street elevation, e14-e16, e10-e12, e6-e8 (p1). A grey two-storey ro
 p1 Google Street View 2025-03 sha256:8654894623801ff3e9c57c91eeac21e1c27edbac86ac7348a2ad75c676681178
 
 The roof survey gives a top of 6.28 m above local ground. The split between eaves and rise is inferred.
-Detached parking roofs visible in the photograph are outside the fitted footprint. They remain unmodeled.
+
+## Detached parking
+
+p2 Google Street View 2025-03 sha256:d66c8d5ef8407c97394ca18488d4b81e1fe1eacacb7f253272a984a824bf71eb
+
+The flat roofs are separate from the mapped house. The USGS 3DEP CA San Francisco 1 B23 point cloud supplies the roof planes in NAVD88 and the approximate extents. The support positions, bay divisions, pavement boundaries and walk widths are estimates from p2 and the roof spans. The road takes priority over the apron.
+
+1. Roof 18.53 m by 6.16 m. Estimated spaces: 6. Shortened the street edge by 0.26 m to clear mapped geometry.

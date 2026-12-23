@@ -12,7 +12,7 @@
   "written": {
     "model": "gpt-6",
     "date": "2026-12-23",
-    "description": "DESCRIPTION.md, revision 1"
+    "description": "DESCRIPTION.md, revision 2"
   },
   "fit": {
     "outline": {
@@ -64,7 +64,8 @@
   },
   "membership": {
     "photos": [
-      "p1 Google Street View 2025-03 sha256:1242ff22d76a20d0caba24adce337fd6fcff02bb3dde90bb6d02706a0128046f"
+      "p1 Google Street View 2025-03 sha256:1242ff22d76a20d0caba24adce337fd6fcff02bb3dde90bb6d02706a0128046f",
+      "p2 Google Street View 2025-03 sha256:9ebdf1be0cdd8e530011aabf796732ce152e4035620f60ab1aacc274a8b0a6a9"
     ],
     "matches": "The shallow roof steps with the paired residential units. A projecting upper floor shades the entrances.",
     "differs": "A thin grey roof and white-trimmed sliders run along a cool pale two-storey terrace. The middle section rises slightly. A broad flat parking roof stands across the foreground, with fine posts and gaps through to blue entry doors and individual paths."
@@ -278,5 +279,32 @@
       ],
       "ev": "guess: unseen or partly hidden details follow the paired unit design"
     }
-  }
+  },
+  "attachments": [
+    {
+      "kind": "detached_parking",
+      "axis": [
+        0.048042205,
+        0.998845307
+      ],
+      "offset_m": [
+        0.3162,
+        14.444
+      ],
+      "length_m": 18.4564,
+      "depth_m": 5.96,
+      "roof_m": 5.46523,
+      "slope": [
+        -0.00051132,
+        -0.0165769
+      ],
+      "stalls": 6,
+      "pavement_m": [
+        0.4,
+        6.48,
+        0.475
+      ],
+      "ev": "inferred: p2, lidar roof plane and extent, estimated posts and paving; see DESCRIPTION.md section 1"
+    }
+  ]
 }

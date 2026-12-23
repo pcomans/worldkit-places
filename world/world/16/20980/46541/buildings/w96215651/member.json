@@ -12,7 +12,7 @@
   "written": {
     "model": "gpt-6",
     "date": "2026-12-23",
-    "description": "DESCRIPTION.md, revision 1"
+    "description": "DESCRIPTION.md, revision 2"
   },
   "fit": {
     "outline": {
@@ -278,5 +278,32 @@
       ],
       "ev": "guess: unseen or partly hidden details follow the paired unit design"
     }
-  }
+  },
+  "attachments": [
+    {
+      "kind": "detached_parking",
+      "axis": [
+        0.521506027,
+        -0.853247598
+      ],
+      "offset_m": [
+        19.0652,
+        -1.8294
+      ],
+      "length_m": 12.4601,
+      "depth_m": 5.56,
+      "roof_m": 5.17748,
+      "slope": [
+        0.00017195,
+        -0.00560573
+      ],
+      "stalls": 4,
+      "pavement_m": [
+        0.53,
+        6.502,
+        1.55
+      ],
+      "ev": "inferred: p1, lidar roof plane and extent, estimated posts and paving; see DESCRIPTION.md section 1"
+    }
+  ]
 }

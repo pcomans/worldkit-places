@@ -12,7 +12,7 @@
   "written": {
     "model": "gpt-6",
     "date": "2026-12-23",
-    "description": "DESCRIPTION.md, revision 1"
+    "description": "DESCRIPTION.md, revision 2"
   },
   "fit": {
     "outline": {
@@ -64,7 +64,8 @@
   },
   "membership": {
     "photos": [
-      "p1 Google Street View 2025-03 sha256:50963d2438dbb2dbdb9c382a38ee0d6510a12646eb381cb40c135778706fad07"
+      "p1 Google Street View 2025-03 sha256:50963d2438dbb2dbdb9c382a38ee0d6510a12646eb381cb40c135778706fad07",
+      "p2 Google Street View 2025-03 sha256:4d87aa9f44d8fe6fc30d3d73f595a55245b8985fdad2fbe8da79fc26b7ed87a5"
     ],
     "matches": "The shallow roof steps with the paired residential units. A projecting upper floor shades the entrances.",
     "differs": "The middle part of this grey two-storey terrace steps forward and up, showing dark sliding panes in white frames. Red doors and white sidelights alternate with grey screens. Two separate flat canopy runs overlap in perspective with an open approach between them."
@@ -278,5 +279,57 @@
       ],
       "ev": "guess: unseen or partly hidden details follow the paired unit design"
     }
-  }
+  },
+  "attachments": [
+    {
+      "kind": "detached_parking",
+      "axis": [
+        0.887677852,
+        -0.460465015
+      ],
+      "offset_m": [
+        17.5595,
+        11.3806
+      ],
+      "length_m": 12.4245,
+      "depth_m": 5.46,
+      "roof_m": 5.35062,
+      "slope": [
+        0.00642774,
+        -0.01174046
+      ],
+      "stalls": 4,
+      "pavement_m": [
+        0.53,
+        6.5462,
+        1.55
+      ],
+      "ev": "inferred: p2, lidar roof plane and extent, estimated posts and paving; see DESCRIPTION.md section 1"
+    },
+    {
+      "kind": "detached_parking",
+      "axis": [
+        0.960714623,
+        -0.277538128
+      ],
+      "offset_m": [
+        32.1058,
+        4.3831
+      ],
+      "length_m": 6.248,
+      "depth_m": 5.56,
+      "roof_m": 5.44673,
+      "slope": [
+        0.00698466,
+        -0.01614897
+      ],
+      "stalls": 2,
+      "pavement_m": [
+        0.53,
+        6.2848,
+        1.55
+      ],
+      "ev": "inferred: p2, lidar roof plane and extent, estimated posts and paving; see DESCRIPTION.md section 2"
+    }
+  ]
 }
