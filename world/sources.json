@@ -179,6 +179,538 @@
         "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=-122.332619261,37.8199054,-122.321249189,37.825094909&bboxSR=4326&imageSR=4326&size=2524,1152&format=tiff&pixelType=F32&noData=-999999&noDataInterpretation=esriNoDataMatchAny&interpolation=RSP_BilinearInterpolation&compression=None&f=image",
         "vertical_datum": "NAVD88",
         "sha256": "c1a4133df5c6e46d9e3f1b73129ad74c4b7f3ad8de2beae7c9415aa9b9f45402"
+      },
+      "north-oakland": {
+        "area": {
+          "beyond_chunks_m": {
+            "east": 0,
+            "north": 156.4,
+            "south": 106.4,
+            "west": 49.8
+          },
+          "chunks_alone": {
+            "pieces": 7,
+            "size": [
+              5540,
+              4395
+            ]
+          },
+          "parts": {
+            "buildings": [
+              6888.211,
+              -255.995,
+              8882.624,
+              1817.668
+            ],
+            "cells": [
+              6734.223,
+              -362.44,
+              8910.562,
+              2076.374
+            ],
+            "chunks": [
+              6784,
+              -256,
+              8960,
+              1920
+            ]
+          }
+        },
+        "bbox": [
+          -122.294430784,
+          37.82033997,
+          -122.26891119,
+          37.842503501
+        ],
+        "bytes": 111489958,
+        "pieces": [
+          {
+            "bbox": [
+              -122.294430784,
+              37.839332134,
+              -122.26891119,
+              37.842503501
+            ],
+            "first_column": 0,
+            "first_row": 0,
+            "size": [
+              5665,
+              704
+            ]
+          },
+          {
+            "bbox": [
+              -122.294430784,
+              37.836165272,
+              -122.26891119,
+              37.839336639
+            ],
+            "first_column": 0,
+            "first_row": 703,
+            "size": [
+              5665,
+              704
+            ]
+          },
+          {
+            "bbox": [
+              -122.294430784,
+              37.832998409,
+              -122.26891119,
+              37.836169776
+            ],
+            "first_column": 0,
+            "first_row": 1406,
+            "size": [
+              5665,
+              704
+            ]
+          },
+          {
+            "bbox": [
+              -122.294430784,
+              37.829831547,
+              -122.26891119,
+              37.833002914
+            ],
+            "first_column": 0,
+            "first_row": 2109,
+            "size": [
+              5665,
+              704
+            ]
+          },
+          {
+            "bbox": [
+              -122.294430784,
+              37.826664685,
+              -122.26891119,
+              37.829836052
+            ],
+            "first_column": 0,
+            "first_row": 2812,
+            "size": [
+              5665,
+              704
+            ]
+          },
+          {
+            "bbox": [
+              -122.294430784,
+              37.823497822,
+              -122.26891119,
+              37.82666919
+            ],
+            "first_column": 0,
+            "first_row": 3515,
+            "size": [
+              5665,
+              704
+            ]
+          },
+          {
+            "bbox": [
+              -122.294430784,
+              37.82033997,
+              -122.26891119,
+              37.823502327
+            ],
+            "first_column": 0,
+            "first_row": 4218,
+            "size": [
+              5665,
+              702
+            ]
+          }
+        ],
+        "pixel_deg": 0.0000045047827810764665,
+        "provider": "usgs-3dep",
+        "requested_at": "2026-12-23T22:22:36.069Z",
+        "seams": [
+          {
+            "compared": 5665,
+            "max_difference_m": 0,
+            "missing_mismatch": 0,
+            "piece": 1
+          },
+          {
+            "compared": 5665,
+            "max_difference_m": 0,
+            "missing_mismatch": 0,
+            "piece": 2
+          },
+          {
+            "compared": 5665,
+            "max_difference_m": 0,
+            "missing_mismatch": 0,
+            "piece": 3
+          },
+          {
+            "compared": 5665,
+            "max_difference_m": 0,
+            "missing_mismatch": 0,
+            "piece": 4
+          },
+          {
+            "compared": 5665,
+            "max_difference_m": 0.0004,
+            "missing_mismatch": 0,
+            "piece": 5
+          },
+          {
+            "compared": 5665,
+            "max_difference_m": 0.0002,
+            "missing_mismatch": 0,
+            "piece": 6
+          }
+        ],
+        "size": [
+          5665,
+          4920
+        ],
+        "survey": {
+          "acquisition_date": "2021-02-07",
+          "name": "CA_AlamedaCounty_2021_B21"
+        },
+        "transformation": "ESRI:108190 (WGS_1984_(ITRF00)_To_NAD_1983): the 3DEP service's own, from its NAD83 rasters to the EPSG:4326 export",
+        "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=-122.294430784,37.82033997,-122.26891119,37.842503501&bboxSR=4326&imageSR=4326&size=5665,4920&format=tiff&pixelType=F32&noData=-999999&noDataInterpretation=esriNoDataMatchAny&interpolation=RSP_BilinearInterpolation&compression=None&f=image",
+        "vertical_datum": "NAVD88"
+      },
+      "emeryville": {
+        "area": {
+          "beyond_chunks_m": {
+            "east": 0,
+            "north": 46.9,
+            "south": 8.7,
+            "west": 64.3
+          },
+          "chunks_alone": {
+            "pieces": 14,
+            "size": [
+              9090,
+              5418
+            ]
+          },
+          "parts": {
+            "buildings": [
+              4905.11,
+              376.811,
+              8384.094,
+              2871.193
+            ],
+            "cells": [
+              4799.699,
+              247.263,
+              8426.931,
+              2990.929
+            ],
+            "chunks": [
+              4864,
+              256,
+              8448,
+              2944
+            ]
+          }
+        },
+        "bbox": [
+          -122.316403441,
+          37.825833134,
+          -122.27472519,
+          37.850744583
+        ],
+        "bytes": 204657302,
+        "pieces": [
+          {
+            "bbox": [
+              -122.316403441,
+              37.8471813,
+              -122.295559811,
+              37.850744583
+            ],
+            "first_column": 0,
+            "first_row": 0,
+            "size": [
+              4627,
+              791
+            ]
+          },
+          {
+            "bbox": [
+              -122.295564316,
+              37.8471813,
+              -122.274725191,
+              37.850744583
+            ],
+            "first_column": 4626,
+            "first_row": 0,
+            "size": [
+              4626,
+              791
+            ]
+          },
+          {
+            "bbox": [
+              -122.316403441,
+              37.843622521,
+              -122.295559811,
+              37.847185805
+            ],
+            "first_column": 0,
+            "first_row": 790,
+            "size": [
+              4627,
+              791
+            ]
+          },
+          {
+            "bbox": [
+              -122.295564316,
+              37.843622521,
+              -122.274725191,
+              37.847185805
+            ],
+            "first_column": 4626,
+            "first_row": 790,
+            "size": [
+              4626,
+              791
+            ]
+          },
+          {
+            "bbox": [
+              -122.316403441,
+              37.840063743,
+              -122.295559811,
+              37.843627026
+            ],
+            "first_column": 0,
+            "first_row": 1580,
+            "size": [
+              4627,
+              791
+            ]
+          },
+          {
+            "bbox": [
+              -122.295564316,
+              37.840063743,
+              -122.274725191,
+              37.843627026
+            ],
+            "first_column": 4626,
+            "first_row": 1580,
+            "size": [
+              4626,
+              791
+            ]
+          },
+          {
+            "bbox": [
+              -122.316403441,
+              37.836504965,
+              -122.295559811,
+              37.840068248
+            ],
+            "first_column": 0,
+            "first_row": 2370,
+            "size": [
+              4627,
+              791
+            ]
+          },
+          {
+            "bbox": [
+              -122.295564316,
+              37.836504965,
+              -122.274725191,
+              37.840068248
+            ],
+            "first_column": 4626,
+            "first_row": 2370,
+            "size": [
+              4626,
+              791
+            ]
+          },
+          {
+            "bbox": [
+              -122.316403441,
+              37.832946186,
+              -122.295559811,
+              37.836509469
+            ],
+            "first_column": 0,
+            "first_row": 3160,
+            "size": [
+              4627,
+              791
+            ]
+          },
+          {
+            "bbox": [
+              -122.295564316,
+              37.832946186,
+              -122.274725191,
+              37.836509469
+            ],
+            "first_column": 4626,
+            "first_row": 3160,
+            "size": [
+              4626,
+              791
+            ]
+          },
+          {
+            "bbox": [
+              -122.316403441,
+              37.829387408,
+              -122.295559811,
+              37.832950691
+            ],
+            "first_column": 0,
+            "first_row": 3950,
+            "size": [
+              4627,
+              791
+            ]
+          },
+          {
+            "bbox": [
+              -122.295564316,
+              37.829387408,
+              -122.274725191,
+              37.832950691
+            ],
+            "first_column": 4626,
+            "first_row": 3950,
+            "size": [
+              4626,
+              791
+            ]
+          },
+          {
+            "bbox": [
+              -122.316403441,
+              37.825833134,
+              -122.295559811,
+              37.829391913
+            ],
+            "first_column": 0,
+            "first_row": 4740,
+            "size": [
+              4627,
+              790
+            ]
+          },
+          {
+            "bbox": [
+              -122.295564316,
+              37.825833134,
+              -122.274725191,
+              37.829391913
+            ],
+            "first_column": 4626,
+            "first_row": 4740,
+            "size": [
+              4626,
+              790
+            ]
+          }
+        ],
+        "pixel_deg": 0.0000045047827810764665,
+        "provider": "usgs-3dep",
+        "requested_at": "2026-12-23T22:23:05.667Z",
+        "seams": [
+          {
+            "compared": 791,
+            "max_difference_m": 0,
+            "missing_mismatch": 0,
+            "piece": 1
+          },
+          {
+            "compared": 4627,
+            "max_difference_m": 0.0001,
+            "missing_mismatch": 0,
+            "piece": 2
+          },
+          {
+            "compared": 5416,
+            "max_difference_m": 0.0001,
+            "missing_mismatch": 0,
+            "piece": 3
+          },
+          {
+            "compared": 4627,
+            "max_difference_m": 0.0001,
+            "missing_mismatch": 0,
+            "piece": 4
+          },
+          {
+            "compared": 5416,
+            "max_difference_m": 0.0001,
+            "missing_mismatch": 0,
+            "piece": 5
+          },
+          {
+            "compared": 4627,
+            "max_difference_m": 0,
+            "missing_mismatch": 0,
+            "piece": 6
+          },
+          {
+            "compared": 5416,
+            "max_difference_m": 0,
+            "missing_mismatch": 0,
+            "piece": 7
+          },
+          {
+            "compared": 4627,
+            "max_difference_m": 0,
+            "missing_mismatch": 0,
+            "piece": 8
+          },
+          {
+            "compared": 5416,
+            "max_difference_m": 0,
+            "missing_mismatch": 0,
+            "piece": 9
+          },
+          {
+            "compared": 4603,
+            "max_difference_m": 0,
+            "missing_mismatch": 0,
+            "piece": 10
+          },
+          {
+            "compared": 5416,
+            "max_difference_m": 0,
+            "missing_mismatch": 0,
+            "piece": 11
+          },
+          {
+            "compared": 4312,
+            "max_difference_m": 0.0001,
+            "missing_mismatch": 0,
+            "piece": 12
+          },
+          {
+            "compared": 5415,
+            "max_difference_m": 0.0002,
+            "missing_mismatch": 0,
+            "piece": 13
+          }
+        ],
+        "size": [
+          9252,
+          5530
+        ],
+        "survey": {
+          "acquisition_date": "2021-02-07",
+          "name": "CA_AlamedaCounty_2021_B21"
+        },
+        "transformation": "ESRI:108190 (WGS_1984_(ITRF00)_To_NAD_1983): the 3DEP service's own, from its NAD83 rasters to the EPSG:4326 export",
+        "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=-122.316403441,37.825833134,-122.27472519,37.850744583&bboxSR=4326&imageSR=4326&size=9252,5530&format=tiff&pixelType=F32&noData=-999999&noDataInterpretation=esriNoDataMatchAny&interpolation=RSP_BilinearInterpolation&compression=None&f=image",
+        "vertical_datum": "NAVD88"
       }
     },
     "bbox": [
