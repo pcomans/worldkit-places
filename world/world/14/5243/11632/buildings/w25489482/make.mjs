@@ -1,4 +1,5 @@
 import fs from 'node:fs'
+import {homedir} from 'node:os'
 import {createRequire} from 'node:module'
 const [root,osm]=process.argv.slice(2)
 const load=n=>import(root+'/pipeline/lib/'+n+'.mjs')
@@ -297,9 +298,9 @@ for(let i=0;i<9;i++){
 const letters=facade('portal-letters',[32.13,.6],[42.13,.894])
 const { fontOutlines, lettering } = await load('hero-lettering')
 const title = 'PIER 1'
-const outlines = fontOutlines([title], { tracking: 10 })
+const outlines = fontOutlines([title], { font: homedir() + '/.worldkit-cache/fonts/OpenSans-SemiBold.ttf', tracking: 10 })
 const sign = lettering(outlines.get(title), { height: 0.535, depth: 0.077 })
 const widthScale = 3.32 / (2 * Math.max(...sign.positions.map(([x]) => x)))
-part('raised-name', black, 'inferred: raised PIER 1 capitals, approximated with Godot 4.7.2 bundled Open Sans')
+part('raised-name', black, 'inferred: raised PIER 1 capitals, approximated with Open Sans SemiBold')
 mesh(sign.positions.map(([u, h, d]) => [...letters.point(u * widthScale, .529 + d), 13.513 + h]), sign.triangles)
 parsedBuild()

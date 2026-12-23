@@ -1,4 +1,5 @@
 import fs from 'node:fs'
+import {homedir} from 'node:os'
 import {createRequire} from 'node:module'
 const [root,osm]=process.argv.slice(2)
 const load=n=>import(root+'/pipeline/lib/'+n+'.mjs')
@@ -156,10 +157,10 @@ for(let i of [15.39,24.12])N(white,i,.024,i+.42,5.28,.02,.6)
 for(let i=0;i<4;i++)N(steel,18.28+i*1.12,1,18.317+i*1.12,1.63,.116,.24)
 const { fontOutlines, lettering } = await load('hero-lettering')
 const title = 'FOUR EMBARCADERO CENTER'
-const outlines = fontOutlines([title], { tracking: 6 })
+const outlines = fontOutlines([title], { font: homedir() + '/.worldkit-cache/fonts/OpenSans-SemiBold.ttf', tracking: 6 })
 const sign = lettering(outlines.get(title), { height: 0.36, depth: 0.072 })
 const widthScale = 7.6 / (2 * Math.max(...sign.positions.map(([x]) => x)))
-part('raised-name', steel, 'inferred: raised FOUR EMBARCADERO CENTER capitals, approximated with Godot 4.7.2 bundled Open Sans')
+part('raised-name', steel, 'inferred: raised FOUR EMBARCADERO CENTER capitals, approximated with Open Sans SemiBold')
 mesh(sign.positions.map(([u, h, d]) => [...clay(20 + u * widthScale, 1.18 + d), 5.743 + h]), sign.triangles)
 around('plinth',outline,({L,panel:p},i)=>{
  const n=Math.max(1,Math.round(L/1.36))
