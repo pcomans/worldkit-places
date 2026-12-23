@@ -30,6 +30,7 @@
 import { createHash } from "node:crypto";
 import { readFileSync, writeFileSync } from "node:fs";
 
+import { marketGoods } from "../../../../../../generators/market-goods.mjs";
 import { homedir } from "node:os";
 import { join } from "node:path";
 import { pathToFileURL } from "node:url";
@@ -39,6 +40,7 @@ if (!harness) throw Error("Set HARNESS or pass the WorldKit checkout to node mak
 const { fontOutlines, lettering } = await import(pathToFileURL(join(harness, "pipeline/lib/hero-lettering.mjs")));
 
 const HERE = new URL(".", import.meta.url).pathname;
+const goodsSHA = createHash("sha256").update(JSON.stringify(marketGoods)).digest("hex");
 const SCRIPT = "make.mjs";
 const SELF_SHA = createHash("sha256").update(readFileSync(new URL(import.meta.url))).digest("hex");
 
@@ -1025,7 +1027,12 @@ function applySwatches(volumes) {
 // section has screen right, up and outward axes. Sweep closed outlines so an
 // arch has a real soffit and the same opening in the collision surface.
 const lights = [];
-const signs = ["TEA", "FISH", "OIL", "CAFE", "PIE", "MILK", "DELI", "BAY", "MARKET"];
+const assortment = {
+  TEA: ["tea-caddy", "chocolate"], FISH: ["fish", "oyster"], OIL: ["olive-oil", "wine"],
+  CAFE: ["latte", "croissant"], BAKE: ["croissant", "sourdough"],
+  BREAD: ["baguette", "sourdough"], DELI: ["salami", "mushrooms"],
+};
+const signs = [...Object.keys(assortment), "BAY", "MARKET"];
 function marketVolumes(north, south, outlines) {
   const stone = "stone_terracotta.17", trim = "stone_terracotta.4", base = "stone_terracotta.5";
   const dark = "frame.0", iron = "metal_sheet.3", brass = "metal_sheet.18", ivory = "painted_smooth.1";
@@ -1373,7 +1380,7 @@ function marketVolumes(north, south, outlines) {
     }
   }
   finish();
-  begin("displays","guess: indicative shop fittings, shelving, canisters, blade signs, lamps, display glazing and stock. No tenant assignments.");
+  begin("displays","guess: fittings, signs, lamps, display glazing and illustrative stock. No tenant assignments. market-goods.mjs geometry sha256 " + goodsSHA);
   const enamel=["painted_smooth.17","painted_smooth.7","painted_smooth.8","painted_smooth.16","painted_smooth.15"];
   for(const [d,side,label] of [[9.35,1,"MARKET"],[26.29,-1,"BAY"]]) {
     block(iron,span(middle,5.54),span(d,.157),[3.66,4.52]);
@@ -1385,7 +1392,7 @@ function marketVolumes(north, south, outlines) {
     box(P,mat,span(x-3.81,.078),[2.65,3.63],[.42,1.35]);
     for(const y of [2.81,3.48]) box(P,brass,span(x-3.81,.088),span(y,.05),[.48,1.29]);
     for(const face of [-1,1]) {
-      title((u,v,w)=>P(x-3.81+face*(.036+w),3.162+v,.885-face*s*u),ivory,signs[i%7],.209,.828);
+      title((u,v,w)=>P(x-3.81+face*(.036+w),3.162+v,.885-face*s*u),ivory,signs[i%Object.keys(assortment).length],.209,.828);
     }
     lights.push({at:P(x,2.41,-.256).map(r4),rgb:[255,205,142],energy:68,range_m:5.35,cone_deg:67,
       ev:"guess: market stall counter wash below and ahead of the centre pendant. Estimated colour and strength."});
@@ -1404,57 +1411,62 @@ function marketVolumes(north, south, outlines) {
     box(P,wood,span(c,4.55),[.08,.922],[d-1.14,d-.07]);
     box(P,stone,span(c,4.74),[.904,1.029],[d-1.24,d]);
     box(P,mat,span(c,4.56),[.22,.75],[d-.087,d-.042]);
-    if(i%2) {
+    // Lay out alternating stock on boards so that the two faces of the aisle
+    // read correctly. Product x is right, y is away from the customer, z is up.
+    function stock(id, u, t, height, yaw, clearance) {
+      const item = marketGoods[id];
+      if (!item) throw new Error("Unknown counter product " + id);
+      const cos = Math.cos(yaw), sin = Math.sin(yaw);
+      for (const {vertices, triangles, swatch} of item) {
+        const body = mesh(swatch);
+        const local = vertices.map(([a, b, h]) => {
+          if (h > clearance) throw new Error(id + " is too tall for the display");
+          return body.vertex(P(u+s*(a*cos-b*sin), height+h, t-(a*sin+b*cos)));
+        });
+        for (const face of triangles) {
+          const tri = face.map(k => local[k]);
+          const [a,b,c] = tri.map(k => body.vertices[k]);
+          body.tri(tri, cross(sub(b,a),sub(c,a)), section);
+        }
+      }
+    }
+    const [first, second] = assortment[signs[i%Object.keys(assortment).length]];
+    const enclosed = i%2 && !["FISH","CAFE","BAKE","BREAD"].includes(signs[i%Object.keys(assortment).length]);
+    if (enclosed) {
       box(P,clear,span(c,4.41),[1.023,1.47],[d-.15,d-.09]);
       box(P,brass,span(c,4.48),[1.46,1.51],[d-.98,d-.07]);
     }
-    const food=signs[i%7];
-    if(food==="OIL" || food==="MILK" || food==="TEA") {
-      const milk=food==="MILK", tea=food==="TEA";
-      for(let k=-5;k<=5;k++){
-        const a=P(c+k*.345,1.025,d-.46), h=tea?.23:milk?.322:.35+(k+5)%3*.073;
-        const jar=milk?ivory:tea?mat:enamel[0];
-        const r=tea?.136:milk?.117:.093;
-        cylinderInto(mesh(jar),a,[0,0,1],h,r,8,section);
-        cylinderInto(mesh(tea?brass:jar),[a[0],a[1],a[2]+h-.009],[0,0,1],tea?.052:.106,tea?r+.01:.057,8,section);
-        box(P,milk?mat:ivory,span(c+k*.345,.113),[1.108,1.214],[d-.46+r-.017,d-.46+r+.008]);
+    for (let j=-2; j<=2; j++) {
+      const mid=c+j*.81, product=(j+i)%2 ? first : second;
+      box(P,j%2?wood:stone,span(mid,.765),[1.025,1.077],[d-1.073,d-.21]);
+      const small = ["oyster","chocolate","croissant","tea-caddy","olive-oil","wine"].includes(product);
+      const n = small ? 3 : product==="latte" || product==="mushrooms" ? 2 : 1;
+      for (let k=0; k<n; k++) {
+        const u=mid+(k-(n-1)/2)*(n===2?.322:.211);
+        const t=d-.485-.079*((j+k+2)%3);
+        stock(product,u,t,1.076,((i+j+k)%5-2)*.075,.366);
       }
-    } else if(food==="FISH" || food==="PIE") {
-      for(let k=-2;k<=2;k++) {
-        const mid=c+k*.78;
-        box(P,wood,span(mid,.734),[1.026,1.123],[d-.883,d-.215]);
-        if(food==="PIE") {
-          cylinderInto(mesh(brass),P(mid,1.116,d-.54),[0,0,1],.095,.281,10,section);
-          cylinderInto(mesh("painted_smooth.3"),P(mid,1.206,d-.54),[0,0,1],.046,.246,10,section);
+    }
+    // Paper cartons at the back alternate with actual goods and shallow crates.
+    for (let k=0; k<3; k++) {
+      const y=1.28+k*.55;
+      box(P,wood,span(x,5.63),[y,y+.085],[-3.41,-2.88]);
+      for (let j=-3; j<=3; j++) {
+        const u=x+j*.75, slot=(i+j+3+2*k)%7;
+        if (slot === 2) {
+          stock(k%2 ? first : second,u,-3.086,y+.084,0,.442);
+        } else if (slot%2) {
+          const h=slot===1 ? .312 : .224;
+          box(P,wood,span(u,.651),[y+.082,y+h],[-3.351,-2.936]);
+          for (const side of [-1,1]) box(P,brass,span(u+.271*side,.026),[y+.088,y+h-.004],[-2.943,-2.917]);
         } else {
-          box(P,ivory,span(mid,.714),[1.12,1.161],[d-.869,d-.229]);
-          for(const side of [-1,1]) {
-            const u=mid+side*.171;
-            const Q=(x,y,t)=>P(u+x,t,d-.54+y);
-            sweep(Q,"metal_sheet.14",[[0,.264],[.093,.141],[.082,-.044],[.021,-.163],[.091,-.277],[-.092,-.277],[-.023,-.163],[-.093,-.068],[-.104,.135]],1.158,1.209);
+          for (let n=-1; n<=1; n++) {
+            const v=u+n*.186, h=.293+.047*((i+k+n+1)%3);
+            box(P,n===0 ? ivory : mat,span(v,.163),[y+.08,y+h],[-3.29,-2.971]);
+            box(P,n===0 ? mat : ivory,span(v,.132),[y+.145,y+.202],[-2.981,-2.954]);
           }
         }
       }
-    } else for(let k=0;k<7;k++){
-      const h=.12+((i+k*3)%5)*.055;
-      box(P,enamel[(i+k)%5],span(c+(k-3)*.57,.48),[1.022,1.03+h],[d-.77,d-.28]);
-      box(P,ivory,span(c+(k-3)*.57,.21),[1.058,1.123],[d-.29,d-.26]);
-    }
-    // Vary the counter silhouette with bottles, tins and wooden trays.
-    if(food==="CAFE" || food==="DELI") {
-      for(let j=-2;j<=2;j++) {
-        const a=P(c+1.45+j*.219,1.03,d-1.041);
-        const h=.275+.068*((j+i+3)%3);
-        cylinderInto(mesh(i%2?enamel[0]:iron),a,[0,0,1],h,.086,8,section);
-        cylinderInto(mesh(brass),[a[0],a[1],a[2]+h-.012],[0,0,1],.114,.045,8,section);
-        cylinderInto(mesh(ivory),[a[0],a[1],a[2]+.072],[0,0,1],.131,.09,8,section);
-      }
-    }
-    for(let k=0;k<3;k++) {
-      const y=1.28+k*.55;
-      box(P,wood,span(x,5.63),[y,y+.085],[-3.41,-2.88]);
-      for(let j=-3;j<=3;j++)
-        box(P,[ivory,brass,stone,iron][(j+3+i+k)%4],span(x+j*.72,.52),[y+.08,y+.33+.065*((j+3+i)%3)],[-3.29,-2.95]);
     }
   }
   finish();
