@@ -1,8 +1,8 @@
 // make.mjs: the place-side generator of the building file for way w558731934
-// (the San Francisco Ferry Building), stages 1 (shape) and 2 (openings).
+// (the San Francisco Ferry Building), including its public market and clock.
 // Run node make.mjs with HARNESS pointing to WorldKit and WH_GODOT set.
-// The roof uses Aldrich Regular 1.002 from Google Fonts (ofl/aldrich).
-// Cache Aldrich-Regular.ttf in ~/.worldkit-cache/fonts. Only generation needs it.
+// The roof and market use Russo One 1.000 from Google Fonts (ofl/russoone).
+// Cache RussoOne-Regular.ttf in ~/.worldkit-cache/fonts. Only generation needs it.
 // Writes building.json beside it (format "worldkit/building" version 1,
 // docs/BUILDINGS.md in the harness), its palette swatches in the file. Kept with the
 // place; the modeller's first version (which also wrote the named faces, a
@@ -101,7 +101,7 @@ const TOWER_CENTRE = [98.6, 4.95]; // measured: map, all eight parts concentric
 const TOWER_HALF = 10.75 / 2;
 const C04 = "seen: c04 (2016-04-22) at R1's fitted camera";
 const TOWER_STAGES = [
-  ["shaft", { rect: [10.75, 10.75] }, 0, 40.1, "inferred: width 10.75 measured on c04 (280 px against the 7.0 m dial's 182 px); top 40.1 from the c04 camera fit (P, +-1 m); square inferred; D 1.4 T1"],
+  ["shaft", { rect: [10.75, 10.75] }, 5.35, 40.1, "inferred: soffit over the through passage at 5.35 (estimated), width 10.75 measured on c04 (280 px against the 7.0 m dial's 182 px); top 40.1 from the c04 camera fit (P, +-1 m); square inferred; D 1.4 T1"],
   ["attic-band", { rect: [10.75, 10.75] }, 40.1, 42.2, "inferred: c04 camera fit (P) for both levels; width as the shaft; D 1.4 T2"],
   ["main-cornice", { rect: [12.05, 12.05] }, 42.2, 43.6, "inferred: top the lidar level 43.6 (R1: c04 at the fitted camera reads 43.4, residual +0.2); width the map part w404449724 12.05; square (D Open point 5); D 1.4 T3"],
   ["belfry-plinth", { rect: [10.75, 10.75] }, 43.6, 44.8, "inferred: plinth top 44.8 from the c04 camera fit (P, D 1.4 T4); width as the shaft"],
@@ -154,7 +154,7 @@ const TC_Z = +(15.3 + ((17.32 - 15.3) * (TC_D - 9.0)) / (14.5 - 9.0)).toFixed(3)
 const GAP = 0.001;
 const REAR_D = 9.0 + GAP;
 const REAR_FRONT = [
-  [REAR_D, 0, "desc", "base"],
+  [REAR_D, 12.65, "desc", "soffit"],
   [REAR_D, 15.3, "desc", "xs"], // the nave's front edge
   [TC_D, TC_Z, "map", "fit"], // on the nave slope, where the tower's back face meets it
   [14.5, 17.32, "aerial", "fit"], // skylight's front eave
@@ -175,8 +175,14 @@ const BACK = [
   [43.27, 14.35, "fit", "fit"],
   [45.96, 13.35, "fit", "xs"],
   ["B", 13.35, "map", "xs"],
-  ["B", 0, "map", "base"],
-  [TC_D, 0, "map", "base"], // the floor's point under the tower's back face
+  ["B", 12.65, "map", "soffit"],
+  [23.22, 12.65, "desc", "soffit"],
+  [23.22, 15.15, "desc", "soffit"],
+  [19.5, 16.83, "aerial", "soffit"],
+  [17, 17.93, "aerial", "soffit"],
+  [14.5, 16.83, "aerial", "soffit"],
+  [10.64, 15, "desc", "soffit"],
+  [TC_D, 12.65, "map", "soffit"], // the floor's point under the tower's back face
 ];
 // Stations along u: the skylight's joints (seen aerial, D 1.6; 85.1 and 112.4
 // read here) and the tower's side faces (measured: map centre, c04 width).
@@ -289,7 +295,7 @@ const SURFACES = {
     "front-range-south": { default: "stone_terracotta.4 #B4B6AF", reveal: "stone_terracotta.5 #A2A49D", "arcade-back": "glass.2 #222A33", "window-back": "glass.2 #26303A", roof: "metal_sheet.2 #75726C", floor: "exposed_concrete.2 #75726C" },
     "front-behind-pavilion-north": { default: "stone_terracotta.4 #B4B6AF", roof: "metal_sheet.2 #75726C" },
     "front-behind-pavilion-south": { default: "stone_terracotta.4 #B4B6AF", roof: "metal_sheet.2 #75726C" },
-    range: { default: "metal_sheet.2 #75726C", "bay-wall": "painted_smooth.5 #939289", "end-wall": "painted_smooth.5 #939289", skylight: "glass.1 #5E6873", "raised-section": "metal_sheet.2 #7E7B76", monitor: "metal_sheet.2 #75726C", "front-wall": "stone_terracotta.4 #B4B6AF", "tower-cut": "stone_terracotta.4 #B4B6AF" },
+    range: { default: "metal_sheet.2 #75726C", "bay-wall": "painted_smooth.5 #939289", "end-wall": "painted_smooth.5 #939289", skylight: "glass.6 #5E6873", monitor: "metal_sheet.2 #75726C", "front-wall": "stone_terracotta.4 #B4B6AF", "tower-cut": "stone_terracotta.4 #B4B6AF" },
     pavilion: "stone_terracotta.4 #B4B6AF",
     "pavilion-attic": "stone_terracotta.4 #B8BAB3",
     "pavilion-attic-north": "stone_terracotta.4 #B8BAB3",
@@ -310,9 +316,6 @@ const SURFACES = {
     "wing-cornices": "stone_terracotta.4 #BFC1BA",
     "pavilion-cornice": "stone_terracotta.4 #BFC1BA",
     "wing-window-frames": { default: "frame.0 #5E6358", panel: "painted_smooth.5 #8E918A" },
-    "pavilion-window-frames": "frame.0 #5E6358",
-    "clock-dials": "painted_smooth.0 #EAE6DA",
-    "clock-marks-and-hands": "smooth_panel.5 #1B1B1B",
     "tower-ball-finials": "stone_terracotta.4 #C3C1B9",
     "lantern-columns": "stone_terracotta.4 #C3C1B9",
     "roof-flagpoles": "painted_smooth.1 #DADAD6",
@@ -328,6 +331,7 @@ const SURFACES = {
 const SIGN = { d: [23.45, 23.75], letters: [18.3, 21.0], foot: 15.6, words: [["sign-san-francisco", "SAN FRANCISCO", 55, 82], ["sign-port-of", "PORT OF", 113, 129]] };
 
 const MARK = {
+  soffit: "inferred: roof underside above the nave and tenant shells, following the lidar roof",
   map: "measured: map outline w558731934 at the snapshot (work/map-derived.json)",
   base: "measured: the deck, z 0 (fit.base)",
   xs: "measured: lidar-2023 roof cross-section and grid",
@@ -722,10 +726,10 @@ function rearRangeSolid() {
     const rise = RAISED_RIDGE.z - NAVE_R[0][1];
     const rA = m.vertex(W(ua + RAISED_RIDGE.hip, RAISED_RIDGE.d, RAISED_RIDGE.z), ["hip", "hip", "hip"]);
     const rB = m.vertex(W(ub - RAISED_RIDGE.hip, RAISED_RIDGE.d, RAISED_RIDGE.z), ["hip", "hip", "hip"]);
-    m.polygon([...sts.map((s) => V(s, NAVE_R[0])), rB, rA], [0, -rise, RAISED_RIDGE.d - v0], "raised-section");
-    m.polygon([...[...sts].reverse().map((s) => V(s, NAVE_R[1])), rA, rB], [0, rise, v1 - RAISED_RIDGE.d], "raised-section");
-    m.tri([V(ua, NAVE_R[1]), V(ua, NAVE_R[0]), rA], [-rise, 0, RAISED_RIDGE.hip], "raised-section");
-    m.tri([V(ub, NAVE_R[0]), V(ub, NAVE_R[1]), rB], [rise, 0, RAISED_RIDGE.hip], "raised-section");
+    m.polygon([...sts.map((s) => V(s, NAVE_R[0])), rB, rA], [0, -rise, RAISED_RIDGE.d - v0], "skylight");
+    m.polygon([...[...sts].reverse().map((s) => V(s, NAVE_R[1])), rA, rB], [0, rise, v1 - RAISED_RIDGE.d], "skylight");
+    m.tri([V(ua, NAVE_R[1]), V(ua, NAVE_R[0]), rA], [-rise, 0, RAISED_RIDGE.hip], "skylight");
+    m.tri([V(ub, NAVE_R[0]), V(ub, NAVE_R[1]), rB], [rise, 0, RAISED_RIDGE.hip], "skylight");
   }
   // Joints between segments whose profiles differ.
   for (let j = 0; j + 1 < SEGMENTS.length; j += 1) {
@@ -734,11 +738,11 @@ function rearRangeSolid() {
     const u = L[1];
     const toward = (higherIsLeft) => (higherIsLeft ? [1, 0, 0] : [-1, 0, 0]);
     if (L[2] !== R[2]) {
-      m.polygon([NAVE_START, ...NAVE_R, NAVE_END, ...NAVE_M.slice().reverse()].map((p) => V(u, p)), toward(L[2] === "R"), "raised-section");
+      m.polygon([NAVE_START, ...NAVE_R, NAVE_END, ...NAVE_M.slice().reverse()].map((p) => V(u, p)), toward(L[2] === "R"), "skylight");
       m.polygon([...BAY_M, BAY_R[1]].map((p) => V(u, p)), toward(L[2] === "M"), "monitor");
     }
     if (L[3] !== R[3]) {
-      m.polygon([REAR_FRONT[0], REAR_FRONT[1], REAR_FRONT[2], [TC_D, 0, "map", "base"]].map((p) => V(u, p)), toward(R[3]), "tower-cut");
+      m.polygon([REAR_FRONT[0], REAR_FRONT[1], REAR_FRONT[2], [TC_D, 12.65, "map", "soffit"]].map((p) => V(u, p)), toward(R[3]), "tower-cut");
     }
   }
   m.polygon(rearProfile("M", false).map((p) => V("N", p)), [-1, 0, 0], "end-wall");
@@ -754,7 +758,7 @@ function partOf(p, q, kind, cut) {
   const nums = ds.filter((d) => typeof d === "number");
   const lo = Math.min(...nums);
   const hi = Math.max(...nums);
-  if (lo >= 14.5 && hi <= 19.5) return kind === "M" ? "skylight" : "raised-section";
+  if (lo >= 14.5 && hi <= 19.5) return "skylight";
   if (lo >= MONITOR.d[0] && hi <= MONITOR.d[1] && kind === "M") return "monitor";
   return "roof";
 }
@@ -830,7 +834,7 @@ function groundFill(m, P, o) {
 // own coordinates are typed, so a box round one would meet the map's face
 // within a millimetre ("plan" would too, and is refused for them, harness
 // fault filed); beyond the near ring they are a pixel's ledge on the face.
-const FAR_NONE = ["wing-cornices", "pavilion-cornice", "wing-window-frames", "pavilion-window-frames", "clock-marks-and-hands", "tower-ball-finials", "roof-flagpoles", "flags", "sign-san-francisco-letters", "sign-san-francisco-frame", "sign-port-of-letters", "sign-port-of-frame"];
+const FAR_NONE = ["wing-cornices", "pavilion-cornice", "wing-window-frames", "tower-ball-finials", "roof-flagpoles", "flags", "sign-san-francisco-letters", "sign-san-francisco-frame", "sign-port-of-letters", "sign-port-of-frame"];
 
 function stage3Volumes({ north, south }) {
   const out = [];
@@ -873,53 +877,8 @@ function stage3Volumes({ north, south }) {
     }
   }), "inferred: the recess fills of D 2.1 (three-light window two panes high, blank panels, transom, fanlight bars; shopfront mullions and transom at the back of the ground arcade), seen c04, c06, c03, c08; heights scaled to R2's opening heights; bars 0.08-0.1 m");
 
-  // 4. Pavilion: bars over the flush great arches and side bays (seen c04, c03).
-  const P_ = PAVILION_BAYS;
-  S3("pavilion-window-frames", shellOf((m) => {
-    const bar = (xs, ys, prot, off = 0) => { const xc = (xs[0] + xs[1]) / 2; const fv = pavFaceV(xc) - 0.002; boxP(m, (x, y, t) => [x, fv - t, y], xs, ys, [off, prot], "frame"); };
-    for (const c of P_.arches.centres) {
-      const r = P_.arches.width / 2;
-      for (const k of [-2, -1, 0, 1, 2]) {
-        const x = c + k * 1.05;
-        bar([x - 0.06, x + 0.06], [0.01, 4.19], 0.08);
-        bar([x - 0.05, x + 0.05], [6.11, 7.84], 0.08);
-        bar([x - 0.05, x + 0.05], [7.96, P_.arches.spring + Math.sqrt(r * r - (k * 1.05) ** 2) - 0.05], 0.08);
-      }
-      bar([c - r, c + r], [4.2, 4.3], 0.06, 0.005);
-      bar([c - r, c + r], [6.0, 6.1], 0.06, 0.005);
-      bar([c - r, c + r], [7.85, 7.95], 0.06, 0.005);
-    }
-    for (const c of P_.sides.centres) {
-      for (const j of [-1, 0, 1]) { const x = c + j * P_.sides.windows.pitch; bar([x - 0.5, x + 0.5], [9.95, 10.05], 0.06, 0.005); }
-      const r = P_.sides.arch.width / 2;
-      bar([c - r, c + r], [4.25, 4.35], 0.06, 0.005);
-      bar([c - 0.05, c + 0.05], [4.36, P_.sides.arch.spring + r - 0.05], 0.08);
-    }
-  }), "inferred: glazing bars over the pavilion's flush openings (seen c04, c03, c01): the great arches' lunette, window band and entrance mullions at about 1.05 m, the side bays' window and door bars; bars 0.1 m, standing 0.06-0.08 m off the wall");
 
-  // 5. Clock faces on all four tower faces (seen: west c04, north c06, east
-  // c19, south c21/c08): dial 7.0 m (nrhp, c04), centre 34.85 (R2, c04 fitted),
-  // twelve hour marks, two hands at the time c04 shows (about 7:48).
   const tc = TOWER_CENTRE;
-  const h = TOWER_HALF;
-  const cz = 34.85;
-  const faces4 = [[[0, -1, 0], [1, 0, 0]], [[1, 0, 0], [0, 1, 0]], [[0, 1, 0], [-1, 0, 0]], [[-1, 0, 0], [0, -1, 0]]]; // [normal, right as seen from outside]
-  S3("clock-dials", shellOf((m) => {
-    for (const [n] of faces4) cylinderInto(m, [tc[0] + n[0] * h, tc[1] + n[1] * h, cz], n, 0.12, 3.5, 32, "dial");
-  }), "inferred: four dials 7.0 m across (seen west c04, north c06, east c19, south c21; nrhp 23 ft), 0.12 m proud of the shaft, centre 34.85 (R2, c04 at the fitted camera)");
-  S3("clock-marks-and-hands", shellOf((m) => {
-    for (const [n, right] of faces4) {
-      const c = [tc[0] + n[0] * h, tc[1] + n[1] * h, cz];
-      const up = [0, 0, 1];
-      const at = (theta, ox) => { const d = [0, 1, 2].map((i) => Math.sin(theta) * right[i] + Math.cos(theta) * up[i]); const sd = [0, 1, 2].map((i) => Math.cos(theta) * right[i] - Math.sin(theta) * up[i]); return frameP(c, sd, d, n); };
-      for (let k = 0; k < 12; k += 1) {
-        const w = k % 3 === 0 ? 0.32 : 0.18;
-        boxP(m, at((k * Math.PI) / 6), [-w / 2, w / 2], [2.7, 3.3], [0.12, 0.16], "clock-marks");
-      }
-      boxP(m, at(((7 + 48 / 60) * Math.PI) / 6), [-0.12, 0.12], [-0.3, 1.9], [0.16, 0.2], "clock-hands");
-      boxP(m, at((48 / 60) * 2 * Math.PI), [-0.08, 0.08], [-0.4, 2.8], [0.205, 0.245], "clock-hands");
-    }
-  }), "inferred: twelve hour marks (seen c04, c11: Roman numerals drawn as bars) and two hands set to about 7:48 as c04 shows, on all four dials");
 
   // 6. Belfry ball finials and T7's (seen c04): balls about 0.7 m across on
   // the corners of the first step, the top step and the upper stage's cornice.
@@ -955,13 +914,14 @@ function stage3Volumes({ north, south }) {
   S3("roof-flagpoles", mergeMeshes(poles), "inferred: 8 poles on the wings' front roof at the aerial's stations (D 3.4, u 2.2 ... 195.3, 1.35 m behind the front), tops 22 m, and 3 on the pavilion roof at the map's nodes, tops 24 m; 0.15 m thick (estimated)");
   S3("flags", mergeMeshes([...flags, flag(tc[0], tc[1], POLE.top, 2.6, 1.6, "us")]), "inferred: flags on every pole (seen c04, c02; their colours vary by date), about 1.8 x 1.2 m, the tower's US flag about 2.6 x 1.6 m (c04)");
 
-  // D 3.5, c19. The squared O and rounded corners suggest Aldrich.
+  // D 3.5, c19. Use a heavy, squared O as in the white capitals against the skyline.
   // The two lines share the same cap height and occupy separate steel frames.
-  const font = join(homedir(), ".worldkit-cache", "fonts", "Aldrich-Regular.ttf");
-  if (createHash("sha256").update(readFileSync(font)).digest("hex") !== "bcabd8e6db3e8cb59242e8dbdef30bfd9b25be600e2e8f506618008f99138d47")
-    throw Error("Expected Aldrich Regular 1.002 for the roof sign at " + font);
+  const font = join(homedir(), ".worldkit-cache", "fonts", "RussoOne-Regular.ttf");
+  if (createHash("sha256").update(readFileSync(font)).digest("hex") !== "bc0abcc660bd8b7ad3000ecb2898a27c58a29a50f7ec81652fa12e75148d09df")
+    throw Error("Expected Russo One 1.000 for the roof sign at " + font);
   const { words, letters: [bottom, top], d: [back, front] } = SIGN;
-  const outlines = fontOutlines(words.map(([, text]) => text), { font, tracking: 4 });
+  const outlines = fontOutlines([...words.map(([, text]) => text), ...signs], { font, tracking: 4 });
+  out.push(...marketVolumes(north, south, outlines));
   for (const [id, text, u0, u1] of words) {
     const line = lettering(outlines.get(text), { height: top - bottom, depth: front - back });
     const xs = line.positions.map(([x]) => x);
@@ -970,7 +930,7 @@ function stage3Volumes({ north, south }) {
     // Facing the bay, the reader’s right points along decreasing u.
     const ids = line.positions.map(([x, h, d]) => letters.vertex(W((u0 + u1) / 2 - scale * x, back + d, (bottom + top) / 2 + h)));
     for (const tri of line.triangles) letters.triangles.push(tri.map(i => ids[i]));
-    S3(`${id}-letters`, letters, `inferred: "${text}" from c19 (2025-07-12), white raised capitals 2.7 m high, 0.3 m deep. Approximate face Aldrich Regular 1.002, Godot 4.7.2.`);
+    S3(`${id}-letters`, letters, `inferred: "${text}" from c19 (2025-07-12), white raised capitals 2.7 m high, 0.3 m deep. Approximate face Russo One 1.000, Godot 4.7.2.`);
     const P = (x, y, t) => W(x, t, y);
     const frame = meshBuilder();
     const n = Math.max(2, Math.round((u1 - u0) / 3));
@@ -1061,6 +1021,491 @@ function applySwatches(volumes) {
   return volumes;
 }
 
+// The nave and entrance use the same fitted axes as the exterior. A vertical
+// section has screen right, up and outward axes. Sweep closed outlines so an
+// arch has a real soffit and the same opening in the collision surface.
+const lights = [];
+const signs = ["TEA", "FISH", "OIL", "CAFE", "PIE", "MILK", "DELI", "BAY", "MARKET"];
+function marketVolumes(north, south, outlines) {
+  const stone = "stone_terracotta.17", trim = "stone_terracotta.4", base = "stone_terracotta.5";
+  const dark = "frame.0", iron = "metal_sheet.3", brass = "metal_sheet.18", ivory = "painted_smooth.1";
+  const pane = "glass.1", clear = "glass.6", black = "smooth_panel.5";
+  const volumes = [];
+  let parts, section, reason;
+  function begin(id, ev) {
+    section = id;
+    reason = ev;
+    parts = new Map();
+  }
+  function mesh(mat) {
+    if (!parts.has(mat)) parts.set(mat, meshBuilder());
+    return parts.get(mat);
+  }
+  function finish() {
+    for (const [mat, m] of parts) {
+      const id = section + "-" + mat.replace(".", "-");
+      volumes.push(solidVolume(id, m, reason, { far: "none", swatch: mat }));
+    }
+  }
+  const seq = (n, f) => Array.from({length: n}, (_, i) => f(i));
+  const span = (x, w) => [x - w / 2, x + w / 2];
+  const front = (x, z, t) => [x, -t, z];
+  const box = (P, mat, x, z, t) => boxP(mesh(mat), P, x, z, t, section);
+  const block = (mat, x, d, z) => box(front, mat, x, z, [-d[1], -d[0]]);
+  function sweep(P, mat, points, a, b) {
+    const m = mesh(mat);
+    const dir = sub(P(0, 0, b), P(0, 0, a));
+    const rings = [a, b].map(t => points.map(([x, y]) => m.vertex(P(x, y, t))));
+    m.polygon(rings[0], dir.map(v => -v), section);
+    m.polygon(rings[1], dir, section);
+    const sign = Math.sign(points.reduce((sum, [x, y], i) => sum + points.at(i-1)[0]*y - points.at(i-1)[1]*x, 0));
+    points.forEach(([x, y], i) => {
+      const j = (i+1) % points.length;
+      const [u, v] = points[j];
+      const normal = sub(P(sign*(v-y), sign*(x-u), 0), P(0, 0, 0));
+      m.quad(rings[0][i], rings[0][j], rings[1][j], rings[1][i], normal, section);
+    });
+  }
+  function beam(P, mat, a, b, width, t) {
+    const [dx, dy] = unit(sub(b, a));
+    const Q = (x, y, z) => P(a[0] + x*dx - y*dy, a[1] + x*dy + y*dx, z);
+    box(Q, mat, [0, Math.hypot(...sub(b, a))], span(0, width), t);
+  }
+  // The local sign frame always has its x axis to the reader's right.
+  function title(P, mat, text, height, width) {
+    const line = lettering(outlines.get(text), {height, depth:.025, tolerance:height/85});
+    const scale = Math.min(1, width / (2*Math.max(...line.positions.map(([x]) => Math.abs(x)))));
+    const m = mesh(mat);
+    const ids = line.positions.map(([x,y,t]) => m.vertex(P(x*scale,y,t)));
+    for(const tri of line.triangles) m.triangles.push(tri.map(j => ids[j]));
+  }
+  const arc = (x, z, r, h = r, n = 16) => seq(n+1, i => [x - r*Math.cos(i*Math.PI/n), z + h*Math.sin(i*Math.PI/n)]);
+  const arch = (P, mat, x, z, r, h, w, t, n) =>
+    sweep(P, mat, [...arc(x,z,r,h,n), ...arc(x,z,r+w,h+w,n).reverse()], ...t);
+  // Two half rings, divided at the diameter with a slight reveal.
+  function ring(P, mat, r, w, t) {
+    for (const s of [-1,1]) arch((x,y,d) => P(x,s*(y+.004),d), mat,0,0,r,r,w,t,24);
+  }
+  const disk = (P, mat, r, a, b) => cylinderInto(mesh(mat), P(0,0,a), sub(P(0,0,1),P(0,0,0)), b-a, r, 48, section);
+  begin("timepiece", "inferred: c11 dial, Roman hours and concentric rings. Four faces, 7 m across, hands fixed at c04 time 7:48. Stroke widths enlarged for the plaza.");
+  const normals = [[0,-1,0],[1,0,0],[0,1,0],[-1,0,0]];
+  const towerFace = (n,z) => frameP([TOWER_CENTRE[0]+n[0]*TOWER_HALF,TOWER_CENTRE[1]+n[1]*TOWER_HALF,z],[-n[1],n[0],0],[0,0,1],n);
+  for (const n of normals) {
+    const P = towerFace(n,34.85);
+    const radial = a => (x,y,t) => P(x*Math.cos(a)+y*Math.sin(a), y*Math.cos(a)-x*Math.sin(a), t);
+    disk(P, iron, 3.68, -.03,.24);
+    disk(P, "painted_smooth.0", 3.46,.235,.30);
+    disk(P, "metal_sheet.14", 2.44,.295,.345);
+    disk(P, clear, 2.27,.341,.358);
+    ring(P, dark, 3.41,.16,[.28,.39]);
+    ring(P, black, 2.32,.17,[.31,.415]);
+    ring(P, brass, 2.22,.075,[.325,.40]);
+    ring(P, trim, 1.55,.075,[.335,.394]);
+    const hours = ["XII","I","II","III","IV","V","VI","VII","VIII","IX","X","XI"];
+    for (let k=0; k<60; ++k) {
+      const R = radial(k*Math.PI/30);
+      box(R, black, span(0,k%5?.074:.145),[3.35,3.6],[.385,.433]);
+      if (k%5) continue;
+      const label = hours[k/5];
+      const width = c => c==="I"?.12:.4;
+      let left = -.5*([...label].reduce((a,c)=>a+width(c),0) + (label.length-1)*.082);
+      for (const c of label) {
+        if (c==="I") box(R,black,[left,left+.12],[2.52,3.33],[.296,.41]);
+        else for (const s of [-1,1]) beam(R,black,[left+.2+(c==="X"?-s*.156:s*.013),2.54],[left+.2+s*.156,3.31],.112,s<0?[.298,.409]:[.301,.418]);
+        left+=width(c)+.082;
+      }
+    }
+    for(let k=0;k<8;k++) box(radial(k*Math.PI/4),trim,span(0,.062),[.19,2.26],[.34,.38]);
+    for (const [a,len,w,t] of [[7.8*Math.PI/6,1.99,.185,.445],[1.6*Math.PI,3.05,.128,.527]]) {
+      sweep(radial(a),black,[[-w,-.44],[w,-.44],[w*.62,len*.61],[w*1.36,len*.76],[0,len],[-w*1.36,len*.76],[-w*.62,len*.61]],t,t+.075);
+    }
+    disk(P,black,.28,.32,.63);
+    disk(P,brass,.125,.625,.67);
+  }
+  finish();
+  begin("campanile", "inferred: c03, c06 and c11 recessed panels, slit windows, attic lights and projecting string courses. Side elevations repeat the front.");
+  for(const n of normals) {
+    const P=towerFace(n,0);
+    for(const s of [-1,1]) {
+      for(const x of [1.24,4.16]) box(P,trim,span(s*x,.22),[16.1,38.78],[-.02,.145]);
+      box(P,trim,span(s*2.7,3.1),[38.75,39.02],[.002,.17]);
+    }
+    for(const [x,z] of [[-2.84,23.3],[2.84,23.3],[0,18.25],[0,28.25]]) {
+      box(P,stone,span(x,.94),span(z,2.42),[-.01,.105]);
+      box(P,pane,span(x,.65),span(z,2.09),[.102,.145]);
+      box(P,trim,span(x,.71),span(z,.103),[.138,.19]);
+    }
+    for(const x of [-4,-2.4,-.8,.8,2.4,4]) box(P,iron,span(x,1.12),[40.45,41.92],[-.01,.075]);
+    for(const x of [-1.64,0,1.64]) box(P,pane,span(x,.98),[56.5,60.06],[-2.52,-2.43]);
+    for(const [z,d] of [[40.1,.29],[42.17,.44],[43.48,.83],[44.76,.21],[49.08,.47],[51.02,.56]]) {
+      box(P,stone,span(0,10.68),span(z,.21),[-.004,d]);
+    }
+  }
+  finish();
+  // The five pavilion openings have different heads. The three central
+  // entrances continue under the clock, with grille work above the lintels.
+  begin("portico", "inferred: c03 and c04 entrance arches, deep reveals, divided fanlights, paired capitals and side lights. Door clearances estimated.");
+  for(const c of PAVILION_BAYS.pairs) {
+    box(front,stone,span(c,2.18),[3.48,11.63],[7.54,8.87]);
+    box(front,base,span(c,2.32),[.02,.58],[8.42,10.04]);
+    box(front,trim,span(c,2.35),[3.31,3.54],[8.48,10.11]);
+    for(const dx of [-.55,.55]) {
+      const foot = [c+dx,pavFaceV(c+dx)-.43];
+      for (const [a,b,r] of [[3.53,3.84,.526],[3.85,4.04,.47],[10.74,10.96,.48],[10.97,11.39,.524]]) {
+        cylinderInto(mesh(trim),[...foot,a],[0,0,1],b-a,r,12,section);
+      }
+    }
+    box(front,trim,span(c,2.41),[11.38,11.68],[8.37,10.12]);
+    box(front,stone,span(c,2.64),[11.67,13.08],[9.69,10.17]);
+    box(front,trim,span(c,2.88),[13.06,13.36],[9.96,10.23]);
+  }
+  for(const c of [77.15,119.41]) block(stone,span(c,.88),[-8.73,.04],[.025,11.62]);
+  for(const c of [...PAVILION_BAYS.arches.centres,...PAVILION_BAYS.sides.centres]) {
+    const small = PAVILION_BAYS.sides.centres.includes(c);
+    const r = small?1.95:3.15, z = small?4.95:7.9;
+    const half = small?2.4:3.59;
+    sweep(front,stone,[[c-half,z],...arc(c,z,r),[c+half,z],[c+half,11.66],[c-half,11.66]],7.56,8.89);
+    arch(front,trim,c,z,r,r,.29,[8.895,9.16]);
+    box(front,trim,span(c,.46),[z+r-.14,z+r+.44],[8.85,9.24]);
+    for (const sign of [-1,1]) {
+      box(front,stone,span(c+sign*(r+.293),.59),[.04,z+.04],[7.58,8.92]);
+      box(front,trim,span(c+sign*(r+.14),.26),[.045,z+.021],[8.91,9.13]);
+    }
+    sweep(front,pane,arc(c,z,r),7.93,8.02);
+    box(front,dark,span(c,2*r+.08),span(z,.16),[7.99,8.18]);
+    // Diamond tracery clipped by the semicircle.
+    for(const s of [-1,1]) for(let k=-6;k<=6;k++) {
+      const b=k*r*.303, h=b/2, dx=Math.sqrt(Math.max(0,(r*r-h*h)/2));
+      const lo=Math.max(-h-dx,-b), hi=-h+dx;
+      if(hi-lo>.1) beam(front,trim,[c+s*lo,z+b+lo],[c+s*hi,z+b+hi],.057,s===1?[8.025,8.09]:[8.035,8.107]);
+    }
+    for(let k=-2;k<=2;k++) {
+      const x=k*r*.325;
+      box(front,dark,span(c+x,.095),[z+.075,z+Math.sqrt(r*r-x*x)],[8.09,8.19]);
+    }
+    if(small) {
+      box(front,pane,span(c,3.91),[.035,4.94],[7.89,8.03]);
+      for(const j of [-1,0,1]) {
+        box(front,pane,span(c+j*1.4,1.05),[8.36,10.84],[8.86,8.958]);
+        box(front,trim,span(c+j*1.4,1.08),[9.62,9.73],[8.94,9.04]);
+      }
+      box(front,trim,span(c,4.38),[7.89,8.27],[8.87,9.09]);
+    } else {
+      box(front,stone,span(c,2*r+.1),[4.15,6.09],[7.55,8.91]);
+      box(front,trim,span(c,2*r+.2),[4.04,4.32],[7.51,9.17]);
+      box(front,base,span(c,2*r+.04),[4.53,4.69],[8.87,9.02]);
+      box(front,trim,span(c,2*r+.18),[5.81,6.13],[7.47,9.22]);
+      box(front,pane,span(c,2*r),[6.06,7.91],[7.91,8.04]);
+      for(let k=-3;k<=3;k++) box(front,iron,span(c+k,.116),[6.1,7.93],[7.96,8.24]);
+    }
+    for(const side of [-1,1]) {
+      const x=c+side*(r-.65);
+      box(front,clear,span(x,1.29),[.07,3.24],[6.41,6.47]);
+      for(const edge of [-.64,.64]) box(front,dark,span(x+edge,.118),[.05,3.27],[6.36,6.54]);
+      box(front,brass,span(x,1.3),[1.04,1.12],[6.46,6.55]);
+    }
+    box(front,iron,span(c,2*r+.06),[3.23,3.42],[6.33,6.56]);
+    box(front,pane,span(c,2*r),[3.4,4.21],[6.39,6.48]);
+  }
+  for(const [z,w] of [[11.75,1.25],[12.85,1.24],[13.92,1.33],[16.03,.23]])
+    box(front,trim,[76.46,120.22],span(z,.18),z>15?[7.95,8+w]:[9.67,8.89+w]);
+  finish();
+
+  begin("arcades","inferred: c06 projecting mouldings, impost courses, cap blocks, masonry bases and arch surrounds on the Embarcadero.");
+  for(const g of [north,south]){
+    for(const x of g.centres) {
+      arch(front,stone,x,10.3,1.52,1.52,.23,[-.02,.175],10);
+      box(front,trim,span(x,.36),[11.72,12.29],[-.03,.246]);
+      for(const s of [-1,1]) {
+        box(front,stone,span(x+1.64*s,.235),[5.76,10.26],[-.023,.16]);
+        box(front,trim,span(x+1.67*s,.41),[9.94,10.29],[-.05,.235]);
+      }
+    }
+    for(const o of g.openings) if(o.part==="arcade" && o.kind==="arch")
+      arch(front,stone,(o.x0+o.x1)/2,2.9,1.52,1.52,.21,[-.028,.137],8);
+    for(const x of g.centres.slice(1).map((c,i)=>(c+g.centres[i])/2)) {
+      if(g.openings.some(o=>o.part==="arcade" && o.x0<x && x<o.x1)) continue;
+      box(front,base,span(x,1.39),[.01,.77],[-.25,.128]);
+      box(front,stone,span(x,1.48),[2.63,2.89],[-.09,.216]);
+    }
+    const xs=g===north?[-1.52,76.66]:[119.98,199.71];
+    for(const [z,d] of [[5.31,.31],[12.96,.28],[13.34,.91],[14.08,.94],[14.71,.22]])
+      box(front,stone,xs,span(z,.155),[-.013,d]);
+  }
+  finish();
+  // Let the long market meet the transverse street below the clock. Both
+  // end walls close under the surveyed gables. Keep a broad open bay exit.
+  const nave = 17, middle = 98.3;
+  begin("market-shell","inferred: 2019 nave below the surveyed ridge, two gallery cuts, central cross passage. Rear hall and end walls below the survey roof estimated from c19.");
+  for(const [a,b] of [[-1.32,94.1],[102.5,199.74]]) {
+    block(base,[a,b],[26.32,47.22],[.027,12.74]);
+    block(iron,[a+.01,b-.01],[26.24,26.34],[.03,4.87]);
+  }
+  block(stone,[94.06,102.55],[26.36,47.235],[4.89,12.71]);
+  for(const [a,b] of [[76.73,85.68],[92.62,94.08],[102.57,104.05],[110.91,119.94]])
+    block(stone,[a,b],[-7.64,9.13],[.028,5.49]);
+  block(ivory,[77.1,119.5],[-7.63,9.18],[4.47,5.39]);
+  for(const s of [-1,1]) {
+    for(const [a,b] of [[-6,8.5],[26.39,46.29]]) {
+      const P=(x,z,t)=>[middle+s*(4.16-t),x,z];
+      const count=3, pitch=(b-a)/count;
+      for(let j=0;j<count;j++) {
+        const x=a+(j+.5)*pitch;
+        box(P,base,span(x,pitch-.32),[.26,3.9],[-.28,.096]);
+        box(P,pane,span(x,pitch-.56),[.63,3.67],[.089,.17]);
+        for(const f of [-.31,0,.31]) box(P,iron,span(x+f*pitch,.095),[.62,3.68],[.158,.236]);
+        box(P,iron,span(x,pitch-.47),[2.94,3.06],[.165,.247]);
+        box(P,trim,span(x,pitch-.39),[.43,.69],[.081,.28]);
+      }
+      for(const z of [.23,3.93,4.23]) box(P,stone,[a,b],span(z,.14),[-.21,.19]);
+    }
+    for (const y of [31,36,41]) block(iron,span(middle+s*3.95,.26),span(y,.35),[.11,4.87]);
+  }
+  for(const x of [-1,199.39]) {
+    block(stone,span(x,.71),[8.97,26.38],[.021,12.7]);
+    block(ivory,span(x,.67),[10.39,23.46],[12.69,15.19]);
+    const end = (d,z,t) => [x+t,d,z];
+    sweep(end,ivory,[[10.61,15.11],[14.5,16.92],[17,18.04],[19.5,16.92],[23.29,15.22],[23.29,15.11]],-.33,.33);
+    for (const side of [-1,1]) {
+      sweep(end,pane,[[14.53,15.27],[14.53,16.54],[17,17.57],[19.47,16.54],[19.47,15.27]],side*.32,side*.389);
+      for(let j=-3;j<4;j++) box(end,iron,span(17+j*.732,.078),[15.22,17.59-.311*Math.abs(j)],span(side*.398,.08));
+    }
+  }
+  // Long terrazzo walk with border inlays and a contrasting crossing.
+  // A polished dark walk between lighter stone margins. The low-roughness
+  // finish approximates the photographed sheen with the existing swatches.
+  block("stone_terracotta.16",[-.68,199.08],[9.06,26.25],[.004,.069]);
+  block("metal_sheet.22",[-.658,199.05],[13.12,20.88],[.063,.089]);
+  for(const [a,b] of [[-.64,22.67],[88.46,108.16],[173.91,199.02]])
+    block("stone_terracotta.15",[a,b],[13.31,20.69],[.079,.094]);
+  for(const [a,b] of [[-8.97,9.08],[26.23,47.26]]) {
+    block("stone_terracotta.16",span(middle,8.32),[a,b],[.012,.092]);
+    for(const s of [-1,1]) block(iron,span(middle+s*3.18,.154),[a+.017,b-.017],[.087,.099]);
+  }
+  for(const x of [89.3,107.4]) block("stone_terracotta.16",span(x,6.5),[-8.93,9.07],[.013,.091]);
+  for(const s of [-1,1]) {
+    block(iron,[-.63,199],[nave+s*3.88-.092,nave+s*3.88+.092],[.074,.101]);
+    block(brass,[-.61,199],span(nave+s*3.64,.051),[.073,.098]);
+  }
+  for(let i=0;i<23;i++) block(base,span(middle+(i-11)*8.6,.088),[13.26,20.74],[.072,.097]);
+  for(const [a,b] of [[-.73,22.7],[88.41,108.2],[173.89,199.12]]) block(stone,[a,b],[9.15,26.31],[4.98,5.44]);
+  finish();
+  begin("galleries","inferred: 2019 photo, two upper gallery walks behind clear guards, historic semicircular screens, cornices and narrow brick piers.");
+  for(const s of [-1,1]) {
+    const P=(x,y,t)=>[x,nave+s*(6.22-t),y];
+    box(P,"brick.7",[-.59,199.04],[5.37,15.36],[-1.74,-.12]);
+    for(const [a,b] of [[22.69,88.42],[108.19,173.9]]) {
+      box(P,stone,[a,b],[4.97,5.45],[-2.12,1.32]);
+      box(P,iron,[a+.013,b-.013],[4.8,5.19],[1.14,1.39]);
+      box(P,clear,[a+.02,b-.02],[5.39,6.53],[1.18,1.235]);
+      box(P,brass,[a,b],[6.47,6.595],[1.12,1.31]);
+      for(let x=a+.08;x<b;x+=2.31) box(P,dark,span(x,.072),[5.25,6.52],[1.15,1.29]);
+      const x=a<50?b:a;
+      box(P,clear,span(x,.07),[5.41,15.08],[1.28,6.218]);
+      for(const d of [1.34,3.77,6.17]) box(P,iron,span(x,.122),[5.42,15.16],span(d,.081));
+      for(const z of [8.7,11.83,14.97]) box(P,iron,span(x,.11),span(z,.095),[1.21,6.2155]);
+      box(P,iron,span(x,.124),[6.46,6.62],[1.19,6.215]);
+    }
+    for(const [z,d] of [[6.67,.13],[10.94,.25],[14.59,.34]]) box(P,stone,[-.61,199.06],span(z,.28),[-.18,d]);
+    for(let i=-11;i<=11;i++) {
+      const x=middle+i*8.6;
+      box(P,"brick.16",span(x-4.17,.46),[5.43,14.9],[-.22,.19]);
+      const r=3.23;
+      sweep(P,pane,[[x-r,6.84],...arc(x,10.77,r),[x+r,6.84]],-.13,-.055);
+      arch(P,ivory,x,10.77,r,r,.35,[-.14,.16]);
+      for(let j=-4;j<=4;j++) {
+        const u=j*.701;
+        box(P,ivory,span(x+u,.088),[6.82,10.77+Math.sqrt(r*r-u*u)],[-.061,.044]);
+        if(j<4) for(const sign of [-1,1]) for(const y of [7.02,8.46,9.9,11.34,12.78]) {
+          const end = Math.min(y+1.31,10.76+Math.sqrt(r*r-(Math.abs(u+.35)+.35)**2));
+          if(end-y>.45) beam(P,ivory,[x+u+.35-sign*.347,y],[x+u+.35+sign*.347,end],.051,sign===1?[.048,.11]:[.059,.125]);
+        }
+      }
+    }
+  }
+  finish();
+
+  begin("roof-iron","inferred: riveted truss rhythm, lateral purlins and glazed ridge from the 2019 nave. Repeated section follows surveyed eaves.");
+  for(const d of [-5.95,-4.19,-2.49,0,2.49,4.19,5.95])
+    block(iron,[-.74,199.19],span(nave+d,.135),span(17.86-Math.abs(d)*.434,.22));
+  for(let i=-11;i<=12;i++){
+    const x=middle+(i-.5)*8.6;
+    const P=(d,z,t)=>[x+t,nave+d,z];
+    arch(P,iron,0,8.05,6.02,8.21,.17,[-.094,.094],20);
+    for(const side of [-1,1]) {
+      box(P,iron,span(side*6.029,.66),[7.95,8.09],[-.267,.267]);
+      beam(P,iron,[side*6.32,7.35],[side*5.78,7.97],.123,[-.134,.134]);
+      box(P,brass,span(side*6.251,.18),[7.239,8.39],[-.223,.223]);
+    }
+    for(const s of [-1,1]) {
+      beam(P,dark,[s*6.28,15.07],[s*.053,17.79],.19,[-.13,.13]);
+      beam(P,iron,[s*5.99,12.89],[s*2.19,16.88],.135,[-.077,.077]);
+      beam(P,iron,[s*5.91,15.09],[s*3.22,15.02],.114,[-.066,.066]);
+      beam(P,iron,[s*2.55,15.52],[s*2.54,16.76],.115,[-.062,.062]);
+    }
+    for(let k=1;k<5 && i<12;k++) for(const s of [-1,1])
+      beam(P,iron,[s*2.47,16.84],[s*.019,17.95],.066,span(k*1.72,.066));
+  }
+  finish();
+  begin("shops","inferred: 2019 market arcade. Segmental brick heads and grilles. Bay count and open counters estimated.");
+  const stalls=[];
+  for(const s of [-1,1]) {
+    const P=(x,y,t)=>[x,nave+s*(5.16-t),y];
+    for(let i=-11;i<=11;i++) {
+      if(Math.abs(i)<(s===1?1:2)) continue;
+      const x=middle+i*8.6;
+      stalls.push({x,P,s,i:i+11+(s===1?1:0)});
+      box(P,"brick.7",span(x-3.84,.94),[.08,5.02],[-1.85,.12]);
+      box(P,"brick.7",span(x+3.836,.955),[.081,5.023],[-1.857,.124]);
+      const r=3.37,z=2.84;
+      sweep(P,"brick.7",[[x-3.38,z],...arc(x,z,r,1.37,12),[x+3.38,z],[x+3.38,5.01],[x-3.38,5.01]],-1.81,.09);
+      arch(P,"brick.16",x,z+.025,r,1.37,.215,[.076,.177],12);
+      arch(P,iron,x,z+.01,r-.108,1.262,.117,[-.21,.053],12);
+      box(P,iron,span(x,8.57),[4.71,4.97],[.05,.29]);
+      box(P,black,span(x,8.58),[.06,5.05],[-3.8,-3.53]);
+      box(P,iron,span(x,8.59),[4.52,4.95],[-3.58,-1.76]);
+      for(const j of [-1,1]) {
+        box(P,iron,span(x+j*3.31,.127),[.065,2.86],[-.19,.055]);
+        box(P,base,span(x+j*3.71,.62),[.075,.51],[-.39,.176]);
+      }
+      box(P,brass,span(x-3.81,.095),[3.72,3.82],[.078,1.48]);
+      box(P,iron,span(x-3.81,.064),[2.57,3.74],[.36,1.41]);
+    }
+  }
+  finish();
+  begin("displays","guess: indicative shop fittings, shelving, canisters, blade signs, lamps, display glazing and stock. No tenant assignments.");
+  const enamel=["painted_smooth.17","painted_smooth.7","painted_smooth.8","painted_smooth.16","painted_smooth.15"];
+  for(const [d,side,label] of [[9.35,1,"MARKET"],[26.29,-1,"BAY"]]) {
+    block(iron,span(middle,5.54),span(d,.157),[3.66,4.52]);
+    title((x,y,t)=>[middle+x*side,d-side*(.075+t),4.11+y],ivory,label,.483,4.91);
+  }
+  for(const {x,P,s,i} of stalls) {
+    const mat=enamel[i%5], wood=i%2?"wood_siding.12":"wood_siding.3";
+    box(P,mat,span(x,6.8),[.13,4.31],[-3.54,-3.38]);
+    box(P,mat,span(x-3.81,.078),[2.65,3.63],[.42,1.35]);
+    for(const y of [2.81,3.48]) box(P,brass,span(x-3.81,.088),span(y,.05),[.48,1.29]);
+    for(const face of [-1,1]) {
+      title((u,v,w)=>P(x-3.81+face*(.036+w),3.162+v,.885-face*s*u),ivory,signs[i%7],.209,.828);
+    }
+    lights.push({at:P(x,2.41,-.256).map(r4),rgb:[255,205,142],energy:68,range_m:5.35,cone_deg:67,
+      ev:"guess: market stall counter wash below and ahead of the centre pendant. Estimated colour and strength."});
+    for(const j of [-1,0,1]) {
+      const y=2.72+(i%3)*.18;
+      box(P,iron,span(x+j*1.79,.039),[y,4.56],[-1.45,-1.41]);
+      box(P,brass,span(x+j*1.79,.47),[y-.19,y+.027],[-1.66,-1.2]);
+      box(P,ivory,span(x+j*1.79,.39),[y-.24,y-.18],[-1.61,-1.25]);
+    }
+    // Folded grilles stand clear of each opening.
+    for(const edge of [-1,1]){
+      for(let k=0;k<5;k++) box(P,iron,span(x+edge*(3.009+.119*k),.038),[.117,2.57],[.187,.26]);
+      for(let k=0;k<12;k++) box(P,iron,span(x+edge*3.247,.568),span(.167+k*.214,.029),[.177,.235]);
+    }
+    const c=x+(i%2?.53:-.59), d=i%3?.23:1.02;
+    box(P,wood,span(c,4.55),[.08,.922],[d-1.14,d-.07]);
+    box(P,stone,span(c,4.74),[.904,1.029],[d-1.24,d]);
+    box(P,mat,span(c,4.56),[.22,.75],[d-.087,d-.042]);
+    if(i%2) {
+      box(P,clear,span(c,4.41),[1.023,1.47],[d-.15,d-.09]);
+      box(P,brass,span(c,4.48),[1.46,1.51],[d-.98,d-.07]);
+    }
+    const food=signs[i%7];
+    if(food==="OIL" || food==="MILK" || food==="TEA") {
+      const milk=food==="MILK", tea=food==="TEA";
+      for(let k=-5;k<=5;k++){
+        const a=P(c+k*.345,1.025,d-.46), h=tea?.23:milk?.322:.35+(k+5)%3*.073;
+        const jar=milk?ivory:tea?mat:enamel[0];
+        const r=tea?.136:milk?.117:.093;
+        cylinderInto(mesh(jar),a,[0,0,1],h,r,8,section);
+        cylinderInto(mesh(tea?brass:jar),[a[0],a[1],a[2]+h-.009],[0,0,1],tea?.052:.106,tea?r+.01:.057,8,section);
+        box(P,milk?mat:ivory,span(c+k*.345,.113),[1.108,1.214],[d-.46+r-.017,d-.46+r+.008]);
+      }
+    } else if(food==="FISH" || food==="PIE") {
+      for(let k=-2;k<=2;k++) {
+        const mid=c+k*.78;
+        box(P,wood,span(mid,.734),[1.026,1.123],[d-.883,d-.215]);
+        if(food==="PIE") {
+          cylinderInto(mesh(brass),P(mid,1.116,d-.54),[0,0,1],.095,.281,10,section);
+          cylinderInto(mesh("painted_smooth.3"),P(mid,1.206,d-.54),[0,0,1],.046,.246,10,section);
+        } else {
+          box(P,ivory,span(mid,.714),[1.12,1.161],[d-.869,d-.229]);
+          for(const side of [-1,1]) {
+            const u=mid+side*.171;
+            const Q=(x,y,t)=>P(u+x,t,d-.54+y);
+            sweep(Q,"metal_sheet.14",[[0,.264],[.093,.141],[.082,-.044],[.021,-.163],[.091,-.277],[-.092,-.277],[-.023,-.163],[-.093,-.068],[-.104,.135]],1.158,1.209);
+          }
+        }
+      }
+    } else for(let k=0;k<7;k++){
+      const h=.12+((i+k*3)%5)*.055;
+      box(P,enamel[(i+k)%5],span(c+(k-3)*.57,.48),[1.022,1.03+h],[d-.77,d-.28]);
+      box(P,ivory,span(c+(k-3)*.57,.21),[1.058,1.123],[d-.29,d-.26]);
+    }
+    // Vary the counter silhouette with bottles, tins and wooden trays.
+    if(food==="CAFE" || food==="DELI") {
+      for(let j=-2;j<=2;j++) {
+        const a=P(c+1.45+j*.219,1.03,d-1.041);
+        const h=.275+.068*((j+i+3)%3);
+        cylinderInto(mesh(i%2?enamel[0]:iron),a,[0,0,1],h,.086,8,section);
+        cylinderInto(mesh(brass),[a[0],a[1],a[2]+h-.012],[0,0,1],.114,.045,8,section);
+        cylinderInto(mesh(ivory),[a[0],a[1],a[2]+.072],[0,0,1],.131,.09,8,section);
+      }
+    }
+    for(let k=0;k<3;k++) {
+      const y=1.28+k*.55;
+      box(P,wood,span(x,5.63),[y,y+.085],[-3.41,-2.88]);
+      for(let j=-3;j<=3;j++)
+        box(P,[ivory,brass,stone,iron][(j+3+i+k)%4],span(x+j*.72,.52),[y+.08,y+.33+.065*((j+3+i)%3)],[-3.29,-2.95]);
+    }
+  }
+  finish();
+  begin("waterfront","inferred: c19 repeated bay lunettes over a glazed gallery, c12 end returns. Number, sash divisions and service doors approximate.");
+  const bay=(x,y,t)=>[x,47.24+t,y];
+  box(bay,trim,[-1.33,199.72],[5.16,12.79],[-.065,.039]);
+  for(let i=-9;i<=9;i++) {
+    const x=middle+i*10.44;
+    if(i!==9){
+      box(bay,trim,span(x+5.22,1.36),[4.43,12.83],[-.16,.49]);
+      box(bay,base,span(x+5.22,1.68),[7.68,8.25],[.32,.63]);
+      box(bay,stone,span(x+5.22,.86),[.016,4.73],[-.13,.41]);
+      beam(bay,iron,[x+4.29,3.22],[x+5.23,4.77],.118,[.31,.45]);
+    }
+    sweep(bay,pane,arc(x,8.05,4.35,3.95),-.09,.12);
+    arch(bay,trim,x,8.05,4.35,3.95,.42,[.065,.38]);
+    for(let j=-4;j<=4;j++) box(bay,iron,span(x+j,.108),[8,8.05+3.95*Math.sqrt(1-(j/4.35)**2)],[.1,.189]);
+    box(bay,pane,span(x,8.76),[5.3,7.89],[-.08,.13]);
+    if(i) box(bay,pane,span(x,9.5),[.07,4.49],[-.05,.16]);
+    for(let j=-2;j<=2;j++) box(bay,trim,span(x+j*2.09,.147),[i?.04:4.96,7.97],[.115,.32]);
+  }
+  box(bay,trim,[-1.29,199.61],[4.72,5.18],[-.03,1.288]);
+  box(bay,iron,[-1.302,199.623],[4.65,4.95],[1.26,1.406]);
+  for(const z of [4.69,7.94,12.71]) box(bay,stone,[-1.15,199.52],span(z,.32),[-.12,z===4.69?1.21:.48]);
+  for(const s of [-1,1]) {
+    const end=(d,z,t)=>[s<0?-1.32-t:199.74+t,d,z];
+    for(const d of [13.42,19.9,26.8,33.7,40.6]) {
+      sweep(end,pane,[[d-2.16,5.7],...arc(d,9.65,2.16),[d+2.16,5.7]],-.08,.13);
+      arch(end,trim,d,9.65,2.16,2.16,.24,[.075,.25]);
+      box(end,pane,span(d,4.31),[.05,4.49],[-.06,.14]);
+      for(const j of [-1,0,1]) box(end,iron,span(d+j,.105),[5.6,11.42],[.12,.21]);
+    }
+    for(const z of [4.85,12.49]) box(end,trim,[9.02,47.19],span(z,.31),[-.05,.34]);
+  }
+  finish();
+  begin("pendants","guess: bronze pendants below the central crossing, positioned to leave the through route clear.");
+  for (const y of [-4,2,8,17,24,30,36,42]) {
+    const top = y < 10 ? 4.48 : y < 26 ? 4.99 : 4.9;
+    for (const side of [-1,1]) {
+      const x = middle + side*2.34;
+      block(iron,span(x,.085),span(y,.085),[3.88,top]);
+      cylinderInto(mesh(brass),[x,y,3.73],[0,0,1],.18,.38,12,section);
+      cylinderInto(mesh(ivory),[x,y,3.58],[0,0,1],.16,.29,12,section);
+      lights.push({at:[r4(x),y,3.52],rgb:[255,224,176],energy:94,range_m:6,cone_deg:62,
+        ev:"guess: paired pendants in the passage, warm downward light. Output and range estimated."});
+    }
+  }
+  finish();
+  return volumes;
+}
+
 function build() {
   const volumes = [];
 
@@ -1075,14 +1520,16 @@ function build() {
   const fbn = frontRangePiece({ uStart: pvN, uEnd: tw0, front: [], startOps: [], endOps: [], C: FRONT_BEHIND });
   const fbs = frontRangePiece({ uStart: tw1, uEnd: pvS, front: [], startOps: [], endOps: [], C: FRONT_BEHIND });
   const fs = frontRangePiece({ uStart: pvS, uEnd: uSouth, front: south.openings, startOps: [], endOps: endUnit("S1") });
+  // The front offices bridge the passage. Keep the measured roof in place.
+  for (const { m } of [fbn, fbs]) for (const v of m.vertices) if (v[2] === 0) v[2] = 5.36;
   const frEv = "seen: the wings' front block (wall top 14.74 lidar p90, gutter, ridge 14.95, valley 13.5 at d 9.0: lidar, measured) with the bay grid: 18 bays a wing (count seen c22, c04, c06), pier lines fitted to the piers in c04 at R1's fitted camera (R2; pitch 4.30 north, 4.31 south, residuals up to 0.3 m), openings 3.0 m for both storeys (a choice: measured 3.15-3.2 ground, 2.9 upper), crowns 4.4 and 11.8, sill 5.8 (c04 fitted, +-0.15 m); bays 11-12 one flat-headed opening, north bay 2 flat-headed, heads 4.4 (inferred: at the arches' crown); N1/S1 the same unit on the ends (D Stage 4, inferred); recess depths plain (see ev_by): orange";
   // Far: the footprint (the whole building, under the range's), not a box: a
   // box's front edge would be typed and run within a millimetre of the map's
   // front line ("plan", one outline each, is refused for them: harness fault
   // filed).
   volumes.push(solidVolume("front-range-north", fn.m, frEv, { far: "footprint" }));
-  volumes.push(solidVolume("front-behind-pavilion-north", fbn.m, "measured: the front block behind the pavilion, without a parapet (lidar grid v 0..1 reads 13.2 there); roof profile as the wings'", { far: "footprint" }));
-  volumes.push(solidVolume("front-behind-pavilion-south", fbs.m, "measured: the front block behind the pavilion, without a parapet (lidar grid v 0..1 reads 13.2 there); roof profile as the wings'", { far: "footprint" }));
+  volumes.push(solidVolume("front-behind-pavilion-north", fbn.m, "inferred: office soffit at 5.36 under the measured front block behind the pavilion, without a parapet (lidar grid v 0..1 reads 13.2 there); roof profile as the wings'", { far: "footprint" }));
+  volumes.push(solidVolume("front-behind-pavilion-south", fbs.m, "inferred: office soffit at 5.36 under the measured front block behind the pavilion, without a parapet (lidar grid v 0..1 reads 13.2 there); roof profile as the wings'", { far: "footprint" }));
   volumes.push(solidVolume("front-range-south", fs.m, frEv, { far: "footprint" }));
 
   // --- The rear range. ------------------------------------------------------
@@ -1090,7 +1537,7 @@ function build() {
   volumes.push(solidVolume("range", rear, "measured: the range behind the front block (d 9 to the bay side): plan from the map; roof profile across d fitted to the lidar-2023 cross-section and grid, constant along u; gables following the profile at both ends (D 1.2); cut round the tower's shaft; see ev_by for the seen and inferred numbers", { far: "footprint" }));
 
   // --- Pavilion, attic, tower (named shapes). --------------------------------
-  volumes.push({ id: "pavilion", kind: "prism", plan: { footprint: { u: [PAV_FROM_U, null], v: [null, 0] } }, z: [0, PAV_TOP], ev: "measured: the map outline's pavilion (e4..e8), in front of the frame's v 0 (the wings' front line through e1); top the cornice ledge 14.0 (lidar grid v -9..-8, D 1.3); roof behind the attic flat at 14.0 (D default 6)", ev_by: { "plan.footprint.u": "inferred: a bound that cuts nothing: the outline lies behind v 0 from u 38.2 (the front edge e3-e4) to the return at 76.8 (measured: map at the joined world's and downtown's origins); midway" } });
+  volumes.push({ id: "pavilion", kind: "prism", plan: { footprint: { u: [PAV_FROM_U, null], v: [null, 0] } }, z: [11.6, PAV_TOP], ev: "measured: the map outline's pavilion (e4..e8), in front of the frame's v 0 (the wings' front line through e1); top the cornice ledge 14.0 (lidar grid v -9..-8, D 1.3); roof behind the attic flat at 14.0 (D default 6)", ev_by: { "z.0": "inferred: spring block above the entrance lunettes", "plan.footprint.u": "inferred: a bound that cuts nothing: the outline lies behind v 0 from u 38.2 (the front edge e3-e4) to the return at 76.8 (measured: map at the joined world's and downtown's origins); midway" } });
   // The attic: a band whose ends are the pavilion's returns and a leg inside
   // each return, so three clips (the map's returns are its outer walls).
   const a = ATTIC;
@@ -1161,8 +1608,10 @@ function build() {
   const file = {
     format: "worldkit/building",
     version: 1,
+    geometry_budget: "unlimited",
+    lights,
     key: { map_id: "w558731934", snapshot: "2026-11-17" },
-    written: { model: "Claude Opus 5.5 (claude-opus-5-5), modeller", date: "2026-11-26", description: "description of w558731934, revision 3, 2026-11-26 (private folder ferry-building/description); stages 1 (shape) and 2 (openings), after the stage-1 review (model/review/review-stage1.md)" },
+    written: { model: "GPT-6, building on Claude Opus 5.5", date: "2026-12-23", description: "description.md and revision 3, 2026-11-26. Public market, tower, entrances and waterfront." },
     fit: {
       outline: { lengths_m: OUTLINE_LENGTHS, turns_deg: OUTLINE_TURNS, e0_bearing_deg: E0_BEARING, ev: "measured: the map's outline w558731934 at the snapshot norcal-261117, in the harness's plan frame at downtown's origin (projection.mjs on the WGS84 ellipsoid, 2026-12-05); e0's bearing that of the 1.535 m stub itself" },
       members: MEMBERS,
