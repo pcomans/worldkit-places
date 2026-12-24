@@ -68,10 +68,13 @@ the rounded end hung in the air, and the lift at x = 410 began at 10.8 m.
   floor hangs behind the veil.
 - Google Maps, street level at 178 Beale Street, viewed the same day. The
   orange wall and the raking columns from the side.
-- Mapped: the outline of the glazed floor (w773887797, level 1) and of the
-  core (w616385887).
-- Inferred: the number, spacing and thickness of the columns and fans, the
-  floor's height and mullions, the core's doors and its shade of orange.
+- Mapped: the outline of the floor (w773887797, level 1), of its walls
+  (w1213210736) and of the core (w616385887), and which way the core's doors
+  face.
+- Inferred: the floor's west edge, set where the ceiling over Fremont ends,
+  its height and mullions, the number, spacing and thickness of the columns
+  and fans, the doors' size and the core's shade of orange. The columns stand
+  in what the map leaves free between lanes, platforms, footways and rooms.
 
 The lift now begins at the bus deck, 17.64 m. The plaza lamps hang under the
 new floor. The added parts pass the 31,000 triangle budget, so the building
