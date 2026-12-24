@@ -70,8 +70,9 @@ const base = -11,
 const raw = {
   format: "worldkit/building",
   version: 1,
+  geometry_budget: "unlimited",
   key,
-  written: { model: "GPT-6", date: "2026-12-14", description: "description.md, type study" },
+  written: { model: "GPT-6, Claude Opus 5.6", date: "2026-12-23", description: "description.md, type study" },
   fit: {
     outline: {
       lengths_m: edges.map((e) => round(e[1])),
@@ -370,7 +371,7 @@ for (let x of [65, 176]) {
 }
 const liftStarts = [94, 196, 239, 303, 410];
 part("lift-towers", slate, "guess: lift stand-ins aligned to terminal access groups");
-for (const x of liftStarts) box(x, 7.1, x == 410 ? 10.8 : 3.21, x + 3.7, 10.5, R + 3.68);
+for (const x of liftStarts) box(x, 7.1, x == 410 ? D : 3.21, x + 3.7, 10.5, R + 3.68);
 part("lift-doors", "metal_sheet.1", "guess: paired sliding doors");
 for (const x of liftStarts)
   for (let h of [D + 0.14, R, ...(x == 303 ? [G] : x == 410 ? [] : [M])])
@@ -583,8 +584,42 @@ for (let [x, X] of [
   for (let y of [-13.95, 17.9]) box(x + 0.06, y, M, X - 0.06, y + 0.1, M + 1.12);
   for (let u of [x + 0.02, X - 0.17]) box(u, -13.83, M, u + 0.096, 17.85, M + 1.12);
 }
+// The bus plaza between Fremont and Beale: lanes and platforms on the ground,
+// a glazed floor over them, and the lift core and columns that carry the deck.
+// Floor, glazing and core keep to their mapped outlines, from the ceiling over Fremont eastward.
+part("plaza-floor", stone, "measured: outline OSM w773887797 from level 1, inferred: west edge and thickness", "footprint");
+slab([[347.2, -18.45], [414.2, -18.67], [414.3, -6.95], [409.16, -6.91], [409.26, 6.93], [414.42, 6.89], [414.5, 20.22], [347.2, 20.66]], 10.84, M);
+part("plaza-offices", glass, "measured: walls OSM w1213210736 at level 1, inferred: dark glazing up to the deck, Beale Street, April 2023", "bounds");
+slab([[347.4, -11.88], [414, -12.31], [414, -7], [409.1, -7], [409.2, 7], [414, 7], [414, 14.55], [347.4, 15]], M, 16.32);
+part("plaza-mullions", dark, "inferred: Beale Street, April 2023, spacing approximate");
+for (let i = 0; i < 12; i++) {
+  const x = 347.5 + 6 * i, t = (x - 347.4) / 66.6;
+  for (const y of [-11.97 - 0.43 * t, 14.98 - 0.45 * t]) box(x - 0.06, y, M + 0.02, x + 0.06, y + 0.11, 16.31);
+}
+for (let y = -6.5; y < 14; y += 5.3) box(347.31, y - 0.06, M + 0.02, 347.41, y + 0.06, 16.31);
 part("plaza-shade", metal, "guess: louvres at east transit plaza");
-for (let i = 0; i < 20; i++) box(344, -18 + 2 * i, 15.72, 420, -17.84 + 2 * i, 16.31);
+for (let i = 0; i < 13; i++) box(347.5, -17.9 + 3 * i, 10.25, 408.9, -17.74 + 3 * i, 10.83);
+for (let i = 0; i < 13; i++) box(414.7, -18 + 3 * i, 15.72, 420, -17.84 + 3 * i, 16.31);
+part("plaza-core", "painted_smooth.13", "measured: outline OSM w616385887 from level 0, inferred: orange panels, Beale Street, April 2023", "bounds");
+slab([[409.16, -6.91], [414.3, -6.95], [414.42, 6.89], [409.26, 6.93]], 3.21, 16.32);
+part("plaza-core-doors", "metal_sheet.1", "inferred: paired sliding doors on the core's faces, in line with the OSM door nodes");
+for (const [x, y] of [[409.12, -0.47], [409.12, 2.71], [414.32, 2.68], [414.32, -0.5]])
+  for (const d of [-1.19, 0.02]) box(x, y + d, 3.3, x + 0.13, y + d + 1.17, 5.9);
+part("plaza-columns", white, "inferred: pale round columns, Beale Street, April 2023, placed clear of the mapped lanes, platforms, footways and rooms");
+for (const [y, r, xs] of [
+  [-11.12, 0.4, [356, 366.5, 377, 387.5]],
+  [-2.95, 0.62, [356, 366.5, 377, 387.5, 398]],
+  [5.6, 0.62, [377, 387.5, 398]],
+])
+  for (const x of xs) rail([x, y, 3], [x, y, 10.86], r, 8);
+part("plaza-fans", white, "inferred: raking columns fanning from shared feet under the rounded end, Beale Street, April 2023");
+for (const [x, y, tops] of [
+  [426, -12.6, [[426, -12.6], [421, -17.6], [428.6, -7.4]]],
+  [426.4, -3.1, [[426.4, -3.1], [429.9, -6.2], [429.9, -0.4]]],
+  [426.4, 5.2, [[426.4, 5.2], [429.9, 2.6], [429.9, 8]]],
+  [426, 14, [[426, 14], [428.8, 9.9], [421.4, 20]]],
+])
+  for (const [X, Y] of tops) rail([x, y, 3], [X, Y, 16.33], 0.56, 8);
 part("promenade", "stone_terracotta.17", "inferred: perimeter loop, unplanted");
 slab(
   [
@@ -729,8 +764,8 @@ for (const [start, end] of [[36, 98], [115, 208]]) {
     for (const y of [-6, 9]) lamp(x, gridY(x, y), 15.65, 2.1, 8, 66, "western gallery");
   }
 }
-for (let x = 345; x < 416; x += 14)
-  for (const y of [-9, 10]) lamp(x, y, 15.4, 8, 18, 66, "east plaza canopy");
+for (let x = 352; x < 423; x += 14)
+  for (const y of [-9, 10]) lamp(x, y, x < 409 ? 10.2 : 15.4, 8, 18, 66, "east plaza canopy");
 
 // Low-output accents on the upper landing, entrance soffit and island.
 for (const x of [243, 256, 268, 280, 306])
