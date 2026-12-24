@@ -46,3 +46,27 @@ and spacing are inferred. The hall grid follows the sixteen modelled strip
 diffusers. The perimeter fixtures illuminate the retail arcade, galleries,
 east plaza and island. Omnidirectional accents pick up the centrepiece and
 the raised name. Additional fixtures wash the two street crossings, ceiling and bay numbers. The building remains static, with no tenant access.
+
+## East end on its columns, 23 December 2026
+
+The model had nothing between the street and the bus deck east of Fremont:
+the rounded end hung in the air, and the lift at x = 410 began at 10.8 m.
+
+- Google Maps, a visitor's street-level photo on Beale Street, April 2023,
+  at 37.7908781, −122.3953567, viewed 23 December 2026. White raking columns
+  fan out from shared feet under the rounded end. More columns stand along
+  the sides. An orange lift core stands on the ground, and a dark glazed
+  floor hangs behind the veil.
+- Google Maps, street level at 178 Beale Street, viewed the same day. The
+  orange wall and the raking columns from the side.
+- Mapped: the outline of the floor (w773887797, level 1), of its walls
+  (w1213210736) and of the core (w616385887), and which way the core's doors
+  face.
+- Inferred: the floor's west edge, set where the ceiling over Fremont ends,
+  its height and mullions, the number, spacing and thickness of the columns
+  and fans, the doors' size and the core's shade of orange. The columns stand
+  in what the map leaves free between lanes, platforms, footways and rooms.
+
+The lift now begins at the bus deck, 17.64 m. The plaza lamps hang under the
+new floor. The added parts pass the 31,000 triangle budget, so the building
+asks for the unlimited one.
