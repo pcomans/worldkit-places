@@ -1,0 +1,31 @@
+{
+  "map_id": "w1245682835",
+  "location": "37.802664576,-122.410721091",
+  "snapshot": "2026-12-22",
+  "decision": "no",
+  "street": {
+    "capture_date": "Jan 2025",
+    "sha256": "32f7f65d4fcfccdc4be434e97ef681d11cd4a64fbcf21e665591115feeb0c237",
+    "map_edges": [
+      "e4"
+    ]
+  },
+  "description": "This tiny projection coincides with the right angled bay and garage of a larger decorated Lombard Street house. No separate outline can be seen from the pavement.",
+  "survey": {
+    "flown": "2023-04-20",
+    "ground_m": 22.139,
+    "roof_m": 9.451,
+    "outline_m2": 5.687,
+    "flags": [
+      "stepped",
+      "two_levels",
+      "few_points",
+      "tiny_outline"
+    ],
+    "trust_failures": [
+      "a roof at two levels: the median of its cells' lowest returns 9.451 m, of their highest 12.421 m, its middle spanning 1.152 m (either more than 1 m apart: the typical roof reads neither level)",
+      "131 roof returns, under 200",
+      "a tiny outline (5.687 m², under 20)"
+    ]
+  }
+}

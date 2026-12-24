@@ -1,0 +1,210 @@
+{
+  "format": "worldkit/look",
+  "version": 2,
+  "key": {
+    "map_id": "w260950156",
+    "snapshot": "2026-12-22"
+  },
+  "written": {
+    "model": "codex",
+    "date": "2026-12-23",
+    "catalogue": "1.6",
+    "run_record": "sha256:05eaa87dd069f53ae6ce9291d2fda75ed5ae837190c9d5fb69b0c9ab54bb9704"
+  },
+  "fit": {
+    "outline": {
+      "lengths_m": [
+        12.699,
+        2.62,
+        4.918,
+        4.596,
+        5.905,
+        3.706,
+        7.657,
+        0.337,
+        3.839,
+        1.059,
+        1.808,
+        0.914,
+        0.472
+      ],
+      "turns_deg": [
+        90.532,
+        90.065,
+        -90.002,
+        89.85,
+        90.049,
+        0.095,
+        -0.086,
+        0.376,
+        89.617,
+        -54.999,
+        58.016,
+        53.89,
+        -57.402
+      ],
+      "e0_bearing_deg": 171.304
+    },
+    "stands_on": "ground"
+  },
+  "seen_faces": [
+    "e10"
+  ],
+  "parts": [
+    {
+      "id": "whole",
+      "covers": "outline",
+      "answers": {
+        "family": {
+          "pick": [
+            "wood_frame_bays"
+          ]
+        },
+        "base_height": {
+          "pick": [
+            "one_storey"
+          ],
+          "tall_ground_storey": false
+        },
+        "wall_material": {
+          "base": {
+            "pick": [
+              "painted_smooth"
+            ]
+          },
+          "body": {
+            "pick": [
+              "wood_siding"
+            ]
+          },
+          "top": {
+            "pick": [
+              "same_as_body"
+            ]
+          }
+        },
+        "wall_colour": {
+          "base": {
+            "pick": [
+              "same_as_body"
+            ]
+          },
+          "body": {
+            "pick": [
+              "light_grey"
+            ]
+          },
+          "top": {
+            "pick": [
+              "same_as_body"
+            ]
+          }
+        },
+        "window_arrangement": {
+          "base": {
+            "pick": [
+              "same_as_body"
+            ]
+          },
+          "body": {
+            "pick": [
+              "punched"
+            ]
+          },
+          "top": {
+            "pick": [
+              "same_as_body"
+            ]
+          }
+        },
+        "window_shape": {
+          "pick": [
+            "upright"
+          ]
+        },
+        "window_panes": {
+          "pick": [
+            "sash"
+          ]
+        },
+        "frame_colour": {
+          "pick": [
+            "light"
+          ]
+        },
+        "glass_look": {
+          "pick": [
+            "ordinary"
+          ]
+        },
+        "relief": {
+          "pick": [
+            "flat"
+          ]
+        },
+        "ornament": {
+          "pick": [
+            "plain"
+          ]
+        },
+        "ground_frontage": {
+          "pick": [
+            "vehicle_entry"
+          ]
+        },
+        "main_entrance": {
+          "pick": [
+            "recessed"
+          ]
+        },
+        "roofline": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "rooftop_features": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "roof_material": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "roof_colour": {
+          "pick": [
+            "tan"
+          ]
+        },
+        "roof_shape": {
+          "pick": [
+            "flat"
+          ]
+        },
+        "ridge_axis": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "projections": {
+          "pick": [
+            "bay_windows_solid"
+          ]
+        },
+        "side_walls": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "second_part": {
+          "pick": [
+            "none"
+          ]
+        }
+      },
+      "confidence": "medium",
+      "summary": "Seen in: w260950156-s1.jpg. A weathered light grey shingle wall has one tall narrow angled bay toward the right with pale sash windows. Single windows sit flush to the left. Wide steps reach two doors under a deep recess with clipped corners. A panel garage and a smaller service door occupy the lowest level. The bay continues above the image, leaving its cap unseen."
+    }
+  ]
+}

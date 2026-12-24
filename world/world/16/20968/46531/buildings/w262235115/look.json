@@ -1,0 +1,200 @@
+{
+  "format": "worldkit/look",
+  "version": 2,
+  "key": {
+    "map_id": "w262235115",
+    "snapshot": "2026-12-22"
+  },
+  "written": {
+    "model": "codex",
+    "date": "2026-12-23",
+    "catalogue": "1.6",
+    "run_record": "sha256:6607eea77e659c6c0e723167d420debe00b5505018a7daa1b4186c1a1b554729"
+  },
+  "fit": {
+    "outline": {
+      "lengths_m": [
+        6.455,
+        0.66,
+        4.251,
+        7.164,
+        7.671,
+        3.036,
+        5.567,
+        0.938
+      ],
+      "turns_deg": [
+        89.698,
+        -90.551,
+        90.581,
+        89.88,
+        90.136,
+        -0.144,
+        90.004,
+        0.395
+      ],
+      "e0_bearing_deg": 170.729
+    },
+    "stands_on": "ground"
+  },
+  "seen_faces": [
+    "e0"
+  ],
+  "parts": [
+    {
+      "id": "whole",
+      "covers": "outline",
+      "answers": {
+        "family": {
+          "pick": [
+            "row_housing"
+          ]
+        },
+        "base_height": {
+          "pick": [
+            "one_storey"
+          ],
+          "tall_ground_storey": false
+        },
+        "wall_material": {
+          "base": {
+            "pick": [
+              "painted_smooth"
+            ]
+          },
+          "body": {
+            "pick": [
+              "smooth_panel"
+            ]
+          },
+          "top": {
+            "pick": [
+              "same_as_body"
+            ]
+          }
+        },
+        "wall_colour": {
+          "base": {
+            "pick": [
+              "same_as_body"
+            ]
+          },
+          "body": {
+            "pick": [
+              "light_grey"
+            ]
+          },
+          "top": {
+            "pick": [
+              "same_as_body"
+            ]
+          }
+        },
+        "window_arrangement": {
+          "base": {
+            "pick": [
+              "same_as_body"
+            ]
+          },
+          "body": {
+            "pick": [
+              "punched"
+            ]
+          },
+          "top": {
+            "pick": [
+              "same_as_body"
+            ]
+          }
+        },
+        "window_shape": {
+          "pick": [
+            "wide"
+          ]
+        },
+        "window_panes": {
+          "pick": [
+            "few_lights"
+          ]
+        },
+        "frame_colour": {
+          "pick": [
+            "light"
+          ]
+        },
+        "glass_look": {
+          "pick": [
+            "ordinary"
+          ]
+        },
+        "relief": {
+          "pick": [
+            "flat"
+          ]
+        },
+        "ornament": {
+          "pick": [
+            "plain"
+          ]
+        },
+        "ground_frontage": {
+          "pick": [
+            "vehicle_entry"
+          ]
+        },
+        "main_entrance": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "roofline": {
+          "pick": [
+            "overhanging_eave"
+          ]
+        },
+        "rooftop_features": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "roof_material": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "roof_colour": {
+          "pick": [
+            "tan"
+          ]
+        },
+        "roof_shape": {
+          "pick": [
+            "flat"
+          ]
+        },
+        "ridge_axis": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "projections": {
+          "pick": [
+            "fire_escape"
+          ]
+        },
+        "side_walls": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "second_part": {
+          "pick": [
+            "none"
+          ]
+        }
+      },
+      "confidence": "medium",
+      "summary": "Seen in: w262235115-s1.jpg. The close grey alley wall has tall vertical panel joints and a white horizontal band above a grey garage. Two rows of broad windows in projecting white frames have thin black basket rails. A steel escape stands out on the right with grated platforms and a narrow diagonal ladder. The eave and left end are cut off in this steep view."
+    }
+  ]
+}

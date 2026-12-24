@@ -1,0 +1,214 @@
+{
+  "format": "worldkit/look",
+  "version": 2,
+  "key": {
+    "map_id": "w262070924",
+    "snapshot": "2026-12-22"
+  },
+  "written": {
+    "model": "codex",
+    "date": "2026-12-23",
+    "catalogue": "1.6",
+    "run_record": "sha256:d822c6ab7d3049e16afe6eb790072f0c373c71453f1c1e578bdd177397e0c7e2"
+  },
+  "fit": {
+    "outline": {
+      "lengths_m": [
+        8.391,
+        1.668,
+        5.236,
+        1.684,
+        2.656,
+        6.9,
+        15.799,
+        0.463,
+        0.994,
+        2.392,
+        1.012,
+        1.007,
+        2.469,
+        0.942
+      ],
+      "turns_deg": [
+        30.232,
+        90.304,
+        -90.176,
+        -92.553,
+        94.45,
+        87.984,
+        90.589,
+        7.089,
+        25.057,
+        57.722,
+        63.411,
+        -127.494,
+        64.846,
+        58.54
+      ],
+      "e0_bearing_deg": 171.129
+    },
+    "stands_on": "ground"
+  },
+  "seen_faces": [
+    "e10"
+  ],
+  "parts": [
+    {
+      "id": "whole",
+      "covers": "outline",
+      "answers": {
+        "family": {
+          "pick": [
+            "wood_frame_bays"
+          ]
+        },
+        "base_height": {
+          "pick": [
+            "multi_storey"
+          ],
+          "tall_ground_storey": false,
+          "storeys": 2
+        },
+        "wall_material": {
+          "base": {
+            "pick": [
+              "same_as_body"
+            ]
+          },
+          "body": {
+            "pick": [
+              "painted_smooth"
+            ]
+          },
+          "top": {
+            "pick": [
+              "same_as_body"
+            ]
+          }
+        },
+        "wall_colour": {
+          "base": {
+            "pick": [
+              "taupe"
+            ]
+          },
+          "body": {
+            "pick": [
+              "beige"
+            ]
+          },
+          "top": {
+            "pick": [
+              "same_as_body"
+            ]
+          }
+        },
+        "window_arrangement": {
+          "base": {
+            "pick": [
+              "same_as_body"
+            ]
+          },
+          "body": {
+            "pick": [
+              "punched"
+            ]
+          },
+          "top": {
+            "pick": [
+              "same_as_body"
+            ]
+          }
+        },
+        "window_shape": {
+          "pick": [
+            "upright"
+          ]
+        },
+        "window_panes": {
+          "pick": [
+            "sash"
+          ]
+        },
+        "frame_colour": {
+          "pick": [
+            "dark"
+          ]
+        },
+        "glass_look": {
+          "pick": [
+            "ordinary"
+          ]
+        },
+        "relief": {
+          "pick": [
+            "flat"
+          ]
+        },
+        "ornament": {
+          "pick": [
+            "ornate"
+          ]
+        },
+        "ground_frontage": {
+          "pick": [
+            "ordinary_windows",
+            "service_doors"
+          ]
+        },
+        "main_entrance": {
+          "pick": [
+            "recessed"
+          ]
+        },
+        "roofline": {
+          "pick": [
+            "projecting_cornice"
+          ]
+        },
+        "rooftop_features": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "roof_material": {
+          "pick": [
+            "membrane"
+          ]
+        },
+        "roof_colour": {
+          "pick": [
+            "white"
+          ]
+        },
+        "roof_shape": {
+          "pick": [
+            "flat"
+          ]
+        },
+        "ridge_axis": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "projections": {
+          "pick": [
+            "bay_windows_solid"
+          ]
+        },
+        "side_walls": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "second_part": {
+          "pick": [
+            "none"
+          ]
+        }
+      },
+      "confidence": "high",
+      "summary": "Seen in: w1469655986-s1.jpg. The pale pair of angular bays on the left have dark sash framed in ivory with decorated aprons and deep bracketed cornices. A flat triplet of windows sits above a small square grille and plain service door in the taupe plinth. An arched grille closes the uphill stair. The flank of the left bay leaves the frame."
+    }
+  ]
+}

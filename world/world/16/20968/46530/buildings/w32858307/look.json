@@ -1,0 +1,200 @@
+{
+  "format": "worldkit/look",
+  "version": 2,
+  "key": {
+    "map_id": "w32858307",
+    "snapshot": "2026-12-22"
+  },
+  "written": {
+    "model": "codex",
+    "date": "2026-12-23",
+    "catalogue": "1.6",
+    "run_record": "sha256:b6349aa15ee91eb3e12c25174cf11a38553c0ed2ba494f5ced9bc5166904938f"
+  },
+  "fit": {
+    "outline": {
+      "lengths_m": [
+        0.969,
+        16.319,
+        9.417,
+        18.938,
+        4.823,
+        1.611,
+        4.628
+      ],
+      "turns_deg": [
+        90.263,
+        -0.171,
+        89.944,
+        89.961,
+        90.535,
+        89.556,
+        -90.089
+      ],
+      "e0_bearing_deg": 170.071
+    },
+    "stands_on": "ground"
+  },
+  "seen_faces": [
+    "e2"
+  ],
+  "parts": [
+    {
+      "id": "whole",
+      "covers": "outline",
+      "answers": {
+        "family": {
+          "pick": [
+            "row_housing"
+          ]
+        },
+        "base_height": {
+          "pick": [
+            "one_storey"
+          ],
+          "tall_ground_storey": false
+        },
+        "wall_material": {
+          "base": {
+            "pick": [
+              "same_as_body"
+            ]
+          },
+          "body": {
+            "pick": [
+              "wood_siding"
+            ]
+          },
+          "top": {
+            "pick": [
+              "same_as_body"
+            ]
+          }
+        },
+        "wall_colour": {
+          "base": {
+            "pick": [
+              "same_as_body"
+            ]
+          },
+          "body": {
+            "pick": [
+              "white"
+            ]
+          },
+          "top": {
+            "pick": [
+              "same_as_body"
+            ]
+          }
+        },
+        "window_arrangement": {
+          "base": {
+            "pick": [
+              "same_as_body"
+            ]
+          },
+          "body": {
+            "pick": [
+              "punched"
+            ]
+          },
+          "top": {
+            "pick": [
+              "same_as_body"
+            ]
+          }
+        },
+        "window_shape": {
+          "pick": [
+            "upright"
+          ]
+        },
+        "window_panes": {
+          "pick": [
+            "paired"
+          ]
+        },
+        "frame_colour": {
+          "pick": [
+            "dark"
+          ]
+        },
+        "glass_look": {
+          "pick": [
+            "ordinary"
+          ]
+        },
+        "relief": {
+          "pick": [
+            "flat"
+          ]
+        },
+        "ornament": {
+          "pick": [
+            "modest"
+          ]
+        },
+        "ground_frontage": {
+          "pick": [
+            "vehicle_entry",
+            "large_glazing"
+          ]
+        },
+        "main_entrance": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "roofline": {
+          "pick": [
+            "projecting_cornice"
+          ]
+        },
+        "rooftop_features": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "roof_material": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "roof_colour": {
+          "pick": [
+            "light_grey"
+          ]
+        },
+        "roof_shape": {
+          "pick": [
+            "flat"
+          ]
+        },
+        "ridge_axis": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "projections": {
+          "pick": [
+            "balconies_projecting",
+            "awning"
+          ]
+        },
+        "side_walls": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "second_part": {
+          "pick": [
+            "none"
+          ]
+        }
+      },
+      "confidence": "medium",
+      "summary": "Seen in: w32858323-s1.jpg. A white clapboard shopfront has a row of large divided windows, a blue awning over a grey garage and a narrow entrance behind the tree. A small white balustraded balcony projects from a multi-light door at upper right. A thin moulded cornice runs above the upper windows. Foliage hides the left half and the entry depth is unclear."
+    }
+  ]
+}

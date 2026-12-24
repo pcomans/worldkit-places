@@ -1,0 +1,205 @@
+{
+  "format": "worldkit/look",
+  "version": 2,
+  "key": {
+    "map_id": "w262061547",
+    "snapshot": "2026-12-22"
+  },
+  "written": {
+    "model": "codex",
+    "date": "2026-12-23",
+    "catalogue": "1.6",
+    "run_record": "sha256:835abd8a7c67ea963f6ae92a9cccf65bae24fa13f2fa7bd8bb50ada6942fbf67"
+  },
+  "fit": {
+    "outline": {
+      "lengths_m": [
+        19.809,
+        23.471,
+        1.406,
+        15.667,
+        1.407,
+        0.801,
+        3.312,
+        0.528,
+        3.393,
+        16.766
+      ],
+      "turns_deg": [
+        90.098,
+        89.9,
+        89.929,
+        0.17,
+        -0.177,
+        0.776,
+        89.309,
+        -89.867,
+        89.828,
+        0.032
+      ],
+      "e0_bearing_deg": 170.454
+    },
+    "stands_on": "ground"
+  },
+  "seen_faces": [
+    "e0"
+  ],
+  "parts": [
+    {
+      "id": "whole",
+      "covers": "outline",
+      "answers": {
+        "family": {
+          "pick": [
+            "row_housing"
+          ]
+        },
+        "base_height": {
+          "pick": [
+            "one_storey"
+          ],
+          "tall_ground_storey": false
+        },
+        "wall_material": {
+          "base": {
+            "pick": [
+              "same_as_body"
+            ]
+          },
+          "body": {
+            "pick": [
+              "wood_siding"
+            ]
+          },
+          "top": {
+            "pick": [
+              "same_as_body"
+            ]
+          }
+        },
+        "wall_colour": {
+          "base": {
+            "pick": [
+              "beige"
+            ]
+          },
+          "body": {
+            "pick": [
+              "cream"
+            ]
+          },
+          "top": {
+            "pick": [
+              "same_as_body"
+            ]
+          }
+        },
+        "window_arrangement": {
+          "base": {
+            "pick": [
+              "same_as_body"
+            ]
+          },
+          "body": {
+            "pick": [
+              "punched"
+            ]
+          },
+          "top": {
+            "pick": [
+              "same_as_body"
+            ]
+          }
+        },
+        "window_shape": {
+          "pick": [
+            "full_height"
+          ]
+        },
+        "window_panes": {
+          "pick": [
+            "paired"
+          ]
+        },
+        "frame_colour": {
+          "pick": [
+            "light"
+          ]
+        },
+        "glass_look": {
+          "pick": [
+            "ordinary"
+          ]
+        },
+        "relief": {
+          "pick": [
+            "flat"
+          ]
+        },
+        "ornament": {
+          "pick": [
+            "modest"
+          ]
+        },
+        "ground_frontage": {
+          "pick": [
+            "vehicle_entry",
+            "service_doors"
+          ]
+        },
+        "main_entrance": {
+          "pick": [
+            "flush"
+          ]
+        },
+        "roofline": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "rooftop_features": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "roof_material": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "roof_colour": {
+          "pick": [
+            "light_grey"
+          ]
+        },
+        "roof_shape": {
+          "pick": [
+            "flat"
+          ]
+        },
+        "ridge_axis": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "projections": {
+          "pick": [
+            "balconies_projecting"
+          ]
+        },
+        "side_walls": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "second_part": {
+          "pick": [
+            "none"
+          ]
+        }
+      },
+      "confidence": "medium",
+      "summary": "Seen in: w262061547-s1.jpg. The long Kearny elevation has pale horizontal siding and paired glazed doors opening onto stacked continuous balconies. Curled black brackets support the upper open metal deck. A darker beige plinth contains one narrow service door and one panelled garage door. The upper wall and the corner facing Vallejo disappear behind the trees."
+    }
+  ]
+}

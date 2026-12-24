@@ -113,3 +113,7 @@ get.
 
 The place data is under the ODbL 1.0, as OpenStreetMap requires, and the
 scripts are under the MIT licence. See [LICENSE.md](LICENSE.md).
+
+[Telegraph Hill and North Beach](telegraph-hill) use the same global
+building tree as the Bay Area selection and a separate acquisition for
+the neighborhood. See the selection notes for build requirements.

@@ -1,0 +1,208 @@
+{
+  "format": "worldkit/look",
+  "version": 2,
+  "key": {
+    "map_id": "w262073358",
+    "snapshot": "2026-12-22"
+  },
+  "written": {
+    "model": "codex",
+    "date": "2026-12-23",
+    "catalogue": "1.6",
+    "run_record": "sha256:48c5584a990016b5dc6dce2727e50644653953041d38b2ada1e2f34deb9081c8"
+  },
+  "fit": {
+    "outline": {
+      "lengths_m": [
+        4.421,
+        1.072,
+        1.947,
+        13.939,
+        7.853,
+        0.758,
+        9.121,
+        2.526,
+        1.484,
+        1.526,
+        1.08
+      ],
+      "turns_deg": [
+        89.91,
+        90.161,
+        -89.923,
+        89.665,
+        90.124,
+        89.838,
+        0.049,
+        0.053,
+        89.824,
+        -89.986,
+        0.285
+      ],
+      "e0_bearing_deg": 170.602
+    },
+    "stands_on": "ground"
+  },
+  "seen_faces": [
+    "e4"
+  ],
+  "parts": [
+    {
+      "id": "whole",
+      "covers": "outline",
+      "answers": {
+        "family": {
+          "pick": [
+            "wood_frame_bays"
+          ]
+        },
+        "base_height": {
+          "pick": [
+            "one_storey"
+          ],
+          "tall_ground_storey": false
+        },
+        "wall_material": {
+          "base": {
+            "pick": [
+              "brick"
+            ]
+          },
+          "body": {
+            "pick": [
+              "painted_smooth"
+            ]
+          },
+          "top": {
+            "pick": [
+              "same_as_body"
+            ]
+          }
+        },
+        "wall_colour": {
+          "base": {
+            "pick": [
+              "red_brick"
+            ]
+          },
+          "body": {
+            "pick": [
+              "terracotta_orange"
+            ]
+          },
+          "top": {
+            "pick": [
+              "same_as_body"
+            ]
+          }
+        },
+        "window_arrangement": {
+          "base": {
+            "pick": [
+              "same_as_body"
+            ]
+          },
+          "body": {
+            "pick": [
+              "punched"
+            ]
+          },
+          "top": {
+            "pick": [
+              "same_as_body"
+            ]
+          }
+        },
+        "window_shape": {
+          "pick": [
+            "upright"
+          ]
+        },
+        "window_panes": {
+          "pick": [
+            "sash"
+          ]
+        },
+        "frame_colour": {
+          "pick": [
+            "dark"
+          ]
+        },
+        "glass_look": {
+          "pick": [
+            "ordinary"
+          ]
+        },
+        "relief": {
+          "pick": [
+            "flat"
+          ]
+        },
+        "ornament": {
+          "pick": [
+            "ornate"
+          ]
+        },
+        "ground_frontage": {
+          "pick": [
+            "vehicle_entry"
+          ]
+        },
+        "main_entrance": {
+          "pick": [
+            "canopy"
+          ]
+        },
+        "roofline": {
+          "pick": [
+            "shaped_parapet"
+          ]
+        },
+        "rooftop_features": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "roof_material": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "roof_colour": {
+          "pick": [
+            "tan"
+          ]
+        },
+        "roof_shape": {
+          "pick": [
+            "complex"
+          ]
+        },
+        "ridge_axis": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "projections": {
+          "pick": [
+            "bay_windows_solid",
+            "balconies_recessed",
+            "awning"
+          ]
+        },
+        "side_walls": {
+          "pick": [
+            "some_windows"
+          ]
+        },
+        "second_part": {
+          "pick": [
+            "none"
+          ]
+        }
+      },
+      "confidence": "high",
+      "summary": "Seen in: w262073358-s1.jpg. A coral corner house has a dark red polygonal bay extending through two floors above side-by-side cream garages. Gold medallions decorate the deep spandrels and tile caps the raised head. A recessed iron-railed porch occupies the right part of the upper facade. A rounded fabric hood marks the street entrance. Paired windows interrupt the long pale return above a dark red brick base."
+    }
+  ]
+}

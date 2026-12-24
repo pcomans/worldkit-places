@@ -1,0 +1,220 @@
+{
+  "format": "worldkit/look",
+  "version": 2,
+  "key": {
+    "map_id": "w262112720",
+    "snapshot": "2026-12-22"
+  },
+  "written": {
+    "model": "codex",
+    "date": "2026-12-23",
+    "catalogue": "1.6",
+    "run_record": "sha256:04e3a078385e714aba9f46c874145757e4b931a03804b6b8618418b18a626dde"
+  },
+  "fit": {
+    "outline": {
+      "lengths_m": [
+        2.256,
+        0.917,
+        0.829,
+        1.015,
+        2.291,
+        0.936,
+        0.19,
+        0.277,
+        9.056,
+        0.707,
+        3.869,
+        3.475,
+        1.834,
+        4.094,
+        14.75,
+        0.426,
+        1.292
+      ],
+      "turns_deg": [
+        57.116,
+        60.158,
+        -60.792,
+        -52.546,
+        53.478,
+        55.857,
+        -56.821,
+        91.282,
+        -1.05,
+        90.517,
+        -90.541,
+        90.074,
+        -89.783,
+        89.913,
+        89.847,
+        90.244,
+        -56.954
+      ],
+      "e0_bearing_deg": 171.46
+    },
+    "stands_on": "ground"
+  },
+  "seen_faces": [
+    "e2"
+  ],
+  "parts": [
+    {
+      "id": "whole",
+      "covers": "outline",
+      "answers": {
+        "family": {
+          "pick": [
+            "wood_frame_bays"
+          ]
+        },
+        "base_height": {
+          "pick": [
+            "multi_storey"
+          ],
+          "tall_ground_storey": false,
+          "storeys": 2
+        },
+        "wall_material": {
+          "base": {
+            "pick": [
+              "same_as_body"
+            ]
+          },
+          "body": {
+            "pick": [
+              "wood_siding"
+            ]
+          },
+          "top": {
+            "pick": [
+              "same_as_body"
+            ]
+          }
+        },
+        "wall_colour": {
+          "base": {
+            "pick": [
+              "same_as_body"
+            ]
+          },
+          "body": {
+            "pick": [
+              "white"
+            ]
+          },
+          "top": {
+            "pick": [
+              "same_as_body"
+            ]
+          }
+        },
+        "window_arrangement": {
+          "base": {
+            "pick": [
+              "same_as_body"
+            ]
+          },
+          "body": {
+            "pick": [
+              "punched"
+            ]
+          },
+          "top": {
+            "pick": [
+              "same_as_body"
+            ]
+          }
+        },
+        "window_shape": {
+          "pick": [
+            "upright"
+          ]
+        },
+        "window_panes": {
+          "pick": [
+            "sash"
+          ]
+        },
+        "frame_colour": {
+          "pick": [
+            "dark"
+          ]
+        },
+        "glass_look": {
+          "pick": [
+            "ordinary"
+          ]
+        },
+        "relief": {
+          "pick": [
+            "flat"
+          ]
+        },
+        "ornament": {
+          "pick": [
+            "ornate"
+          ]
+        },
+        "ground_frontage": {
+          "pick": [
+            "vehicle_entry",
+            "service_doors"
+          ]
+        },
+        "main_entrance": {
+          "pick": [
+            "recessed"
+          ]
+        },
+        "roofline": {
+          "pick": [
+            "projecting_cornice"
+          ]
+        },
+        "rooftop_features": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "roof_material": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "roof_colour": {
+          "pick": [
+            "tan"
+          ]
+        },
+        "roof_shape": {
+          "pick": [
+            "flat"
+          ]
+        },
+        "ridge_axis": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "projections": {
+          "pick": [
+            "bay_windows_solid"
+          ]
+        },
+        "side_walls": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "second_part": {
+          "pick": [
+            "none"
+          ]
+        }
+      },
+      "confidence": "high",
+      "summary": "Seen in: w262112720-s1.jpg. Two angled bay stacks dominate a white clapboard front. Dark sash, blue grey inset apron outlines, brackets and a festoon frieze follow the projections beneath a dentilled cornice. A wide stair on the left climbs under an ornate arch to paired doors. A three-part window stands over a grey panelled garage and narrow service door. A tree covers the right edge."
+    }
+  ]
+}

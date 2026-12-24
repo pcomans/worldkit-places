@@ -1,0 +1,199 @@
+{
+  "format": "worldkit/look",
+  "version": 2,
+  "key": {
+    "map_id": "w262083058",
+    "snapshot": "2026-12-22"
+  },
+  "written": {
+    "model": "codex",
+    "date": "2026-12-23",
+    "catalogue": "1.6",
+    "run_record": "sha256:5c5d19ec9a7674fc0ed7d7be503570181a66f26dbcd73c2410469071156b3b21"
+  },
+  "fit": {
+    "outline": {
+      "lengths_m": [
+        1.236,
+        6.532,
+        6.929,
+        11.355,
+        5.895,
+        3.575,
+        1.026
+      ],
+      "turns_deg": [
+        89.667,
+        0.179,
+        89.873,
+        90.118,
+        89.944,
+        89.965,
+        -89.746
+      ],
+      "e0_bearing_deg": 171.018
+    },
+    "stands_on": "ground"
+  },
+  "seen_faces": [
+    "e2"
+  ],
+  "parts": [
+    {
+      "id": "whole",
+      "covers": "outline",
+      "answers": {
+        "family": {
+          "pick": [
+            "row_housing"
+          ]
+        },
+        "base_height": {
+          "pick": [
+            "one_storey"
+          ],
+          "tall_ground_storey": false
+        },
+        "wall_material": {
+          "base": {
+            "pick": [
+              "same_as_body"
+            ]
+          },
+          "body": {
+            "pick": [
+              "wood_siding"
+            ]
+          },
+          "top": {
+            "pick": [
+              "same_as_body"
+            ]
+          }
+        },
+        "wall_colour": {
+          "base": {
+            "pick": [
+              "same_as_body"
+            ]
+          },
+          "body": {
+            "pick": [
+              "red_brick"
+            ]
+          },
+          "top": {
+            "pick": [
+              "same_as_body"
+            ]
+          }
+        },
+        "window_arrangement": {
+          "base": {
+            "pick": [
+              "same_as_body"
+            ]
+          },
+          "body": {
+            "pick": [
+              "punched"
+            ]
+          },
+          "top": {
+            "pick": [
+              "same_as_body"
+            ]
+          }
+        },
+        "window_shape": {
+          "pick": [
+            "wide"
+          ]
+        },
+        "window_panes": {
+          "pick": [
+            "three_part"
+          ]
+        },
+        "frame_colour": {
+          "pick": [
+            "light"
+          ]
+        },
+        "glass_look": {
+          "pick": [
+            "ordinary"
+          ]
+        },
+        "relief": {
+          "pick": [
+            "flat"
+          ]
+        },
+        "ornament": {
+          "pick": [
+            "plain"
+          ]
+        },
+        "ground_frontage": {
+          "pick": [
+            "vehicle_entry",
+            "service_doors"
+          ]
+        },
+        "main_entrance": {
+          "pick": [
+            "flush"
+          ]
+        },
+        "roofline": {
+          "pick": [
+            "pitched_roof"
+          ]
+        },
+        "rooftop_features": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "roof_material": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "roof_colour": {
+          "pick": [
+            "brown"
+          ]
+        },
+        "roof_shape": {
+          "pick": [
+            "gabled"
+          ]
+        },
+        "ridge_axis": {
+          "pick": [
+            "long_axis"
+          ]
+        },
+        "projections": {
+          "pick": [
+            "balconies_projecting"
+          ]
+        },
+        "side_walls": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "second_part": {
+          "pick": [
+            "none"
+          ]
+        }
+      },
+      "confidence": "high",
+      "summary": "Seen in: w262083058-s1.jpg. The red boarded house has a shallow front gable and two nearly full-width stacked balconies with fine brown railings. Cream-framed picture windows and matching glazed doors open onto them. An exposed stair on the left passes a ground level grille. The panelled timber garage has small square lights. The threshold is cropped."
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "harness": "0fb6f82a0cb1978f6f6c858227d3b64c226acef8",
+  "osm": {
+    "downloaded_at": "2026-12-23T06:55:17.565Z",
+    "extract_command": "osmium extract --polygon data/clip.geojson --strategy smart --set-bounds --overwrite --output data/telegraph-hill.osm.pbf <cache>/norcal-261222.osm.pbf",
+    "from_cache": false,
+    "md5": "a43016386d43c1f235cffb8127c4571a",
+    "md5_url": "https://download.geofabrik.de/north-america/us/california/norcal/norcal-261222.osm.pbf.md5",
+    "provider": "geofabrik",
+    "region_bytes": 659839048,
+    "replication_timestamp": "2026-12-22T21:21:12Z",
+    "resolved_url": "https://download.geofabrik.de/north-america/us/california/norcal/norcal-261222.osm.pbf",
+    "url": "https://download.geofabrik.de/north-america/us/california/norcal/norcal-latest.osm.pbf"
+  },
+  "place_id": "telegraph-hill",
+  "point_cloud": {
+    "area_bbox": [-122.415841162,37.795347097,-122.395254226,37.808104691],
+    "area_parts": {
+      "buildings": [-122.41539190124293,37.79544169826641,-122.39548729851768,37.80800839653307],
+      "decks": [-122.40484991148618,37.79575438479938,-122.39643774324352,37.802790624800664],
+      "terrain": [-122.415841162,37.795347097,-122.395254226,37.808104691]
+    },
+    "bytes": 1116925760,
+    "credit": null,
+    "datum": {
+      "horizontal": "NAD83(2011)",
+      "max_shift_m": 0,
+      "sources": 12,
+      "vertical": "NAVD88"
+    },
+    "ept_box": [-13627269.103,4550555.425,-13624977.376,4552352.796],
+    "ept_url": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
+    "fetched_at": "2026-12-23T07:02:19.005Z",
+    "folder": "data/point-cloud",
+    "hierarchy_files": 57,
+    "nodes": 5625,
+    "nodes_sha256": "30e46a7e75052180e379fcdd106066b2ecd29fcb51cd1ea50e67878e3e6deba5",
+    "points": 232784311,
+    "provider": "ept:s3-us-west-2.amazonaws.com",
+    "srs": {
+      "horizontal": "3857",
+      "vertical": null
+    }
+  },
+  "terrain": {
+    "area": {
+      "beyond_chunks_m": {
+        "east": 0,
+        "north": 114.7,
+        "south": 0.1,
+        "west": 0
+      },
+      "chunks_alone": {
+        "pieces": 3,
+        "size": [4570,2603]
+      },
+      "parts": {
+        "buildings": [-866.934,-640.073,886.045,754.739],
+        "cells": [-846.61,-609.702,846.611,609.701],
+        "chunks": [-896,-640,896,640]
+      }
+    },
+    "bbox": [-122.415841162,37.795347097,-122.395254226,37.808104691],
+    "bytes": 51770670,
+    "pieces": [
+      {
+        "bbox": [-122.415841162,37.804910788,-122.395254226,37.808104691],
+        "first_column": 0,
+        "first_row": 0,
+        "size": [4570,709]
+      },
+      {
+        "bbox": [-122.415841162,37.801721389,-122.395254226,37.804915293],
+        "first_column": 0,
+        "first_row": 708,
+        "size": [4570,709]
+      },
+      {
+        "bbox": [-122.415841162,37.798531991,-122.395254226,37.801725894],
+        "first_column": 0,
+        "first_row": 1416,
+        "size": [4570,709]
+      },
+      {
+        "bbox": [-122.415841162,37.795347097,-122.395254226,37.798536496],
+        "first_column": 0,
+        "first_row": 2124,
+        "size": [4570,708]
+      }
+    ],
+    "pixel_deg": 0.000004504800025614811,
+    "provider": "usgs-3dep",
+    "requested_at": "2026-12-23T06:55:43.686Z",
+    "seams": [
+      {
+        "compared": 4570,
+        "max_difference_m": 0.0003,
+        "missing_mismatch": 0,
+        "piece": 1
+      },
+      {
+        "compared": 4570,
+        "max_difference_m": 0.0005,
+        "missing_mismatch": 0,
+        "piece": 2
+      },
+      {
+        "compared": 4570,
+        "max_difference_m": 0.0008,
+        "missing_mismatch": 0,
+        "piece": 3
+      }
+    ],
+    "size": [4570,2832],
+    "survey": {
+      "acquisition_date": "2023-04-20",
+      "name": "CA_SanFrancisco_B23"
+    },
+    "transformation": "ESRI:108190 (WGS_1984_(ITRF00)_To_NAD_1983): the 3DEP service's own, from its NAD83 rasters to the EPSG:4326 export",
+    "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=-122.415841162,37.795347097,-122.395254226,37.808104691&bboxSR=4326&imageSR=4326&size=4570,2832&format=tiff&pixelType=F32&noData=-999999&noDataInterpretation=esriNoDataMatchAny&interpolation=RSP_BilinearInterpolation&compression=None&f=image",
+    "vertical_datum": "NAVD88"
+  }
+}
