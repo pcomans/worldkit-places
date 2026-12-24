@@ -1,0 +1,234 @@
+{
+  "format": "worldkit/look",
+  "version": 2,
+  "key": {
+    "map_id": "w262112730",
+    "snapshot": "2026-12-22"
+  },
+  "written": {
+    "model": "codex",
+    "date": "2026-12-23",
+    "catalogue": "1.6",
+    "run_record": "sha256:f22fe3d572f5cff2c25771d3ecf1db7f8c64bebcfd6701e2597de641e79d93a6"
+  },
+  "fit": {
+    "outline": {
+      "lengths_m": [
+        9.006,
+        2.834,
+        0.864,
+        1.421,
+        1.926,
+        1.422,
+        3.955,
+        1.476,
+        5.086,
+        7.979,
+        5.097,
+        0.996,
+        4.447,
+        1.155,
+        2.274,
+        1.155,
+        8.569,
+        1.235,
+        2.372,
+        1.201,
+        3.51,
+        1.121,
+        2.295,
+        0.606
+      ],
+      "turns_deg": [
+        47.541,
+        89.885,
+        -89.458,
+        -90.586,
+        90.038,
+        -89.998,
+        90.164,
+        89.985,
+        -90.026,
+        89.906,
+        90.077,
+        -90.015,
+        90.01,
+        89.967,
+        -89.925,
+        -90.075,
+        90.03,
+        33.254,
+        54.642,
+        70.386,
+        -68.392,
+        -50.714,
+        51.151,
+        42.152
+      ],
+      "e0_bearing_deg": 172.241
+    },
+    "stands_on": "ground"
+  },
+  "seen_faces": [
+    "e20"
+  ],
+  "parts": [
+    {
+      "id": "whole",
+      "covers": "outline",
+      "answers": {
+        "family": {
+          "pick": [
+            "wood_frame_bays"
+          ]
+        },
+        "base_height": {
+          "pick": [
+            "multi_storey"
+          ],
+          "tall_ground_storey": false,
+          "storeys": 2
+        },
+        "wall_material": {
+          "base": {
+            "pick": [
+              "same_as_body"
+            ]
+          },
+          "body": {
+            "pick": [
+              "wood_siding"
+            ]
+          },
+          "top": {
+            "pick": [
+              "same_as_body"
+            ]
+          }
+        },
+        "wall_colour": {
+          "base": {
+            "pick": [
+              "mid_grey"
+            ]
+          },
+          "body": {
+            "pick": [
+              "cream"
+            ]
+          },
+          "top": {
+            "pick": [
+              "same_as_body"
+            ]
+          }
+        },
+        "window_arrangement": {
+          "base": {
+            "pick": [
+              "same_as_body"
+            ]
+          },
+          "body": {
+            "pick": [
+              "punched"
+            ]
+          },
+          "top": {
+            "pick": [
+              "same_as_body"
+            ]
+          }
+        },
+        "window_shape": {
+          "pick": [
+            "upright"
+          ]
+        },
+        "window_panes": {
+          "pick": [
+            "sash"
+          ]
+        },
+        "frame_colour": {
+          "pick": [
+            "dark"
+          ]
+        },
+        "glass_look": {
+          "pick": [
+            "ordinary"
+          ]
+        },
+        "relief": {
+          "pick": [
+            "flat"
+          ]
+        },
+        "ornament": {
+          "pick": [
+            "modest"
+          ]
+        },
+        "ground_frontage": {
+          "pick": [
+            "vehicle_entry",
+            "ordinary_windows"
+          ]
+        },
+        "main_entrance": {
+          "pick": [
+            "recessed"
+          ]
+        },
+        "roofline": {
+          "pick": [
+            "projecting_cornice"
+          ]
+        },
+        "rooftop_features": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "roof_material": {
+          "pick": [
+            "membrane"
+          ]
+        },
+        "roof_colour": {
+          "pick": [
+            "mid_grey"
+          ]
+        },
+        "roof_shape": {
+          "pick": [
+            "flat"
+          ]
+        },
+        "ridge_axis": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "projections": {
+          "pick": [
+            "bay_windows_solid"
+          ]
+        },
+        "side_walls": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "second_part": {
+          "pick": [
+            "none"
+          ]
+        }
+      },
+      "confidence": "high",
+      "summary": "Seen in: w262112730-s1.jpg. Two pale angled bays project at the top over wide flat window groups. Paired sash occupy the upper centre above a high rounded entrance arch. A long flight of stairs rises from the sloping pavement through that arch. A garage and gated opening sit at left in the grey base, with a glass block window to the right. A moulded cornice follows the bays. The far right side is cropped."
+    }
+  ]
+}

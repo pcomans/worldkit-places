@@ -1,0 +1,204 @@
+{
+  "format": "worldkit/look",
+  "version": 2,
+  "key": {
+    "map_id": "w161843742",
+    "snapshot": "2026-12-22"
+  },
+  "written": {
+    "model": "codex",
+    "date": "2026-12-23",
+    "catalogue": "1.6",
+    "run_record": "sha256:916d30a690c5c1a7d83ec9795fabb4e58404e532cedce0b4d6ce707b447faa8e"
+  },
+  "fit": {
+    "outline": {
+      "lengths_m": [
+        10.72,
+        14.178,
+        1.963,
+        4.549,
+        1.428,
+        10.72,
+        5.886,
+        5.083,
+        3.032,
+        8.117
+      ],
+      "turns_deg": [
+        89.855,
+        90.03,
+        0.108,
+        0.004,
+        0.269,
+        89.588,
+        90.025,
+        0.041,
+        0.027,
+        0.053
+      ],
+      "e0_bearing_deg": 171.022
+    },
+    "stands_on": "ground"
+  },
+  "seen_faces": [
+    "e0"
+  ],
+  "parts": [
+    {
+      "id": "whole",
+      "covers": "outline",
+      "answers": {
+        "family": {
+          "pick": [
+            "masonry_block"
+          ]
+        },
+        "base_height": {
+          "pick": [
+            "one_storey"
+          ],
+          "tall_ground_storey": false
+        },
+        "wall_material": {
+          "base": {
+            "pick": [
+              "same_as_body"
+            ]
+          },
+          "body": {
+            "pick": [
+              "brick"
+            ]
+          },
+          "top": {
+            "pick": [
+              "same_as_body"
+            ]
+          }
+        },
+        "wall_colour": {
+          "base": {
+            "pick": [
+              "same_as_body"
+            ]
+          },
+          "body": {
+            "pick": [
+              "red_brick"
+            ]
+          },
+          "top": {
+            "pick": [
+              "same_as_body"
+            ]
+          }
+        },
+        "window_arrangement": {
+          "base": {
+            "pick": [
+              "same_as_body"
+            ]
+          },
+          "body": {
+            "pick": [
+              "punched"
+            ]
+          },
+          "top": {
+            "pick": [
+              "same_as_body"
+            ]
+          }
+        },
+        "window_shape": {
+          "pick": [
+            "upright"
+          ]
+        },
+        "window_panes": {
+          "pick": [
+            "paired"
+          ]
+        },
+        "frame_colour": {
+          "pick": [
+            "dark"
+          ]
+        },
+        "glass_look": {
+          "pick": [
+            "ordinary"
+          ]
+        },
+        "relief": {
+          "pick": [
+            "flat"
+          ]
+        },
+        "ornament": {
+          "pick": [
+            "plain"
+          ]
+        },
+        "ground_frontage": {
+          "pick": [
+            "vehicle_entry"
+          ]
+        },
+        "main_entrance": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "roofline": {
+          "pick": [
+            "plain_parapet"
+          ]
+        },
+        "rooftop_features": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "roof_material": {
+          "pick": [
+            "membrane"
+          ]
+        },
+        "roof_colour": {
+          "pick": [
+            "light_grey"
+          ]
+        },
+        "roof_shape": {
+          "pick": [
+            "flat"
+          ]
+        },
+        "ridge_axis": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "projections": {
+          "pick": [
+            "fascia_sign"
+          ]
+        },
+        "side_walls": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "second_part": {
+          "pick": [
+            "none"
+          ]
+        }
+      },
+      "confidence": "medium",
+      "summary": "Seen in: w262212938-s1.jpg. The station has a plain reddish brick wall with a straight parapet. Widely spaced narrow vertical windows form one high row above two tall red vehicle doors, each crossed by a strip of glass. Grey reveals separate the doors and mounted lettering is centred over them. A flagpole rises above the roof. The rightmost bay and pedestrian entrance are out of frame."
+    }
+  ]
+}

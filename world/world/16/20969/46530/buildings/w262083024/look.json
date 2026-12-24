@@ -1,0 +1,210 @@
+{
+  "format": "worldkit/look",
+  "version": 2,
+  "key": {
+    "map_id": "w262083024",
+    "snapshot": "2026-12-22"
+  },
+  "written": {
+    "model": "codex",
+    "date": "2026-12-23",
+    "catalogue": "1.6",
+    "run_record": "sha256:11ee28b492f3436cd205e86816f8ffa35ac65d3af2d30e388e45a570f48d0e25"
+  },
+  "fit": {
+    "outline": {
+      "lengths_m": [
+        1.553,
+        1.058,
+        1.913,
+        1.099,
+        1.861,
+        8.233,
+        1.708,
+        2.156,
+        1.734,
+        1.736,
+        11.917,
+        5.607
+      ],
+      "turns_deg": [
+        91.144,
+        -5.168,
+        93.742,
+        -89.761,
+        -89.702,
+        90.235,
+        30.55,
+        57.739,
+        64.25,
+        -62.888,
+        90.006,
+        89.853
+      ],
+      "e0_bearing_deg": 170.55
+    },
+    "stands_on": "ground"
+  },
+  "seen_faces": [
+    "e7"
+  ],
+  "parts": [
+    {
+      "id": "whole",
+      "covers": "outline",
+      "answers": {
+        "family": {
+          "pick": [
+            "wood_frame_bays"
+          ]
+        },
+        "base_height": {
+          "pick": [
+            "multi_storey"
+          ],
+          "tall_ground_storey": false,
+          "storeys": 2
+        },
+        "wall_material": {
+          "base": {
+            "pick": [
+              "brick"
+            ]
+          },
+          "body": {
+            "pick": [
+              "wood_siding"
+            ]
+          },
+          "top": {
+            "pick": [
+              "same_as_body"
+            ]
+          }
+        },
+        "wall_colour": {
+          "base": {
+            "pick": [
+              "red_brick"
+            ]
+          },
+          "body": {
+            "pick": [
+              "brown"
+            ]
+          },
+          "top": {
+            "pick": [
+              "same_as_body"
+            ]
+          }
+        },
+        "window_arrangement": {
+          "base": {
+            "pick": [
+              "same_as_body"
+            ]
+          },
+          "body": {
+            "pick": [
+              "punched"
+            ]
+          },
+          "top": {
+            "pick": [
+              "same_as_body"
+            ]
+          }
+        },
+        "window_shape": {
+          "pick": [
+            "upright"
+          ]
+        },
+        "window_panes": {
+          "pick": [
+            "sash"
+          ]
+        },
+        "frame_colour": {
+          "pick": [
+            "light"
+          ]
+        },
+        "glass_look": {
+          "pick": [
+            "ordinary"
+          ]
+        },
+        "relief": {
+          "pick": [
+            "flat"
+          ]
+        },
+        "ornament": {
+          "pick": [
+            "modest"
+          ]
+        },
+        "ground_frontage": {
+          "pick": [
+            "ordinary_windows",
+            "service_doors"
+          ]
+        },
+        "main_entrance": {
+          "pick": [
+            "recessed"
+          ]
+        },
+        "roofline": {
+          "pick": [
+            "projecting_cornice"
+          ]
+        },
+        "rooftop_features": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "roof_material": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "roof_colour": {
+          "pick": [
+            "white"
+          ]
+        },
+        "roof_shape": {
+          "pick": [
+            "flat"
+          ]
+        },
+        "ridge_axis": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "projections": {
+          "pick": [
+            "bay_windows_solid"
+          ]
+        },
+        "side_walls": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "second_part": {
+          "pick": [
+            "none"
+          ]
+        }
+      },
+      "confidence": "medium",
+      "summary": "Seen in: w262083038-s1.jpg. The narrow reddish brown house has a brick base with a slim solid door, flat paired windows and a dark arched grille over a steep stair on the right. Above, red-brown shingles surround a single polygonal bay with pale apron panels and a shallow projecting cornice. The tree hides much of the middle floor."
+    }
+  ]
+}

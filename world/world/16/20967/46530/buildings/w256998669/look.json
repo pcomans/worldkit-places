@@ -1,0 +1,203 @@
+{
+  "format": "worldkit/look",
+  "version": 2,
+  "key": {
+    "map_id": "w256998669",
+    "snapshot": "2026-12-22"
+  },
+  "written": {
+    "model": "codex",
+    "date": "2026-12-23",
+    "catalogue": "1.6",
+    "run_record": "sha256:7bd60bedd7fda90233030dd68eeb0a85bed6bf7ff959e65486d9ec32c152357f"
+  },
+  "fit": {
+    "outline": {
+      "lengths_m": [
+        6.326,
+        1.161,
+        6.777,
+        1.164,
+        9.078,
+        6.797,
+        1.963,
+        19.758,
+        6.779
+      ],
+      "turns_deg": [
+        91.527,
+        89.679,
+        -89.686,
+        -89.741,
+        89.73,
+        92.467,
+        87.722,
+        -0.168,
+        88.47
+      ],
+      "e0_bearing_deg": 169.811
+    },
+    "stands_on": "ground"
+  },
+  "seen_faces": [
+    "e8"
+  ],
+  "parts": [
+    {
+      "id": "whole",
+      "covers": "outline",
+      "answers": {
+        "family": {
+          "pick": [
+            "masonry_block"
+          ]
+        },
+        "base_height": {
+          "pick": [
+            "one_storey"
+          ],
+          "tall_ground_storey": false
+        },
+        "wall_material": {
+          "base": {
+            "pick": [
+              "same_as_body"
+            ]
+          },
+          "body": {
+            "pick": [
+              "painted_smooth"
+            ]
+          },
+          "top": {
+            "pick": [
+              "same_as_body"
+            ]
+          }
+        },
+        "wall_colour": {
+          "base": {
+            "pick": [
+              "same_as_body"
+            ]
+          },
+          "body": {
+            "pick": [
+              "cream"
+            ]
+          },
+          "top": {
+            "pick": [
+              "same_as_body"
+            ]
+          }
+        },
+        "window_arrangement": {
+          "base": {
+            "pick": [
+              "same_as_body"
+            ]
+          },
+          "body": {
+            "pick": [
+              "punched"
+            ]
+          },
+          "top": {
+            "pick": [
+              "same_as_body"
+            ]
+          }
+        },
+        "window_shape": {
+          "pick": [
+            "wide"
+          ]
+        },
+        "window_panes": {
+          "pick": [
+            "few_lights"
+          ]
+        },
+        "frame_colour": {
+          "pick": [
+            "dark"
+          ]
+        },
+        "glass_look": {
+          "pick": [
+            "ordinary"
+          ]
+        },
+        "relief": {
+          "pick": [
+            "flat"
+          ]
+        },
+        "ornament": {
+          "pick": [
+            "plain"
+          ]
+        },
+        "ground_frontage": {
+          "pick": [
+            "vehicle_entry",
+            "service_doors"
+          ]
+        },
+        "main_entrance": {
+          "pick": [
+            "flush"
+          ]
+        },
+        "roofline": {
+          "pick": [
+            "plain_parapet"
+          ]
+        },
+        "rooftop_features": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "roof_material": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "roof_colour": {
+          "pick": [
+            "light_grey"
+          ]
+        },
+        "roof_shape": {
+          "pick": [
+            "flat"
+          ]
+        },
+        "ridge_axis": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "projections": {
+          "pick": [
+            "fire_escape"
+          ]
+        },
+        "side_walls": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "second_part": {
+          "pick": [
+            "none"
+          ]
+        }
+      },
+      "confidence": "high",
+      "summary": "Seen in: w256998669-s1.jpg. A plain cream rectangular apartment block rises three window rows over a service floor. Dark metal escape platforms span the grouped windows on each row, joined by long diagonal ladders. Grilles cover the lowest row. A tall, largely blank parapet has a thin projecting cap. Below are two narrow dark and pale service openings and a wide pale panelled garage. Parked vehicles obscure the threshold and the side wall recedes out of sight."
+    }
+  ]
+}

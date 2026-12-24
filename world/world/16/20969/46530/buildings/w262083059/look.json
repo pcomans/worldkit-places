@@ -1,0 +1,200 @@
+{
+  "format": "worldkit/look",
+  "version": 2,
+  "key": {
+    "map_id": "w262083059",
+    "snapshot": "2026-12-22"
+  },
+  "written": {
+    "model": "codex",
+    "date": "2026-12-23",
+    "catalogue": "1.6",
+    "run_record": "sha256:be569f170bb269afa49933fba48a3f0f1041c137f3b58267ae6c7d229f1edb47"
+  },
+  "fit": {
+    "outline": {
+      "lengths_m": [
+        2.05,
+        1.617,
+        14.955,
+        6.194,
+        15.027,
+        2.507,
+        1.394
+      ],
+      "turns_deg": [
+        58.347,
+        56.053,
+        35.094,
+        90.107,
+        89.891,
+        90.062,
+        -59.555
+      ],
+      "e0_bearing_deg": 172.095
+    },
+    "stands_on": "ground"
+  },
+  "seen_faces": [
+    "e6"
+  ],
+  "parts": [
+    {
+      "id": "whole",
+      "covers": "outline",
+      "answers": {
+        "family": {
+          "pick": [
+            "wood_frame_bays"
+          ]
+        },
+        "base_height": {
+          "pick": [
+            "multi_storey"
+          ],
+          "tall_ground_storey": false,
+          "storeys": 2
+        },
+        "wall_material": {
+          "base": {
+            "pick": [
+              "same_as_body"
+            ]
+          },
+          "body": {
+            "pick": [
+              "painted_smooth"
+            ]
+          },
+          "top": {
+            "pick": [
+              "same_as_body"
+            ]
+          }
+        },
+        "wall_colour": {
+          "base": {
+            "pick": [
+              "same_as_body"
+            ]
+          },
+          "body": {
+            "pick": [
+              "tan"
+            ]
+          },
+          "top": {
+            "pick": [
+              "same_as_body"
+            ]
+          }
+        },
+        "window_arrangement": {
+          "base": {
+            "pick": [
+              "same_as_body"
+            ]
+          },
+          "body": {
+            "pick": [
+              "punched"
+            ]
+          },
+          "top": {
+            "pick": [
+              "same_as_body"
+            ]
+          }
+        },
+        "window_shape": {
+          "pick": [
+            "upright"
+          ]
+        },
+        "window_panes": {
+          "pick": [
+            "sash"
+          ]
+        },
+        "frame_colour": {
+          "pick": [
+            "dark"
+          ]
+        },
+        "glass_look": {
+          "pick": [
+            "ordinary"
+          ]
+        },
+        "relief": {
+          "pick": [
+            "flat"
+          ]
+        },
+        "ornament": {
+          "pick": [
+            "modest"
+          ]
+        },
+        "ground_frontage": {
+          "pick": [
+            "vehicle_entry",
+            "ordinary_windows"
+          ]
+        },
+        "main_entrance": {
+          "pick": [
+            "recessed"
+          ]
+        },
+        "roofline": {
+          "pick": [
+            "projecting_cornice"
+          ]
+        },
+        "rooftop_features": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "roof_material": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "roof_colour": {
+          "pick": [
+            "brown"
+          ]
+        },
+        "roof_shape": {
+          "pick": [
+            "flat"
+          ]
+        },
+        "ridge_axis": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "projections": {
+          "pick": [
+            "bay_windows_solid"
+          ]
+        },
+        "side_walls": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "second_part": {
+          "pick": [
+            "none"
+          ]
+        }
+      },
+      "confidence": "high",
+      "summary": "Seen in: w262083047-s1.jpg. A narrow ochre wall has a tall angled bay on the right and two flat sash with small iron flower brackets at left. A dark moulded cornice follows the projection. A broad three-part light stands over the panelled garage. A metal gate fills a tall arched entrance on the uphill side. The stair interior is dark."
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "format": "worldkit/look",
+  "version": 2,
+  "key": {
+    "map_id": "w262128547",
+    "snapshot": "2026-12-22"
+  },
+  "written": {
+    "model": "codex",
+    "date": "2026-12-23",
+    "catalogue": "1.6",
+    "run_record": "sha256:f285b8e0e7c5ffe3f4d4e204f27bd3ef1be80bfdefc5cebdb608b829b56eaa76"
+  },
+  "fit": {
+    "outline": {
+      "lengths_m": [
+        1.246,
+        9.237,
+        3.997,
+        1.785,
+        2.387,
+        2.031,
+        5.938,
+        2.379,
+        0.729,
+        4.006
+      ],
+      "turns_deg": [
+        90.055,
+        0.01,
+        89.954,
+        90.048,
+        -89.952,
+        89.939,
+        0.03,
+        90.06,
+        -90.297,
+        90.154
+      ],
+      "e0_bearing_deg": 171.506
+    },
+    "stands_on": "ground"
+  },
+  "seen_faces": [
+    "e9"
+  ],
+  "parts": [
+    {
+      "id": "whole",
+      "covers": "outline",
+      "answers": {
+        "family": {
+          "pick": [
+            "wood_frame_bays"
+          ]
+        },
+        "base_height": {
+          "pick": [
+            "one_storey"
+          ],
+          "tall_ground_storey": false
+        },
+        "wall_material": {
+          "base": {
+            "pick": [
+              "painted_smooth"
+            ]
+          },
+          "body": {
+            "pick": [
+              "wood_siding"
+            ]
+          },
+          "top": {
+            "pick": [
+              "same_as_body"
+            ]
+          }
+        },
+        "wall_colour": {
+          "base": {
+            "pick": [
+              "blue_grey"
+            ]
+          },
+          "body": {
+            "pick": [
+              "cream"
+            ]
+          },
+          "top": {
+            "pick": [
+              "same_as_body"
+            ]
+          }
+        },
+        "window_arrangement": {
+          "base": {
+            "pick": [
+              "same_as_body"
+            ]
+          },
+          "body": {
+            "pick": [
+              "punched"
+            ]
+          },
+          "top": {
+            "pick": [
+              "same_as_body"
+            ]
+          }
+        },
+        "window_shape": {
+          "pick": [
+            "upright"
+          ]
+        },
+        "window_panes": {
+          "pick": [
+            "sash"
+          ]
+        },
+        "frame_colour": {
+          "pick": [
+            "light"
+          ]
+        },
+        "glass_look": {
+          "pick": [
+            "ordinary"
+          ]
+        },
+        "relief": {
+          "pick": [
+            "flat"
+          ]
+        },
+        "ornament": {
+          "pick": [
+            "ornate"
+          ]
+        },
+        "ground_frontage": {
+          "pick": [
+            "vehicle_entry"
+          ]
+        },
+        "main_entrance": {
+          "pick": [
+            "recessed"
+          ]
+        },
+        "roofline": {
+          "pick": [
+            "projecting_cornice"
+          ]
+        },
+        "rooftop_features": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "roof_material": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "roof_colour": {
+          "pick": [
+            "white"
+          ]
+        },
+        "roof_shape": {
+          "pick": [
+            "flat"
+          ]
+        },
+        "ridge_axis": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "projections": {
+          "pick": [
+            "bay_windows_solid",
+            "fire_escape"
+          ]
+        },
+        "side_walls": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "second_part": {
+          "pick": [
+            "none"
+          ]
+        }
+      },
+      "confidence": "medium",
+      "summary": "Seen in: w262128550-s1.jpg. Cream clapboard upper floors stand on a dark blue-grey plinth at the left edge of the downhill Lombard view. The right-hand projecting box has paired pale sash windows in two stacked rows. A very deep cornice with repeating triangular brackets steps around it. Metal escape platforms cross the recessed left portion. A short stair beside the garage climbs to a broad arched porch with multiple wood and glass doors. The left end is outside the frame."
+    }
+  ]
+}

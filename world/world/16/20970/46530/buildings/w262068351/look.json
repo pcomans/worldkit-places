@@ -1,0 +1,208 @@
+{
+  "format": "worldkit/look",
+  "version": 2,
+  "key": {
+    "map_id": "w262068351",
+    "snapshot": "2026-12-22"
+  },
+  "written": {
+    "model": "codex",
+    "date": "2026-12-23",
+    "catalogue": "1.6",
+    "run_record": "sha256:e6f031f3f3334f09c0425d879bda2653df32cae0a54cca38140d54d9d6572120"
+  },
+  "fit": {
+    "outline": {
+      "lengths_m": [
+        4.844,
+        3.924,
+        2.878,
+        1.507,
+        1.587,
+        9.78,
+        12.342,
+        8.884,
+        12.818,
+        1.661,
+        1.294,
+        12.235
+      ],
+      "turns_deg": [
+        90.065,
+        0.066,
+        -0.007,
+        -0.071,
+        89.758,
+        -89.726,
+        89.934,
+        89.726,
+        0.714,
+        91.688,
+        -91.799,
+        89.651
+      ],
+      "e0_bearing_deg": 170.901
+    },
+    "stands_on": "ground"
+  },
+  "seen_faces": [
+    "e11"
+  ],
+  "parts": [
+    {
+      "id": "whole",
+      "covers": "outline",
+      "answers": {
+        "family": {
+          "pick": [
+            "row_housing"
+          ]
+        },
+        "base_height": {
+          "pick": [
+            "one_storey"
+          ],
+          "tall_ground_storey": false
+        },
+        "wall_material": {
+          "base": {
+            "pick": [
+              "brick"
+            ]
+          },
+          "body": {
+            "pick": [
+              "painted_smooth"
+            ]
+          },
+          "top": {
+            "pick": [
+              "same_as_body"
+            ]
+          }
+        },
+        "wall_colour": {
+          "base": {
+            "pick": [
+              "red_brick"
+            ]
+          },
+          "body": {
+            "pick": [
+              "light_grey"
+            ]
+          },
+          "top": {
+            "pick": [
+              "same_as_body"
+            ]
+          }
+        },
+        "window_arrangement": {
+          "base": {
+            "pick": [
+              "same_as_body"
+            ]
+          },
+          "body": {
+            "pick": [
+              "punched"
+            ]
+          },
+          "top": {
+            "pick": [
+              "same_as_body"
+            ]
+          }
+        },
+        "window_shape": {
+          "pick": [
+            "upright"
+          ]
+        },
+        "window_panes": {
+          "pick": [
+            "sash"
+          ]
+        },
+        "frame_colour": {
+          "pick": [
+            "light"
+          ]
+        },
+        "glass_look": {
+          "pick": [
+            "ordinary"
+          ]
+        },
+        "relief": {
+          "pick": [
+            "flat"
+          ]
+        },
+        "ornament": {
+          "pick": [
+            "modest"
+          ]
+        },
+        "ground_frontage": {
+          "pick": [
+            "vehicle_entry"
+          ]
+        },
+        "main_entrance": {
+          "pick": [
+            "recessed"
+          ]
+        },
+        "roofline": {
+          "pick": [
+            "projecting_cornice"
+          ]
+        },
+        "rooftop_features": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "roof_material": {
+          "pick": [
+            "membrane"
+          ]
+        },
+        "roof_colour": {
+          "pick": [
+            "white"
+          ]
+        },
+        "roof_shape": {
+          "pick": [
+            "flat"
+          ]
+        },
+        "ridge_axis": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "projections": {
+          "pick": [
+            "fire_escape"
+          ]
+        },
+        "side_walls": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "second_part": {
+          "pick": [
+            "none"
+          ]
+        }
+      },
+      "confidence": "high",
+      "summary": "Seen in: w262068351-s1.jpg. A grey wall with a rounded end rises above a red brick garage base. Paired white sash flank a central painted metal fire escape. Small triangular ornaments sit below the projecting cornice. The door is recessed between vehicle openings."
+    }
+  ]
+}

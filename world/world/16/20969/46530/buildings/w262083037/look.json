@@ -1,0 +1,230 @@
+{
+  "format": "worldkit/look",
+  "version": 2,
+  "key": {
+    "map_id": "w262083037",
+    "snapshot": "2026-12-22"
+  },
+  "written": {
+    "model": "codex",
+    "date": "2026-12-23",
+    "catalogue": "1.6",
+    "run_record": "sha256:fafe48aa076c094c1ccb48e7f2e130838377bd160b440a3afd1dbecb76611f86"
+  },
+  "fit": {
+    "outline": {
+      "lengths_m": [
+        0.922,
+        3.62,
+        1.846,
+        3.147,
+        1.846,
+        7.87,
+        0.202,
+        0.409,
+        1.102,
+        2.231,
+        1.038,
+        0.499,
+        1.015,
+        2.482,
+        1.282,
+        14.267,
+        1.304,
+        1.206,
+        1.72,
+        2.514,
+        1.718,
+        3.979
+      ],
+      "turns_deg": [
+        90.206,
+        -0.252,
+        89.869,
+        -89.799,
+        -90.17,
+        90.131,
+        0.836,
+        87.758,
+        -61.446,
+        64.328,
+        61.596,
+        -63.334,
+        -63.904,
+        64.557,
+        58.286,
+        31.346,
+        -0.25,
+        90.635,
+        -90.415,
+        89.744,
+        89.96,
+        -89.683
+      ],
+      "e0_bearing_deg": 170.64
+    },
+    "stands_on": "ground"
+  },
+  "seen_faces": [
+    "e11"
+  ],
+  "parts": [
+    {
+      "id": "whole",
+      "covers": "outline",
+      "answers": {
+        "family": {
+          "pick": [
+            "wood_frame_bays"
+          ]
+        },
+        "base_height": {
+          "pick": [
+            "multi_storey"
+          ],
+          "tall_ground_storey": false,
+          "storeys": 2
+        },
+        "wall_material": {
+          "base": {
+            "pick": [
+              "same_as_body"
+            ]
+          },
+          "body": {
+            "pick": [
+              "wood_siding"
+            ]
+          },
+          "top": {
+            "pick": [
+              "same_as_body"
+            ]
+          }
+        },
+        "wall_colour": {
+          "base": {
+            "pick": [
+              "same_as_body"
+            ]
+          },
+          "body": {
+            "pick": [
+              "cream"
+            ]
+          },
+          "top": {
+            "pick": [
+              "same_as_body"
+            ]
+          }
+        },
+        "window_arrangement": {
+          "base": {
+            "pick": [
+              "same_as_body"
+            ]
+          },
+          "body": {
+            "pick": [
+              "punched"
+            ]
+          },
+          "top": {
+            "pick": [
+              "same_as_body"
+            ]
+          }
+        },
+        "window_shape": {
+          "pick": [
+            "upright"
+          ]
+        },
+        "window_panes": {
+          "pick": [
+            "sash"
+          ]
+        },
+        "frame_colour": {
+          "pick": [
+            "light"
+          ]
+        },
+        "glass_look": {
+          "pick": [
+            "ordinary"
+          ]
+        },
+        "relief": {
+          "pick": [
+            "flat"
+          ]
+        },
+        "ornament": {
+          "pick": [
+            "ornate"
+          ]
+        },
+        "ground_frontage": {
+          "pick": [
+            "vehicle_entry",
+            "ordinary_windows"
+          ]
+        },
+        "main_entrance": {
+          "pick": [
+            "recessed"
+          ]
+        },
+        "roofline": {
+          "pick": [
+            "projecting_cornice"
+          ]
+        },
+        "rooftop_features": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "roof_material": {
+          "pick": [
+            "membrane"
+          ]
+        },
+        "roof_colour": {
+          "pick": [
+            "mid_grey"
+          ]
+        },
+        "roof_shape": {
+          "pick": [
+            "flat"
+          ]
+        },
+        "ridge_axis": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "projections": {
+          "pick": [
+            "bay_windows_solid"
+          ]
+        },
+        "side_walls": {
+          "pick": [
+            "cannot_tell"
+          ]
+        },
+        "second_part": {
+          "pick": [
+            "none"
+          ]
+        }
+      },
+      "confidence": "high",
+      "summary": "Seen in: w262083022-s1.jpg. Two cream angled stacks have pale sash and deep projecting heads, decorated aprons and a bracketed cornice following each facet. A flat pair of sash occupies the next level above a white garage at left. A flight of stairs at right rises under a high arch to a dark wood door. Bright sun obscures the plinth finish."
+    }
+  ]
+}
