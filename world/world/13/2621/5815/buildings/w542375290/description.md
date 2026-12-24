@@ -23,22 +23,13 @@ One transportation outline, 226 edges, 24 mapped parts in the joined world. The 
 - The mapped park connector w1375817014 above the busway has no trusted deck elevation in this build. The walkable circuit stays on the roof. The external ramps have separate drive-check step warnings away from the portal. No road data was changed.
 - The metal, concrete, stone and terrazzo swatches use FAL. The first assembly rendered glass as opaque. Retail displays suggest depth, with static doors and no tenant access. The frontage carries raised letters and all 36 boarding poles display their mapped numbers. The information screens still lack timetable text.
 
-## Repeat the walk
-
-From the harness root, set BUILDING to the absolute path of this directory and TILESET to the local tileset.json. The exact start accounts for the distance between the car and player. The first two targets steer around the parked car. The script moves the existing player by normal walking input and checks elevation and horizontal progress. It does not exercise doors, vehicles or basement access.
-
-```sh
-source paths.local.sh
-node tools/machine-lock.mjs run --name=terminal-walk -- "$WH_GODOT" --headless --fixed-fps 60 --path game --script "$BUILDING/walk.gd" -- --world=real --world-file="$TILESET" --at-lat=37.789652953106 --at-lon=-122.39659261258083 --exact-start
-```
-
 ## Lettering pass, 14 December 2026
 
-The generator shapes the name and all 36 mapped bay numbers together using Godot 4.7.2's Open Sans SemiBold at 48 px with 2 px tracking. The face, spacing and thickness approximate station signage. They are not a survey of the original typeface. At the entrance the raised name is 700 mm high with a 72 mm extrusion. Each 300 mm bay number is inlaid on its green face with a shared white swatch. The two rows face in opposite directions toward the island. No fonts, strings or new node types are shipped in the tiles.
+The generator shapes the name and all 36 mapped bay numbers together using Open Sans SemiBold at 48 px with 2 px tracking. The face, spacing and thickness approximate station signage. They are not a survey of the original typeface. At the entrance the raised name is 700 mm high with a 72 mm extrusion. Each 300 mm bay number is inlaid on its green face with a shared white swatch. The two rows face in opposite directions toward the island. No fonts, strings or new node types are shipped in the tiles.
 
 For the same triangle budget, the long screen and cornice runs allow chord deviations up to 24 cm, and roof edge trim up to 35 cm. The upper screen retains the anchors at the expansion joints. The mapped slab outlines and opening constraints stay fixed. Review both sides of the boarding island and check the letter counters and shadows from the entrance plaza.
 
-To regenerate, source the matching harness's paths.local.sh, then run the command at the top of make.mjs. The included building.json is sufficient to build and play.
+To regenerate, cache Open Sans SemiBold as the README says, then run the command at the top of make.mjs. The included building.json is sufficient to build and play.
 
 
 ## Glazing and lighting, 14 December 2026

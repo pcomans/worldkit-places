@@ -1,8 +1,9 @@
 // Rebuild the building file with the matching WorldKit checkout and OSM extract.
-// Source paths.local.sh to set WH_GODOT before running the generator.
+// Cache OpenSans-SemiBold.ttf in ~/.worldkit-cache/fonts. Only generation needs it.
 // node make.mjs <harness-root> <world.osm.pbf> [output-file]
 // The input snapshot is pinned so a moved outline can't silently refit the model.
 import fs from "node:fs";
+import { homedir } from "node:os";
 import { createHash } from "node:crypto";
 import { execFileSync } from "node:child_process";
 import { createRequire } from "node:module";
@@ -404,7 +405,7 @@ const { fontOutlines, lettering } = await load("hero-lettering");
 const title = "SALESFORCE TRANSIT CENTER";
 const numbers = bays.map((f) => f.properties.name.split(" ").at(-1));
 if (bays.length !== 36 || new Set(numbers).size !== 36) throw Error("Review changed bay assignments");
-const outlines = fontOutlines([title, ...numbers]);
+const outlines = fontOutlines([title, ...numbers], { font: homedir() + "/.worldkit-cache/fonts/OpenSans-SemiBold.ttf" });
 const ranges = [];
 for (const [i, f] of bays.entries()) {
   const [x, y] = xy(f.geometry.coordinates);
