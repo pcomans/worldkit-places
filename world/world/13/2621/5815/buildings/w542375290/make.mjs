@@ -601,14 +601,17 @@ for (let y = -6.5; y < 14; y += 5.3) box(347.31, y - 0.06, M + 0.02, 347.41, y +
 part("plaza-shade", metal, "guess: louvres at east transit plaza");
 for (let i = 0; i < 13; i++) box(347.5, -17.9 + 3 * i, 10.25, 408.9, -17.74 + 3 * i, 10.83);
 for (let i = 0; i < 13; i++) box(414.7, -18 + 3 * i, 15.72, 420, -17.84 + 3 * i, 16.31);
-part("plaza-core", "painted_smooth.13", "measured: outline OSM w616385887 from level 0, inferred: orange panels, Beale Street, April 2023", "bounds");
-slab([[409.16, -6.91], [414.3, -6.95], [414.42, 6.89], [409.26, 6.93]], 3.21, 16.32);
+part("plaza-core", "painted_smooth.13", "measured: outline OSM w616385887, inferred: orange panels, Beale Street, April 2023", "bounds");
+slab([[409.16, -6.91], [414.3, -6.95], [414.42, 6.89], [409.26, 6.93]], 6.4, 16.32);
+// Mapped sidewalks (tunnel=building_passage) cut through that outline on the ground: the ground storey stands back from them.
+part("plaza-core-foot", "painted_smooth.13", "inferred: the core's ground storey, set back from the mapped sidewalks through it");
+slab([[409.45, -4.6], [414.3, -4.6], [414.42, 6.89], [409.95, 6.93], [409.45, 5.5]], 3.21, 6.4);
 part("plaza-core-doors", "metal_sheet.1", "inferred: paired sliding doors on the core's faces, in line with the OSM door nodes");
-for (const [x, y] of [[409.12, -0.47], [409.12, 2.71], [414.32, 2.68], [414.32, -0.5]])
+for (const [x, y] of [[409.39, -0.47], [409.39, 2.71], [414.32, 2.68], [414.32, -0.5]])
   for (const d of [-1.19, 0.02]) box(x, y + d, 3.3, x + 0.13, y + d + 1.17, 5.9);
 part("plaza-columns", white, "inferred: pale round columns, Beale Street, April 2023, placed clear of the mapped lanes, platforms, footways and rooms");
 for (const [y, r, xs] of [
-  [-11.12, 0.4, [356, 366.5, 377, 387.5]],
+  [-11.24, 0.28, [356, 366.5, 377, 387.5]],
   [-2.95, 0.62, [356, 366.5, 377, 387.5, 398]],
   [5.6, 0.62, [377, 387.5, 398]],
 ])
