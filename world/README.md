@@ -54,8 +54,9 @@ inputs. Their companion scripts regenerate them from the mapped outlines.
 
 To revise one, open its folder and run the following command with absolute
 paths and the harness dependencies and osmium installed. For the raised
-signs at Hills Brothers, Four Embarcadero Center and Pier 1, set
-`WH_GODOT` to Godot 4.7.2, which the lettering tool still needs for now. The generators bake its bundled Open Sans
+signs at Hills Brothers, Four Embarcadero Center, Pier 1 and the transit
+center, cache Open Sans SemiBold ([SIL Open Font License](https://github.com/googlefonts/opensans))
+at `~/.worldkit-cache/fonts/OpenSans-SemiBold.ttf`. The generators bake its
 outlines into the near geometry.
 
 ```sh
@@ -196,7 +197,7 @@ repository held at f3aba8b (history: both deleted on 2026-12-12, the owner;
   a millimetre, so harness main's sliver check passes it.
   To regenerate the roof signs, cache [Aldrich Regular 1.002](https://github.com/google/fonts/blob/main/ofl/aldrich/Aldrich-Regular.ttf)
   at `~/.worldkit-cache/fonts/Aldrich-Regular.ttf` and run `node make.mjs "$HARNESS"`
-  in the building folder with `WH_GODOT` set to Godot 4.7.2. The generator
+  in the building folder. The generator
   checks the font digest and bakes the outlines into the near model.
   The game and world builder need only the building file.
 - `world/**/decks.json`: the decks, derived for this place (26 squares,

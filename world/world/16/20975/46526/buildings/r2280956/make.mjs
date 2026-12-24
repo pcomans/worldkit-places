@@ -1,4 +1,5 @@
 import fs from 'node:fs'
+import {homedir} from 'node:os'
 import {createRequire} from 'node:module'
 const [root,osm]=process.argv.slice(2)
 const load=n=>import(root+'/pipeline/lib/'+n+'.mjs')
@@ -317,10 +318,10 @@ for(let x=2;x<41;x+=2.1){
 face('letters',40.71,61.2,Math.PI)
 const { fontOutlines, lettering } = await load('hero-lettering')
 const title = 'HILLS BROS COFFEE'
-const outlines = fontOutlines([title], { tracking: 5 })
+const outlines = fontOutlines([title], { font: homedir() + '/.worldkit-cache/fonts/OpenSans-SemiBold.ttf', tracking: 5 })
 const sign = lettering(outlines.get(title), { height: 3.4, depth: 0.225 })
 const widthScale = 39.4 / (2 * Math.max(...sign.positions.map(([x]) => x)))
-part('raised-name', 'painted_smooth.7', 'inferred: raised HILLS BROS COFFEE capitals, approximated with Godot 4.7.2 bundled Open Sans')
+part('raised-name', 'painted_smooth.7', 'inferred: raised HILLS BROS COFFEE capitals, approximated with Open Sans SemiBold')
 mesh(sign.positions.map(([u, h, d]) => active.p(20.69 + u * widthScale, 32.63 + h, .04 + d)), sign.triangles)
 deck('harrison',.36,.38,42.97,26.18,25.31)
 deck('bay',-.72,43.17,43.12,75.33,25.34)

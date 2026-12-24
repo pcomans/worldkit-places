@@ -1,6 +1,6 @@
 // make.mjs: the place-side generator of the building file for way w558731934
 // (the San Francisco Ferry Building), including its public market and clock.
-// Run node make.mjs with HARNESS pointing to WorldKit and WH_GODOT set.
+// Run node make.mjs with HARNESS pointing to WorldKit.
 // The roof and market use Russo One 1.000 from Google Fonts (ofl/russoone).
 // Cache RussoOne-Regular.ttf in ~/.worldkit-cache/fonts. Only generation needs it.
 // Writes building.json beside it (format "worldkit/building" version 1,
@@ -932,7 +932,7 @@ function stage3Volumes({ north, south }) {
     // Facing the bay, the reader’s right points along decreasing u.
     const ids = line.positions.map(([x, h, d]) => letters.vertex(W((u0 + u1) / 2 - scale * x, back + d, (bottom + top) / 2 + h)));
     for (const tri of line.triangles) letters.triangles.push(tri.map(i => ids[i]));
-    S3(`${id}-letters`, letters, `inferred: "${text}" from c19 (2025-07-12), white raised capitals 2.7 m high, 0.3 m deep. Approximate face Russo One 1.000, Godot 4.7.2.`);
+    S3(`${id}-letters`, letters, `inferred: "${text}" from c19 (2025-07-12), white raised capitals 2.7 m high, 0.3 m deep. Approximate face Russo One 1.000.`);
     const P = (x, y, t) => W(x, t, y);
     const frame = meshBuilder();
     const n = Math.max(2, Math.round((u1 - u0) / 3));
