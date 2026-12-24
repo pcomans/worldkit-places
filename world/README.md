@@ -1,5 +1,25 @@
 # world
 
+## Telegraph Hill and North Beach
+
+The fifth area takes in Telegraph Hill and North Beach, from Washington
+Square to Sansome Street. It meets downtown in cells 16/20971/46529 and
+16/20972/46529. The land now covers 132 grid cells. The authored looks,
+family members and models are the shared tree's own. The eleven
+`road_surveys` in `place.json` name the nodes of the pinned November map.
+
+The map is cut from the same `norcal-261117` snapshot with the larger
+outline. Its SHA-256 is
+`612afab72896142627455ab837cf5a0aacc73ec2518d6b8f1d0d77e2d820a359`.
+The lidar is the same USGS survey over the larger area: 28,952 nodes and
+1,146,167,499 points. Building heights, roof shapes, decks and trees were
+measured again for the whole selection in this place's frame. The trees
+use the full San Francisco Public Works street tree inventory (DataSF
+tkzw-k3nq) as of December 19, 2026.
+
+The harness must support `road_surveys`, the canted-bays family and deck
+measurements of version 7.
+
 ## San Francisco Bay water
 
 The sea area runs from the Golden Gate to the narrows between Point
@@ -7,8 +27,9 @@ San Pablo and Point San Pedro and south to the head of the Bay. It
 follows the coastline of the pinned Northern California map. The outer
 ring includes the islands so the classifier sees their coasts. It
 skirts the surveyed San Francisco wharves to keep the land footprint
-at the same 99 grid cells. Two more surveyed piers (w1222505176 and
-w1222505177) fall within existing land cells.
+at the 99 grid cells it had before Telegraph Hill joined. Two more
+surveyed piers (w1222505176 and w1222505177) fall within existing land
+cells.
 
 On the pinned map, 9,798 whole level-16 cells lie off the built land.
 The standard sea rules select 7,253, including all 55 from the bridge
@@ -19,9 +40,9 @@ as standing in the water. The other candidates remain unknown
 Re-cut the map with the command in `sources.json` against the same
 `norcal-261117` snapshot. Generate `data/clip.geojson` with the harness
 fetch planner's `clipGeoJson(place)` before extraction and
-`clipGeoJson(place, extractSha256)` afterward. The new map SHA-256 is
+`clipGeoJson(place, extractSha256)` afterward. The map SHA-256 was then
 `3390c82cd2682b8b0a97e376b54d9eaef8e71cbee18fb89e701f6a08dcad587d`.
-The terrain, point cloud and water level are unchanged.
+That change left the terrain, point cloud and water level as they were.
 
 ## Downtown landmarks
 
