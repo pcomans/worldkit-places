@@ -68,7 +68,7 @@ the rounded end hung in the air, and the lift at x = 410 began at 10.8 m.
   in what the map leaves free between lanes, platforms, footways and rooms,
   which is a 0.6 m strip beside the bus lane w619378860. The core's ground storey
   stands back from its outline, because mapped sidewalks (building passages)
-  cut through it there; from 6.4 m up it fills the outline.
+  cut through it there; from 6.9 m up it fills the outline.
 
 The lift now begins at the bus deck, 17.64 m. The plaza lamps hang under the
 new floor. The added parts pass the 31,000 triangle budget, so the building
