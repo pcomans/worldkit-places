@@ -20,6 +20,17 @@ tkzw-k3nq) as of December 19, 2026.
 The harness must support `road_surveys`, the canted-bays family and deck
 measurements of version 7.
 
+## Trees of San Francisco's woods
+
+No source says where in a mapped wood each tree stands, so the harness
+plants woods by rule. `object_palette`, `wood` in `place.json` says how
+common each kind is: blue gum 15.9, Monterey pine 8.4 and Monterey cypress
+3.8, their shares in percent of all the city's trees in the USDA Forest
+Service's 2007 survey
+([Assessing Urban Forest Effects and Values: San Francisco's Urban Forest](https://research.fs.usda.gov/treesearch/19660)).
+These three make up most of the old plantations. That each wood has them in
+the city's proportions is a guess.
+
 ## San Francisco Bay water
 
 The sea area runs from the Golden Gate to the narrows between Point
