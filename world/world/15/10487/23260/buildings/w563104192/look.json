@@ -1,0 +1,270 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w563104192",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "claude-sonnet-5-6",
+  "date": "2026-12-27",
+  "catalogue": "1.6",
+  "run_record": "sha256:eec60087a83c81d4a8d69c0e089654554e812f96409014cca35171e494d092b2"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    18.421,
+    17.3,
+    35.862,
+    22.465,
+    21.556,
+    43.058,
+    1.13,
+    53.45,
+    15.575,
+    12.28,
+    14.062,
+    27.869,
+    11.282,
+    10.089,
+    32.093,
+    20.448,
+    16.86,
+    15.257,
+    28.497,
+    26.833,
+    22.12,
+    33.566,
+    28.063,
+    2.443,
+    11.773,
+    2.422,
+    69.703,
+    16.266,
+    7.068
+   ],
+   "turns_deg": [
+    90.208,
+    49.279,
+    0.003,
+    -0.348,
+    90.04,
+    89.963,
+    -66.252,
+    -73.546,
+    90.238,
+    -90.23,
+    -89.845,
+    89.835,
+    0,
+    -129.654,
+    -0.015,
+    89.964,
+    90.038,
+    0.022,
+    -0.022,
+    1.421,
+    128.888,
+    -0.018,
+    0.009,
+    90.305,
+    -90.404,
+    -89.728,
+    89.823,
+    -0.01,
+    0.035
+   ],
+   "e0_bearing_deg": 134.826
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e2",
+  "e18"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "contemporary_glass"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": true
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "smooth_panel"
+      ]
+     },
+     "top": {
+      "pick": [
+       "cannot_tell"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "white"
+      ],
+      "better_option": "White frame and slab lines on the glazed half, mid to light grey panel on the other half."
+     },
+     "top": {
+      "pick": [
+       "cannot_tell"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "ribbon"
+      ],
+      "better_option": "The tower front is half glazed bands between thin slab lines and half grey panel with separate pop-out windows."
+     },
+     "top": {
+      "pick": [
+       "cannot_tell"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "full_height"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "tinted_blue_green"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "canopy"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "balconies_projecting",
+      "canopy",
+      "blade_sign"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "lower_part"
+     ]
+    }
+   },
+   "second_part_details": {
+    "wall_material": {
+     "pick": [
+      "wood_siding"
+     ]
+    },
+    "wall_colour": {
+     "pick": [
+      "brown"
+     ]
+    },
+    "window_arrangement": {
+     "pick": [
+      "punched"
+     ],
+     "better_option": "Windows ganged into large projecting pale-framed boxes, alternating with grey-green panel segments that have ribbon windows."
+    },
+    "window_shape": {
+     "pick": [
+      "wide"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg, s2.jpg. A tall glass and grey panel residential tower with a lower wing in brown siding and framed windows."
+  }
+ ]
+}

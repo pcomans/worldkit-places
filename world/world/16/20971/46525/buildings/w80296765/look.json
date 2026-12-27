@@ -1,0 +1,220 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w80296765",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "claude-sonnet-5-6",
+  "date": "2026-12-27",
+  "catalogue": "1.6",
+  "run_record": "sha256:b5a408ecc5f8bf1cacb42aebfb0f423cf9f55afdc78f6b45212f73a5d4c63551"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    7.768,
+    8.399,
+    10.962,
+    9.178,
+    3.632,
+    27.148,
+    12.793
+   ],
+   "turns_deg": [
+    90.211,
+    -0.028,
+    -0.104,
+    89.891,
+    -0.182,
+    90.4,
+    89.813
+   ],
+   "e0_bearing_deg": 134.431
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e6"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "industrial_loft"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "stone_terracotta"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "white"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "small_pane_grid"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "vertical"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "flush"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "fire_escape"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "some_windows"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "other_faces"
+     ]
+    }
+   },
+   "second_part_details": {
+    "wall_material": {
+     "pick": [
+      "brick"
+     ]
+    },
+    "wall_colour": {
+     "pick": [
+      "red_brick"
+     ]
+    },
+    "window_arrangement": {
+     "pick": [
+      "punched"
+     ]
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A two-storey warehouse with a white front, black small-pane windows, a red door and brick flank."
+  }
+ ]
+}

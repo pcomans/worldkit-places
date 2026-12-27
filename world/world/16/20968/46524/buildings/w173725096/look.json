@@ -1,0 +1,203 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w173725096",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "claude-sonnet-5-6",
+  "date": "2026-12-27",
+  "catalogue": "1.6",
+  "run_record": "sha256:e5886e328e5f827a8eae1d2ac9e6d07e6be958e0d1e8f8bac35e0456f761043a"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    6.867,
+    16.708,
+    22.832,
+    15.466,
+    22.866,
+    8.111,
+    45.727
+   ],
+   "turns_deg": [
+    90.199,
+    0.025,
+    89.777,
+    90.158,
+    -90.164,
+    90.129,
+    89.877
+   ],
+   "e0_bearing_deg": 135.059
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e2",
+  "e6"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "masonry_block"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": true
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "tan"
+      ],
+      "better_option": "Side G has a weathered tan base, while the side C ground storey is cream."
+     },
+     "body": {
+      "pick": [
+       "white"
+      ],
+      "better_option": "A warm pale grey off-white paint."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "small_pane_grid"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing",
+      "blank_wall",
+      "service_doors"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "canopy"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg, s2.jpg. A tall pale painted block with many-paned dark windows over a tan service base, with a vine pergola on one side."
+  }
+ ]
+}

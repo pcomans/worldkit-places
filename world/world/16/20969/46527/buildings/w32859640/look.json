@@ -1,0 +1,212 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w32859640",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "claude-sonnet-5-6",
+  "date": "2026-12-27",
+  "catalogue": "1.6",
+  "run_record": "sha256:1aea3588c6f1be802e054c174a6504bd6bd1cedf9006fd2e0189fe7c75ea1b04"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    32.719,
+    19.266,
+    5.318,
+    8.228,
+    19.768,
+    7.61,
+    12.697,
+    13.018,
+    2.936,
+    32.669,
+    37.756,
+    19.295
+   ],
+   "turns_deg": [
+    89.86,
+    90.254,
+    -0.313,
+    -90.316,
+    90.054,
+    -89.992,
+    89.986,
+    90.041,
+    0.167,
+    0.073,
+    89.919,
+    0.267
+   ],
+   "e0_bearing_deg": 170.57
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e9",
+  "e10"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "heavy_concrete"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "multi_storey"
+     ],
+     "storeys": 3,
+     "tall_ground_storey": true
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "smooth_panel"
+      ]
+     },
+     "top": {
+      "pick": [
+       "cannot_tell"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "light_grey"
+      ],
+      "better_option": "Speckled exposed-aggregate precast in a warm medium-light grey."
+     },
+     "top": {
+      "pick": [
+       "cannot_tell"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "ribbon"
+      ]
+     },
+     "top": {
+      "pick": [
+       "cannot_tell"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "wide"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "dark_tinted"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "horizontal"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing",
+      "blank_wall"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "recessed"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "fascia_sign"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg, s2.jpg. A tower of precast bands and ribbon windows above a podium of deep cantilevered trays and a tall glass lobby."
+  }
+ ]
+}

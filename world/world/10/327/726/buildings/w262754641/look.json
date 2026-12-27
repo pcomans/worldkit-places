@@ -1,0 +1,318 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w262754641",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "claude-sonnet-5-6",
+  "date": "2026-12-27",
+  "catalogue": "1.6",
+  "run_record": "sha256:32fe398d6e91972a94d797d0452f4b0353f3e4aa96e42df97e95f297eb12af23"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    8.286,
+    6.656,
+    2.675,
+    3.148,
+    1.597,
+    7.909,
+    1.642,
+    3.353,
+    3.385,
+    9.21,
+    5.194,
+    4.414,
+    8.198,
+    4.459,
+    4.474,
+    4.485,
+    10.591,
+    2.389,
+    9.501,
+    3.809,
+    7.208,
+    3.61,
+    2.282,
+    0.893,
+    3.296,
+    3.07,
+    8.25,
+    2.973,
+    3.441,
+    0.499,
+    4.722,
+    3.801,
+    5.949,
+    2.347,
+    3.484,
+    4.298,
+    4.452,
+    4.086,
+    7.431,
+    2.595,
+    5.734,
+    5.323,
+    4.003,
+    5.36,
+    3.272,
+    1.774,
+    3.431,
+    3.12,
+    1.787,
+    8.132,
+    1.834,
+    3.551,
+    16.664,
+    5.981,
+    3.824,
+    3.969,
+    3.891,
+    19.608,
+    3.958,
+    3.8,
+    4.013,
+    5.386,
+    4.914,
+    0.764,
+    6.647
+   ],
+   "turns_deg": [
+    89.849,
+    90.13,
+    -90.225,
+    90.043,
+    -89.895,
+    89.897,
+    90.127,
+    -90.102,
+    -89.866,
+    -90.199,
+    90.089,
+    -90.06,
+    90.097,
+    89.953,
+    -89.993,
+    89.94,
+    -89.922,
+    89.892,
+    -89.904,
+    -89.961,
+    89.998,
+    89.809,
+    90.082,
+    -89.757,
+    -90.127,
+    43.911,
+    46.083,
+    44.873,
+    45.045,
+    -90.254,
+    90.25,
+    0.063,
+    0.097,
+    -90.017,
+    89.895,
+    -90.088,
+    90.138,
+    90.01,
+    -90.088,
+    89.977,
+    -89.932,
+    -90.069,
+    90.002,
+    90.065,
+    -90.034,
+    89.871,
+    -89.708,
+    -90.311,
+    -89.92,
+    90.036,
+    90.272,
+    -90.034,
+    89.862,
+    90.295,
+    -90.238,
+    89.907,
+    90.067,
+    -90.124,
+    -89.903,
+    90.02,
+    89.852,
+    -89.966,
+    90.057,
+    0.085,
+    -89.94
+   ],
+   "e0_bearing_deg": 170.826
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e26",
+  "e57"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "masonry_block"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "multi_storey"
+     ],
+     "storeys": 2,
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "white"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ],
+     "better_option": "Muted brown frames on one front, white frames on the other."
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "vertical"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "flush"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "setback_top"
+     ],
+     "better_option": "A bracketed cornice carrying an iron-railed balcony, with a set-back top storey behind."
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "none"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg, s2.jpg. A tall off-white stucco block with a belted base, pilaster strips, a railed cornice and a set-back top floor."
+  }
+ ]
+}

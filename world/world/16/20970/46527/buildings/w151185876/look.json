@@ -1,0 +1,235 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w151185876",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "claude-sonnet-5-6",
+  "date": "2026-12-27",
+  "catalogue": "1.6",
+  "run_record": "sha256:670efce8ebee87fb9a9242559c3791715c1a3c6f8735ad922e474a81481341d7"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    13.523,
+    4.261,
+    6.031,
+    5.95,
+    18.605,
+    6.061,
+    6.336,
+    9.083,
+    4.273,
+    18.755,
+    4.366,
+    3.631,
+    13.209,
+    3.445,
+    12.83,
+    4.375,
+    11.955,
+    23.642,
+    5.409,
+    7.227,
+    27.386,
+    14.452,
+    36.728
+   ],
+   "turns_deg": [
+    91.037,
+    0.137,
+    -0.103,
+    -0.038,
+    -0.215,
+    0.712,
+    0.184,
+    -1.509,
+    1.785,
+    88.405,
+    90.069,
+    -90.08,
+    -89.882,
+    90.019,
+    -0.398,
+    -0.899,
+    91.121,
+    0.021,
+    -0.034,
+    90.01,
+    -89.989,
+    0.002,
+    89.646
+   ],
+   "e0_bearing_deg": 170.027
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e14",
+  "e22"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "contemporary_glass"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "multi_storey"
+     ],
+     "storeys": 2,
+     "tall_ground_storey": true
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "smooth_panel"
+      ]
+     },
+     "body": {
+      "pick": [
+       "glass"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "beige"
+      ]
+     },
+     "body": {
+      "pick": [
+       "beige"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "body": {
+      "pick": [
+       "curtain_wall"
+      ],
+      "better_option": "A glass curtain wall divided by slim full-height stone piers every few panes."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "full_height"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "mirror"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "vertical"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing",
+      "vehicle_entry",
+      "service_doors"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "recessed"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "setback_top"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "blade_sign"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg, s2.jpg. A reflective glass tower with stone piers over a two-storey beige granite podium with gridded windows."
+  }
+ ]
+}

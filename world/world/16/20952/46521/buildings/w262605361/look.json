@@ -1,0 +1,272 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w262605361",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "claude-sonnet-5-6",
+  "date": "2026-12-27",
+  "catalogue": "1.6",
+  "run_record": "sha256:08f092e055109fffe868c02ea2cfbe8d8433a13eb1fc6bae5b76cb9328b2b9eb"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    0.967,
+    0.704,
+    2.978,
+    1.247,
+    3.395,
+    1.194,
+    5.709,
+    1.06,
+    3.698,
+    12.697,
+    2.204,
+    0.436,
+    1.664,
+    3.468,
+    1.564,
+    0.616,
+    2.305,
+    12.044,
+    3.185,
+    1.283,
+    1.982,
+    1.048,
+    2.638,
+    0.923,
+    1.924,
+    0.659,
+    2.26,
+    0.791,
+    1.249,
+    4.636,
+    0.984,
+    2.638,
+    0.796,
+    5.332,
+    0.878,
+    2.696,
+    0.831,
+    2.411,
+    0.646,
+    3.099,
+    0.592,
+    4.486
+   ],
+   "turns_deg": [
+    89.819,
+    90.148,
+    -90.052,
+    -90.308,
+    90.404,
+    89.989,
+    -90.057,
+    -89.987,
+    89.977,
+    90.065,
+    90.085,
+    -90.483,
+    90.422,
+    -90.103,
+    -89.641,
+    89.956,
+    -90.127,
+    89.801,
+    81.454,
+    39.189,
+    -29.924,
+    -30.936,
+    29.661,
+    36.409,
+    -35.386,
+    -66.804,
+    66.743,
+    48.336,
+    -48.4,
+    89.728,
+    -41.806,
+    41.662,
+    56.234,
+    -56.078,
+    -39.489,
+    39.873,
+    42.561,
+    -43.836,
+    -39.213,
+    39.657,
+    48.978,
+    -48.518
+   ],
+   "e0_bearing_deg": 171.074
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e18"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "brick"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "green"
+      ],
+      "better_option": "Muted grey-sage painted brick."
+     },
+     "body": {
+      "pick": [
+       "white"
+      ],
+      "better_option": "A very pale greenish off-white paint."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ],
+     "better_option": "Double-hung sashes subdivided by thin bars into many small panes."
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "fire_escape"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A pale four-storey apartment block with angled bays, a fire escape, a bracketed cornice and a columned entrance over a painted brick base."
+  }
+ ]
+}

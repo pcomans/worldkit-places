@@ -1,0 +1,224 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w262766960",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "claude-sonnet-5-6",
+  "date": "2026-12-27",
+  "catalogue": "1.6",
+  "run_record": "sha256:515b17e9ffb54dba714fdfa7688f116b440c43a00dd870a58c0fe6a7aa7b4a6a"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    35.122,
+    2.873,
+    4.837,
+    22.634,
+    4.937,
+    0.59,
+    4.837,
+    9.208,
+    5.771,
+    8.255,
+    5.788,
+    6.905,
+    4.879,
+    4.548,
+    1.225,
+    2.799,
+    2.171,
+    11.87
+   ],
+   "turns_deg": [
+    90.128,
+    -89.941,
+    89.993,
+    89.842,
+    90.062,
+    90.534,
+    -90.438,
+    -0.142,
+    89.997,
+    -89.918,
+    -90.109,
+    90.095,
+    -0.123,
+    89.994,
+    89.94,
+    -89.937,
+    -89.794,
+    89.815
+   ],
+   "e0_bearing_deg": 170.725
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e17"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "heavy_concrete"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "stone_terracotta"
+      ],
+      "better_option": "Random rubble stonework of large irregular stones, rather than cut or moulded facing."
+     },
+     "body": {
+      "pick": [
+       "exposed_concrete"
+      ],
+      "better_option": "Pebble-aggregate panels between smooth precast concrete ribs."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "taupe"
+      ],
+      "better_option": "A mix of brown, grey and whitish stones."
+     },
+     "body": {
+      "pick": [
+       "tan"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "vertical_strips"
+      ],
+      "better_option": "A central group of stacked windows with grille spandrels between ribs, within otherwise blank arched panel bays."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "vertical"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "blank_wall"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "plain_parapet"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "none"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A tan aggregate-panelled block with arched concrete ribs over a rubble stone base."
+  }
+ ]
+}

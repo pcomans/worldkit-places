@@ -1,0 +1,263 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w151316276",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "claude-sonnet-5-6",
+  "date": "2026-12-27",
+  "catalogue": "1.6",
+  "run_record": "sha256:2afde9d305dbd59bc267836bc90cba7c67e9c088ae8c8546820ae610a6758b98"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    11.941,
+    0.955,
+    6.045,
+    11.525,
+    28.565,
+    21.895,
+    2.73,
+    14.559,
+    2,
+    15.971,
+    12.594,
+    1.935,
+    4.366,
+    0.899,
+    9.221,
+    0.9,
+    4.97,
+    2.937,
+    2.598,
+    2.937,
+    1.293,
+    0.091,
+    0.722,
+    2.566,
+    2.24,
+    3.872,
+    0.857,
+    9.06,
+    0.866,
+    11.75,
+    1.527,
+    0.428,
+    3.465,
+    0.946,
+    9.131,
+    0.956,
+    5.186
+   ],
+   "turns_deg": [
+    90.06,
+    -90.205,
+    90.207,
+    -0.006,
+    -0.018,
+    89.957,
+    -0.126,
+    0.118,
+    0.108,
+    89.966,
+    -0.017,
+    -0.106,
+    90.077,
+    -90.546,
+    90.535,
+    90.031,
+    -90.146,
+    90.125,
+    -89.911,
+    -90.089,
+    89.885,
+    91.424,
+    -91.965,
+    -89.383,
+    -90.063,
+    90.156,
+    -89.823,
+    89.774,
+    90.125,
+    -90.108,
+    90.082,
+    -90.192,
+    90.185,
+    -89.932,
+    89.778,
+    90.122,
+    -90.081
+   ],
+   "e0_bearing_deg": 170.451
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e4",
+  "e34"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "midcentury_modern"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "multi_storey"
+     ],
+     "storeys": 3,
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "brick"
+      ]
+     },
+     "body": {
+      "pick": [
+       "smooth_panel"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "cream"
+      ]
+     },
+     "body": {
+      "pick": [
+       "white"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "body": {
+      "pick": [
+       "ribbon"
+      ],
+      "better_option": "Ribbon windows on the projecting part and side N, but narrow vertical strips in blank white wall on part of side D."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "wide"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "blank_wall",
+      "service_doors"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "plain_parapet"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "balconies_recessed",
+      "bay_windows_solid"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg, s2.jpg. A white mid-century tower with ribbon windows and vertical strips on a cream brick base with a dark loggia floor."
+  }
+ ]
+}

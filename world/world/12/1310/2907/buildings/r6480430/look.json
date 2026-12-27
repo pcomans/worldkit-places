@@ -1,0 +1,281 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "r6480430",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "claude-sonnet-5-6",
+  "date": "2026-12-27",
+  "catalogue": "1.6",
+  "run_record": "sha256:6f397a33736a9db89988ae4f2d62e6e3ab1e9807286eeac7176ff1fc45af87ff"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    66.775,
+    2.255,
+    15.196,
+    54.165,
+    13.837,
+    2.381,
+    16.401,
+    2.424,
+    9.235,
+    0.143,
+    8.212,
+    3.058,
+    0.089,
+    10.068,
+    0.116,
+    3.509,
+    2.207,
+    0.664,
+    2.761,
+    9.557,
+    0.73,
+    8.154,
+    6.628,
+    0.718,
+    26.1,
+    25.148
+   ],
+   "turns_deg": [
+    89.983,
+    -90.069,
+    90.011,
+    90.022,
+    89.987,
+    -89.967,
+    90.004,
+    -90.169,
+    89.937,
+    89.985,
+    -89.491,
+    -0.269,
+    -91.983,
+    92.238,
+    91.56,
+    -91.673,
+    89.141,
+    -89.198,
+    -90.402,
+    90.003,
+    -90.053,
+    90.078,
+    89.947,
+    89.727,
+    -89.365,
+    0.016
+   ],
+   "e0_bearing_deg": 170.874
+  },
+  "courtyards": [
+   [
+    [
+     13.893,
+     -10.966
+    ],
+    [
+     41.697,
+     -7.026
+    ],
+    [
+     47.472,
+     -47.449
+    ],
+    [
+     19.669,
+     -51.39
+    ]
+   ]
+  ],
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e3",
+  "e24"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "masonry_block"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "cream"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "blank_wall",
+      "ordinary_windows",
+      "service_doors"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "canopy"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "equipment"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "canopy",
+      "awning"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "lower_part"
+     ]
+    }
+   },
+   "second_part_details": {
+    "wall_material": {
+     "pick": [
+      "smooth_panel"
+     ]
+    },
+    "wall_colour": {
+     "pick": [
+      "cream"
+     ]
+    },
+    "window_arrangement": {
+     "pick": [
+      "none_blank"
+     ]
+    },
+    "window_shape": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg, s2.jpg. A tall cream classical block with a bracketed cornice, standing on a granite wall and panelled podium on the south."
+  }
+ ]
+}

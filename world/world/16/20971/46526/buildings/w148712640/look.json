@@ -1,0 +1,240 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w148712640",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "claude-sonnet-5-6",
+  "date": "2026-12-27",
+  "catalogue": "1.6",
+  "run_record": "sha256:a5e9e6aca2e7ab5f014651a0ee9416d3ca9d732d2465b09b6fa0ff98eba30fd0"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    15.528,
+    3.395,
+    10.064,
+    3.556,
+    2.414,
+    20.735,
+    1.844,
+    1.633,
+    1.719,
+    1.493,
+    1.549,
+    1.625,
+    0.884,
+    0.438,
+    0.4,
+    2.337,
+    2.11,
+    1.813,
+    1.751,
+    1.681,
+    0.998,
+    10.66,
+    2.482,
+    10.053,
+    2.575,
+    15.353,
+    17.947
+   ],
+   "turns_deg": [
+    90.213,
+    90.321,
+    -89.811,
+    -89.359,
+    89.671,
+    -2.081,
+    122.815,
+    4.526,
+    -1.371,
+    0.798,
+    -2.642,
+    2.918,
+    0.484,
+    -0.456,
+    -5.656,
+    4.667,
+    0.519,
+    -1.529,
+    1.952,
+    -2.377,
+    6.333,
+    50.419,
+    91.215,
+    -90.831,
+    -90.059,
+    88.878,
+    90.442
+   ],
+   "e0_bearing_deg": 170.537
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e26"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "masonry_block"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "multi_storey"
+     ],
+     "storeys": 2,
+     "tall_ground_storey": true
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "stone_terracotta"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "beige"
+      ],
+      "better_option": "The rusticated facing reads as a greyish olive-beige, darker than the beige swatch."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "ribbon"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "recessed"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "fire_escape"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg. A grey-beige rusticated mid-rise over a tall glazed base, with stacked half-round fire-escape balconies on the left and a dentilled cornice."
+  }
+ ]
+}
