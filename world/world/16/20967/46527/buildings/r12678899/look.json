@@ -1,0 +1,254 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "r12678899",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "claude-sonnet-5-6",
+  "date": "2026-12-27",
+  "catalogue": "1.6",
+  "run_record": "sha256:d4ae35dab53f665210dc19a6a563591daeb84adbc2a33364e8c0ca32b15e61c7"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    39.786,
+    38.672,
+    6.986,
+    32.757,
+    38.307
+   ],
+   "turns_deg": [
+    89.547,
+    90.515,
+    90.01,
+    0.001,
+    89.928
+   ],
+   "e0_bearing_deg": 171.166
+  },
+  "courtyards": [
+   [
+    [
+     8.839,
+     -13.741
+    ],
+    [
+     13.99,
+     -12.964
+    ],
+    [
+     14.201,
+     -14.352
+    ],
+    [
+     19.413,
+     -13.564
+    ],
+    [
+     18.7,
+     -8.847
+    ],
+    [
+     24.212,
+     -8.025
+    ],
+    [
+     27.099,
+     -27.16
+    ],
+    [
+     21.315,
+     -28.026
+    ],
+    [
+     20.875,
+     -25.096
+    ],
+    [
+     16.182,
+     -25.806
+    ],
+    [
+     16.57,
+     -28.315
+    ],
+    [
+     11.164,
+     -29.125
+    ]
+   ]
+  ],
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e1",
+  "e3"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "postmodern_clad"
+     ],
+     "note": "A later-twentieth-century shingle-clad apartment block that none of the families describes closely."
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ],
+      "better_option": "Small shingles in tight courses."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "taupe"
+      ],
+      "better_option": "A dark weathered grey-brown, darker than the taupe swatch."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "vertical_strips"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "vertical"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "blank_wall",
+      "ordinary_windows",
+      "service_doors"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "canopy"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "shaped_parapet"
+     ],
+     "better_option": "Chimney-like shingled shafts rising well above the glazed bays between them."
+    },
+    "rooftop_features": {
+     "pick": [
+      "vents"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "balconies_recessed",
+      "awning"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg, s2.jpg. A dark shingled apartment block with projecting chimney-like shafts and tall strips of glass between them over a recessed street level."
+  }
+ ]
+}

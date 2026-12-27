@@ -1,0 +1,245 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w262766964",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "claude-sonnet-5-6",
+  "date": "2026-12-27",
+  "catalogue": "1.6",
+  "run_record": "sha256:f3e5a758668d9b52e997625a49bbf7909caa0438cacc61f0ee5ca68bfa300b5a"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    2.597,
+    4.069,
+    1.459,
+    9.591,
+    0.367,
+    1.169,
+    1.428,
+    11.778,
+    0.236,
+    0.719,
+    1.98,
+    0.821,
+    4.251,
+    0.819,
+    2.085,
+    12.823,
+    1.139,
+    0.685,
+    2.123,
+    1.535,
+    6.913,
+    3.395,
+    0.819,
+    1.167,
+    1.967,
+    1.363,
+    6.069,
+    6.543,
+    1.377
+   ],
+   "turns_deg": [
+    53.319,
+    -0.094,
+    64.599,
+    -65.815,
+    92.498,
+    -91.253,
+    -89.718,
+    89.642,
+    94.473,
+    -94.383,
+    89.917,
+    90.217,
+    -90.243,
+    -90.309,
+    90.18,
+    90.161,
+    56.798,
+    32.547,
+    -89.558,
+    -89.683,
+    89.94,
+    89.738,
+    -90.192,
+    -89.907,
+    90.28,
+    -90.105,
+    90.189,
+    89.886,
+    36.876
+   ],
+   "e0_bearing_deg": 170.828
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e12"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "brick"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "painted_smooth"
+      ],
+      "better_option": "Flat painted gable panels divided by applied timber-style trim."
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "cream"
+      ]
+     },
+     "body": {
+      "pick": [
+       "white"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "horizontal"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "canopy"
+     ],
+     "better_option": "A raised porch with a small gabled roof on posts, reached by steps."
+    },
+    "roofline": {
+     "pick": [
+      "pitched_roof"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "vents"
+     ],
+     "better_option": "A tall white chimney stack with a flue."
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "gabled"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "long_axis"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg. A tall white gabled house with a two-storey square bay over a painted brick base and a small side porch."
+  }
+ ]
+}
