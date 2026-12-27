@@ -13,10 +13,13 @@ const proj=createProjection({lon:-122.3708,lat:37.8237}).toPlan
 const get=k=>features.find(f=>f.properties['@id']==k && f.geometry.type==='MultiPolygon').geometry.coordinates[0].map(r=>r.slice(0,-1).map(proj))
 const [ring,...courtyards]=get(44106213)
 const edges=ring.map(([x,y],i)=>{const [X,Y]=ring[(i+1)%ring.length];return [i,Math.hypot(X-x,Y-y),Math.atan2(Y-y,X-x)*180/Math.PI]})
-const a=edges[0][2]*Math.PI/180,c=Math.cos(a),s=Math.sin(a),local=([x,y])=>[(x-ring[0][0])*c+(y-ring[0][1])*s,(y-ring[0][1])*c-(x-ring[0][0])*s]
-const outline=ring.map(local),members=[]
+// The first side is mapped in three edges.
+const a=Math.atan2(ring[3][1]-ring[0][1],ring[3][0]-ring[0][0]),c=Math.cos(a),s=Math.sin(a),local=([x,y])=>[(x-ring[0][0])*c+(y-ring[0][1])*s,(y-ring[0][1])*c-(x-ring[0][0])*s]
+// Drawn on the outline of the snapshot of 2026-11-17. Since then five points were mapped along its
+// straight sides and one corner moved 0.07 m: the drawn sides are at most 0.27 m off the map's.
+const outline=[[0,0],[90.60523402078879,2.1316282072803006e-14],[90.59508458198056,4.087206155894187],[90.56052309070091,22.530470611897407],[88.5600636750838,22.634369141587555],[88.69705099855824,31.5064351730722],[91.7667781795237,31.523542898287914],[91.83627322272459,40.5485441402905],[91.89069637886217,48.229313053645576],[88.0643086106967,48.09230457187411],[88.40385870903262,58.70470468661582],[90.49945624786628,58.61833558906336],[90.32867916849494,72.01888397585861],[90.21279539342848,81.25110849783002],[0.3011803274938316,82.8415682521128]],members=[]
 const plans=members.map(k=>get(+k.slice(1)).map(r=>r.map(local)))
-const key={map_id:'w44106213',snapshot:'2026-11-17'},base=0,round=n=>Math.round(n*1e6)/1e6
+const key={map_id:'w44106213',snapshot:'2026-12-25'},base=0,round=n=>Math.round(n*1e6)/1e6
 const raw = {
   geometry_budget:"unlimited",format: "worldkit/building",
   version: 1,
@@ -33,7 +36,7 @@ const raw = {
     stands_on: "ground",
     base: { elevation_m: 3.007, ev: "measured: site survey grade" },
   },
-  frame: { origin: "e0.start", u_along: ["e0"] },
+  frame: { origin: "e0.start", u_along: ["e0", "e12"] },
   volumes: [],
 };
 const tau = 2 * Math.PI,

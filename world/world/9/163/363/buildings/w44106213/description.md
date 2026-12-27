@@ -4,7 +4,7 @@ The pale perimeter walls, dark plinth, tall gridded windows, marine ornament and
 
 ## Evidence and interpretation
 
-The plan follows OpenStreetMap w44106213, snapshot 2026-11-17. Heights follow local groups of roof returns in the USGS CA San Francisco 1 B23 survey, flown 20 April 2023. The survey was sampled on a metre grid and summarized by neighbourhood. Top returns can include poles or equipment. Dimensions are approximate. Frame origin is the first outline point, with u along e0. The base uses the site survey grade.
+The plan follows OpenStreetMap w44106213, snapshot 2026-12-25. The building is drawn on the outline of the snapshot of 2026-11-17, whose sides are at most 0.27 m off this one's. Heights follow local groups of roof returns in the USGS CA San Francisco 1 B23 survey, flown 20 April 2023. The survey was sampled on a metre grid and summarized by neighbourhood. Top returns can include poles or equipment. Dimensions are approximate. Frame origin is the first outline point, with u along e0 and e12. The base uses the site survey grade.
 
 Private street observations from Google Street View via Browserbase informed the façade rhythm, materials and proportions. No images are embedded.
 
