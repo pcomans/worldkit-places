@@ -1,0 +1,222 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w273360765",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:893a2145ca5b92cd2a1bc6c4935f78bf5eae6fa25f3c05cbd981f3413e42b0ee"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    5.312,
+    2.679,
+    6.77,
+    9.858,
+    1.067,
+    6.25,
+    7.247,
+    0.59,
+    4.191,
+    0.591,
+    5.008,
+    1.7,
+    3.226,
+    1.701,
+    3.306,
+    4.577,
+    0.411,
+    2.662
+   ],
+   "turns_deg": [
+    90.179,
+    89.802,
+    -89.788,
+    89.979,
+    90.296,
+    -90.379,
+    90.037,
+    -89.783,
+    89.912,
+    90.083,
+    -0.145,
+    89.911,
+    -90,
+    -89.968,
+    90.088,
+    -0.03,
+    89.451,
+    -89.644
+   ],
+   "e0_bearing_deg": 176.957
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e3"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "midcentury_modern"
+     ],
+     "better_option": "This low modern front pairs a shingled upper storey with stucco below and has isolated broad windows instead of a continuous metal grid."
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "cream"
+      ]
+     },
+     "body": {
+      "pick": [
+       "brown"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "wide"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows",
+      "blank_wall"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "plain_parapet"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "vents"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "none"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A brown shingled upper floor has two wide windows aligned over narrow horizontal slots in a cream base."
+  }
+ ]
+}

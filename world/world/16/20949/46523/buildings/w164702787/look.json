@@ -1,0 +1,203 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w164702787",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:9fa86f920ad73ab0f52307113aec878cd8dfc1b7d480b4c264928fbf7ca6bc28"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    25.787,
+    0.415,
+    4.837,
+    7.851,
+    15.936,
+    1.923,
+    12.755,
+    8.265
+   ],
+   "turns_deg": [
+    90.036,
+    91.054,
+    -91.12,
+    90.046,
+    90.031,
+    -0.087,
+    0.051,
+    89.989
+   ],
+   "e0_bearing_deg": 176.496
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e3"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "plain_utilitarian"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "beige"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "wide"
+     ],
+     "better_option": "Each row combines a wide opening on the left with a much squarer one on the right."
+    },
+    "window_panes": {
+     "pick": [
+      "three_part"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing",
+      "service_doors"
+     ],
+     "better_option": "A tall mesh gate under a shutter housing occupies the left end, with its purpose unclear."
+    },
+    "main_entrance": {
+     "pick": [
+      "recessed"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "none"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg. Two unequal columns of dark three-part windows punctuate a beige stucco front above a display window and gated entries."
+  }
+ ]
+}

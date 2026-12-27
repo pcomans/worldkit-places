@@ -1,0 +1,220 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w261258559",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:bfc5e1d814b65c5e9c047487ebeb204c36518aef123c90dca367ac4170209122"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    9.077,
+    9.323,
+    1.935,
+    6.328,
+    1.934,
+    10.258,
+    0.607,
+    9.083,
+    1.006,
+    9.859,
+    1.776,
+    6.186,
+    1.775,
+    2.139,
+    7.362
+   ],
+   "turns_deg": [
+    90.338,
+    89.703,
+    90.188,
+    -90.188,
+    -89.807,
+    89.741,
+    0.479,
+    89.712,
+    89.823,
+    0.084,
+    90.135,
+    -90.155,
+    -90.137,
+    90.109,
+    -0.025
+   ],
+   "e0_bearing_deg": 170.731
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e7"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "brick"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ],
+      "better_option": "The smooth pale finish covers the projecting bays while the recessed central strip and outer margins retain exposed brickwork."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "tan"
+      ]
+     },
+     "body": {
+      "pick": [
+       "white"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ],
+      "better_option": "The openings cluster in threes around each bay with only slim corner posts between the front and side windows."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ],
+     "better_option": "The front windows have two upright lights above a shallow lower pane, with simpler glazing on the angled sides."
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows",
+      "service_doors"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "fire_escape",
+      "balconies_projecting"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg. Twin pale bays and a cream fire escape stand out against brown brick above a tall arched entrance."
+  }
+ ]
+}

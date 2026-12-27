@@ -1,0 +1,208 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w256732477",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:d75ca353aee3f7f9f8119adcd807b26b6be1c07ecbd22f00ee0e896e89ec7e60"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    11.866,
+    9.659,
+    1.288,
+    19.977,
+    10.576,
+    6.132,
+    1.401,
+    13.472,
+    1.412,
+    10.042
+   ],
+   "turns_deg": [
+    90.073,
+    89.904,
+    90.059,
+    -90.059,
+    90.054,
+    89.951,
+    90.118,
+    -90.105,
+    -89.957,
+    89.963
+   ],
+   "e0_bearing_deg": 172.11
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e3"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "masonry_block"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "cannot_tell"
+      ]
+     },
+     "body": {
+      "pick": [
+       "brick"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "cannot_tell"
+      ]
+     },
+     "body": {
+      "pick": [
+       "cream"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ],
+      "better_option": "Two small square recesses interrupt the regular window spacing on each of the two highest floors."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "arched"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "awning",
+      "blade_sign",
+      "fascia_sign"
+     ],
+     "better_option": "The visible awnings change from burgundy to rounded salmon red to blue across C."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg. Russet arches punctuate pale brick above three differently coloured shop awnings."
+  }
+ ]
+}

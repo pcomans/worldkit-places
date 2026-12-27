@@ -1,0 +1,209 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w259941221",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:0b16662373f552b76848aa259fef5159567fcb47022a3f296e71061a7de42b82"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    9.461,
+    1.762,
+    7.888,
+    1.391,
+    7.305,
+    5.721,
+    4.968,
+    10.192,
+    9.202,
+    0.438,
+    9.095
+   ],
+   "turns_deg": [
+    89.612,
+    88.95,
+    -89.33,
+    90.192,
+    -90.167,
+    89.911,
+    90.139,
+    -0.07,
+    -1.027,
+    1.363,
+    90.428
+   ],
+   "e0_bearing_deg": 170.626
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e10"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "masonry_block"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "stone_terracotta"
+      ]
+     },
+     "body": {
+      "pick": [
+       "brick"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "cream"
+      ]
+     },
+     "body": {
+      "pick": [
+       "beige"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "small_pane_grid"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "ornate"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows"
+     ],
+     "better_option": "Only the tops of small grilled openings show in the low plinth, much smaller than the windows above."
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ],
+     "better_option": "The projecting cornice has a patterned upper lip above a finely fluted band."
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "fire_escape"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. Twin arched oriels and an elaborate pale cornice crown a buff brick front."
+  }
+ ]
+}

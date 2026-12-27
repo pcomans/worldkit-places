@@ -1,0 +1,222 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w288519649",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:3d9930ee68092e0ad4b6358b9739d45fbf9ef3e7c8f7c5a1c3f0c08cf536c745"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    9.166,
+    1.275,
+    3.71,
+    1.285,
+    3.733,
+    0.621,
+    9.762,
+    0.739,
+    0.731,
+    7.67,
+    0.281,
+    26.805,
+    0.212,
+    0.258,
+    3.394,
+    1.207,
+    2.405,
+    1.526
+   ],
+   "turns_deg": [
+    40.945,
+    89.741,
+    -89.876,
+    -89.746,
+    89.829,
+    -93.035,
+    92.677,
+    89.76,
+    -89.662,
+    90.188,
+    89.834,
+    0.041,
+    87.187,
+    -88.436,
+    91.816,
+    -48.276,
+    47.428,
+    49.587
+   ],
+   "e0_bearing_deg": 170.714
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e9"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "plain_utilitarian"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "brick"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "white"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "wide"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "paired"
+     ],
+     "better_option": "The left pairs divide approximately one to two, while the right pair divides equally and the window below it is single."
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing",
+      "service_doors"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "recessed"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "overhanging_eave"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "blade_sign"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg. A thin projecting roof edge shades a white front with asymmetrical dark windows above a blue shopfront."
+  }
+ ]
+}

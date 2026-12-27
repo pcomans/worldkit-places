@@ -1,0 +1,206 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w263282500",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:8af39c859088a691bbd0d2570b32fce827439ed61bb86e79748f2d39f5ef863f"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    29.704,
+    36.552,
+    22.24,
+    14.369,
+    3.955,
+    15.972,
+    3.507,
+    6.22
+   ],
+   "turns_deg": [
+    90.104,
+    89.924,
+    90.056,
+    89.959,
+    -90.017,
+    89.995,
+    -89.849,
+    89.829
+   ],
+   "e0_bearing_deg": 170.962
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e1"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "contemporary_glass"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "brick"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "red_brick"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ],
+      "better_option": "Narrow separate windows alternate with much wider projecting stacks of glass and recessed vertical glazing between brick sections."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing",
+      "ordinary_windows",
+      "service_doors"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "canopy"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "plain_parapet"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_glazed",
+      "balconies_projecting",
+      "canopy"
+     ],
+     "better_option": "Some glazed boxes carry open balconies with projecting slatted shades above them while others extend to the top floor."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg. Deep glazed bays and shaded balconies alternate with narrow windows across a four-storey red brick front."
+  }
+ ]
+}

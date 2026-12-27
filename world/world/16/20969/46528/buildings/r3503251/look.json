@@ -1,0 +1,224 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "r3503251",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:02db9b9f0afee49056fad77b4ec22004846dfc7b819403a57fb987c222a4f721"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    18.064,
+    9.898,
+    8.305,
+    10.022,
+    18.234,
+    24.883,
+    3.405
+   ],
+   "turns_deg": [
+    90.018,
+    89.787,
+    -0.134,
+    0.076,
+    90.069,
+    90.285,
+    -0.101
+   ],
+   "e0_bearing_deg": 170.038
+  },
+  "courtyards": [
+   [
+    [
+     14.403,
+     -5.439
+    ],
+    [
+     17.256,
+     -4.984
+    ],
+    [
+     17.705,
+     -7.803
+    ],
+    [
+     14.861,
+     -8.258
+    ]
+   ]
+  ],
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e0"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "masonry_block"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "stone_terracotta"
+      ]
+     },
+     "body": {
+      "pick": [
+       "stone_terracotta"
+      ],
+      "better_option": "The facing is a fine grid of small square tiles with coloured patterns rather than large masonry units."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "red_brick"
+      ]
+     },
+     "body": {
+      "pick": [
+       "beige"
+      ],
+      "better_option": "The tiles have a distinct pale peach-pink cast beyond the neutral beige swatch."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "paired"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "ornate"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "service_doors"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "canopy"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "canopy",
+      "fire_escape",
+      "balconies_projecting",
+      "fascia_sign"
+     ],
+     "better_option": "The green balcony bows out in sections under a second red-edged, upswept overhang with a yellow and green panelled underside."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A peach tiled wall with geometric inlays rises between a painted shop canopy and an ornate green balcony with a sweeping eave."
+  }
+ ]
+}

@@ -1,0 +1,226 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w257029640",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:a5735336acdb1f0c4963d4f0987dbcd17d4d9428b34769bcc2a74b3382652a7e"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    6.024,
+    1.589,
+    1.375,
+    1.553,
+    10.674,
+    7.242,
+    1.378,
+    7.854,
+    1.188,
+    3.231,
+    0.518,
+    0.427,
+    0.678,
+    4.569,
+    5.162,
+    4.768,
+    1.868,
+    1.866,
+    2.692,
+    0.66
+   ],
+   "turns_deg": [
+    89.996,
+    89.962,
+    -89.665,
+    -90.519,
+    90.236,
+    89.932,
+    91.047,
+    -1.183,
+    90.21,
+    -90.125,
+    -89.668,
+    89.541,
+    -90.02,
+    90.002,
+    0.596,
+    89.495,
+    89.979,
+    -89.899,
+    90.201,
+    -90.118
+   ],
+   "e0_bearing_deg": 170.328
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e5"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "light_grey"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "grid_infill"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "ornate"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "vehicle_entry"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ],
+     "better_option": "The entrance arch at the stair landing is paired with a matching window arch over the garage."
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid"
+     ],
+     "better_option": "Both bays are rounded and each storey ends in its own curved panelled apron."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg. Twin round bays with outlined panels rise above paired arches and a street-level garage."
+  }
+ ]
+}

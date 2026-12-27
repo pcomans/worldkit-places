@@ -1,0 +1,241 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w1185421909",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:6364e34b0fd0ce9a7e916f179f73028e6e75d065348adf7d1344e0ff4886fc25"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    42.882,
+    11.981,
+    12.451,
+    12.078,
+    25.014,
+    37.274,
+    12.474,
+    9.249,
+    8.827,
+    9.339,
+    33.347,
+    11.061,
+    10.537,
+    11.796,
+    15.154,
+    37.982
+   ],
+   "turns_deg": [
+    90.06,
+    89.914,
+    -89.939,
+    -90.086,
+    90.082,
+    89.945,
+    90.083,
+    89.903,
+    -89.889,
+    -90.068,
+    90.058,
+    89.892,
+    -89.908,
+    -90.036,
+    90.049,
+    89.938
+   ],
+   "e0_bearing_deg": 170.368
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e0"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "contemporary_glass"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "glass"
+      ]
+     },
+     "body": {
+      "pick": [
+       "smooth_panel"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "charcoal"
+      ]
+     },
+     "body": {
+      "pick": [
+       "white"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ],
+     "better_option": "A slim opening light occupies the left side of a much wider pane, with a low crossbar on the narrow side or across both."
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing",
+      "service_doors"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "flush"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "shaped_parapet"
+     ],
+     "better_option": "The small parapet steps over the tall block give way to a much lower street wall with a curved upper elevation set back behind it."
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "lower_part"
+     ]
+    }
+   },
+   "second_part_details": {
+    "wall_material": {
+     "pick": [
+      "smooth_panel"
+     ]
+    },
+    "wall_colour": {
+     "pick": [
+      "light_grey"
+     ]
+    },
+    "window_arrangement": {
+     "pick": [
+      "punched"
+     ]
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A stepped white apartment block has a glazed base and a lower grey section with shallow projecting bays."
+  }
+ ]
+}

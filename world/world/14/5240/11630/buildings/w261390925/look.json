@@ -1,0 +1,222 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w261390925",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:f72f136c02ea7608abbbc57ad32a0e7fcb40a7fe78c11faf62ae57503ddce49d"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    0.968,
+    10.47,
+    1.248,
+    1.249,
+    1.249,
+    9.134,
+    2.088,
+    3.407,
+    5.326,
+    7.659,
+    5.88,
+    0.714,
+    1.857,
+    1.085,
+    1.668,
+    1.233,
+    5.993,
+    6.858
+   ],
+   "turns_deg": [
+    91.212,
+    -0.1,
+    89.881,
+    -89.819,
+    -90.189,
+    90.151,
+    89.859,
+    -89.973,
+    90.022,
+    90.037,
+    -0.824,
+    91.391,
+    -92.749,
+    -25.067,
+    25.288,
+    29.519,
+    -27.606,
+    88.965
+   ],
+   "e0_bearing_deg": 170.606
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e17"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "no_distinct_base"
+     ]
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "green"
+      ],
+      "better_option": "The siding and panels are a greyed olive with extensive ivory trim and narrow dusty rose bands."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "grid_infill"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "ornate"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "balconies_projecting"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "some_windows"
+     ],
+     "better_option": "The exposed east wall continues the trimmed projecting bays of the front beyond the corner."
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. An olive and ivory bay front has rose bands, a short balustrade and a bracketed cornice."
+  }
+ ]
+}

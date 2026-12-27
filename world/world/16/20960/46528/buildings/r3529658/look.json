@@ -1,0 +1,290 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "r3529658",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:0f1271dafd9bfbbb80c81e64ef8434e018755d57480459ba1a28da10ebc5ead7"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    7.376,
+    4.551,
+    2.156,
+    4.55,
+    7.759,
+    1.87,
+    9.566,
+    1.595,
+    5.996,
+    21.204,
+    7.22,
+    1.72,
+    8.612,
+    1.489,
+    7.49,
+    4.3,
+    2.515,
+    4.506,
+    6.445,
+    1.175,
+    0.685,
+    4.781,
+    0.841,
+    9.859,
+    0.719,
+    5.62
+   ],
+   "turns_deg": [
+    90.01,
+    90.047,
+    -89.997,
+    -90.14,
+    90.19,
+    89.773,
+    -89.838,
+    -89.846,
+    89.864,
+    89.941,
+    90.057,
+    90.232,
+    -90.229,
+    -89.657,
+    89.679,
+    89.888,
+    -89.944,
+    -90.027,
+    90.078,
+    89.942,
+    -89.762,
+    89.653,
+    89.857,
+    -89.734,
+    -89.553,
+    89.516
+   ],
+   "e0_bearing_deg": 171.352
+  },
+  "courtyards": [
+   [
+    [
+     6.841,
+     -6.337
+    ],
+    [
+     9.588,
+     -5.927
+    ],
+    [
+     10.336,
+     -10.977
+    ],
+    [
+     8.206,
+     -11.288
+    ],
+    [
+     7.915,
+     -9.312
+    ],
+    [
+     7.299,
+     -9.401
+    ]
+   ]
+  ],
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e23"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "postmodern_clad"
+     ],
+     "better_option": "The block has a straight low parapet and three floors of open steel landings between two boxy board-faced projections."
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "white"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "full_height"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "paired"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "vehicle_entry",
+      "service_doors"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "canopy"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "plain_parapet"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "vents"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "fire_escape",
+      "canopy"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "other_faces"
+     ]
+    }
+   },
+   "second_part_details": {
+    "wall_material": {
+     "pick": [
+      "wood_siding"
+     ]
+    },
+    "wall_colour": {
+     "pick": [
+      "brown"
+     ],
+     "better_option": "The boards range from rust red to warm reddish brown in alternating horizontal courses."
+    },
+    "window_arrangement": {
+     "pick": [
+      "punched"
+     ]
+    },
+    "window_shape": {
+     "pick": [
+      "wide"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A white centre with a black fire escape sits between two projecting fronts faced in reddish boards."
+  }
+ ]
+}

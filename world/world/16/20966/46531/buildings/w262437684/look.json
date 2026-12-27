@@ -1,0 +1,245 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w262437684",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:15c776091362addcd93851673fe2e3c265f924b0348c29119b50983870fadae6"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    5.557,
+    2.083,
+    4.996,
+    2.626,
+    2.343,
+    1.661,
+    8.343,
+    1.897,
+    6.525,
+    0.329,
+    1.052,
+    2.412,
+    0.891,
+    1.258,
+    0.842,
+    2.389,
+    0.901,
+    0.774,
+    0.788,
+    2.16,
+    0.74,
+    0.832,
+    0.751,
+    3.223,
+    1.35,
+    19.595,
+    5.513,
+    2.244
+   ],
+   "turns_deg": [
+    90.128,
+    89.923,
+    -89.975,
+    89.909,
+    0.196,
+    89.835,
+    -89.981,
+    -90.019,
+    89.965,
+    -0.827,
+    34.847,
+    55.858,
+    67.182,
+    -66.703,
+    -61.497,
+    58.755,
+    62.177,
+    -59.84,
+    -55.986,
+    54.781,
+    62.592,
+    -60.718,
+    -60.784,
+    58.87,
+    79,
+    12.315,
+    90.104,
+    -90.104
+   ],
+   "e0_bearing_deg": 171.338
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e23"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "multi_storey"
+     ],
+     "tall_ground_storey": false,
+     "storeys": 2,
+     "better_option": "The arch spans a low level of screened openings and the raised window level above it."
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "stone_terracotta"
+      ],
+      "better_option": "Rough-faced block courses form only the low plinth beneath the smoother raised entrance level."
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "light_grey"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "grid_infill"
+      ]
+     },
+     "body": {
+      "pick": [
+       "grid_infill"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows",
+      "service_doors"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "fire_escape"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A pale bay-fronted block has a deep bracketed cornice and a fire escape over a round arch."
+  }
+ ]
+}

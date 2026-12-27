@@ -1,0 +1,243 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w260121854",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:860b94e675c832c7d1df3357f09a14419c66a9fe0bdab12427c650e577a8aee6"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    9.152,
+    2.715,
+    3.75,
+    5.058,
+    7.062,
+    6.137,
+    8.97,
+    6.099,
+    6.937,
+    4.506,
+    4.581,
+    3.143,
+    8.195,
+    3.062,
+    0.934,
+    15.137,
+    5.289,
+    2.261,
+    0.482,
+    19.682,
+    12.328,
+    3.278,
+    0.383,
+    3.97,
+    1.302,
+    13.027,
+    1.449,
+    3.651
+   ],
+   "turns_deg": [
+    89.999,
+    89.731,
+    -89.84,
+    89.952,
+    -89.903,
+    -90.041,
+    89.996,
+    89.944,
+    -89.967,
+    -89.973,
+    -89.915,
+    89.801,
+    90.126,
+    89.892,
+    -89.305,
+    89.365,
+    90.105,
+    -90.265,
+    0.861,
+    89.364,
+    -0.002,
+    -0.019,
+    89.608,
+    0.261,
+    -89.946,
+    90.001,
+    90.161,
+    -89.992
+   ],
+   "e0_bearing_deg": 171.258
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e25"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "postmodern_clad"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "smooth_panel"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "cream"
+      ]
+     },
+     "body": {
+      "pick": [
+       "mid_grey"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "vehicle_entry",
+      "ordinary_windows",
+      "service_doors"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "balconies_projecting"
+     ],
+     "better_option": "The balconies form two adjacent stacks of shallow bowed slabs with horizontal rails separated by one continuous central pier."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg. A grey block has twin balcony stacks centred above a dark garage door in a pale panelled base."
+  }
+ ]
+}

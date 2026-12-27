@@ -1,0 +1,243 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w264362710",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:c5a8f75bd031abf4ecdcbe3e564eddd4fe27b33d56bdcc0992444bb3c192bd83"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    5.624,
+    1.425,
+    1.05,
+    3.916,
+    4.255,
+    0.685,
+    2.008,
+    4.442,
+    0.673,
+    2.661,
+    0.841,
+    3.917,
+    1.84,
+    10.192,
+    0.32,
+    15.441,
+    8.109,
+    2.439,
+    1.526,
+    3.908,
+    0.753,
+    3.141,
+    0.504,
+    4.246,
+    1.627,
+    4.673,
+    3.379,
+    2.079
+   ],
+   "turns_deg": [
+    57.127,
+    29.573,
+    60.353,
+    -89.953,
+    90.01,
+    -0.151,
+    89.913,
+    -89.823,
+    89.806,
+    -89.904,
+    -89.973,
+    90.062,
+    -89.941,
+    89.921,
+    -0.373,
+    90.415,
+    90.008,
+    -0.134,
+    90.26,
+    -90.138,
+    90.296,
+    -90.458,
+    -90.231,
+    90.462,
+    -90.145,
+    90.052,
+    90.079,
+    -57.113
+   ],
+   "e0_bearing_deg": 171.441
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e15"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ],
+     "better_option": "The low stucco front has a garage base and a decorative cornice but the windows sit flat in the wall without projecting bays."
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "brick"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "red_brick"
+      ]
+     },
+     "body": {
+      "pick": [
+       "tan"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "grid_infill"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "wide"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "three_part"
+     ],
+     "better_option": "Each three-part window has an additional shallow transom with coloured patterned glass in the two left stacks."
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "vehicle_entry",
+      "service_doors"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "none"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg. Two ochre floors with broad transomed windows sit above a brick garage base with a central arched gate."
+  }
+ ]
+}

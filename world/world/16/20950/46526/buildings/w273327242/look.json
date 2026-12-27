@@ -1,0 +1,243 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w273327242",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:21fccb90303fc88a88b1079b7a82ac48235adc425f2d84e88b67a498125e5785"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    0.36,
+    12.581,
+    2.219,
+    7.886,
+    2.362,
+    3.482,
+    3.826,
+    1.257,
+    1.281,
+    3.047,
+    7.808,
+    2.032,
+    3.561,
+    2.031,
+    3.932,
+    1.061,
+    2.248,
+    1.058,
+    4.011,
+    0.685,
+    2.904,
+    6.325,
+    0.371,
+    1.471,
+    0.393,
+    5.309,
+    0.393,
+    1.043
+   ],
+   "turns_deg": [
+    90.697,
+    -1.05,
+    90.062,
+    -90.056,
+    90.053,
+    -90.043,
+    29.037,
+    61.201,
+    -89.993,
+    89.681,
+    90.088,
+    89.891,
+    -89.827,
+    -90.141,
+    90.072,
+    90.174,
+    -90.044,
+    -90.589,
+    90.414,
+    0.064,
+    89.895,
+    -89.908,
+    0.729,
+    89.502,
+    -90.038,
+    89.697,
+    90.159,
+    -89.725
+   ],
+   "e0_bearing_deg": 170.093
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e25"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ],
+     "better_option": "The narrow stucco front has a shallow central arcade and iron balconies in place of the usual angled bays."
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "light_grey"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "grid_infill"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ],
+      "better_option": "Three arched recesses divided by slender columns frame rectangular glazing, with one small isolated window on each flank."
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "small_pane_grid"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "ornate"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "vehicle_entry"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ],
+     "better_option": "A thin row of rounded red tiles caps the white cornice and rises a step over the middle."
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "balconies_projecting"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A pale grey front has three round arches over a long iron balcony and twin garages."
+  }
+ ]
+}

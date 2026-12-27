@@ -1,0 +1,239 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w256594901",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:0bc016d906f2cd94315cc6d3cb216ad6ce0a7cde8687791a01796880dfcfb630"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    3.973,
+    1.432,
+    3.984,
+    0.089,
+    11.134,
+    0.143,
+    2.12,
+    6.015,
+    0.696,
+    0.863,
+    1.122,
+    2.209,
+    0.93,
+    3.081,
+    1.481,
+    3.089,
+    1.099,
+    2.208,
+    1.044,
+    0.882,
+    2.267,
+    5.687,
+    2.841,
+    11.695,
+    5.633,
+    1.425
+   ],
+   "turns_deg": [
+    89.932,
+    89.619,
+    -89.512,
+    88.608,
+    1.303,
+    0.44,
+    89.483,
+    -89.978,
+    89.64,
+    -89.884,
+    90.426,
+    -89.887,
+    89.487,
+    90.337,
+    -89.953,
+    -90.069,
+    89.792,
+    90.124,
+    -89.683,
+    89.968,
+    -90.199,
+    89.949,
+    -89.858,
+    89.844,
+    90.044,
+    -89.975
+   ],
+   "e0_bearing_deg": 171.59
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e23"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ],
+     "better_option": "The horizontal siding, trimmed sashes and bracketed cornice are visible on a flat face without projecting bays."
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "light_grey"
+      ]
+     },
+     "body": {
+      "pick": [
+       "white"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "arched"
+     ],
+     "better_option": "Only the upper pair have shallow segmental arches while the taller middle pair have rounded corners under nearly straight heads."
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows",
+      "blank_wall"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "none"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg. A pale clapboard block has two offset stacks of sash windows and a deep bracketed cornice."
+  }
+ ]
+}

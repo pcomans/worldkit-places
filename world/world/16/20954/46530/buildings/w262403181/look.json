@@ -1,0 +1,227 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w262403181",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:b7f7311a3b93ad5c76d73434a5d4cc14466dc7b3d259f05a892414681cb78217"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    3.113,
+    1.15,
+    7.798,
+    5.934,
+    7.966,
+    3.406,
+    6.584,
+    0.562,
+    1.651,
+    3.636,
+    1.074,
+    2.13,
+    1.061,
+    11.815,
+    0.845,
+    2.414,
+    0.83,
+    3.582,
+    4.427,
+    1.212
+   ],
+   "turns_deg": [
+    55.583,
+    89.96,
+    0.021,
+    -0.105,
+    0.076,
+    0.106,
+    89.927,
+    -89.82,
+    89.776,
+    90.069,
+    -52.785,
+    52.824,
+    53.814,
+    -53.946,
+    -52.95,
+    52.81,
+    56.784,
+    -56.592,
+    90.015,
+    -55.567
+   ],
+   "e0_bearing_deg": 171.055
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e13"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "brick"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "tan"
+      ]
+     },
+     "body": {
+      "pick": [
+       "light_grey"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ],
+     "better_option": "Circular reliefs repeat between windows on the angled bays while the richest carving is concentrated around the entrance."
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows",
+      "vehicle_entry"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "vents"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "fire_escape"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg. Pale canted bays frame a sash-windowed front with a central fire escape and a carved entrance in a buff brick base."
+  }
+ ]
+}

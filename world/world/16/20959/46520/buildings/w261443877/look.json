@@ -1,0 +1,228 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w261443877",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:1caa62ac874564b81889c422f15fff98f99f5e3ed8b0607ec488bce404ff59b2"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    7.728,
+    1.064,
+    8.629,
+    0.89,
+    3.605,
+    0.893,
+    8.607,
+    1.696,
+    3.67,
+    1.579,
+    1.873,
+    1.014,
+    3.834,
+    0.807,
+    0.533,
+    15.543,
+    1.069,
+    7.557,
+    0.807,
+    7.713,
+    5.349
+   ],
+   "turns_deg": [
+    90.757,
+    -92.657,
+    92.213,
+    -90.797,
+    91.244,
+    89.444,
+    -89.868,
+    -56.016,
+    98.941,
+    97.505,
+    -50.63,
+    -89.224,
+    89.164,
+    93.435,
+    -54.019,
+    51.215,
+    89.2,
+    -90.272,
+    92.359,
+    -91.875,
+    89.88
+   ],
+   "e0_bearing_deg": 170.165
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e2"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "tan"
+      ],
+      "better_option": "The solid boarding at street level is bright lemon yellow, much brighter than tan, with contrasting red-orange shop frames."
+     },
+     "body": {
+      "pick": [
+       "blue_grey"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "ornate"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing",
+      "ordinary_windows"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "recessed"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. Blue clapboards and elaborate cream trim rise above a red-framed shop and a bright yellow stretch of wall."
+  }
+ ]
+}

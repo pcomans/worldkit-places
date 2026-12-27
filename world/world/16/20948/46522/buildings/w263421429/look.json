@@ -1,0 +1,228 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w263421429",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:ab47c02c349e139d47285385dae747c4329736db170318778c2c06c3fceb5dc2"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    9.093,
+    0.873,
+    8.827,
+    1.689,
+    6.947,
+    1.69,
+    5.361,
+    3.475,
+    0.778,
+    0.935,
+    3.135,
+    0.828,
+    1.502,
+    0.837,
+    3.68,
+    9.964,
+    2.056,
+    7.133,
+    2.068,
+    9.33
+   ],
+   "turns_deg": [
+    89.957,
+    89.724,
+    0.287,
+    89.81,
+    -89.875,
+    -89.82,
+    89.8,
+    0.193,
+    89.958,
+    -89.806,
+    89.784,
+    89.896,
+    -89.755,
+    -90.347,
+    90.134,
+    89.983,
+    90.049,
+    -89.964,
+    -90.027,
+    90.02
+   ],
+   "e0_bearing_deg": 176.835
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e0"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "brick"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "beige"
+      ]
+     },
+     "body": {
+      "pick": [
+       "cream"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "grid_infill"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ],
+     "better_option": "Three lower lights with a wider centre sit below a separate strip of divided transom glazing."
+    },
+    "frame_colour": {
+     "pick": [
+      "coloured"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows"
+     ],
+     "better_option": "Only a small square inset opening is visible beside the group of multi-pane entrance doors, much smaller than the windows above."
+    },
+    "main_entrance": {
+     "pick": [
+      "recessed"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "shaped_parapet"
+     ],
+     "better_option": "Short raised piers with red caps flank a shallow central arch pierced by a small opening."
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "fire_escape"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A pale stucco front has red-trimmed projecting bays and a central metal fire escape above a buff brick base."
+  }
+ ]
+}

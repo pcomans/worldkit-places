@@ -1,0 +1,241 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "r3492808",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:74fb8f52d59af397108df84ebedc3a136a5778e673b0ca85ead673c83a518b1e"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    48.199,
+    85.889,
+    43.254,
+    9.387,
+    2.87,
+    50.943,
+    4.899,
+    22.69
+   ],
+   "turns_deg": [
+    90.087,
+    89.93,
+    90.07,
+    89.695,
+    0.2,
+    0.036,
+    -89.942,
+    89.924
+   ],
+   "e0_bearing_deg": 170.994
+  },
+  "courtyards": [
+   [
+    [
+     18.26,
+     -18.037
+    ],
+    [
+     35.323,
+     -15.417
+    ],
+    [
+     37.629,
+     -30.357
+    ],
+    [
+     20.576,
+     -32.976
+    ]
+   ],
+   [
+    [
+     49.357,
+     -12.798
+    ],
+    [
+     75.611,
+     -8.758
+    ],
+    [
+     77.962,
+     -23.964
+    ],
+    [
+     51.707,
+     -28.004
+    ]
+   ]
+  ],
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e1"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "masonry_block"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "multi_storey"
+     ],
+     "tall_ground_storey": false,
+     "storeys": 2
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "stone_terracotta"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "light_grey"
+      ]
+     },
+     "body": {
+      "pick": [
+       "beige"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "body": {
+      "pick": [
+       "grid_infill"
+      ]
+     },
+     "top": {
+      "pick": [
+       "punched"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ],
+     "better_option": "Flat-headed windows fill the lower tiers of each giant arch, with a round-headed window at its springing."
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "vertical"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "ornate"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "recessed"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ],
+     "better_option": "A second bracketed ledge separates a low attic row from the main run of windows below the cornice."
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "fascia_sign"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg. A pale stone shop base supports a buff arcade of giant fluted shafts below a deep cornice."
+  }
+ ]
+}

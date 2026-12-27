@@ -1,0 +1,235 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w261270593",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:70ba2e52e548f42260b4bbabeda01b9f397934b066bdfeafd2b6ea8408adb916"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    6.244,
+    0.505,
+    5.667,
+    0.437,
+    6.486,
+    0.586,
+    6.334,
+    6.84,
+    6.254,
+    0.416,
+    5.987,
+    0.506,
+    6.244
+   ],
+   "turns_deg": [
+    90.065,
+    0.235,
+    89.795,
+    -90.772,
+    90.743,
+    -89.236,
+    89.246,
+    90.041,
+    89.96,
+    -90.332,
+    90.311,
+    -89.774,
+    89.717
+   ],
+   "e0_bearing_deg": 171.239
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e4"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "row_housing"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "white"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "grid_infill"
+      ],
+      "better_option": "The grid is confined to one square group of four openings set to the left on C."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "paired"
+     ],
+     "better_option": "The lower two openings divide vertically while the upper two are undivided."
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "vehicle_entry"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "canopy"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "overhanging_eave"
+     ],
+     "better_option": "The white eave steps up over the central window group and exposes a regular row of rafter ends."
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "canopy"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "other_faces"
+     ]
+    }
+   },
+   "second_part_details": {
+    "wall_material": {
+     "pick": [
+      "wood_siding"
+     ]
+    },
+    "wall_colour": {
+     "pick": [
+      "navy"
+     ]
+    },
+    "window_arrangement": {
+     "pick": [
+      "grid_infill"
+     ]
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. Stepped row fronts pair a pale central facade and square window group with a dark blue adjoining section."
+  }
+ ]
+}

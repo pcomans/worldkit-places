@@ -1,0 +1,215 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w33617520",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:6bdf6d6eb0151ed605519d5432beeb6efc354d224f8bd4dba94b504512000ab0"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    7.411,
+    16.801,
+    18.474,
+    7.383,
+    37.258,
+    36.529,
+    5.381,
+    7.472,
+    32.745,
+    23.135,
+    9.072,
+    39.607,
+    9.589,
+    2.899
+   ],
+   "turns_deg": [
+    90.597,
+    0.722,
+    -0.695,
+    91.178,
+    -1.057,
+    90.061,
+    -0.019,
+    0.017,
+    0.017,
+    89.943,
+    -0.043,
+    90.08,
+    -90.031,
+    -0.771
+   ],
+   "e0_bearing_deg": 171.253
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e4"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "heavy_concrete"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": true
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "smooth_panel"
+      ]
+     },
+     "body": {
+      "pick": [
+       "exposed_concrete"
+      ],
+      "better_option": "The pale frame has a uniform granular finish and regular joints characteristic of precast members, with much deeper profiles than sheet panels."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "beige"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "open_decks"
+      ],
+      "better_option": "The open tiers are divided into individual rectangular cells by alternating slender and doubled piers."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "none"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "none"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "none"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "none"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "grid"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "canopy"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "overhanging_eave"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "canopy",
+      "fascia_sign"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg. A pale open concrete grid rises above a glazed shopfront with a glass canopy and bulb-edged sign."
+  }
+ ]
+}

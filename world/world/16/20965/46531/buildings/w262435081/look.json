@@ -1,0 +1,227 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w262435081",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:647b4923c549238d9453f95c2aeb8f797dbe05f791fbc4a78089c96f3a926163"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    7.977,
+    1.691,
+    2.776,
+    1.694,
+    8.944,
+    3.414,
+    0.888,
+    4.056,
+    0.809,
+    8.888,
+    1.64,
+    0.956,
+    1.737,
+    1.732,
+    1.739,
+    1.638,
+    7.607,
+    3.502,
+    0.605,
+    3.976
+   ],
+   "turns_deg": [
+    89.957,
+    89.715,
+    -89.531,
+    -90.072,
+    89.88,
+    90.035,
+    -89.849,
+    89.846,
+    89.842,
+    0.124,
+    90.035,
+    -89.951,
+    89.815,
+    -89.773,
+    -89.906,
+    -0.599,
+    90.426,
+    89.927,
+    -90.561,
+    90.643
+   ],
+   "e0_bearing_deg": 171.043
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e7"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "white"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "vehicle_entry"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ],
+     "better_option": "A single round arch encloses a stair leading back to two separate doors."
+    },
+    "roofline": {
+     "pick": [
+      "overhanging_eave"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "balconies_projecting"
+     ],
+     "better_option": "The balcony sits directly over the arch beside a bay whose upper tier projects beyond the lower one."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A white front pairs an arched stair and iron balcony with a faceted window stack over a garage."
+  }
+ ]
+}

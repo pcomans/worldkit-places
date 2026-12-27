@@ -1,0 +1,234 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w262482831",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:7834dbb8e588467fed5826e089c718f3bb8a3ad465783a74c79f822c67ebdb50"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    9.794,
+    7.66,
+    8.108,
+    7.018,
+    1.988,
+    3.892,
+    3.849,
+    6.559,
+    7.704,
+    14.868,
+    20.903,
+    21.977,
+    0.544,
+    6.245,
+    0.268,
+    8.546,
+    8.656,
+    1.403,
+    7.658,
+    1.403,
+    4.221,
+    0.573,
+    14.822
+   ],
+   "turns_deg": [
+    90.092,
+    89.881,
+    -89.933,
+    89.898,
+    90.014,
+    -89.962,
+    0.097,
+    -89.991,
+    -90.098,
+    90.053,
+    89.922,
+    90.084,
+    90.653,
+    -90.651,
+    -89.297,
+    89.247,
+    89.921,
+    -89.981,
+    90.017,
+    89.983,
+    -90.024,
+    -89.788,
+    89.863
+   ],
+   "e0_bearing_deg": 171.208
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e10"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "midcentury_modern"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "body": {
+      "pick": [
+       "smooth_panel"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "white"
+      ],
+      "better_option": "A pale blue-grey band fills the spaces between the wide windows on the otherwise white facade."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "grid_infill"
+      ],
+      "better_option": "The close central pairs are separated from a single wider window stack by a much broader pier than the grid suggests."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "three_part"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "canopy"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "plain_parapet"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "balconies_projecting",
+      "fire_escape",
+      "canopy"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A white tower has stacked balconies at one end and a blue-grey strip of wide windows at the other."
+  }
+ ]
+}

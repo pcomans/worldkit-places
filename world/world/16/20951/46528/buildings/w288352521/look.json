@@ -1,0 +1,218 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w288352521",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:6c7f5b21659e50c3f94dbe56d658c68b529821bf92777e1026ca84f79495990e"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    6.945,
+    1.984,
+    3.495,
+    3.542,
+    3.104,
+    5.881,
+    3.484,
+    0.531,
+    13.198,
+    0.541,
+    3.561,
+    5.881,
+    3.596,
+    3.552,
+    3.093,
+    1.975
+   ],
+   "turns_deg": [
+    90.134,
+    90.158,
+    -90.213,
+    89.9,
+    -89.765,
+    89.932,
+    89.953,
+    -90.175,
+    90.227,
+    90.726,
+    -90.768,
+    90.047,
+    90.036,
+    -90.052,
+    90.114,
+    -90.253
+   ],
+   "e0_bearing_deg": 173.735
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e8"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "row_housing"
+     ],
+     "better_option": "The repeated entrances form a single symmetrical pair under one hipped roof with short lower wings."
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "brick"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "red_brick"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "small_pane_grid"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "pitched_roof"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "vents"
+     ],
+     "better_option": "Two broad rectangular brick chimneys with flat caps dominate the ridge ends alongside a much smaller pipe."
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "hipped"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "long_axis"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "none"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg. Twin shell-headed doorways centre a red brick front under a low hipped roof with paired chimneys."
+  }
+ ]
+}

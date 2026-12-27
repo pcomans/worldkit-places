@@ -1,0 +1,237 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w259939114",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:7f218772ae0a8eef74e87733a53c93b5962f8f7ce4daa46ca8e1b6a80e682479"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    7.149,
+    5.48,
+    0.91,
+    4.302,
+    0.787,
+    1.863,
+    1.506,
+    9.158,
+    1.096,
+    3.122,
+    1.264,
+    0.684,
+    1.193,
+    3.137,
+    1.176,
+    7.092,
+    1.056,
+    3.794,
+    1.156,
+    1.007,
+    0.886,
+    1.703,
+    1.189,
+    7.158
+   ],
+   "turns_deg": [
+    92.069,
+    89.22,
+    90.055,
+    -90.17,
+    90.251,
+    -90.069,
+    -89.833,
+    89.687,
+    -0.014,
+    90.005,
+    89.782,
+    -90.399,
+    -89.623,
+    90.676,
+    89.502,
+    0.108,
+    89.789,
+    -89.859,
+    90.006,
+    -89.899,
+    -90.285,
+    90.417,
+    -90.475,
+    89.058
+   ],
+   "e0_bearing_deg": 170.361
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e13"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "multi_storey"
+     ],
+     "storeys": 2,
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "blue_grey"
+      ],
+      "better_option": "The stucco is a much paler powder blue than the blue-grey swatch."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "paired"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "vehicle_entry"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "recessed"
+     ],
+     "better_option": "A scrollwork gate spans a recess nearly two levels tall above red steps."
+    },
+    "roofline": {
+     "pick": [
+      "shaped_parapet"
+     ],
+     "better_option": "A shallow peak rises behind separate straight caps on the two chamfered bays."
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "fire_escape"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg. Twin blue bays flank a central metal escape above two garages and a tall white gate."
+  }
+ ]
+}

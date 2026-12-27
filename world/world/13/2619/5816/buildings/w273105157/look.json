@@ -1,0 +1,264 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w273105157",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:635990eb6e7b80a7653dfaf14417f8071248893bac90389bf037540f1ec5b65a"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    4.811,
+    7.891,
+    4.245,
+    2.204,
+    4.244,
+    12.455,
+    0.404,
+    0.66,
+    0.473,
+    3.761,
+    0.516,
+    0.847,
+    0.987,
+    1.07,
+    0.99,
+    0.562,
+    0.506,
+    3.816,
+    0.484,
+    0.882,
+    0.956,
+    0.508,
+    0.899,
+    11.096,
+    4.672,
+    2.562,
+    4.671,
+    3.968,
+    8.274,
+    1.425,
+    0.979,
+    2.709,
+    1.079,
+    4.28,
+    1.079,
+    2.569,
+    0.977,
+    1.124
+   ],
+   "turns_deg": [
+    89.954,
+    0.05,
+    90.061,
+    -89.987,
+    -90.159,
+    90.08,
+    -0.277,
+    90.844,
+    -89.935,
+    89.253,
+    89.811,
+    -89.699,
+    89.631,
+    -89.759,
+    -89.792,
+    89.924,
+    -90.132,
+    90.067,
+    90.476,
+    -90.849,
+    90.357,
+    -90.308,
+    90.302,
+    0.11,
+    90.018,
+    -90.055,
+    -90.066,
+    90.035,
+    0.061,
+    89.836,
+    -89.613,
+    89.615,
+    89.942,
+    -89.802,
+    -90.198,
+    90.302,
+    89.63,
+    -89.725
+   ],
+   "e0_bearing_deg": 170.935
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e17"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "cream"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ],
+     "better_option": "A shallow row of small lights sits above each pair of stacked panes."
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ],
+     "better_option": "A raised fan of interlocking arcs repeats over each front sash up to the peak."
+    },
+    "ground_frontage": {
+     "pick": [
+      "vehicle_entry"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "shaped_parapet"
+     ],
+     "better_option": "The angled bay alone ends in a shallow triangular head with curved red tile edging."
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "fire_escape"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A pale stucco bay rises three floors above a panelled garage to a small tiled peak."
+  }
+ ]
+}

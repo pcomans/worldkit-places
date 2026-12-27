@@ -1,0 +1,235 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w256917824",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:61a1fd92a1d71417519de690e2fc4603d2751cafd5ea4cf0316b483d95fe8a6f"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    17.195,
+    3.96,
+    8.928,
+    4.869,
+    3.643,
+    4.049,
+    9.761,
+    4.157,
+    6.489,
+    5.306,
+    8.929,
+    21.092,
+    8.727,
+    5.93,
+    6.905,
+    3.345,
+    9.762,
+    3.442,
+    3.476,
+    5.537,
+    8.671,
+    21.681,
+    0.461,
+    2.524
+   ],
+   "turns_deg": [
+    90.157,
+    89.945,
+    90.051,
+    -90.067,
+    -90.004,
+    -90.025,
+    90.086,
+    89.981,
+    -89.935,
+    -90.132,
+    90.095,
+    89.929,
+    90.113,
+    89.87,
+    -89.91,
+    -90.081,
+    90.121,
+    89.802,
+    -89.771,
+    -90.208,
+    90.178,
+    89.899,
+    89.678,
+    -89.773
+   ],
+   "e0_bearing_deg": 170.746
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e21"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "masonry_block"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "mid_grey"
+      ]
+     },
+     "body": {
+      "pick": [
+       "light_grey"
+      ]
+     },
+     "top": {
+      "pick": [
+       "tan"
+      ],
+      "better_option": "The attic is a saturated golden ochre with dark paired supports."
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ],
+     "better_option": "The three middle stacks change from rectangular openings to round arches directly below the attic."
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "ornate"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "overhanging_eave"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "balconies_projecting"
+     ],
+     "better_option": "Two tiers of shallow railings frame the dark decorative panels in the three centre stacks."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg. Three arched stacks with black railings rise above a dark banded base and end below an ochre attic."
+  }
+ ]
+}

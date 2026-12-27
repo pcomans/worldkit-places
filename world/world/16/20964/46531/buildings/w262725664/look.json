@@ -1,0 +1,235 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w262725664",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:4283b65626a7964f68824a63fc69f53d371400de54c5d8ecaccc2e756b50b304"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    13.324,
+    4.463,
+    1.09,
+    5.846,
+    1.573,
+    4.376,
+    2.112,
+    10.014,
+    20.302,
+    2.307,
+    3.472,
+    2.264,
+    5.572,
+    1.461,
+    3.517,
+    5.8,
+    1.247,
+    12.758,
+    5.774,
+    1.649,
+    3.785,
+    3.412,
+    13.84,
+    2.841
+   ],
+   "turns_deg": [
+    90.128,
+    89.832,
+    -89.912,
+    90.042,
+    90.181,
+    -90.137,
+    89.978,
+    -90.078,
+    90.131,
+    89.918,
+    -89.952,
+    -89.877,
+    89.878,
+    89.841,
+    -89.808,
+    89.874,
+    -89.903,
+    89.902,
+    90.052,
+    90.04,
+    -90.067,
+    -90.03,
+    90.091,
+    -90.125
+   ],
+   "e0_bearing_deg": 171.106
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e17"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "masonry_block"
+     ],
+     "better_option": "The masonry category misses the small scale, stepped stucco front and prominent chimney."
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "better_option": "The apparent base is a tall railed street wall standing forward of the windowed facade.",
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "beige"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "blank_wall"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ],
+     "better_option": "The moulded edge drops in steps and a broad capped chimney interrupts its highest run."
+    },
+    "rooftop_features": {
+     "pick": [
+      "vents"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "none"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A pale stepped stucco front rises behind a railed wall with a tall capped shaft between paired windows."
+  }
+ ]
+}

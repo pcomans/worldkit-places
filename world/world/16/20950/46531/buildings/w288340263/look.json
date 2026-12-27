@@ -1,0 +1,244 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w288340263",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:9de9d789b186b24f06eb8c9c28e41b8ad1da85f0c7ff08ba9a7e972f68f4ad8d"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    10.658,
+    0.944,
+    10.177,
+    2.662,
+    17.359,
+    16.309,
+    0.808,
+    13.149,
+    0.808,
+    15.975,
+    2.143,
+    1.367,
+    15.169,
+    2.019,
+    1.197,
+    1.239,
+    8.722,
+    1.902,
+    10.957,
+    12.323,
+    16.616,
+    4.034,
+    1.309,
+    11.083,
+    1.315,
+    3.634,
+    16.615,
+    12.651
+   ],
+   "turns_deg": [
+    90.226,
+    89.82,
+    -89.836,
+    -90.128,
+    90.103,
+    89.831,
+    90.327,
+    -90.294,
+    -89.706,
+    89.658,
+    90.056,
+    -89.748,
+    89.934,
+    89.69,
+    -89.662,
+    89.87,
+    -89.913,
+    -90.228,
+    90.206,
+    89.84,
+    90.173,
+    -90.169,
+    90.313,
+    -90.328,
+    -90.122,
+    90.081,
+    -89.772,
+    89.779
+   ],
+   "e0_bearing_deg": 120.68
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e5"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "masonry_block"
+     ],
+     "better_option": "The brick block has an open veranda and a broad dormered roof above the cornice."
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "brick"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "red_brick"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ],
+      "better_option": "The top windows occur in pairs in widely separated dormers with rounded cheeks."
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "arched"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "recessed"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "pitched_roof"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "vents"
+     ],
+     "better_option": "A rectangular brick chimney rises at the ridge between two broad hipped dormers."
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "hipped"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "long_axis"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "canopy"
+     ],
+     "better_option": "A continuous low roof on white posts shelters a raised porch reached by steps."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A long red brick front has a white posted porch and paired dormer windows under broad red caps."
+  }
+ ]
+}

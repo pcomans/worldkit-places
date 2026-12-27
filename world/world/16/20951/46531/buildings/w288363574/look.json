@@ -1,0 +1,230 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w288363574",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:f6a66fa8c4fc0528b9efd2850f905a74ac984ed9549a2de8bb814201791d2e6c"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    2.079,
+    1.803,
+    4.584,
+    1.798,
+    16.56,
+    0.155,
+    1.061,
+    0.375,
+    2.971,
+    4.259,
+    2.962,
+    5.401,
+    4.979,
+    4.442,
+    2.149,
+    11.999,
+    16.5,
+    7.504,
+    11.156,
+    23.596,
+    55.204,
+    0.155
+   ],
+   "turns_deg": [
+    89.505,
+    -89.955,
+    90.113,
+    89.461,
+    -89.483,
+    90.36,
+    -0.254,
+    0.026,
+    -90.109,
+    89.79,
+    90.137,
+    -90.11,
+    90.084,
+    -90.133,
+    90.177,
+    -91.285,
+    1.892,
+    -90.58,
+    89.79,
+    90.186,
+    89.801,
+    0.586
+   ],
+   "e0_bearing_deg": 121.205
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e16"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "masonry_block"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "white"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "small_pane_grid"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "vertical"
+     ],
+     "better_option": "The piers stand a full gallery depth in front of the window wall and are joined halfway up by an exposed floor edge."
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "recessed"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "balconies_recessed"
+     ],
+     "better_option": "The recess is a continuous two-level gallery behind square piers with stairs up to the lower level."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. Two open galleries with black railings span a white windowed base."
+  }
+ ]
+}

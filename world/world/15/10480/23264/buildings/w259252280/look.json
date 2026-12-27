@@ -1,0 +1,240 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w259252280",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:977f8499c5a16666fb5d367b2ced74dd6fd2c4dd561b2eb3f186aa32be81b726"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    4.39,
+    1.23,
+    4.31,
+    14.389,
+    0.802,
+    0.876,
+    6.438,
+    0.875,
+    8.503,
+    2.47,
+    1.211,
+    5.209,
+    4.426,
+    1.022,
+    3.633,
+    1.19,
+    4.711,
+    1.2,
+    3.607,
+    1.392,
+    3.41,
+    1.393,
+    3.676,
+    1.325,
+    2.831,
+    1.315,
+    3.847
+   ],
+   "turns_deg": [
+    90.02,
+    90.195,
+    -90.262,
+    90.026,
+    0.141,
+    89.92,
+    -90.046,
+    -89.945,
+    89.88,
+    90.037,
+    89.859,
+    -89.806,
+    90.009,
+    -89.707,
+    89.65,
+    89.908,
+    -89.836,
+    -90.235,
+    90.24,
+    90.044,
+    -90.101,
+    -89.905,
+    89.797,
+    90.257,
+    -90.192,
+    -89.692,
+    89.745
+   ],
+   "e0_bearing_deg": 171.353
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e0"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "brick"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "navy"
+      ]
+     },
+     "body": {
+      "pick": [
+       "white"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "grid_infill"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ],
+     "better_option": "Alongside the upright sashes a single stack of oval windows runs up the wall beside the bow."
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "coloured"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "ornate"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ],
+     "better_option": "The columned portal encloses a deep porch with three doors at the head of a long exterior stair."
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg. A white corner bow and three blue-rimmed oval windows flank an elevated columned porch."
+  }
+ ]
+}

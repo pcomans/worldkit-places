@@ -1,0 +1,267 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w265424037",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:2c5661e02d1ad0c5e3e3ef89546fcddb9de62e3f49fb13d2c5709d77a71d0e42"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    0.585,
+    9.299,
+    0.619,
+    1.792,
+    0.911,
+    3.593,
+    2.924,
+    0.759,
+    1.506,
+    1.873,
+    0.539,
+    5.403,
+    0.551,
+    1.667,
+    1.496,
+    1.257,
+    2.968,
+    8.098,
+    0.337,
+    1.32,
+    1.687,
+    1.342,
+    4.07,
+    1.221,
+    1.687,
+    2.138,
+    1.962,
+    1.067,
+    0.882,
+    1.036,
+    1.933,
+    1.173,
+    7.242,
+    1.101,
+    2.087,
+    1.193,
+    3.102,
+    1.048,
+    1.936,
+    0.994
+   ],
+   "turns_deg": [
+    53.931,
+    -0.335,
+    -0.187,
+    90.258,
+    -89.806,
+    89.591,
+    90.128,
+    -89.94,
+    -90.196,
+    90.13,
+    -90.65,
+    90.569,
+    90.084,
+    -90.009,
+    89.936,
+    -90.006,
+    -89.902,
+    89.943,
+    89.892,
+    -48.354,
+    48.622,
+    47.081,
+    -47.19,
+    -54.734,
+    54.843,
+    41.02,
+    48.79,
+    46.19,
+    -46.64,
+    -50.269,
+    50.494,
+    44.702,
+    -44.429,
+    -55.716,
+    55.729,
+    49.673,
+    -49.803,
+    -63.604,
+    63.795,
+    36.368
+   ],
+   "e0_bearing_deg": 170.457
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e32"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "cream"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing",
+      "ordinary_windows"
+     ],
+     "better_option": "A broad opaque panel in a window frame sits between the shop glazing and a low panelled door."
+    },
+    "main_entrance": {
+     "pick": [
+      "recessed"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid"
+     ],
+     "better_option": "The bays flank a long flat section and the cornice turns around their angled faces."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A pale clapboard front has two tiers of white sash windows, faceted bays and a bracketed cornice above mixed glazing and doors."
+  }
+ ]
+}

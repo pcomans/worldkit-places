@@ -1,0 +1,297 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w265422844",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:df34f7fff5a31240128e818507645b372ac0df3c3d32a96b92089ec0fb953cb8"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    3.37,
+    0.55,
+    0.801,
+    1.212,
+    0.358,
+    0.672,
+    0.624,
+    5.266,
+    0.711,
+    0.573,
+    1.354,
+    0.527,
+    1.796,
+    0.747,
+    0.444,
+    8.019,
+    1.781,
+    1.751,
+    9.625,
+    1.709,
+    10.157,
+    0.497,
+    0.992,
+    1.963,
+    0.836,
+    0.97,
+    0.925,
+    2.05,
+    0.836,
+    0.905,
+    0.909,
+    2.16,
+    0.931,
+    0.584,
+    1.063,
+    1.919,
+    0.931,
+    0.927,
+    1.426,
+    0.782,
+    2.405,
+    0.814,
+    1.516,
+    0.783,
+    2.229,
+    0.992,
+    10.958,
+    0.545,
+    2.494,
+    0.771,
+    1.603,
+    0.801,
+    2.05,
+    0.817,
+    1.694
+   ],
+   "turns_deg": [
+    88.452,
+    1.686,
+    89.552,
+    -90.406,
+    -87.574,
+    86.75,
+    -88.397,
+    89.52,
+    89.434,
+    -47.775,
+    -42.844,
+    -64.228,
+    65.249,
+    47.1,
+    -55.586,
+    98.837,
+    -0.216,
+    90.082,
+    -89.81,
+    -90.005,
+    89.912,
+    91.401,
+    -55.406,
+    55.535,
+    61.039,
+    -60.917,
+    -60.013,
+    59.445,
+    61.572,
+    -60.246,
+    -71.966,
+    70.135,
+    61.816,
+    -62.524,
+    -44.096,
+    45.997,
+    47.736,
+    -47.362,
+    88.008,
+    -56.493,
+    56.292,
+    55.532,
+    -55.022,
+    -56.749,
+    56.647,
+    42.431,
+    -42.795,
+    -69.835,
+    69.733,
+    46.44,
+    -46.379,
+    -48.389,
+    48.667,
+    48.365,
+    -48.332
+   ],
+   "e0_bearing_deg": 172.481
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e46"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "masonry_block"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "brick"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "tan"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ],
+      "better_option": "A central file of windows falls halfway between the paired groups on the regular floor lines."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "small_pane_grid"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows",
+      "vehicle_entry",
+      "service_doors"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "recessed"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg. A buff brick front has offset centre windows, a gated arch and a white bracketed cornice."
+  }
+ ]
+}

@@ -1,0 +1,241 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w162591448",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:9effd7148f805cdebb7509e47fc3d09479a9110d8c2d7347f6571c0d97db3b9d"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    6.892,
+    1.217,
+    22.145,
+    1.226,
+    1.034,
+    0.591,
+    3.558,
+    0.591,
+    1.612,
+    1.376,
+    0.811,
+    1.101,
+    47.092,
+    1.931,
+    5.003,
+    1.059,
+    24.936,
+    21.852,
+    0.633,
+    26.667,
+    23.313,
+    23.341,
+    6.171,
+    1.199,
+    47.793,
+    8.14,
+    35.186,
+    33.711
+   ],
+   "turns_deg": [
+    89.991,
+    89.89,
+    -89.827,
+    -89.636,
+    89.792,
+    89.763,
+    -89.946,
+    -90.054,
+    89.927,
+    90.121,
+    -90.14,
+    89.753,
+    -89.604,
+    -89.964,
+    90.028,
+    90.304,
+    -90.369,
+    89.974,
+    89.938,
+    -89.924,
+    90.024,
+    89.974,
+    -89.965,
+    89.924,
+    -89.951,
+    -90.049,
+    90.067,
+    89.956
+   ],
+   "e0_bearing_deg": 176.781
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e12"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "deco_vertical"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "no_distinct_base"
+     ]
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "brick"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "red_brick"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "grid_infill"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ],
+     "better_option": "Each opening pairs two six-light frames divided by a much heavier central mullion."
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "vertical"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "ornate"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "shaped_parapet"
+     ],
+     "better_option": "The piers project above an open diamond lattice that lets sky show through the parapet."
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "none"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg. Three tiers of paired windows sit between red brick piers under a zigzag frieze and open diamond parapet."
+  }
+ ]
+}

@@ -1,0 +1,239 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w288342523",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:4274a8e4924a58f0b4e9ad90318b7bd2f3df8d03898041182e55239e8a97b693"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    10.719,
+    0.789,
+    9.211,
+    3.02,
+    18.164,
+    15.81,
+    0.959,
+    13.595,
+    0.966,
+    15.787,
+    2.637,
+    1.658,
+    15.825,
+    3.24,
+    8.89,
+    1.587,
+    10.748,
+    12.27,
+    16.55,
+    4.127,
+    3.84,
+    11.128,
+    3.84,
+    3.31,
+    16.547,
+    12.143
+   ],
+   "turns_deg": [
+    90.206,
+    90.081,
+    -90.076,
+    -90.119,
+    90.118,
+    89.813,
+    89.8,
+    -89.81,
+    -89.994,
+    89.987,
+    90.277,
+    -90.112,
+    90.02,
+    89.9,
+    -89.871,
+    -90.46,
+    90.469,
+    89.79,
+    90.201,
+    -90.277,
+    90.266,
+    -90.193,
+    -89.795,
+    89.708,
+    -89.76,
+    89.829
+   ],
+   "e0_bearing_deg": 120.97
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e4"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "masonry_block"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "no_distinct_base"
+     ]
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "brick"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "red_brick"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "arched"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ],
+     "better_option": "A vertical muntin divides each sash into two lights, giving four panes per opening."
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows",
+      "blank_wall"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "overhanging_eave"
+     ],
+     "better_option": "A low three-window dormer-like box rises above the supported eave."
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "canopy"
+     ],
+     "better_option": "The cover at the corner is a post-supported porch roof over a railed approach."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. Pairs of white sashes punctuate a red brick wall below wide eaves and a raised strip of windows."
+  }
+ ]
+}

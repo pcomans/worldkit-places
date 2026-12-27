@@ -1,0 +1,273 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "r3644126",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:64a3c84ef2e4020a0356dffbd092892aa4b59f673ea009ffd9668223b8ba0488"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    9.528,
+    2.47,
+    7.344,
+    19.142,
+    7.512,
+    2.613,
+    7.521,
+    9.816,
+    6.703,
+    2.134,
+    22.775,
+    1.29,
+    16.4,
+    1.279,
+    29.591,
+    18.486,
+    6.128,
+    22.12,
+    5.158,
+    13.339,
+    6.075,
+    1.979,
+    41.583,
+    0.523,
+    9.206,
+    1.846,
+    3.183,
+    1.322,
+    7.75,
+    1.935,
+    7.838,
+    2.457
+   ],
+   "turns_deg": [
+    27.306,
+    40.866,
+    49.066,
+    -89.949,
+    89.971,
+    -89.846,
+    -90.166,
+    90.011,
+    0.028,
+    -0.102,
+    90.066,
+    89.982,
+    -90.007,
+    -89.966,
+    89.981,
+    90.047,
+    89.949,
+    -89.966,
+    -90.059,
+    90.052,
+    90.001,
+    -90.072,
+    90.067,
+    -89.302,
+    89.271,
+    90.184,
+    -90.104,
+    -90.109,
+    90.035,
+    90.027,
+    -90.062,
+    62.798
+   ],
+   "e0_bearing_deg": 176.817
+  },
+  "courtyards": [
+   [
+    [
+     33.052,
+     -15.096
+    ],
+    [
+     48.45,
+     -14.263
+    ],
+    [
+     49.436,
+     -32.322
+    ],
+    [
+     34.038,
+     -33.154
+    ]
+   ]
+  ],
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e22"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "postmodern_clad"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": true
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ],
+      "better_option": "Smooth ochre walls flank a prominent entrance faced in large rectangular stone blocks."
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "tan"
+      ]
+     },
+     "body": {
+      "pick": [
+       "cream"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ],
+      "better_option": "Paired round-headed openings on the left give way to a three-window tower and an open trellised gallery on the right."
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "wide"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "overhanging_eave"
+     ],
+     "better_option": "The high tower has clipped corners and broad eaves, with a lower gable to the left and exposed pergola beams to the right."
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "blade_sign",
+      "fascia_sign"
+     ],
+     "better_option": "The facade also has cross-braced window guards and bracketed tile ledges above the base."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg. A cream block rises above ochre arches with a three-bay entrance tower and a dark rooftop trellis."
+  }
+ ]
+}

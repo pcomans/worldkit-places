@@ -1,0 +1,249 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w262089818",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:ac5ee0ff5d0dc3b1850fef636ce5b1784cc35037d5fd3e9688afbbd352c85954"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    8.097,
+    0.918,
+    2.088,
+    1.132,
+    10.435,
+    1.141,
+    5.201,
+    1.139,
+    8.682,
+    0.828,
+    4.618,
+    10.51,
+    5.908,
+    1.363,
+    1.415,
+    1.613,
+    3.179,
+    2.464,
+    9.902,
+    1.141,
+    8.884,
+    1.069,
+    2.505,
+    8.131,
+    0.405,
+    2.708,
+    1.201,
+    6.947,
+    0.974,
+    2.276,
+    1.385
+   ],
+   "turns_deg": [
+    42.6,
+    90.834,
+    -90.29,
+    90.265,
+    -90.16,
+    -89.862,
+    89.884,
+    89.57,
+    -89.624,
+    -90.332,
+    90.423,
+    89.856,
+    90.071,
+    90.081,
+    -89.96,
+    89.76,
+    -89.783,
+    -94.265,
+    89.317,
+    -84.997,
+    89.804,
+    -89.846,
+    89.953,
+    -0.101,
+    -0.115,
+    90.058,
+    44.841,
+    -44.843,
+    -62.751,
+    63.28,
+    46.332
+   ],
+   "e0_bearing_deg": 171.813
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e27"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "painted_smooth"
+      ],
+      "better_option": "The cream finish has a pronounced pattern of large rusticated blocks with recessed joints."
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "cream"
+      ]
+     },
+     "body": {
+      "pick": [
+       "white"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "ornate"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "blank_wall",
+      "service_doors"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "fire_escape"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg. A high rope-trimmed arch and zigzag fire escape occupy the white recess between two decorated bays."
+  }
+ ]
+}

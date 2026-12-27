@@ -1,0 +1,229 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w272814745",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:b1dd349a19ad4df1dd93d96ae09bd5e8e8d72aa075111af62671e713a88b5908"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    9.653,
+    1.159,
+    1.776,
+    1.158,
+    1.777,
+    2.611,
+    6.335,
+    2.033,
+    2.7,
+    0.8,
+    1.793,
+    1.364,
+    2.385,
+    2.054,
+    6.289,
+    1.696,
+    4.748,
+    1.705,
+    9.428,
+    0.462,
+    7.675
+   ],
+   "turns_deg": [
+    89.994,
+    0.236,
+    89.702,
+    -90.141,
+    -89.832,
+    90.162,
+    -0.084,
+    89.675,
+    -89.736,
+    55.146,
+    34.749,
+    34.45,
+    55.617,
+    -89.671,
+    89.758,
+    89.975,
+    -90.006,
+    -90.043,
+    90.056,
+    0.442,
+    89.554
+   ],
+   "e0_bearing_deg": 170.603
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e20"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "row_housing"
+     ],
+     "better_option": "The attached house has a steep asymmetric front gable and decorative half-timber pattern that distinguish it from a repetitive row."
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "brick"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "red_brick"
+      ]
+     },
+     "body": {
+      "pick": [
+       "white"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "small_pane_grid"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "vehicle_entry"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "pitched_roof"
+     ],
+     "better_option": "The left verge sweeps up in a long curve to the right-hand peak in front of a transverse roof slope."
+    },
+    "rooftop_features": {
+     "pick": [
+      "vents"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "complex"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid"
+     ],
+     "better_option": "Only the upper gable window group stands slightly proud on a narrow bracketed sill."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A long sweeping gable and grey timber pattern rise over white window groups and a red brick garage base."
+  }
+ ]
+}

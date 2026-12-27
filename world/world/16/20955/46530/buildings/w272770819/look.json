@@ -1,0 +1,251 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w272770819",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:820961fa45d3983bd508084bb12018b0c62cacc4c36c47ad3dfa8b30f0c86d13"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    1.755,
+    1.255,
+    7.501,
+    1.167,
+    1.564,
+    1.573,
+    0.659,
+    1.297,
+    1.525,
+    1.412,
+    16.44,
+    1.159,
+    1.848,
+    1.305,
+    2.88,
+    6.478,
+    1.605,
+    3.678,
+    1.389,
+    4.975,
+    11.217,
+    5.15,
+    3.37,
+    2.203,
+    1.756,
+    1.338,
+    2.418,
+    1.596,
+    7.537,
+    0.419,
+    0.471,
+    1.296
+   ],
+   "turns_deg": [
+    40.325,
+    42.513,
+    -42.508,
+    -49.699,
+    49.831,
+    34.586,
+    54.763,
+    -46.751,
+    47.227,
+    42.638,
+    -42.599,
+    -48.471,
+    48.568,
+    41.344,
+    -41.599,
+    90.22,
+    89.83,
+    -89.782,
+    -90.621,
+    91.557,
+    88.243,
+    90.705,
+    -90.142,
+    -89.906,
+    89.883,
+    -89.959,
+    90.142,
+    -90.069,
+    90.048,
+    -0.181,
+    89.485,
+    -39.62
+   ],
+   "e0_bearing_deg": 170.752
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e10"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ],
+      "better_option": "The plaster has a coarse pattern of overlapping trowel strokes across the entire wall."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "cream"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ],
+      "better_option": "Widely spaced groups each contain two closely set transomed windows divided by a narrow strip of plaster."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "vehicle_entry"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "shaped_parapet"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "fire_escape"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg. A pale textured corner block has black-framed window pairs behind a light metal fire escape and a deep arched entry below."
+  }
+ ]
+}

@@ -1,0 +1,248 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w261725029",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:bacb1d7561fbd5dfe933f04e40b3d63d1537e6486cefb5be4846c89a6d9d8808"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    1.742,
+    7.189,
+    0.294,
+    1.284,
+    3.561,
+    1.284,
+    3.618,
+    0.741,
+    1.158,
+    7.517,
+    1.159,
+    0.573,
+    4.044,
+    2.091,
+    1.292,
+    7.627,
+    6.392,
+    0.802,
+    3.19,
+    0.793,
+    12.503,
+    0.926,
+    1.743,
+    0.927,
+    7.989,
+    2.79,
+    0.842,
+    4.839
+   ],
+   "turns_deg": [
+    90.174,
+    -0.145,
+    1.518,
+    88.571,
+    -90.144,
+    -89.856,
+    89.989,
+    -0.024,
+    89.916,
+    -89.943,
+    -90.065,
+    90.001,
+    0.054,
+    0.08,
+    0.024,
+    89.791,
+    90.086,
+    89.873,
+    -89.857,
+    -90.045,
+    90.026,
+    89.391,
+    -89.248,
+    -90.08,
+    90.002,
+    89.992,
+    -89.914,
+    89.83
+   ],
+   "e0_bearing_deg": 170.981
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e27"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "multi_storey"
+     ],
+     "storeys": 2,
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "stone_terracotta"
+      ],
+      "better_option": "The visible finish imitates rough split stone in large courses painted green, with the underlying construction unclear."
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "green"
+      ],
+      "better_option": "The base is a deeper olive green than the sage siding above."
+     },
+     "body": {
+      "pick": [
+       "green"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "body": {
+      "pick": [
+       "grid_infill"
+      ],
+      "better_option": "Three closely spaced sashes share a single surround on the projection while isolated openings sit behind the fire escape."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "ornate"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows",
+      "blank_wall",
+      "service_doors"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ],
+     "better_option": "The bracketed cornice steps up over the broad right bay."
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "fire_escape"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A green front pairs a tall square bay with a recessed fire escape over a white arched entrance."
+  }
+ ]
+}

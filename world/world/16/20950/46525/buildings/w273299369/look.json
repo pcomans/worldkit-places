@@ -1,0 +1,343 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w273299369",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:f1069d78058311f28bd6738fcfc06325937e6c8bb6095b6ed45a3520d104d110"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    7.278,
+    1.581,
+    2.435,
+    1.582,
+    5.001,
+    0.741,
+    2.243,
+    0.385,
+    3.222,
+    1.367,
+    4.449,
+    0.877,
+    1.25,
+    0.868,
+    5.904,
+    9.157,
+    3.999,
+    0.456,
+    6.885,
+    0.67,
+    1.916,
+    0.671,
+    4.63,
+    1.099,
+    2.229,
+    0.844,
+    0.688,
+    1.083,
+    1.994,
+    0.915,
+    4.529,
+    0.982,
+    2.152,
+    1.65,
+    2.233,
+    0.798,
+    0.723,
+    0.689,
+    2,
+    1.501,
+    1.881,
+    0.761,
+    4.269,
+    1.102,
+    2.197,
+    1.023,
+    0.494,
+    1.042,
+    2.229,
+    1.253,
+    4.371,
+    0.483,
+    1.815,
+    0.481,
+    7.142,
+    0.695,
+    3.741,
+    9.211,
+    0.913,
+    4.788,
+    0.957,
+    1.509,
+    0.957,
+    4.631,
+    1.277,
+    5.297,
+    1.278,
+    4.686,
+    1.706,
+    2.366,
+    1.706,
+    1.375,
+    6.219,
+    1.08,
+    6.535,
+    20.9,
+    6.546,
+    1.466
+   ],
+   "turns_deg": [
+    89.829,
+    89.835,
+    -89.721,
+    -90.321,
+    90.149,
+    89.644,
+    -89.538,
+    90.088,
+    -90.268,
+    -89.944,
+    89.983,
+    90.385,
+    -90.464,
+    -89.431,
+    89.593,
+    89.891,
+    90.12,
+    89.964,
+    -89.919,
+    89.597,
+    -89.495,
+    -89.565,
+    89.376,
+    -54.038,
+    53.977,
+    68.796,
+    -68.204,
+    -55.379,
+    54.906,
+    46.959,
+    -47.013,
+    89.935,
+    -89.888,
+    -136.694,
+    46.538,
+    48.318,
+    -48.353,
+    -59.009,
+    58.884,
+    37.494,
+    -127.101,
+    -89.835,
+    89.716,
+    -50.776,
+    50.851,
+    57.059,
+    -57.797,
+    -61.798,
+    62.39,
+    32.074,
+    -31.994,
+    90.745,
+    -90.553,
+    -90.734,
+    90.534,
+    -90.668,
+    90.692,
+    89.9,
+    90.186,
+    -0.118,
+    90.144,
+    -90.263,
+    -89.678,
+    89.908,
+    89.553,
+    -89.555,
+    -89.958,
+    89.842,
+    89.874,
+    -89.86,
+    -90.14,
+    90.253,
+    -0.109,
+    89.575,
+    -89.505,
+    89.885,
+    90.099,
+    -89.854
+   ],
+   "e0_bearing_deg": 170.111
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e57"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "brick"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "tan"
+      ]
+     },
+     "body": {
+      "pick": [
+       "cream"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ],
+      "better_option": "The openings cluster on the three faces of each bay with wider solid margins between the two groups."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "paired"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows",
+      "vehicle_entry"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "flush"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "pitched_roof"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "fire_escape"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg. Twin cream bays and a pale fire escape rise above a buff brick garage front under a red tiled slope."
+  }
+ ]
+}

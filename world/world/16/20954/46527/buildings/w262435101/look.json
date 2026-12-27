@@ -1,0 +1,238 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w262435101",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:388e3b9417d2ab290b77def6b9aba6a00acfb1c7a4c052275d4c00f846bf1355"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    1.626,
+    6.979,
+    2.082,
+    8.887,
+    1.691,
+    0.437,
+    0.943,
+    7.327,
+    0.884,
+    1.583,
+    1.957,
+    1.111,
+    5.416,
+    9.054,
+    2.031,
+    2.475,
+    4.274,
+    2.474,
+    2.301,
+    8.539,
+    5.478,
+    0.897,
+    2.372,
+    1.252,
+    1.184
+   ],
+   "turns_deg": [
+    89.736,
+    0.041,
+    89.865,
+    -89.855,
+    -90.133,
+    89.851,
+    0.454,
+    -0.174,
+    87.346,
+    -21.646,
+    28.295,
+    27.355,
+    -31.649,
+    90.26,
+    0.076,
+    90.038,
+    -90.094,
+    -89.879,
+    90.044,
+    -0.156,
+    89.039,
+    -18.191,
+    16.639,
+    25.043,
+    -22.305
+   ],
+   "e0_bearing_deg": 171.621
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e12"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "white"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "grid_infill"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "vehicle_entry"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "canopy"
+     ],
+     "better_option": "A rounded striped fabric hood projects over the arched entry recess."
+    },
+    "roofline": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "fire_escape",
+      "awning"
+     ],
+     "better_option": "The fabric awning follows a half-round arch with a straight hanging skirt."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A pale stucco front pairs a canted window bay with a fire escape above a striped entrance hood."
+  }
+ ]
+}

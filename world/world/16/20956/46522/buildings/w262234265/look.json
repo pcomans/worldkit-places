@@ -1,0 +1,248 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w262234265",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:ba40dbae85cfccc113a966a285383304c2b329a180282b34041096fab35009f3"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    2.058,
+    0.966,
+    0.665,
+    0.939,
+    2.149,
+    1.173,
+    23.441,
+    5.058,
+    1.283,
+    1.54,
+    1.231,
+    4.922,
+    1.169,
+    0.831,
+    2.251,
+    0.868,
+    1.311,
+    0.975,
+    2.25,
+    1.026,
+    8.745,
+    1.178,
+    2.247,
+    1.123,
+    0.877,
+    1.054,
+    2.473,
+    1.006,
+    1.252,
+    1.692
+   ],
+   "turns_deg": [
+    32.631,
+    60.501,
+    -59.966,
+    -60.146,
+    59.726,
+    17.789,
+    72.518,
+    0.087,
+    53.228,
+    36.118,
+    46.162,
+    -45.575,
+    89.521,
+    -53.277,
+    53.618,
+    53.881,
+    -54.262,
+    -43.945,
+    44.331,
+    41.528,
+    -41.45,
+    -42.874,
+    42.24,
+    49.203,
+    -48.11,
+    -54.259,
+    53.642,
+    56.698,
+    -56.048,
+    56.493
+   ],
+   "e0_bearing_deg": 170.661
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e20"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "brick"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "tan"
+      ]
+     },
+     "body": {
+      "pick": [
+       "blue_grey"
+      ],
+      "better_option": "The finish is a darker, slightly violet slate blue than the blue-grey swatch."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ],
+     "better_option": "The paired sashes have narrow border panes in their upper halves alongside shorter eight-light windows."
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows",
+      "vehicle_entry"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "fire_escape"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. White sashes and smaller divided windows punctuate slate-blue stucco above a golden brick base."
+  }
+ ]
+}

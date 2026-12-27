@@ -1,0 +1,226 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w288336467",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:965cab1cdb2371b4f79cb8aabec10f40b27242821623fcb6ae12362655ed9a9a"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    3.589,
+    1.342,
+    3.711,
+    1.35,
+    0.654,
+    3.262,
+    8.263,
+    0.778,
+    1.204,
+    4.399,
+    1.242,
+    8.597,
+    3.974,
+    2.3,
+    4.298,
+    2.566,
+    4.346,
+    2.562,
+    6.041,
+    14.728
+   ],
+   "turns_deg": [
+    90.002,
+    -90.074,
+    90.215,
+    89.606,
+    -89.954,
+    90.109,
+    -89.71,
+    90.184,
+    -90.385,
+    90.025,
+    -89.808,
+    89.782,
+    90.14,
+    89.932,
+    -89.86,
+    -90.055,
+    90.044,
+    89.706,
+    -89.706,
+    89.807
+   ],
+   "e0_bearing_deg": 158.56
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e18"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "masonry_block"
+     ],
+     "better_option": "The brick walls and classical trim belong to a small detached house with a pitched roof and columned porch."
+    },
+    "base_height": {
+     "pick": [
+      "no_distinct_base"
+     ]
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "brick"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "red_brick"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "pitched_roof"
+     ],
+     "better_option": "A wide three-window dormer repeats the triangular pediment of the porch below."
+    },
+    "rooftop_features": {
+     "pick": [
+      "vents"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "canopy"
+     ],
+     "better_option": "A deep gabled portico supported by paired columns projects over the stair landing."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A red brick house has a white columned porch and a matching pedimented dormer above it."
+  }
+ ]
+}

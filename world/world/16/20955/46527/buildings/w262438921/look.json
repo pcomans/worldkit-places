@@ -1,0 +1,236 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w262438921",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:257fd638ed1381018fc6935d8432b879c7f660320c9bfb687ad6e1aa639f57f6"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    0.461,
+    9.671,
+    2.619,
+    8.188,
+    2.619,
+    9.189,
+    2.654,
+    3.481,
+    4.294,
+    3.483,
+    3.376,
+    3.212,
+    4.417,
+    3.224,
+    2.049,
+    9.244,
+    2.351,
+    7.964,
+    2.353,
+    0.147,
+    9.805,
+    0.337,
+    16.784
+   ],
+   "turns_deg": [
+    90.082,
+    -0.018,
+    89.914,
+    -89.92,
+    -90.058,
+    90.085,
+    89.797,
+    -89.944,
+    90.05,
+    90.096,
+    -89.994,
+    -90.048,
+    89.842,
+    90.268,
+    -90.208,
+    90.092,
+    89.862,
+    -89.844,
+    -89.892,
+    91.216,
+    -1.331,
+    0.208,
+    89.744
+   ],
+   "e0_bearing_deg": 171.131
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e22"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "brick"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "beige"
+      ]
+     },
+     "body": {
+      "pick": [
+       "tan"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ],
+     "better_option": "The upper groups are rectangular but the entire row immediately over the garages has shallow segmental heads."
+    },
+    "window_panes": {
+     "pick": [
+      "small_pane_grid"
+     ],
+     "better_option": "The small rectangular panes are crowned by separate transoms with circular tracery."
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "ornate"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "vehicle_entry",
+      "ordinary_windows"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "canopy"
+     ],
+     "better_option": "A scalloped fabric awning shelters a recessed entrance within a pilastered surround."
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "fire_escape",
+      "awning"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg. A buff four-storey front has ornate end bays, arched windows, a central fire escape and a dark entrance awning."
+  }
+ ]
+}

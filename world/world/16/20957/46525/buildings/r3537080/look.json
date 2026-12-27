@@ -1,0 +1,287 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "r3537080",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:8bfd2215e14a250d2960e3864fd0b106c67d2388647da535f5f0d91307f1c2ff"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    25.842,
+    1.691,
+    6.834,
+    6.747,
+    1.571,
+    9.878,
+    1.632,
+    3.07,
+    1.688,
+    0.953,
+    2.581,
+    1.705,
+    16.865,
+    0.539,
+    4.126,
+    0.271,
+    0.475,
+    0.472,
+    0.594,
+    0.596,
+    0.595,
+    0.593,
+    0.633,
+    0.64,
+    0.644,
+    0.454,
+    0.453,
+    0.197,
+    11.479,
+    1.193,
+    11.02,
+    4.405,
+    3.558,
+    0.73,
+    2.581,
+    2.402,
+    18.348,
+    18.823,
+    5.454,
+    20.916
+   ],
+   "turns_deg": [
+    90.039,
+    -90.165,
+    90.15,
+    89.973,
+    89.962,
+    -89.983,
+    -42.791,
+    42.706,
+    47.016,
+    43.173,
+    -90.082,
+    -90.126,
+    90.105,
+    -89.865,
+    89.504,
+    -40.202,
+    10.137,
+    13.981,
+    15.492,
+    17.999,
+    18.123,
+    18.051,
+    17.176,
+    19.916,
+    19.842,
+    14.213,
+    16.248,
+    4.161,
+    -53.997,
+    -90.6,
+    89.875,
+    89.952,
+    90.127,
+    -89.793,
+    89.704,
+    -90.209,
+    -89.763,
+    89.938,
+    90.13,
+    -90.116
+   ],
+   "e0_bearing_deg": 171.538
+  },
+  "courtyards": [
+   [
+    [
+     19.871,
+     -2.73
+    ],
+    [
+     23.991,
+     -2.108
+    ],
+    [
+     26.597,
+     -19.268
+    ],
+    [
+     22.477,
+     -19.89
+    ]
+   ]
+  ],
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e12"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "masonry_block"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "brick"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "red_brick"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ],
+      "better_option": "Widely separated groups contain tightly paired or tripled arches sharing slender pale shafts."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "arched"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows",
+      "large_glazing"
+     ],
+     "better_option": "The full-length glazing consists of two sets of divided-light double doors with transoms beside conventional windows."
+    },
+    "main_entrance": {
+     "pick": [
+      "flush"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "pitched_roof"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A two-storey red brick front has paired round-headed windows over patterned brick arches and a low faceted bay."
+  }
+ ]
+}

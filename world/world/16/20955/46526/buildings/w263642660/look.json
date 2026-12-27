@@ -1,0 +1,264 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w263642660",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:989819e32aec1bb940e89bdd4035eba2d8ad7c5d1fd809583dd13c07d63cf7b8"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    7.92,
+    0.722,
+    0.987,
+    1.372,
+    1.315,
+    1.55,
+    1.064,
+    1.409,
+    1.246,
+    4.545,
+    0.993,
+    1.478,
+    1.057,
+    5.059,
+    0.807,
+    1.709,
+    0.766,
+    1.871,
+    0.814,
+    1.338,
+    0.848,
+    0.819,
+    1.011,
+    1.141,
+    1.584,
+    1.5,
+    3.898,
+    0.277,
+    6.379,
+    1.63,
+    4.705,
+    1.639,
+    0.463,
+    5.55,
+    1.573,
+    2.485,
+    1.561,
+    3.972,
+    4.214
+   ],
+   "turns_deg": [
+    90.114,
+    89.959,
+    -67.656,
+    67.652,
+    43.632,
+    -43.829,
+    -51.287,
+    51.707,
+    40.915,
+    -41.123,
+    -53.696,
+    53.477,
+    48.527,
+    -48.459,
+    -44.939,
+    44.811,
+    48.684,
+    -48.381,
+    -47.752,
+    47.944,
+    43.933,
+    -44.443,
+    90.422,
+    -56.795,
+    56.741,
+    56.604,
+    -56.698,
+    90.317,
+    -0.346,
+    90.225,
+    -90.219,
+    -90.181,
+    89.566,
+    0.548,
+    90.248,
+    -90.268,
+    -89.958,
+    89.921,
+    0.087
+   ],
+   "e0_bearing_deg": 171.11
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e13"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ],
+      "better_option": "The painted base has a pronounced staggered pattern of rectangular courses that disappears above the entry."
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "light_grey"
+      ]
+     },
+     "body": {
+      "pick": [
+       "white"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "vehicle_entry"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "plain_parapet"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "fire_escape"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg. A white bay front has a broad metal fire escape above a grey base with a round-arched gate."
+  }
+ ]
+}

@@ -1,0 +1,242 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w256592529",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:caff601a54953a3ec0d4f730ba3019b13941096ed64692bcde4012ba9b7ce7be"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    2.878,
+    1.447,
+    4.288,
+    2.194,
+    4.816,
+    1.785,
+    4.591,
+    1.421,
+    3.168,
+    1.431,
+    1.701,
+    1.964,
+    5.353,
+    3.598,
+    1.724,
+    6.249,
+    14.746,
+    3.604,
+    2.027,
+    3.323,
+    17.085,
+    6.847,
+    2.037,
+    3.107,
+    4.557,
+    2.006,
+    2.216,
+    1.438
+   ],
+   "turns_deg": [
+    90.017,
+    89.936,
+    -89.959,
+    90.024,
+    -89.896,
+    -90.173,
+    90.098,
+    -89.952,
+    89.845,
+    90.101,
+    -90.162,
+    90.354,
+    -90.129,
+    89.964,
+    90.013,
+    -90.277,
+    90.229,
+    89.845,
+    -89.69,
+    -90.059,
+    89.845,
+    90.021,
+    89.902,
+    -90.049,
+    90.157,
+    -90.223,
+    90.189,
+    -89.97
+   ],
+   "e0_bearing_deg": 172.433
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e20"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "plain_utilitarian"
+     ],
+     "better_option": "This plain stucco residential block has a composed front with matching projecting ends and a recessed gallery."
+    },
+    "base_height": {
+     "pick": [
+      "no_distinct_base"
+     ]
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "white"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "wide"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "paired"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "balconies_recessed"
+     ],
+     "better_option": "The squared bays rise from the plinth and include long stretches of solid stucco below the windows."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A white stucco front has wide paired windows, shallow projecting ends and reddish brown trim."
+  }
+ ]
+}

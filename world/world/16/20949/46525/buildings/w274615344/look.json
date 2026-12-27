@@ -1,0 +1,262 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w274615344",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:17e74f783a771d90b7c34c31ced1e7a1b16d7ce38ce759545f894a6ace17ca34"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    2.233,
+    0.848,
+    5.933,
+    0.679,
+    2.422,
+    1.112,
+    1.601,
+    1.044,
+    2.555,
+    1.106,
+    5.477,
+    0.913,
+    2.489,
+    0.843,
+    1.455,
+    1.789,
+    0.843,
+    2.195,
+    0.948,
+    1.446,
+    0.828,
+    1.93,
+    1.042,
+    0.493,
+    0.344,
+    9.531,
+    1.374,
+    2.843,
+    0.625,
+    3.7,
+    0.617,
+    3.389,
+    1.374,
+    3.3,
+    5.577,
+    10.213,
+    0.801,
+    0.72
+   ],
+   "turns_deg": [
+    58.591,
+    48.818,
+    -48.603,
+    -71.424,
+    71.246,
+    53.071,
+    -52.824,
+    -58.274,
+    58.109,
+    62.703,
+    -62.59,
+    -58.522,
+    58.472,
+    57.587,
+    -57.586,
+    90.026,
+    -67.787,
+    67.644,
+    55.126,
+    -54.793,
+    -53.737,
+    53.397,
+    47.744,
+    -48.782,
+    91.717,
+    -0.614,
+    89.913,
+    -89.976,
+    -90.302,
+    90.431,
+    89.688,
+    -89.615,
+    -90.226,
+    90.155,
+    -0.013,
+    89.994,
+    90.075,
+    -58.837
+   ],
+   "e0_bearing_deg": 177.741
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e2"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "brick"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "beige"
+      ],
+      "better_option": "The wall is a pale dusty pink with more rose in it than beige."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "ornate"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "vehicle_entry"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid"
+     ],
+     "better_option": "The two canted bays flanking the stair project only at the top floor above flush paired windows."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A pink garage base and smooth pale walls carry bracketed upper bays and a brown dentilled cornice."
+  }
+ ]
+}

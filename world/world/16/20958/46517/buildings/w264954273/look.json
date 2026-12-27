@@ -1,0 +1,237 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w264954273",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:6328d4cb3eebfacc0ef0967ba0523506271627ee9f2237ce2355ac6560146b74"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    6.962,
+    1.676,
+    2.647,
+    1.677,
+    5.683,
+    1.368,
+    1.677,
+    2.289,
+    8.382,
+    2.278,
+    1.324,
+    7.107,
+    1.852,
+    2.864,
+    1.853,
+    6.359,
+    0.366,
+    0.882,
+    1.205,
+    3.087,
+    1.337,
+    0.619,
+    1.136,
+    3.177,
+    1.31,
+    0.618
+   ],
+   "turns_deg": [
+    89.538,
+    89.763,
+    -89.574,
+    -90.017,
+    89.755,
+    0.138,
+    90.107,
+    -91.592,
+    91.518,
+    88.493,
+    -88.403,
+    89.747,
+    90.219,
+    -88.469,
+    -91.534,
+    89.398,
+    10.749,
+    79.654,
+    -57.762,
+    57.9,
+    49.956,
+    -49.591,
+    -61.229,
+    60.958,
+    48.981,
+    -48.703
+   ],
+   "e0_bearing_deg": 176.376
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e23"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "cream"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "grid_infill"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "wide"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "three_part"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "vehicle_entry"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "recessed"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "overhanging_eave"
+     ],
+     "better_option": "The projecting edge carries a short sloping skirt of grey-green shingles folded around both bays."
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. Two pale bays with broad dark-framed windows overhang a central glazed entrance and flanking garages."
+  }
+ ]
+}

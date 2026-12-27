@@ -1,0 +1,246 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w265502855",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:1f1958d67c4de3e81cae941df6c6b6aa6a52c2f19b89d47f67678cccb8314311"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    12.98,
+    3.117,
+    1.751,
+    2.573,
+    1.819,
+    1.327,
+    2.359,
+    1.879,
+    1.438,
+    0.971,
+    0.83,
+    4.175,
+    0.651,
+    7.086,
+    1.273,
+    4.322,
+    0.921,
+    5.183,
+    2.645,
+    1.708,
+    1.647,
+    0.953,
+    6.091,
+    0.775,
+    2.323,
+    11.183,
+    0.285,
+    16.538,
+    16.9
+   ],
+   "turns_deg": [
+    90.089,
+    89.9,
+    -89.926,
+    90,
+    -90.038,
+    90.034,
+    -89.864,
+    -90.294,
+    -89.709,
+    89.73,
+    -90.01,
+    90.033,
+    90.012,
+    0.152,
+    -90.18,
+    90.125,
+    0.145,
+    89.815,
+    0.074,
+    90.197,
+    -90.375,
+    89.985,
+    -89.902,
+    -90.064,
+    89.979,
+    90.174,
+    -89.823,
+    89.798,
+    89.943
+   ],
+   "e0_bearing_deg": 171.302
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e28"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "white"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ],
+     "better_option": "A narrow divided transom caps each tall light on the angled bay faces."
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "ornate"
+     ],
+     "better_option": "Raised shields alternate with draped swags between successive rows of bay windows."
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows",
+      "vehicle_entry"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "recessed"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "fire_escape"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg. Three pale faceted bays with relief garlands rise above four garage doors."
+  }
+ ]
+}

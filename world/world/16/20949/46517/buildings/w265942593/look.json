@@ -1,0 +1,255 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w265942593",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:8a65540b4c5d7bd1afa689205e1ff662182b7c24c52323c708dd25b646bfed86"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    2.134,
+    0.96,
+    3.224,
+    0.6,
+    1.688,
+    1.728,
+    1.559,
+    1.518,
+    5.44,
+    1.129,
+    1.569,
+    1.233,
+    1.252,
+    1.072,
+    1.931,
+    1.123,
+    5.342,
+    0.974,
+    1.657,
+    1.279,
+    0.601,
+    1.823,
+    9.07,
+    1.428,
+    0.889,
+    8.517,
+    1.4,
+    5.377,
+    1.39,
+    8.094,
+    0.233,
+    1.816,
+    1.267,
+    0.968
+   ],
+   "turns_deg": [
+    46.806,
+    46.544,
+    -46.476,
+    -42.177,
+    41.424,
+    38.33,
+    46.869,
+    40.307,
+    -34.847,
+    -53.892,
+    53.67,
+    47.155,
+    -46.946,
+    -56.783,
+    56.73,
+    62.452,
+    -62.449,
+    -48.846,
+    48.952,
+    28.3,
+    38.98,
+    22.692,
+    0.008,
+    90.072,
+    89.706,
+    -89.848,
+    89.878,
+    -89.903,
+    -90.035,
+    90.138,
+    -90.855,
+    90.945,
+    90.01,
+    -46.911
+   ],
+   "e0_bearing_deg": 176.938
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e8"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "concrete_block"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "navy"
+      ],
+      "better_option": "The base is a brighter, more saturated medium blue than navy."
+     },
+     "body": {
+      "pick": [
+       "blue_grey"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "ornate"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows",
+      "blank_wall"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid"
+     ],
+     "better_option": "A rounded corner bay and two faceted bays beside the entrance start above the lowest sash row."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg. A blue-grey sided front has round and angular bays, white sashes and a deep bracketed cornice."
+  }
+ ]
+}

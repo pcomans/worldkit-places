@@ -1,0 +1,262 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w263505165",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:bd234e8a0cb5a9e08307fae1fa0b5b68e670d08d2e4a85e7b3d5fa8fa9fef3b9"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    8.742,
+    2.772,
+    6.519,
+    2.781,
+    8.124,
+    1.832,
+    1.098,
+    2.733,
+    1.473,
+    0.96,
+    1.042,
+    1.693,
+    1.662,
+    0.914,
+    1.432,
+    1.593,
+    1.593,
+    1.375,
+    1.652,
+    1.425,
+    0.74,
+    1.063,
+    1.532,
+    1.46,
+    2.05,
+    1.303,
+    3.034,
+    1.404,
+    23.102,
+    1.436,
+    2.55,
+    1.399,
+    16.068,
+    1.215,
+    1.658,
+    1.212,
+    5.562
+   ],
+   "turns_deg": [
+    90.019,
+    90.01,
+    -89.966,
+    -90.063,
+    88.952,
+    84.186,
+    -42.402,
+    52.965,
+    38.9,
+    -50.902,
+    -46.162,
+    48.485,
+    55.052,
+    -51.054,
+    -49.402,
+    50.87,
+    40.906,
+    -80.973,
+    36.238,
+    47.251,
+    -52.719,
+    -35.695,
+    45.296,
+    42.842,
+    -42.556,
+    -55.466,
+    57.607,
+    46.628,
+    41.163,
+    50.842,
+    39.217,
+    39.16,
+    -39.282,
+    -46.68,
+    46.624,
+    46.674,
+    -46.566
+   ],
+   "e0_bearing_deg": 171.024
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e26"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "postmodern_clad"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "concrete_block"
+      ],
+      "better_option": "The tan wall has a coarse mottled stucco texture with fine score lines across the spandrels."
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ],
+      "better_option": "The tan wall has a coarse mottled stucco texture with fine score lines across the spandrels."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ],
+      "better_option": "The tan wall has a coarse mottled stucco texture with fine score lines across the spandrels."
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "mid_grey"
+      ]
+     },
+     "body": {
+      "pick": [
+       "tan"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "grid_infill"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "wide"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "service_doors"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid"
+     ],
+     "better_option": "The faceted bays form a continuous zigzag along the street and start above the block base."
+    },
+    "side_walls": {
+     "pick": [
+      "some_windows"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. Four tiers of broad dark-framed windows wrap around tan angled bays above a grey block base."
+  }
+ ]
+}

@@ -1,0 +1,278 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "r3567195",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:3276cdd58cbda25a46df69d9bd1760049796c7ae4b81c030c0f89b3da62410c8"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    5.806,
+    3.893,
+    12.838,
+    0.446,
+    1.013,
+    3.346,
+    0.506,
+    2.562,
+    0.529,
+    2.721,
+    0.529,
+    2.043,
+    1.194,
+    2.4,
+    1.036,
+    1.16,
+    8.033,
+    2.146,
+    0.911,
+    1.43,
+    12.334,
+    1.331,
+    1.346,
+    3.007,
+    2.317,
+    3.604,
+    3.119,
+    2.811,
+    0.989,
+    0.957
+   ],
+   "turns_deg": [
+    89.423,
+    0.089,
+    -0.073,
+    89.079,
+    -89.021,
+    89.868,
+    89.62,
+    -89.498,
+    -89.912,
+    89.821,
+    90.179,
+    -90.19,
+    -59.955,
+    59.904,
+    90.452,
+    -90.399,
+    90.077,
+    41.766,
+    -41.751,
+    -89.648,
+    89.667,
+    90.112,
+    -50.87,
+    50.625,
+    90.03,
+    -89.984,
+    -46.638,
+    46.549,
+    56.011,
+    -55.332
+   ],
+   "e0_bearing_deg": 170.583
+  },
+  "courtyards": [
+   [
+    [
+     4.27,
+     -13.064
+    ],
+    [
+     6.506,
+     -9.723
+    ],
+    [
+     12.202,
+     -8.78
+    ],
+    [
+     13.312,
+     -15.428
+    ],
+    [
+     10.415,
+     -15.917
+    ],
+    [
+     9.966,
+     -13.208
+    ],
+    [
+     4.446,
+     -14.119
+    ]
+   ]
+  ],
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e5"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "tan"
+      ],
+      "better_option": "The shingles have a distinct pinkish peach cast missing from tan."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ],
+      "better_option": "Pairs of narrow isolated openings alternate with broad grouped windows spanning the projecting bays."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "blank_wall"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "recessed"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "plain_parapet"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. Green bands divide three tiers of white windows on a peach shingled front with square projecting bays."
+  }
+ ]
+}

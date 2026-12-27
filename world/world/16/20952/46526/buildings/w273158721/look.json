@@ -1,0 +1,240 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w273158721",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:2a946e719f33ed0114c0c354372358434b89c9bcd0772acd918498b0c60c1794"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    1.743,
+    9.976,
+    2.203,
+    3.981,
+    1.02,
+    4.049,
+    1.767,
+    1.586,
+    1.413,
+    3.441,
+    1.74,
+    6.099,
+    1.372,
+    3.424,
+    1.596,
+    4.04,
+    8.458,
+    3.684,
+    4.083,
+    2.952,
+    4.239,
+    0.883,
+    2.035,
+    0.875,
+    1.338,
+    5.544,
+    14.662
+   ],
+   "turns_deg": [
+    90.12,
+    -0.018,
+    89.981,
+    -89.98,
+    51.351,
+    -51.378,
+    -89.885,
+    89.872,
+    -55.516,
+    55.527,
+    36.689,
+    53.15,
+    -89.875,
+    89.912,
+    -89.95,
+    89.982,
+    90.108,
+    37.116,
+    -37.094,
+    -48.515,
+    48.416,
+    90.183,
+    -90.171,
+    -89.744,
+    89.644,
+    0.111,
+    89.963
+   ],
+   "e0_bearing_deg": 170.689
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e26"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "masonry_block"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "red_brick"
+      ],
+      "better_option": "The painted wall is a dusty salmon pink, lighter and pinker than brick red."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "small_pane_grid"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "vehicle_entry"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ],
+     "better_option": "The central arch rises through the garage level into the window row above and ends just under two slit windows."
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "fire_escape"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg. A salmon facade has a high arched entrance and two iron landings across the middle three window axes."
+  }
+ ]
+}

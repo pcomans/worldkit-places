@@ -1,0 +1,237 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w273163471",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:274f31ea3caca5c871102e30b78cd1d53084a89590471fd3a7001994eb42b815"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    6.669,
+    0.681,
+    1.145,
+    0.803,
+    0.478,
+    0.71,
+    5.266,
+    1.843,
+    2.066,
+    7.329,
+    2.057,
+    2.163,
+    4.93,
+    1.45,
+    5.535,
+    1.45,
+    2.852,
+    0.437,
+    1.503,
+    1.492,
+    1.701,
+    1.021,
+    8.38,
+    0.382,
+    0.971
+   ],
+   "turns_deg": [
+    90.128,
+    -42.465,
+    48.061,
+    16.783,
+    24.973,
+    22.284,
+    -69.633,
+    90.014,
+    -89.851,
+    89.792,
+    90.25,
+    -90.332,
+    90.192,
+    -90.362,
+    90.322,
+    89.678,
+    -89.652,
+    -66.513,
+    70.643,
+    36.235,
+    49.543,
+    55.844,
+    -55.851,
+    90.725,
+    -90.808
+   ],
+   "e0_bearing_deg": 171.341
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e14"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "charcoal"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "recessed"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "pitched_roof"
+     ],
+     "better_option": "Two wide, shallow-capped dormers interrupt the slope and a finial rises above the polygonal corner."
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "balconies_recessed"
+     ],
+     "better_option": "The open upper gallery sits over the entrance within a projecting two-storey porch."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. Dark coursed siding frames a white two-level porch beneath a pair of broad dormers."
+  }
+ ]
+}

@@ -1,0 +1,239 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w263494057",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:34abe05f01c5f177fbe5ae52d3cdddde6fdd8c96764e84918671eb03ab95f355"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    2.614,
+    1.083,
+    2.636,
+    1.045,
+    2.657,
+    1.119,
+    3.001,
+    0.989,
+    2.405,
+    0.936,
+    0.867,
+    1.34,
+    0.902,
+    2.09,
+    1.063,
+    1.359,
+    0.904,
+    2.142,
+    1.207,
+    0.714,
+    7.482,
+    1.491,
+    4.113,
+    1.491,
+    7.239,
+    10.627,
+    1.315
+   ],
+   "turns_deg": [
+    41.384,
+    41.139,
+    -41.368,
+    -50.027,
+    49.631,
+    45.824,
+    -45.698,
+    -42.574,
+    43.623,
+    41.194,
+    -42.1,
+    89.787,
+    -47.799,
+    48.154,
+    36.696,
+    -36.589,
+    -44.315,
+    43.531,
+    34.355,
+    -33.714,
+    89.829,
+    89.944,
+    -89.942,
+    -90.02,
+    89.991,
+    89.942,
+    49.121
+   ],
+   "e0_bearing_deg": 176.139
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e6"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "light_grey"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "vehicle_entry"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid"
+     ],
+     "better_option": "The canted bays project only on the highest floor, leaving a flat window group and an arched entrance below different bays."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg. A light grey corner building has upper canted bays, a white panelled cornice and an arched metal gate between garages."
+  }
+ ]
+}

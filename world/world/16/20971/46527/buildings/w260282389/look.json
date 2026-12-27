@@ -1,0 +1,237 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w260282389",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:a30208e992a71fdc855f3f56f63b77c0180a0767e3403fb04a37f8a6107580af"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    12.23,
+    25.077,
+    1.016,
+    3.735,
+    0.601,
+    42.854,
+    12.967,
+    4.841,
+    14.477,
+    13.656,
+    0.336,
+    15.123,
+    3.178,
+    1.638,
+    10.815,
+    1.176,
+    14.106,
+    11.133,
+    16.082,
+    9.511,
+    8.636,
+    12.799,
+    3.594,
+    11.607,
+    0.72
+   ],
+   "turns_deg": [
+    90.833,
+    0.026,
+    90.012,
+    -89.422,
+    -4.297,
+    93.597,
+    89.977,
+    89.802,
+    -89.652,
+    -0.029,
+    0.318,
+    89.624,
+    90.066,
+    89.805,
+    -89.811,
+    89.955,
+    -89.946,
+    -90.105,
+    -89.907,
+    -90.099,
+    90.085,
+    89.944,
+    -89.943,
+    90.008,
+    -0.842
+   ],
+   "e0_bearing_deg": 171.262
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e1"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "masonry_block"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "multi_storey"
+     ],
+     "tall_ground_storey": false,
+     "storeys": 2
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "brick"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "tan"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "grid_infill"
+      ]
+     },
+     "body": {
+      "pick": [
+       "grid_infill"
+      ],
+      "better_option": "Narrow mullions divide the windows into triplets separated by much broader brick piers."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ],
+      "better_option": "Above a shallow band of openings the triplets rise through multiple tiers without the usual brick floor bands."
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "ornate"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "none"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg. A tall buff brick block has triplets of sash windows above a carved entrance arch and dark shopfront framing."
+  }
+ ]
+}

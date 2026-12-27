@@ -1,0 +1,240 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w273273725",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:81842b91f8b625f6d371cca8e2badcd774c02d42298f224c7340c7f6f9a7d6a6"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    2.193,
+    2.461,
+    1.461,
+    1.009,
+    2.012,
+    0.995,
+    0.516,
+    0.838,
+    3.958,
+    1.124,
+    2.496,
+    1.125,
+    8.623,
+    0.866,
+    3.452,
+    0.527,
+    0.754,
+    0.535,
+    3.823,
+    1.694,
+    8.65,
+    2.249,
+    1.079,
+    1.911,
+    5.368,
+    0.439,
+    2.461
+   ],
+   "turns_deg": [
+    90.17,
+    89.83,
+    -90.116,
+    -56.831,
+    56.917,
+    59.295,
+    -59.554,
+    90.331,
+    -0.095,
+    89.969,
+    -90.068,
+    -89.53,
+    89.696,
+    0.528,
+    89.616,
+    90.478,
+    -90.343,
+    -89.82,
+    89.569,
+    89.931,
+    0.085,
+    90.083,
+    -90.385,
+    -89.576,
+    89.878,
+    90.03,
+    -90.088
+   ],
+   "e0_bearing_deg": 170.735
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e18"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "terracotta_orange"
+      ],
+      "better_option": "The shingles are a softer, pinker salmon brown than the orange swatch."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "grid_infill"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "vehicle_entry"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "recessed"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "pitched_roof"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid"
+     ],
+     "better_option": "The canted lower bays change to a square projection above on the left, with a flared shingle skirt sheltering the entrance on the right."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. Twin gabled projections in warm shingles and dark trim rise over a garage and a sheltered gated entrance."
+  }
+ ]
+}

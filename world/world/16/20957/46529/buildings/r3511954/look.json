@@ -1,0 +1,307 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "r3511954",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:dbdfbf14a26ceadffe4930873b53e24a84e5f2f1637a24cd440014811d82586c"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    4.106,
+    11.85,
+    0.886,
+    10.19,
+    2.401,
+    10.056,
+    7.171,
+    8.751,
+    0.27,
+    5.045,
+    1.28,
+    18.012,
+    15.428,
+    9.282,
+    2.042,
+    9.024,
+    1.964,
+    14.733,
+    22.924
+   ],
+   "turns_deg": [
+    89.994,
+    0.084,
+    -0.411,
+    90.343,
+    -89.96,
+    -90.054,
+    90.091,
+    -0.077,
+    1.001,
+    88.95,
+    90.377,
+    -90.355,
+    90.067,
+    89.957,
+    -89.94,
+    -90.1,
+    90.175,
+    -0.103,
+    89.962
+   ],
+   "e0_bearing_deg": 171.625
+  },
+  "courtyards": [
+   [
+    [
+     3.706,
+     -8.635
+    ],
+    [
+     8.592,
+     -7.847
+    ],
+    [
+     8.989,
+     -10.289
+    ],
+    [
+     4.102,
+     -11.077
+    ]
+   ],
+   [
+    [
+     5.758,
+     -23.342
+    ],
+    [
+     10.679,
+     -22.543
+    ],
+    [
+     11.04,
+     -24.763
+    ],
+    [
+     6.119,
+     -25.562
+    ]
+   ],
+   [
+    [
+     17.784,
+     -6.105
+    ],
+    [
+     19.941,
+     -5.794
+    ],
+    [
+     20.038,
+     -6.46
+    ],
+    [
+     21.975,
+     -6.182
+    ],
+    [
+     22.292,
+     -8.347
+    ],
+    [
+     18.198,
+     -8.946
+    ]
+   ],
+   [
+    [
+     19.536,
+     -21.122
+    ],
+    [
+     24.405,
+     -20.334
+    ],
+    [
+     24.731,
+     -22.354
+    ],
+    [
+     19.862,
+     -23.142
+    ]
+   ]
+  ],
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e18"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "midcentury_modern"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "cream"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "grid_infill"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "wide"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "horizontal"
+     ],
+     "better_option": "The projecting floor bands wrap the end bays and step back sharply at the inner windows."
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing",
+      "vehicle_entry"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "recessed"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "plain_parapet"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_glazed",
+      "fire_escape"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg. Boxy glazed bays flank recessed windows above dark garage doors and a gated entrance."
+  }
+ ]
+}

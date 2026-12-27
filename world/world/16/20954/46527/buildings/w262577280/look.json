@@ -1,0 +1,317 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w262577280",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:ea9d031d43311ca57b30c995d6960f57c31383e3d3429d7e327fec56194a336e"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    5.826,
+    0.465,
+    1.442,
+    0.508,
+    1.641,
+    0.573,
+    0.752,
+    0.207,
+    2.148,
+    0.347,
+    2.62,
+    0.572,
+    1.822,
+    0.518,
+    2.757,
+    0.456,
+    0.439,
+    0.587,
+    1.653,
+    0.646,
+    2.581,
+    0.524,
+    1.817,
+    0.524,
+    2.626,
+    6.031,
+    6.692,
+    0.786,
+    1.304,
+    0.723,
+    4.376,
+    4.387,
+    2.272,
+    3.308,
+    1.09,
+    1.687,
+    1.518,
+    5.004,
+    0.803,
+    7.423,
+    6.627,
+    0.484,
+    3.969,
+    4.914,
+    0.704,
+    0.202,
+    2.016,
+    1.326,
+    1.231,
+    0.991,
+    6.654,
+    5.343,
+    2.598,
+    10.605,
+    2.295,
+    5.977,
+    0.991,
+    2.64,
+    0.99,
+    0.803,
+    3.442,
+    1.855,
+    4.376,
+    1.552,
+    23.752
+   ],
+   "turns_deg": [
+    90.08,
+    -49.506,
+    46.891,
+    57.399,
+    -54.835,
+    90.7,
+    -91.233,
+    -86.164,
+    86.632,
+    -90.081,
+    90.158,
+    -59.514,
+    59.434,
+    71.022,
+    -70.837,
+    90.482,
+    -90.543,
+    -56.52,
+    56.397,
+    49.802,
+    -50.547,
+    -60.569,
+    60.478,
+    59.195,
+    -59.051,
+    89.116,
+    91.7,
+    -89.503,
+    -90.896,
+    90.797,
+    -90.318,
+    89.777,
+    90.203,
+    -90.31,
+    -89.771,
+    90.162,
+    -90.125,
+    89.862,
+    0.345,
+    89.747,
+    89.881,
+    -89.776,
+    89.793,
+    -89.903,
+    -90.2,
+    -89.099,
+    89.188,
+    -90.006,
+    90.191,
+    -89.591,
+    89.453,
+    90.085,
+    0.077,
+    89.842,
+    -89.936,
+    -89.987,
+    -89.591,
+    89.498,
+    89.988,
+    -89.654,
+    89.73,
+    -89.988,
+    90.102,
+    -0.217,
+    90.067
+   ],
+   "e0_bearing_deg": 170.695
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e64"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "multi_storey"
+     ],
+     "tall_ground_storey": false,
+     "storeys": 2
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ],
+      "better_option": "Shingles continue below the bracket course for one level above a smooth street-level plinth."
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "blue_grey"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "recessed"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "pitched_roof"
+     ],
+     "better_option": "Two front gables flank a lower eave carrying three square flat-capped dormers."
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A grey shingled front has dark box bays under twin gables with three dormers between them."
+  }
+ ]
+}

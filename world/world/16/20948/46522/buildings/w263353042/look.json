@@ -1,0 +1,238 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w263353042",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:953590b0a145e6f05413f323d4e4941505af0d66a27a8ddc9db672cd40dc63aa"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    7.68,
+    2.16,
+    20.037,
+    2.591,
+    1.657,
+    1.8,
+    0.782,
+    2.266,
+    0.807,
+    1.578,
+    1.351,
+    1.596,
+    1.465,
+    3.835,
+    1.448,
+    1.957,
+    1.342,
+    3.589,
+    1.423,
+    2.019,
+    1.262,
+    4.083,
+    1.107,
+    1.861,
+    1.131
+   ],
+   "turns_deg": [
+    35.473,
+    89.983,
+    -0.057,
+    0.075,
+    56.742,
+    33.096,
+    57.353,
+    -57.5,
+    -54.395,
+    54.935,
+    40.544,
+    49.816,
+    52.884,
+    -53.451,
+    -46.618,
+    46.88,
+    50.109,
+    -50.342,
+    -44.572,
+    44.705,
+    49.997,
+    -50.031,
+    -51.853,
+    51.817,
+    54.409
+   ],
+   "e0_bearing_deg": 177.037
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e21"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ],
+      "better_option": "The boards run diagonally between bays while the projecting faces have a smooth skin."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "blue_grey"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "paired"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "recessed"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "plain_parapet"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "fire_escape",
+      "awning",
+      "fascia_sign"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. Blue-grey angled bays rise above a row of awnings and recessed shop doors."
+  }
+ ]
+}

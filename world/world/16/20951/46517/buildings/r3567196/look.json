@@ -1,0 +1,249 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "r3567196",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:1f90156386a0cbfd570bba1efb117b196f7bfcd3fa0940c80a666a3c11d7480a"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    7.838,
+    0.995,
+    6.769,
+    1.027,
+    7.849,
+    24.793,
+    3.564,
+    0.508,
+    15.203,
+    0.509,
+    4.508,
+    24.793
+   ],
+   "turns_deg": [
+    90.074,
+    -68.349,
+    68.312,
+    64.511,
+    -64.487,
+    89.939,
+    90.081,
+    -90.419,
+    90.4,
+    90.73,
+    -90.747,
+    89.954
+   ],
+   "e0_bearing_deg": 170.756
+  },
+  "courtyards": [
+   [
+    [
+     11.63,
+     -2.409
+    ],
+    [
+     14.571,
+     -1.931
+    ],
+    [
+     15.152,
+     -5.516
+    ],
+    [
+     12.22,
+     -5.994
+    ]
+   ],
+   [
+    [
+     13.25,
+     -13.419
+    ],
+    [
+     16.27,
+     -12.931
+    ],
+    [
+     16.869,
+     -16.638
+    ],
+    [
+     13.849,
+     -17.126
+    ]
+   ]
+  ],
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e4"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "midcentury_modern"
+     ],
+     "better_option": "The wide metal-framed windows have substantial cream plaster piers and solid aprons in place of a thin metal grid."
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "concrete_block"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "taupe"
+      ]
+     },
+     "body": {
+      "pick": [
+       "cream"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "grid_infill"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "wide"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "three_part"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "vertical"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "blank_wall",
+      "vehicle_entry"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid"
+     ],
+     "better_option": "The centre of the frontage projects as a broad three-storey section with angled glazed returns."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. Three cream floors with broad metal-framed windows rise over recessed garages and a blockwork end wall."
+  }
+ ]
+}

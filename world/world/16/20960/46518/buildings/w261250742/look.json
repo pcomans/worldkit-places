@@ -1,0 +1,337 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w261250742",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:e29f28e8c34cb85579b363ff9c830afa919fd56b8f7ef34a88b6948cdaa88601"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    1.479,
+    0.518,
+    0.65,
+    2.704,
+    0.819,
+    1.49,
+    0.909,
+    1.368,
+    0.898,
+    1.156,
+    1.049,
+    1.477,
+    0.794,
+    1.311,
+    0.525,
+    0.472,
+    0.567,
+    0.548,
+    7.654,
+    4.061,
+    0.768,
+    1.991,
+    1.81,
+    1.002,
+    3.301,
+    2.704,
+    1.624,
+    1.602,
+    3.575,
+    0.456,
+    3.257,
+    3.194,
+    1.245,
+    3.193,
+    3.292,
+    0.646,
+    6.355,
+    2.171,
+    2.914,
+    1.692,
+    1.396,
+    3.072,
+    0.724,
+    10.083,
+    0.779,
+    1.32,
+    0.431,
+    1.567,
+    0.643,
+    1.585,
+    3.346,
+    0.796,
+    1.242,
+    0.839,
+    1.507,
+    0.552,
+    1.489,
+    0.853,
+    1.559,
+    0.628,
+    1.312,
+    0.788,
+    1.668,
+    0.629,
+    1.329,
+    1.436,
+    8.385,
+    0.975,
+    1.391,
+    0.71,
+    2.524,
+    0.638,
+    1.49,
+    0.762
+   ],
+   "turns_deg": [
+    50.167,
+    19.54,
+    32.699,
+    -51.536,
+    -62.191,
+    61.463,
+    54.969,
+    -54.291,
+    -59.402,
+    58.808,
+    38.747,
+    -41.908,
+    -43.729,
+    46.916,
+    28.832,
+    65.715,
+    -95.414,
+    82.763,
+    7.85,
+    90.852,
+    -89.988,
+    -90.046,
+    90.153,
+    -89.693,
+    89.526,
+    90.067,
+    -90.195,
+    -89.839,
+    90.01,
+    -90.82,
+    90.831,
+    90.009,
+    -90.058,
+    -90.101,
+    90.107,
+    89.85,
+    -89.803,
+    -89.932,
+    89.979,
+    90.051,
+    -90.095,
+    90.016,
+    -89.769,
+    88.896,
+    0.65,
+    86.575,
+    -44.631,
+    44.556,
+    50.59,
+    -48.607,
+    1.813,
+    -38.089,
+    36.427,
+    45.313,
+    -45.759,
+    -42.096,
+    37.425,
+    68.147,
+    -63.913,
+    -41.226,
+    39.572,
+    52.112,
+    -48.296,
+    -45.919,
+    41.154,
+    49.477,
+    -46.937,
+    -35.429,
+    34.29,
+    53.887,
+    -50.319,
+    -48.132,
+    47.536,
+    39.82
+   ],
+   "e0_bearing_deg": 176.588
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e66"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "multi_storey"
+     ],
+     "storeys": 2,
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "stone_terracotta"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "charcoal"
+      ]
+     },
+     "body": {
+      "pick": [
+       "white"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "punched"
+      ],
+      "better_option": "Each opening is a round arch enclosing two windows divided by a heavy central pier."
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ],
+      "better_option": "The separate windows form close pairs on common sills with broad wall strips between pairs."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows",
+      "service_doors"
+     ],
+     "better_option": "A wide barred gate occupies the lower part of the left axis beneath the arched windows."
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. Paired windows in a pale wall align with round arches in a dark rusticated base."
+  }
+ ]
+}

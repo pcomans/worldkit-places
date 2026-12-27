@@ -1,0 +1,243 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w264583535",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:c1170113d6aa5bb34c525a3ee8e7e041bcd973f207760a37ac2db3dd10a10471"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    6.481,
+    0.34,
+    1.238,
+    6.932,
+    0.688,
+    4.514,
+    1.773,
+    7.779,
+    0.458,
+    1.62,
+    4.154,
+    1.638,
+    2.238,
+    0.604,
+    0.66,
+    0.703,
+    0.974,
+    1.105,
+    0.908,
+    0.513,
+    0.675,
+    8.184,
+    0.982,
+    5.75,
+    4.571,
+    3.723
+   ],
+   "turns_deg": [
+    90.019,
+    90.925,
+    -91.142,
+    88.283,
+    85.657,
+    -88.919,
+    91.124,
+    -88.727,
+    87.655,
+    -87.253,
+    90.693,
+    91.569,
+    -90.561,
+    -40.373,
+    9.272,
+    19.149,
+    36.343,
+    33.476,
+    17.12,
+    40.841,
+    17.703,
+    -44.983,
+    -88.213,
+    90.144,
+    90.175,
+    -89.978
+   ],
+   "e0_bearing_deg": 155.867
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e10"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "mid_grey"
+      ],
+      "better_option": "The lower siding is a distinctly deeper slate blue than the pale powder blue above."
+     },
+     "body": {
+      "pick": [
+       "blue_grey"
+      ],
+      "better_option": "The siding is a much lighter powder blue than the blue-grey swatch."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ],
+     "better_option": "The broad clear lower pane has a narrow transom of closely spaced pointed lights."
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "ornate"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "pitched_roof"
+     ],
+     "better_option": "A bell-shaped turret roof with a needle finial rises well above the main eaves."
+    },
+    "rooftop_features": {
+     "pick": [
+      "vents",
+      "solar_panels"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "complex"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "canopy"
+     ],
+     "better_option": "The entrance cover is a deep arched porch with a decorative parapet, and the round corner bay continues into a turret."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg. A blue clapboard house has a raised arched porch and a round turret with a pointed finial."
+  }
+ ]
+}

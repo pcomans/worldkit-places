@@ -1,0 +1,279 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w265955375",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:02ca286426cc77c251bf23a22b5e64261eee0bffa4b56de908325fbff6a7bcd3"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    0.988,
+    7.091,
+    0.29,
+    1.321,
+    1.179,
+    0.778,
+    1.206,
+    1.578,
+    1.18,
+    0.611,
+    4.354,
+    4.372,
+    1.922,
+    4.434,
+    1.911,
+    9.678,
+    1.4,
+    0.291,
+    1.712,
+    0.301,
+    2.7,
+    0.391,
+    1.289,
+    0.547,
+    4.557,
+    0.402,
+    1.501,
+    0.436,
+    0.744,
+    0.741,
+    0.494,
+    1.048,
+    0.584,
+    2.875,
+    0.405,
+    2.045,
+    0.433,
+    8.154,
+    0.563,
+    2.054,
+    0.556,
+    2.292,
+    0.456,
+    2.398,
+    0.467,
+    0.776
+   ],
+   "turns_deg": [
+    90.041,
+    0.301,
+    89.319,
+    -89.483,
+    48.196,
+    -48.232,
+    -46.007,
+    46.223,
+    48.046,
+    -47.632,
+    89.494,
+    -0.011,
+    90.126,
+    -90.165,
+    -89.819,
+    89.851,
+    90.148,
+    -90.743,
+    90.48,
+    91.549,
+    -91.392,
+    -45.42,
+    45.374,
+    59.461,
+    -59.336,
+    -66.762,
+    66.593,
+    59.958,
+    -59.973,
+    90.706,
+    -64.607,
+    63.666,
+    50.473,
+    -50.063,
+    -71.306,
+    71.237,
+    64.486,
+    -64.477,
+    -60.731,
+    60.681,
+    63.945,
+    -63.656,
+    -89.78,
+    89.383,
+    90.54,
+    -90.681
+   ],
+   "e0_bearing_deg": 177.447
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e37"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "light_grey"
+      ],
+      "better_option": "The ground floor has a pale blue cast that the neutral grey misses."
+     },
+     "body": {
+      "pick": [
+       "cream"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ],
+      "better_option": "The widely separated middle windows give way to close groups wrapping the projecting bays."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows",
+      "service_doors"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. Two floors of faceted bays flank a flat six-window panel above a blue-grey base."
+  }
+ ]
+}

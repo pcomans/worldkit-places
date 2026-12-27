@@ -1,0 +1,241 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w256992556",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:31b11b54401b1319cb476223e8cef0557f35ce8dc89e972ba4953bf2fc9a2f12"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    7.479,
+    0.68,
+    1.26,
+    1.153,
+    0.815,
+    0.888,
+    0.779,
+    3.467,
+    1.233,
+    7.57,
+    1.245,
+    3.6,
+    0.916,
+    1.197,
+    1.609,
+    1.245,
+    1.7,
+    2.281,
+    1.912,
+    7.526,
+    4.4,
+    1.548,
+    7.712,
+    1.402,
+    6.138,
+    1.391,
+    4.784
+   ],
+   "turns_deg": [
+    90.051,
+    -46.623,
+    32.834,
+    50.216,
+    17.752,
+    41.373,
+    25.116,
+    -35.2,
+    -85.446,
+    89.963,
+    89.958,
+    -89.262,
+    -53.559,
+    44.69,
+    40.462,
+    46.682,
+    35.461,
+    -105.052,
+    31.966,
+    48.754,
+    90.433,
+    89.465,
+    -89.979,
+    -89.867,
+    89.879,
+    89.814,
+    -89.884
+   ],
+   "e0_bearing_deg": 171.814
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e0"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "no_distinct_base"
+     ]
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ],
+      "better_option": "Scalloped shingles and painted wood panels flank a broad strip of painted brick running up into the chimney."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "beige"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ],
+     "better_option": "The sash windows have a border of small panes around the upper light."
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "ornate"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "pitched_roof"
+     ],
+     "better_option": "A pointed cone with a finial caps the round corner alongside the main gable."
+    },
+    "rooftop_features": {
+     "pick": [
+      "vents"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "complex"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid"
+     ],
+     "better_option": "The square panelled bay and the cylindrical turret have distinctly different profiles."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A cream and tan front pairs a square bay with a round shingled turret beside a tall brick chimney."
+  }
+ ]
+}

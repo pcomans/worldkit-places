@@ -1,0 +1,243 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w260958615",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:f3cd986590a278588ee01092c53722872b282bc9c4069245ed46ef32254a8701"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    0.369,
+    2.746,
+    3.158,
+    24.356,
+    21.013,
+    0.99,
+    9.95,
+    2.911,
+    18.476,
+    1.015,
+    7.837,
+    1.64,
+    3.082,
+    1.733,
+    3.832,
+    1.249,
+    3.717,
+    3.05,
+    2.762,
+    2.861,
+    2.636,
+    2.837,
+    1.447,
+    1.479,
+    7.005,
+    1.479,
+    5.364
+   ],
+   "turns_deg": [
+    91.925,
+    -2.116,
+    0.18,
+    -0.061,
+    89.968,
+    -89.984,
+    89.993,
+    54.659,
+    34.981,
+    89.94,
+    -90.012,
+    89.923,
+    -1.421,
+    90.098,
+    -90.093,
+    -70.6,
+    73.228,
+    90.018,
+    -90.154,
+    -89.902,
+    74.837,
+    -75.348,
+    89.788,
+    90.233,
+    -90.126,
+    -89.874,
+    89.917
+   ],
+   "e0_bearing_deg": 174.398
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e4"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "masonry_block"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "charcoal"
+      ],
+      "better_option": "The charcoal frontage changes abruptly to pale yellow with blue trim and a brown plinth on the right."
+     },
+     "body": {
+      "pick": [
+       "white"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ],
+     "better_option": "The rectangular openings of the middle floor become round-headed across the entire upper row."
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing",
+      "service_doors"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "recessed"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "shaped_parapet"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "fire_escape",
+      "blade_sign",
+      "fascia_sign"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg. White walls with round-headed upper windows and quatrefoil vents rise above charcoal and yellow shops."
+  }
+ ]
+}

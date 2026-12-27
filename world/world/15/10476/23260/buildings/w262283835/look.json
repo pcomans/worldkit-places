@@ -1,0 +1,242 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w262283835",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:95a678567353441c738ac27ae5be0a34f3c76234025ffc3e6f9363d4390bd5be"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    2.427,
+    0.9,
+    8.106,
+    1.287,
+    1.411,
+    3.019,
+    2.437,
+    1.206,
+    0.83,
+    1.025,
+    2.284,
+    1.356,
+    5.977,
+    1.121,
+    2.121,
+    1.072,
+    1.235,
+    1.017,
+    2.969,
+    16.953,
+    2.809,
+    6.641,
+    3.924,
+    3.53,
+    3.924,
+    10.013,
+    0.517,
+    0.883
+   ],
+   "turns_deg": [
+    60.052,
+    59.296,
+    -59.16,
+    -34.233,
+    42.942,
+    27.276,
+    51.42,
+    55.59,
+    -52.894,
+    -70.484,
+    70.483,
+    44.11,
+    -44.575,
+    -55.023,
+    55.297,
+    51.389,
+    -50.066,
+    -59.222,
+    57.898,
+    90.113,
+    89.95,
+    -0.058,
+    90.129,
+    -90.119,
+    -89.881,
+    89.891,
+    89.842,
+    -59.964
+   ],
+   "e0_bearing_deg": 171.015
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e12"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "brick"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "beige"
+      ]
+     },
+     "body": {
+      "pick": [
+       "white"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "vehicle_entry",
+      "service_doors"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ],
+     "better_option": "A row of curved red tiles caps the moulded cornice and follows the angled bay outlines."
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg. Three pale stucco floors with angled bays and a tile-edged cornice sit above buff brick garages."
+  }
+ ]
+}

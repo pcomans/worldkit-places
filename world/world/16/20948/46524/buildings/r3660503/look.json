@@ -1,0 +1,272 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "r3660503",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:1ff99a34fb76fbcb53e7e9e5debc1a87632f25ef4f0fad0c5a07106db45b6b69"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    10.546,
+    0.785,
+    2.833,
+    3.729,
+    19.956,
+    8.515,
+    23.104,
+    5.995,
+    15.612,
+    0.325,
+    10.076,
+    0.325,
+    9.712,
+    0.652
+   ],
+   "turns_deg": [
+    89.831,
+    89.589,
+    -89.578,
+    89.904,
+    0.102,
+    -0.078,
+    90.056,
+    90.053,
+    -0.056,
+    -0.874,
+    0.9,
+    -0.724,
+    90.689,
+    -89.814
+   ],
+   "e0_bearing_deg": 177.179
+  },
+  "courtyards": [
+   [
+    [
+     14.254,
+     9.646
+    ],
+    [
+     18.356,
+     9.868
+    ],
+    [
+     18.392,
+     9.213
+    ],
+    [
+     14.289,
+     8.98
+    ]
+   ],
+   [
+    [
+     15.601,
+     7.725
+    ],
+    [
+     18.515,
+     7.892
+    ],
+    [
+     18.973,
+     -0.277
+    ],
+    [
+     16.05,
+     -0.444
+    ]
+   ],
+   [
+    [
+     16.032,
+     -1.931
+    ],
+    [
+     18.937,
+     -1.776
+    ],
+    [
+     19.316,
+     -8.502
+    ],
+    [
+     16.411,
+     -8.668
+    ]
+   ]
+  ],
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e0"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "midcentury_modern"
+     ],
+     "better_option": "The long balcony slabs and recessed apartment windows differ from the thin glazed facade typical of this family."
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "white"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "grid_infill"
+      ],
+      "better_option": "Broad glazed door groups alternate with smaller paired windows behind the balcony rails."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "wide"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "paired"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "horizontal"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "vehicle_entry",
+      "large_glazing"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "overhanging_eave"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "balconies_projecting"
+     ],
+     "better_option": "Tall banks of reddish horizontal louvers screen part of each balcony and form a continuous vertical accent."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. White balcony bands cross a grey front with stacked reddish slatted screens above open parking."
+  }
+ ]
+}

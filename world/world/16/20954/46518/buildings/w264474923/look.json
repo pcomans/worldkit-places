@@ -1,0 +1,240 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w264474923",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:fb85b07994b08454eb0d955e8faeb4f1a4675054321d74377f1e5793dd447241"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    38.093,
+    8.26,
+    5.252,
+    3.445,
+    1.059,
+    17.296,
+    1.861,
+    3.682,
+    24.159,
+    0.46,
+    6.586,
+    8.295,
+    1.362,
+    3.052,
+    9.089,
+    3.064,
+    1.414,
+    22.347,
+    14.545,
+    3.186,
+    4.04,
+    2.672,
+    12.392,
+    2.682,
+    14.536,
+    2.357,
+    11.387
+   ],
+   "turns_deg": [
+    90.013,
+    89.891,
+    0.085,
+    90.005,
+    89.9,
+    -89.865,
+    -89.987,
+    89.967,
+    -90.048,
+    90.265,
+    -90.312,
+    -89.893,
+    89.904,
+    -89.986,
+    90.038,
+    90.08,
+    -90.447,
+    90.414,
+    89.929,
+    89.955,
+    -90.059,
+    -89.844,
+    89.977,
+    89.988,
+    -90.016,
+    -89.887,
+    89.933
+   ],
+   "e0_bearing_deg": 171.467
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e17"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "masonry_block"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "multi_storey"
+     ],
+     "better_option": "One portal unites two different lower levels beneath the diamond band, a low grooved plinth and a tall tier of ornamented windows.",
+     "storeys": 2,
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "cream"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "small_pane_grid"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "ornate"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "fascia_sign"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg. A cream block has a tall arched stair portal and an ornate window tier below three simple sash rows."
+  }
+ ]
+}

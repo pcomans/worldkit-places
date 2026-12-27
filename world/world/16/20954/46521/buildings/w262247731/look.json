@@ -1,0 +1,251 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w262247731",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:30b81593695231b2755971a3d659f984b7bd2f42936995257dc945760233aa08"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    1.893,
+    0.864,
+    5.382,
+    0.777,
+    1.883,
+    0.775,
+    1.094,
+    1.271,
+    1.487,
+    1.318,
+    11.565,
+    0.835,
+    1.762,
+    0.696,
+    1.226,
+    1.307,
+    1.557,
+    1.097,
+    5.628,
+    0.822,
+    1.299,
+    0.775,
+    1.569,
+    7.414,
+    5.013,
+    1.904,
+    1.894,
+    2.409,
+    3.116,
+    7.923,
+    1.625,
+    0.708
+   ],
+   "turns_deg": [
+    69.722,
+    52.164,
+    -51.848,
+    -53.66,
+    53.665,
+    52.732,
+    37.373,
+    -48.505,
+    48.896,
+    45.394,
+    -46.04,
+    -45.595,
+    45.976,
+    59.386,
+    -59.93,
+    55.381,
+    34.668,
+    60.778,
+    -60.516,
+    -55.652,
+    55.349,
+    62.912,
+    -62.637,
+    89.938,
+    90.279,
+    -90.218,
+    -90.052,
+    89.935,
+    -89.994,
+    90.103,
+    90.047,
+    -70.051
+   ],
+   "e0_bearing_deg": 172.229
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e10"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "tan"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows",
+      "blank_wall"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ],
+     "better_option": "A blue belt course steps up to form the rectangular portal around a scrollwork gate."
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid"
+     ],
+     "better_option": "The two end bays project only over the upper two rows, leaving the window groups below flush."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg. A sandy stucco block has a blue-framed grille and two high canted bays."
+  }
+ ]
+}

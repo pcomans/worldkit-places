@@ -1,0 +1,253 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w265977470",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:e991e0475612c8f1c92bb7d593c8c1d68c962c6e18d39b1c33790089352ce228"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    9.046,
+    3.684,
+    1.835,
+    3.561,
+    2.565,
+    2.956,
+    9.838,
+    1.978,
+    3.641,
+    0.989,
+    4.945,
+    0.634,
+    1.704,
+    1.678,
+    1.139,
+    5.045,
+    1.096,
+    1.31,
+    1.28,
+    0.945,
+    1.498,
+    1.313,
+    6.953,
+    0.745,
+    4.601,
+    0.756,
+    0.784,
+    0.7,
+    4.512,
+    1.022,
+    5.759,
+    1.109,
+    1.957,
+    1.484
+   ],
+   "turns_deg": [
+    35.935,
+    89.924,
+    -89.738,
+    89.834,
+    0.107,
+    89.937,
+    -90.06,
+    -90.039,
+    90.165,
+    -89.905,
+    89.758,
+    -0.841,
+    37.702,
+    53.009,
+    46.536,
+    -46.44,
+    -38.703,
+    33.24,
+    41.391,
+    29.926,
+    19.629,
+    46.938,
+    -41.274,
+    -90.557,
+    89.381,
+    89.889,
+    -89.438,
+    -90.268,
+    89.872,
+    89.648,
+    -93.353,
+    -46.014,
+    50.151,
+    53.658
+   ],
+   "e0_bearing_deg": 177.155
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e22"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "blue_grey"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "vehicle_entry"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid"
+     ],
+     "better_option": "A curved bay wraps the street corner while rectangular bays farther along the same front have three sashes abreast."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg. A blue-grey corner block carries rounded and square bays under a continuous bracketed cornice above a row of garages."
+  }
+ ]
+}

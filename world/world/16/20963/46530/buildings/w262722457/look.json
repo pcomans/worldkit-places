@@ -1,0 +1,301 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w262722457",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:24b432460c56f09140e9dd965cfccaa0affce4c56910912212a1f0e38e261255"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    2.264,
+    1.385,
+    0.822,
+    1.239,
+    2.201,
+    1.302,
+    0.922,
+    1.291,
+    2.235,
+    1.247,
+    4.844,
+    1.228,
+    2.249,
+    1.287,
+    1.035,
+    1.185,
+    2.14,
+    1.237,
+    1.19,
+    1.326,
+    2.093,
+    1.559,
+    4.452,
+    1.391,
+    2.113,
+    1.403,
+    0.718,
+    1.379,
+    2.157,
+    1.263,
+    0.832,
+    0.953,
+    3.585,
+    0.955,
+    1.292,
+    1.406,
+    2.424,
+    1.527,
+    2.188,
+    1.319,
+    1.168,
+    1.388,
+    2.011,
+    1.222,
+    0.615,
+    1.073,
+    2.594,
+    1.027,
+    1.712,
+    0.55,
+    14.29,
+    1.225,
+    23.93,
+    11.579,
+    23.871,
+    0.126,
+    16.198,
+    1.685
+   ],
+   "turns_deg": [
+    46.495,
+    68.508,
+    -67.311,
+    -65.503,
+    65.015,
+    61.306,
+    -60.763,
+    -59.738,
+    57.017,
+    77.807,
+    -75.287,
+    -66.871,
+    64.976,
+    70.822,
+    -68.737,
+    -66.377,
+    65.146,
+    65.748,
+    -64.866,
+    -72.607,
+    70.914,
+    60.596,
+    -58.745,
+    -69.972,
+    69.997,
+    68.99,
+    -69.622,
+    -54.666,
+    55.083,
+    65.284,
+    -65.058,
+    -90.383,
+    90.302,
+    90.292,
+    -90.348,
+    -55.581,
+    55.15,
+    51.327,
+    38.279,
+    50.031,
+    -48.941,
+    -50.815,
+    49.818,
+    64.117,
+    -63.025,
+    -55.752,
+    54.018,
+    69.033,
+    -67.714,
+    89.323,
+    -89.236,
+    90.082,
+    -0.049,
+    89.933,
+    -89.955,
+    91.023,
+    -1.032,
+    42.523
+   ],
+   "e0_bearing_deg": 171.952
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e50"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "cannot_tell"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "cannot_tell"
+      ]
+     },
+     "body": {
+      "pick": [
+       "taupe"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ],
+      "better_option": "The window groups alternate between flush pairs and three-sided projections on successive floors."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "paired"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "shaped_parapet"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "vents"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A grey-brown sided block steps along a slope with alternating canted bays and paired windows."
+  }
+ ]
+}

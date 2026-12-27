@@ -1,0 +1,287 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w263224868",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:1dc0320fb9d88c7a7b6307bdd72af85e8fc0210154602a27ed31bef2f4a5616d"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    2.575,
+    1.342,
+    3.207,
+    1.113,
+    2.226,
+    1.163,
+    0.551,
+    1.211,
+    2.306,
+    1.306,
+    3.104,
+    1.087,
+    2.689,
+    1.027,
+    2.346,
+    1.129,
+    4.228,
+    1.001,
+    2.07,
+    1.088,
+    8.12,
+    1.098,
+    1.938,
+    1.329,
+    4.39,
+    1.124,
+    2.249,
+    1.249,
+    0.687,
+    3.398,
+    18.978,
+    2.251,
+    0.59,
+    1.28,
+    2.016,
+    1.44,
+    6.835,
+    1.342,
+    2.07,
+    1.422,
+    0.419,
+    4.511,
+    7.744,
+    1.411,
+    2.337,
+    1.445,
+    1.331,
+    1.513,
+    1.793,
+    1.263
+   ],
+   "turns_deg": [
+    44.65,
+    61.302,
+    -57.111,
+    -57.553,
+    57.39,
+    53.994,
+    -54.136,
+    -65.197,
+    65.466,
+    56.98,
+    -57.131,
+    -56.097,
+    52.617,
+    52.185,
+    35.53,
+    62.526,
+    -56.853,
+    -46.051,
+    46.093,
+    41.598,
+    -41.493,
+    -50.485,
+    50.686,
+    38.455,
+    -38.711,
+    -47.769,
+    47.827,
+    41.287,
+    -41.355,
+    90.104,
+    -0.031,
+    0.092,
+    90.304,
+    -52.961,
+    52.359,
+    44.906,
+    -44.723,
+    -52.051,
+    51.962,
+    48.148,
+    -48.212,
+    90.134,
+    -90.008,
+    -56.96,
+    56.927,
+    54.7,
+    -54.381,
+    -51.47,
+    51.108,
+    41.411
+   ],
+   "e0_bearing_deg": 174.697
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e20"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ],
+      "better_option": "The upper cladding has diagonal board lines rising to the right instead of horizontal courses."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "blue_grey"
+      ],
+      "better_option": "The paint is a much paler powder blue than the blue-grey swatch."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "paired"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "vehicle_entry"
+     ],
+     "better_option": "A wide decorative metal entrance grille occupies a substantial opening beside the garage frontage."
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "plain_parapet"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. Pale blue diagonal siding and paired windows sit above a grilled entry and garages between stacks of angled bays."
+  }
+ ]
+}

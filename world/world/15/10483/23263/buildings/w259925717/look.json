@@ -1,0 +1,238 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w259925717",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:f96fcbcb2baed3948e313b00f534123c82d549ae291bc6b6a66d00bc015fa9ff"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    6.348,
+    17.493,
+    5.471,
+    2.449,
+    4.741,
+    4.679,
+    7.703,
+    3.586,
+    6.632,
+    5.922,
+    1.246,
+    2.337,
+    0.792,
+    4.079,
+    0.819,
+    2.607,
+    1.007,
+    5.202,
+    5.025,
+    1.651,
+    8.029,
+    1.708,
+    8.332,
+    1.471,
+    5.934
+   ],
+   "turns_deg": [
+    90.115,
+    -0.017,
+    89.944,
+    90.038,
+    -90.019,
+    -49.236,
+    47.559,
+    91.846,
+    -90.097,
+    90.034,
+    89.735,
+    -89.836,
+    -90.03,
+    90.087,
+    89.623,
+    -89.627,
+    -90.028,
+    90.047,
+    89.937,
+    -89.974,
+    89.986,
+    89.988,
+    -90.002,
+    -90.289,
+    90.217
+   ],
+   "e0_bearing_deg": 171.064
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e6"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "postmodern_clad"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": true
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "smooth_panel"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "beige"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ],
+      "better_option": "Isolated pairs on F alternate with continuous glazing around projecting corners."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "paired"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "plain_parapet"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "balconies_recessed",
+      "canopy"
+     ],
+     "better_option": "The four-level bay has a solid cheek and dark corner glazing over a free soffit, while the shop cover is a ribbed translucent slope."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. Pale panelled walls alternate with dark corner windows and recessed balconies above a glazed shop."
+  }
+ ]
+}

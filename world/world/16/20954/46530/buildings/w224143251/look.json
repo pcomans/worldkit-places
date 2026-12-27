@@ -1,0 +1,234 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w224143251",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:6620069c1ebb2399cf425da2f1cb87e6d1da6097eb6630b40b24b228689c9fe5"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    15.15,
+    3.457,
+    16.172,
+    11.916,
+    17.767,
+    24.235,
+    17.35,
+    12.362,
+    17.137,
+    9.028,
+    12.654,
+    7.96,
+    7.259,
+    14.911,
+    5.867,
+    4.609,
+    2.068,
+    12.833,
+    3.641,
+    9.359,
+    1.247,
+    17.114,
+    3.079,
+    3.448
+   ],
+   "turns_deg": [
+    90.136,
+    89.841,
+    -89.846,
+    89.924,
+    90.062,
+    -90.05,
+    -89.97,
+    89.946,
+    90.052,
+    -90.079,
+    90.098,
+    89.977,
+    -89.981,
+    89.948,
+    90.11,
+    89.952,
+    -89.942,
+    -90.163,
+    -89.854,
+    89.952,
+    -90.057,
+    90.044,
+    90.051,
+    -90.152
+   ],
+   "e0_bearing_deg": 170.973
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e7"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "masonry_block"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "tan"
+      ]
+     },
+     "body": {
+      "pick": [
+       "cream"
+      ],
+      "better_option": "The wall is a more saturated butter yellow than the cream swatch."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "overhanging_eave"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "balconies_projecting"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "some_windows"
+     ],
+     "better_option": "The simpler windowed return on F faces the open court inside the footprint rather than a lot boundary."
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A pale yellow block has white corner quoins, an ochre base and three small iron balconies staggered across its south wing end."
+  }
+ ]
+}

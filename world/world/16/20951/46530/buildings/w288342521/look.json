@@ -1,0 +1,238 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w288342521",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:d349e1d2ffee045f238355a48d70a35c8dc842da1377cd60280c6f52741f0feb"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    2.096,
+    0.451,
+    1.386,
+    1.033,
+    2.314,
+    1.032,
+    5.753,
+    1.804,
+    1.357,
+    2.194,
+    1.488,
+    14.893,
+    9.694,
+    2.08,
+    4.771,
+    0.268,
+    2.488,
+    1.522,
+    2.485,
+    3.456,
+    4.973,
+    0.221,
+    1.846,
+    12.624
+   ],
+   "turns_deg": [
+    90.134,
+    -89.984,
+    90.266,
+    -59.218,
+    59.268,
+    57.767,
+    -58.026,
+    89.975,
+    -57.624,
+    58.597,
+    46.749,
+    -47.88,
+    90.198,
+    89.684,
+    -89.674,
+    90.935,
+    -90.764,
+    89.688,
+    -89.991,
+    89.969,
+    90.183,
+    -90.649,
+    90.783,
+    -90.385
+   ],
+   "e0_bearing_deg": 120.565
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e11"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ],
+     "better_option": "This detached clapboard house has a deep porch and cross gables in place of the usual flat cornice of bay-fronted flats."
+    },
+    "base_height": {
+     "pick": [
+      "no_distinct_base"
+     ]
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "white"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "small_pane_grid"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows",
+      "large_glazing",
+      "open_colonnade"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "recessed"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "pitched_roof"
+     ],
+     "better_option": "A small single-window gabled dormer projects from the long slope beside a larger cross gable."
+    },
+    "rooftop_features": {
+     "pick": [
+      "vents"
+     ],
+     "better_option": "Two broad rectangular white chimney stacks rise above the ridge, much larger than vent pipes."
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "complex"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "canopy"
+     ],
+     "better_option": "A shallow post-supported porch roof extends across both the open entry and the enclosed windowed end."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A low white clapboard house has a red cross-gabled roof and a long porch glazed at one end."
+  }
+ ]
+}
