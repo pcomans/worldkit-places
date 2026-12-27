@@ -1,0 +1,224 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w262066029",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:3d244b516f9c923b3f75648291e53f159b1390d95f322a018c21a3361e145f26"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    9.998,
+    3.198,
+    13.005,
+    0.629,
+    9.433,
+    7.506,
+    1.247,
+    10.076,
+    0.863,
+    5.824,
+    3.445,
+    0.582,
+    1.101,
+    1.962,
+    1.46,
+    0.815,
+    1.091,
+    2.2,
+    1.479
+   ],
+   "turns_deg": [
+    49.809,
+    -0.059,
+    0.049,
+    0.432,
+    89.51,
+    90.039,
+    90.242,
+    -90.229,
+    -90.31,
+    90.391,
+    -0.158,
+    81.637,
+    -43.307,
+    48.512,
+    51.529,
+    -50.464,
+    -46.177,
+    44.834,
+    43.718
+   ],
+   "e0_bearing_deg": 171.545
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e4"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "white"
+      ]
+     },
+     "body": {
+      "pick": [
+       "red_brick"
+      ],
+      "better_option": "The courses are a much lighter salmon red than the brick red swatch."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ],
+     "better_option": "The upright lights include round-headed side lights and a broad centre with clipped corners on the middle tier."
+    },
+    "window_panes": {
+     "pick": [
+      "small_pane_grid"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "ornate"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "vehicle_entry"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "recessed"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "blank"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. Two stacks of white-trimmed bays stand out against a salmon-red front under a bracketed cornice."
+  }
+ ]
+}

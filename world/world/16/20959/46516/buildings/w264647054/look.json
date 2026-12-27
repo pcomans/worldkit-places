@@ -1,0 +1,202 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w264647054",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:c63496ef926a06b353de2d2151a24e39b81a449e7d7a2c672220a33fc1130880"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    14.484,
+    5.771,
+    2.281,
+    1.907,
+    4.883,
+    1.765,
+    7.309,
+    5.912
+   ],
+   "turns_deg": [
+    90.109,
+    89.983,
+    90.143,
+    -89.968,
+    89.798,
+    90.135,
+    -90.095,
+    89.895
+   ],
+   "e0_bearing_deg": 176.128
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e7"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "blue_grey"
+      ]
+     },
+     "body": {
+      "pick": [
+       "cream"
+      ],
+      "better_option": "Cream framing surrounds contrasting powder-blue inset panels below the bay windows."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "grid_infill"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "ornate"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "recessed"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ],
+     "better_option": "A broad dark band rises above the bracketed cornice."
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A cream and pale blue bay projects beside a steep entrance stair above two low windows."
+  }
+ ]
+}

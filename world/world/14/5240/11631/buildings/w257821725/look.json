@@ -1,0 +1,194 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w257821725",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:1a18a4dd126e943abb469476517f050ec58f4733d9ac1fe0e466348e39e770e6"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    8.515,
+    6.824,
+    8.516,
+    6.824
+   ],
+   "turns_deg": [
+    90.073,
+    89.919,
+    90.08,
+    89.928
+   ],
+   "e0_bearing_deg": 170.659
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e1"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ],
+     "better_option": "This small shingle-clad house has a flat window wall and a street-facing gable in place of the usual bays and cornice."
+    },
+    "base_height": {
+     "pick": [
+      "no_distinct_base"
+     ]
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "tan"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "canopy"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "pitched_roof"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "balconies_projecting",
+      "awning"
+     ],
+     "better_option": "The upper projection is only a shallow metal basket with a crossed rail under one sash, much smaller than a walk-out balcony."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg. A tan gabled front has a single high sash and a raised right entrance under a sawtooth-edged awning."
+  }
+ ]
+}

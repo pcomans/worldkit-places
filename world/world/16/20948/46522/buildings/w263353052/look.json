@@ -1,0 +1,205 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w263353052",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:547c34da9e0b305b784acbd44001cc9b1ac1d767991a0ced66b1927b735a3f67"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    0.299,
+    7.725,
+    9.492,
+    4.69,
+    2.078,
+    6.364,
+    2.078,
+    4.196,
+    17.527,
+    15.251
+   ],
+   "turns_deg": [
+    90.334,
+    -0.249,
+    -0.028,
+    89.871,
+    90.049,
+    -89.997,
+    -89.976,
+    89.958,
+    90.114,
+    89.925
+   ],
+   "e0_bearing_deg": 176.746
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e9"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "stone_terracotta"
+      ],
+      "better_option": "The facing consists of small glossy square tiles with a rough stone plinth below, unlike large moulded facing blocks."
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "red_brick"
+      ]
+     },
+     "body": {
+      "pick": [
+       "mid_grey"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "ornate"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "recessed"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg. White-trimmed canted bays line a grey upper storey over a red tiled base."
+  }
+ ]
+}

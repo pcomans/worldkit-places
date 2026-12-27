@@ -1,0 +1,205 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w260976408",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:391f780011c7aece3b136a5ba7969cabf00d1ec36d32b8548058fb63f848603d"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    5.297,
+    12.809,
+    5.486,
+    6.623,
+    0.964,
+    3.733,
+    0.955,
+    7.749,
+    5.477
+   ],
+   "turns_deg": [
+    90.063,
+    -0.022,
+    89.945,
+    90.054,
+    90.004,
+    -90.024,
+    -89.889,
+    89.939,
+    89.932
+   ],
+   "e0_bearing_deg": 170.723
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e2"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ],
+     "better_option": "The narrow stucco front over a garage has flat window groups joined by decorative shafts in place of projecting bays."
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "brick"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "taupe"
+      ]
+     },
+     "body": {
+      "pick": [
+       "blue_grey"
+      ],
+      "better_option": "The plaster is a lighter and clearer powder blue than the muted blue-grey swatch."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "small_pane_grid"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "vehicle_entry"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "shaped_parapet"
+     ],
+     "better_option": "The slight rise in the parapet is picked out by a single line of rounded red tiles."
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "none"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A slim blue stucco front has stacked trios of many-paned windows, white ornamental shafts and arched door details."
+  }
+ ]
+}

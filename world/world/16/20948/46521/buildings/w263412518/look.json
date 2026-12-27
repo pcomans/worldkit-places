@@ -1,0 +1,227 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w263412518",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:539990ae456ce563b8ad632314222ed80562ec52928eb9497e542324fcd13b76"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    2.512,
+    0.984,
+    2.079,
+    9.028,
+    6.605,
+    4.16,
+    1.956,
+    3.138,
+    3.834,
+    2.963,
+    2.156,
+    2.461,
+    3.252,
+    1.722,
+    6.878,
+    1.712,
+    6.894,
+    0.494,
+    2.267,
+    1.07
+   ],
+   "turns_deg": [
+    55.675,
+    61.184,
+    -61.436,
+    89.934,
+    -0.024,
+    -0.174,
+    90.17,
+    -90.027,
+    89.985,
+    90.177,
+    -90.181,
+    90.068,
+    -0.155,
+    89.986,
+    -89.87,
+    -90.113,
+    90.006,
+    0.994,
+    89.19,
+    -55.387
+   ],
+   "e0_bearing_deg": 176.577
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e0"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "mid_grey"
+      ],
+      "better_option": "The grey paint has a muted olive cast."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "grid_infill"
+      ],
+      "better_option": "The close-set windows form one row wrapping a central angled bay with a flat window on each side."
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "ornate"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "vehicle_entry"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ],
+     "better_option": "The gated arch extends from pavement level well into the floor above the garage."
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg. A grey front has a single top-floor bay, white dentilled cornice and tall arched grille beside the garage."
+  }
+ ]
+}

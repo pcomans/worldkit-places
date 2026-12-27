@@ -1,0 +1,228 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w259755622",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:a9bef9a436ef2c6819f8877c39c6f132e7d5c992a014e515abbd1f8fc9eb3a43"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    3.25,
+    0.972,
+    2.99,
+    0.864,
+    3.137,
+    0.866,
+    1.979,
+    0.972,
+    3.338,
+    0.964,
+    4.688,
+    0.964,
+    3.272,
+    7.658,
+    1.846,
+    6.848,
+    22.97,
+    22.667,
+    12.626,
+    26.162,
+    0.535
+   ],
+   "turns_deg": [
+    89.622,
+    89.982,
+    -90.012,
+    89.692,
+    -89.663,
+    -89.618,
+    89.648,
+    -89.98,
+    89.862,
+    90.156,
+    -90.076,
+    -89.865,
+    89.988,
+    89.779,
+    -0.075,
+    0.134,
+    -0.024,
+    90.067,
+    89.916,
+    0.005,
+    0.463
+   ],
+   "e0_bearing_deg": 170.81
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e10"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "postmodern_clad"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "cannot_tell"
+      ]
+     },
+     "body": {
+      "pick": [
+       "smooth_panel"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "brown"
+      ]
+     },
+     "body": {
+      "pick": [
+       "blue_grey"
+      ],
+      "better_option": "The bands have a deeper, more violet slate blue than the muted blue-grey swatch."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "grid_infill"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "wide"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "three_part"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "service_doors"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "plain_parapet"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid"
+     ],
+     "better_option": "Wide glazing wraps onto the angled sides of the bays, with solid blue spandrels between rows and almost no solid wall at the corners."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. Blue-grey bands wrap broad windows on a folded front above a brown base."
+  }
+ ]
+}

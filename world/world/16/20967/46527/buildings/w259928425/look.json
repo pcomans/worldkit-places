@@ -1,0 +1,209 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w259928425",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:28e0dd7a609869d3cc9ffbb37e9de1386f026720428f8d6f1e8a5e6c9b3ca620"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    9.393,
+    8.01,
+    3.54,
+    6.861,
+    3.484,
+    8.681,
+    9.338,
+    22.241,
+    1.302
+   ],
+   "turns_deg": [
+    87.606,
+    89.956,
+    90.166,
+    -90.184,
+    -89.836,
+    89.9,
+    90.052,
+    89.774,
+    2.567
+   ],
+   "e0_bearing_deg": 171.101
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e6"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ],
+      "better_option": "The cream entrance floor sits on a contrasting grooved taupe plinth that widens downhill."
+     },
+     "body": {
+      "pick": [
+       "cream"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "grid_infill"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ],
+     "better_option": "A broad plain light fills most of each opening below a narrow transom divided into small rectangles."
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows",
+      "service_doors"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "recessed"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ],
+     "better_option": "Two separate bracketed cornices project over the bays with a short recessed link at the ladder."
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "fire_escape",
+      "canopy"
+     ],
+     "better_option": "Only the curved ribs of the entrance canopy are clearly visible beneath the fire escape."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg. Four tiers of dark-framed bays flank a pale fire escape above a cream entrance floor."
+  }
+ ]
+}

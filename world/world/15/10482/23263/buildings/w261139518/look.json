@@ -1,0 +1,232 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w261139518",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:2100ff013158027fbb1bfe1563290c8383518fd96fcfc8ae2de34171ed489524"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    7.828,
+    0.765,
+    21.62,
+    0.768,
+    10.737,
+    2.582,
+    0.876,
+    1.034,
+    0.876,
+    2.85,
+    0.877,
+    0.893,
+    0.91,
+    2.761,
+    0.899,
+    0.83,
+    0.831,
+    3.304,
+    33.907,
+    0.848,
+    6.233,
+    15.08
+   ],
+   "turns_deg": [
+    90.08,
+    89.539,
+    -89.557,
+    -89.642,
+    89.632,
+    89.888,
+    90.595,
+    -90.579,
+    -90.012,
+    90.072,
+    90.509,
+    -89.965,
+    -90.369,
+    89.877,
+    90.232,
+    -89.798,
+    -90.714,
+    90.194,
+    90.079,
+    -89.754,
+    89.747,
+    89.947
+   ],
+   "e0_bearing_deg": 171.197
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e17"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "brick"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "beige"
+      ],
+      "better_option": "The base has a distinct pale peach cast beyond neutral beige."
+     },
+     "body": {
+      "pick": [
+       "cream"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "grid_infill"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ],
+     "better_option": "The sashes have an additional narrow band of small lights at the head."
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "ornate"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "fire_escape"
+     ],
+     "better_option": "The outer bays are round and the two beside the central escape are faceted, a distinction lost in the single bay type."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. Two round outer bays and two angular inner bays rise above a peach base under a bracketed cornice."
+  }
+ ]
+}

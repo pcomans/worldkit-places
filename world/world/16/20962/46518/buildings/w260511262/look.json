@@ -1,0 +1,210 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w260511262",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:b5b42fd4d03003b4db06baa0414175a88e3db60fb1408086ffd05de70d4d3862"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    6.101,
+    7.984,
+    13.705,
+    3.174,
+    4.247,
+    7.627,
+    2.967,
+    8.495,
+    17.555,
+    1.146,
+    3.365
+   ],
+   "turns_deg": [
+    89.931,
+    0.024,
+    89.925,
+    -89.951,
+    89.884,
+    90.157,
+    -90.001,
+    89.952,
+    89.967,
+    -90.021,
+    90.132
+   ],
+   "e0_bearing_deg": 175.534
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e8"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "heavy_concrete"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "light_grey"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "open_decks"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "none"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "none"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "none"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "horizontal"
+     ],
+     "better_option": "Deep solid horizontal bands change to thin slab edges with open railings partway across the front."
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "blank_wall",
+      "vehicle_entry",
+      "service_doors"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "shaped_parapet"
+     ],
+     "better_option": "A tall open rectangular frame at one end rises above a railed stretch and a solid horizontal fascia."
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "balconies_recessed"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. Solid pastel balcony bands give way to open railings beside a tall dark end frame."
+  }
+ ]
+}

@@ -1,0 +1,232 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w262573537",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:f121032027b1c2e2448c716c338b780dd2449deea40739e29d655264c5d2c72e"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    7.85,
+    0.964,
+    5.212,
+    1.167,
+    4.964,
+    2.129,
+    1.048,
+    7.005,
+    8.748,
+    9.861,
+    1.906,
+    6.648,
+    1.906,
+    9.545,
+    1.217,
+    2.148,
+    1.212,
+    1.036,
+    1.097,
+    3.012,
+    0.83,
+    0.462
+   ],
+   "turns_deg": [
+    90.431,
+    90.486,
+    -90.416,
+    89.935,
+    -89.993,
+    -90.086,
+    91.466,
+    -1.559,
+    90.154,
+    90.027,
+    89.936,
+    -89.966,
+    -90.034,
+    90.035,
+    46.823,
+    43.34,
+    54.791,
+    -57.559,
+    -59.156,
+    61.904,
+    89.621,
+    -90.18
+   ],
+   "e0_bearing_deg": 171.229
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e19"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "navy"
+      ],
+      "better_option": "The wall is saturated cobalt blue, much brighter than navy."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "vehicle_entry",
+      "service_doors"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ],
+     "better_option": "The cornice folds around the two bays with gold brackets and a gold lower border against white."
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "fire_escape"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. Two blue bays flank a matching fire escape above a flat lower front with a garage."
+  }
+ ]
+}

@@ -1,0 +1,222 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w262422654",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:e9fcbb3f063ca6bcaa747acfe05d0c659a860d66f4e53811f791dab9232d6777"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    10.664,
+    0.374,
+    12.964,
+    0.872,
+    1.224,
+    3.954,
+    1.223,
+    4.025,
+    17.197,
+    0.294,
+    2.301,
+    0.302,
+    1.349,
+    1.463,
+    1.65,
+    0.979,
+    4.131,
+    4.665
+   ],
+   "turns_deg": [
+    90.104,
+    90.01,
+    -90.054,
+    89.494,
+    -89.4,
+    89.906,
+    89.77,
+    -89.749,
+    90.025,
+    -90,
+    89.775,
+    90.186,
+    -51.607,
+    52.214,
+    38.56,
+    -39.265,
+    -89.886,
+    89.918
+   ],
+   "e0_bearing_deg": 171.403
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e7"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "white"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "vehicle_entry"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "pitched_roof"
+     ],
+     "better_option": "A broad four-light dormer interrupts the front slope above a projecting dentilled cornice."
+    },
+    "rooftop_features": {
+     "pick": [
+      "vents"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "canopy"
+     ],
+     "better_option": "A pedimented porch on paired slender supports shelters the raised entrance."
+    },
+    "side_walls": {
+     "pick": [
+      "blank"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A white front with grouped sash windows rises above a garage to a dentilled cornice and broad dormer."
+  }
+ ]
+}

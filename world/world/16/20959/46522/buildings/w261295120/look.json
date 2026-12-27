@@ -1,0 +1,236 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w261295120",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:8d542dd1f1552f3421f2bbf69fb5b37db37fe531db8e5757533a760f58ca9fce"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    10.064,
+    3.181,
+    3.189,
+    2.966,
+    12.706,
+    0.212,
+    0.686,
+    1.798,
+    0.678,
+    8.222,
+    0.561,
+    1.943,
+    0.56,
+    12.77,
+    2.228,
+    5.167,
+    2.103,
+    9.075,
+    3.734,
+    0.978,
+    0.83,
+    0.955,
+    3.224,
+    0.956,
+    0.517
+   ],
+   "turns_deg": [
+    90.239,
+    90.018,
+    -90.096,
+    -89.906,
+    90.064,
+    -4.281,
+    -85.295,
+    89.68,
+    90.43,
+    -0.725,
+    0.431,
+    89.725,
+    89.148,
+    -89.199,
+    90.082,
+    -90.055,
+    -90.02,
+    90.008,
+    90.073,
+    89.937,
+    -89.602,
+    -90.186,
+    89.667,
+    90.323,
+    -90.46
+   ],
+   "e0_bearing_deg": 171.192
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e9"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "brick"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "white"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "grid_infill"
+      ],
+      "better_option": "The close-set windows wrap around angled bay faces with a break for the central fire escape."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "vehicle_entry"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "fire_escape"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. Pale faceted bays and a central fire escape overhang a glazed garage door and a gated portal."
+  }
+ ]
+}

@@ -1,0 +1,221 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w273590287",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:52b9164f05ce391f212334c07195f1a600e3130472ab7e53eff200abb0103995"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    54.475,
+    10.041,
+    1.033,
+    31.324,
+    1.035,
+    10.592,
+    54.475,
+    10.362,
+    0.855,
+    2.354,
+    3.677,
+    27.178,
+    3.678,
+    1.873,
+    0.843,
+    10.176
+   ],
+   "turns_deg": [
+    90.028,
+    89.969,
+    -90.306,
+    90.261,
+    90.177,
+    -90.185,
+    90.084,
+    89.93,
+    -89.622,
+    89.719,
+    -89.98,
+    89.882,
+    90.116,
+    -90.046,
+    89.819,
+    -89.844
+   ],
+   "e0_bearing_deg": 170.811
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e11"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "midcentury_modern"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "wood_siding"
+      ],
+      "better_option": "The green boarding at the ends runs vertically instead of horizontally."
+     },
+     "body": {
+      "pick": [
+       "smooth_panel"
+      ],
+      "better_option": "The upper panels form a finely framed screen folded into shallow V shapes in plan."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "green"
+      ]
+     },
+     "body": {
+      "pick": [
+       "beige"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "none_blank"
+      ],
+      "better_option": "The apparently opaque face is a continuous screen in horizontal tiers that conceals any openings behind it."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "none"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "none"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "none"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "vertical"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "service_doors"
+     ],
+     "better_option": "The dark leaves form four broad banks of paired pedestrian doors opening onto a raised landing."
+    },
+    "main_entrance": {
+     "pick": [
+      "canopy"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "overhanging_eave"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "canopy"
+     ],
+     "better_option": "The continuous canopy rises to four shallow peaks, one over each bank of doors."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A pale pleated upper screen spans a zigzag canopy over dark doors."
+  }
+ ]
+}

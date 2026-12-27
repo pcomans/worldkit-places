@@ -1,0 +1,278 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w261427989",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:aea105d436238abb4befb2376a08f73deed12989d30619878f3f369e1ed10be3"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    2.36,
+    0.702,
+    16.528,
+    3.155,
+    0.993,
+    0.97,
+    1.321,
+    0.601,
+    4.527,
+    0.798,
+    0.546,
+    7.291,
+    0.791,
+    1.386,
+    3.69,
+    1.109,
+    0.619,
+    1.133,
+    1.155,
+    2.029,
+    1.048,
+    1.182,
+    1.832,
+    1.481,
+    1.433,
+    3.247,
+    2.37,
+    5.54,
+    2.372,
+    4.787,
+    1.716,
+    1.617,
+    1.238,
+    1.876,
+    1.181,
+    3.395,
+    1.718,
+    0.458,
+    1.029,
+    1.996,
+    2.08,
+    2.009,
+    0.648,
+    0.591,
+    0.702
+   ],
+   "turns_deg": [
+    90.832,
+    89.168,
+    -89.239,
+    89.949,
+    -62.455,
+    31.383,
+    15.394,
+    29.591,
+    -103.966,
+    12.477,
+    9.805,
+    67.814,
+    91.986,
+    -61.724,
+    61.103,
+    63.416,
+    -63.863,
+    14.49,
+    38.777,
+    38.247,
+    -141.61,
+    27.732,
+    14.447,
+    12.848,
+    15.087,
+    -20.997,
+    -89.994,
+    90.08,
+    90.182,
+    -90.143,
+    -28.186,
+    40.242,
+    37.589,
+    33.063,
+    46.172,
+    -39.039,
+    89.994,
+    -95.956,
+    -39.306,
+    49.277,
+    40.828,
+    42.347,
+    45.988,
+    -132.267,
+    -1.562
+   ],
+   "e0_bearing_deg": 170.981
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e27"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ],
+     "better_option": "The dominant feature of this ornate low-rise front is a classical columned porch raised on a masonry plinth."
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "stone_terracotta"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "beige"
+      ]
+     },
+     "body": {
+      "pick": [
+       "blue_grey"
+      ],
+      "better_option": "The siding is a saturated turquoise blue with violet trim, much brighter than blue-grey."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "ornate"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "blank_wall",
+      "ordinary_windows"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "canopy"
+     ],
+     "better_option": "The projecting roof covers a deep raised entrance porch with paired fluted columns and wrought iron railings."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A turquoise front with violet bands and a deep white cornice has a raised columned porch on a high stone base."
+  }
+ ]
+}

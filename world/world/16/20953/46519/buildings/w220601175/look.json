@@ -1,0 +1,215 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w220601175",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:57a7df38e97fc8243b5f64ac498680cebc7b958dd71edf3cb0bf4b84239be800"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    7.739,
+    1.329,
+    4.218,
+    1.338,
+    4.466,
+    4.836,
+    7.957,
+    4.714,
+    0.788,
+    0.927,
+    5.77,
+    0.929,
+    9.976,
+    7.956
+   ],
+   "turns_deg": [
+    90.126,
+    89.774,
+    -89.763,
+    -90.298,
+    90.229,
+    0.014,
+    89.91,
+    90.124,
+    0.289,
+    89.354,
+    -89.69,
+    -89.641,
+    89.634,
+    89.937
+   ],
+   "e0_bearing_deg": 170.637
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e13"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "beige"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "three_part"
+     ],
+     "better_option": "The broad centre sash and narrow side lights have small square panes across their upper portions."
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "vehicle_entry"
+     ],
+     "better_option": "A broad stair occupies the other half of the frontage beside the garage."
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ],
+     "better_option": "The white post-and-lintel surround spans two doors at the head of a full flight of steps."
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A tan-sided front pairs a raised white porch with a box window over a panelled garage."
+  }
+ ]
+}

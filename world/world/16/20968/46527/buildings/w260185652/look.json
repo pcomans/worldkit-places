@@ -1,0 +1,233 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w260185652",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:cbc765703ff726fa0eb924c0182e5f463672cc3d2541c0b5bc72530f3f60fbee"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    6.143,
+    4.005,
+    1.037,
+    0.358,
+    0.869,
+    2.299,
+    0.601,
+    9.162,
+    0.704,
+    0.794,
+    0.92,
+    1.424,
+    0.89,
+    2.834,
+    1.059,
+    1.261,
+    1.106,
+    6.061,
+    2.799,
+    1.182,
+    2.562,
+    1.192,
+    6.941
+   ],
+   "turns_deg": [
+    90.113,
+    89.846,
+    -89.482,
+    91.006,
+    -42.363,
+    40.47,
+    61.385,
+    -60.998,
+    -44.903,
+    39.605,
+    30.616,
+    59.316,
+    55.352,
+    -49.958,
+    -50.317,
+    47.027,
+    57.101,
+    35.85,
+    1.081,
+    89.405,
+    -89.988,
+    -90.139,
+    89.974
+   ],
+   "e0_bearing_deg": 170.593
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e13"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": "cannot_tell"
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "cream"
+      ],
+      "better_option": "The stucco is a distinctly brighter butter yellow than cream."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "plain_parapet"
+     ],
+     "better_option": "A slim banded cap follows the curved and angled bay outlines."
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid"
+     ],
+     "better_option": "The rounded left bay spans both upper floors, while the faceted right bay hangs over the entry on the top floor alone."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A yellow front with blue trim pairs a tall curved bay with a short faceted bay above a gated arch."
+  }
+ ]
+}

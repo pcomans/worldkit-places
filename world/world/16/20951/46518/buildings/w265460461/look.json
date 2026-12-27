@@ -1,0 +1,271 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w265460461",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:53bd2d9408c75b5f5dac9e654517449642ce5525f02a4d28884f3fffb15338ad"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    1.72,
+    0.518,
+    0.605,
+    5.05,
+    0.785,
+    3.646,
+    0.785,
+    4.309,
+    1.038,
+    2.081,
+    1.058,
+    4.49,
+    2.221,
+    0.608,
+    1.258,
+    0.734,
+    0.539,
+    2.523,
+    0.551,
+    0.54,
+    6.628,
+    5.433,
+    1.989,
+    3.881,
+    1.953,
+    5.927,
+    2.417,
+    1.739,
+    4.297,
+    1.739,
+    6.029,
+    0.642,
+    0.767,
+    1.713,
+    0.635,
+    2.658,
+    0.525,
+    1.936,
+    0.485,
+    1.214,
+    1.169,
+    0.794
+   ],
+   "turns_deg": [
+    47.534,
+    0.656,
+    88.568,
+    -89.024,
+    -90.388,
+    90.511,
+    89.489,
+    -89.543,
+    -56.981,
+    57.063,
+    55.695,
+    -60.12,
+    -3.227,
+    53.694,
+    -50.694,
+    90.327,
+    -85.767,
+    89.708,
+    90.089,
+    0.186,
+    -90.129,
+    90.086,
+    89.983,
+    -90.047,
+    -90.105,
+    90.148,
+    -0.075,
+    89.928,
+    -89.856,
+    -90.144,
+    90.171,
+    89.628,
+    -49.678,
+    50.056,
+    51.63,
+    -51.857,
+    -51.646,
+    51.774,
+    60.602,
+    -60.36,
+    89.574,
+    -47.46
+   ],
+   "e0_bearing_deg": 170.866
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e3"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "beige"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "ornate"
+     ],
+     "better_option": "The decoration concentrates in a dark blue band of widely spaced white rosettes below a much closer row of pale brackets."
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "balconies_projecting",
+      "fire_escape"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A beige bay-fronted building has white divided windows and a dark rosette frieze beneath a bracketed cornice."
+  }
+ ]
+}

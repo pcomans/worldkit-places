@@ -1,0 +1,239 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w112073353",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:fa0b247b8263c0daf3613d3c6ad8c7fce483279011e0404289ce5a001dc70cb1"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    3.36,
+    12.317,
+    6.116,
+    16.743,
+    12.137,
+    10.512,
+    2.589,
+    6.085,
+    2.313,
+    1.399,
+    2.711,
+    11.867,
+    17.269,
+    35.43,
+    14.073,
+    3.57
+   ],
+   "turns_deg": [
+    89.561,
+    90.398,
+    -89.658,
+    -0.338,
+    89.98,
+    89.73,
+    -89.548,
+    89.72,
+    -0.771,
+    1.945,
+    -1.158,
+    -89.976,
+    90.023,
+    90.024,
+    89.949,
+    -89.88
+   ],
+   "e0_bearing_deg": 170.958
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e14"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "heavy_concrete"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "no_distinct_base"
+     ]
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "terracotta_orange"
+      ],
+      "better_option": "The painted wall is a lighter, pinker salmon than rust orange."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "none_blank"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "none"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "none"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "none"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "none"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "blank_wall"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "plain_parapet"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "vents"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "fire_escape"
+     ],
+     "better_option": "The exterior stair has thick solid flights and a switchback landing with metal rails, with no indication of emergency use."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "other_faces"
+     ]
+    }
+   },
+   "second_part_details": {
+    "wall_material": {
+     "pick": [
+      "exposed_concrete"
+     ]
+    },
+    "wall_colour": {
+     "pick": [
+      "beige"
+     ]
+    },
+    "window_arrangement": {
+     "pick": [
+      "none_blank"
+     ]
+    },
+    "window_shape": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A switchback stair climbs a salmon wall beside a projecting concrete tower."
+  }
+ ]
+}

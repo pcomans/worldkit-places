@@ -1,0 +1,393 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "r3508460",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:d26588805cccad6d675ac483d7cd6038c7579b1019137aeb5e6d5921a7fa5bb8"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    33.838,
+    12.935,
+    0.427,
+    0.962,
+    2.784,
+    1.175,
+    1.817,
+    2.769,
+    5.04,
+    2.697,
+    5.421,
+    2.591,
+    2.278,
+    1.139,
+    3.154,
+    13.868,
+    33.838,
+    4.503,
+    1.078,
+    4.949,
+    1.077,
+    4.175,
+    1.683,
+    0.472,
+    2.985,
+    1.122,
+    1.828,
+    2.724,
+    4.558,
+    1.531,
+    1.695,
+    5.911,
+    1.785,
+    1.799,
+    4.589,
+    3.063,
+    2.144,
+    1.015,
+    2.907,
+    0.729,
+    1.571,
+    3.996,
+    1.146,
+    5.028,
+    1.133,
+    3.774
+   ],
+   "turns_deg": [
+    90.072,
+    89.959,
+    89.871,
+    -89.748,
+    89.942,
+    -89.891,
+    89.692,
+    -89.816,
+    -89.99,
+    89.983,
+    89.968,
+    -89.886,
+    -90.154,
+    89.971,
+    -89.931,
+    89.97,
+    90.061,
+    89.823,
+    90.079,
+    -89.926,
+    -90.066,
+    89.963,
+    90.036,
+    -90.274,
+    90.332,
+    -89.941,
+    89.747,
+    -89.857,
+    -89.89,
+    -90.219,
+    90.348,
+    89.847,
+    89.975,
+    89.997,
+    -90.008,
+    -89.953,
+    -90.038,
+    90.336,
+    -90.295,
+    89.34,
+    -89.503,
+    90.078,
+    90.377,
+    -90.454,
+    -89.91,
+    89.983
+   ],
+   "e0_bearing_deg": 171.472
+  },
+  "courtyards": [
+   [
+    [
+     14.817,
+     -7.048
+    ],
+    [
+     15.548,
+     -6.226
+    ],
+    [
+     18.867,
+     -5.727
+    ],
+    [
+     20.012,
+     -13.297
+    ],
+    [
+     16.684,
+     -13.796
+    ],
+    [
+     15.75,
+     -13.263
+    ]
+   ],
+   [
+    [
+     16.552,
+     -17.703
+    ],
+    [
+     17.309,
+     -16.615
+    ],
+    [
+     17.106,
+     -15.272
+    ],
+    [
+     20.205,
+     -14.806
+    ],
+    [
+     21.605,
+     -24.119
+    ],
+    [
+     18.506,
+     -24.585
+    ],
+    [
+     17.458,
+     -23.797
+    ]
+   ],
+   [
+    [
+     21.227,
+     -5.216
+    ],
+    [
+     23.93,
+     -4.817
+    ],
+    [
+     25.101,
+     -5.205
+    ],
+    [
+     26.069,
+     -11.754
+    ],
+    [
+     25.074,
+     -12.498
+    ],
+    [
+     22.371,
+     -12.897
+    ]
+   ],
+   [
+    [
+     22.697,
+     -14.651
+    ],
+    [
+     25.611,
+     -14.218
+    ],
+    [
+     25.761,
+     -15.173
+    ],
+    [
+     26.72,
+     -15.838
+    ],
+    [
+     27.715,
+     -22.443
+    ],
+    [
+     26.958,
+     -23.164
+    ],
+    [
+     24.044,
+     -23.597
+    ]
+   ]
+  ],
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e31"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "cannot_tell"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "cannot_tell"
+      ]
+     },
+     "body": {
+      "pick": [
+       "blue_grey"
+      ],
+      "better_option": "The wings alternate dark slate bay fronts with much lighter grey siding in the recesses."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "vehicle_entry"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "canopy"
+     ],
+     "better_option": "A tall open gabled frame spans two levels of railed walkways over the stair gate, much higher than a doorway canopy."
+    },
+    "roofline": {
+     "pick": [
+      "pitched_roof"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "canopy"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. Two gabled wings with contrasting siding flank a white open gable over a raised entrance."
+  }
+ ]
+}

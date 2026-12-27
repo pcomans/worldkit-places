@@ -1,0 +1,259 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w260175869",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:2a347f878848abf1bbd509c9d11413939f0ff5237139d17417612eea516b5b47"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    9.073,
+    0.953,
+    2.248,
+    1.847,
+    10.916,
+    21.181,
+    0.708,
+    1.124,
+    10.41,
+    1.135,
+    0.788,
+    8.229,
+    3.632,
+    8.079,
+    1.046,
+    0.54,
+    1.14,
+    1.26,
+    1.342,
+    0.694,
+    2.619,
+    0.669,
+    1.139,
+    1.447,
+    1.283,
+    0.678,
+    1.315,
+    7.972,
+    5.869,
+    2.452,
+    5.836,
+    8.728,
+    5.283,
+    0.946
+   ],
+   "turns_deg": [
+    89.666,
+    89.593,
+    -89.741,
+    -89.66,
+    89.79,
+    89.722,
+    90.481,
+    -90.232,
+    90.037,
+    90.439,
+    -89.945,
+    89.441,
+    -89.877,
+    -90.111,
+    90.151,
+    -83.767,
+    52.3,
+    27.824,
+    26.028,
+    66.652,
+    -89.186,
+    -89.549,
+    61.493,
+    27.342,
+    26.361,
+    64.677,
+    -90.582,
+    90.291,
+    90.017,
+    -90.02,
+    -89.919,
+    89.868,
+    90.029,
+    -89.614
+   ],
+   "e0_bearing_deg": 170.842
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e5"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "masonry_block"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "multi_storey"
+     ],
+     "tall_ground_storey": false,
+     "storeys": 2
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "white"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "body": {
+      "pick": [
+       "grid_infill"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "ornate"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows",
+      "large_glazing"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "canopy"
+     ],
+     "better_option": "The entrance cover is a tall tapered fabric hood with a valance and two front posts."
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "fire_escape",
+      "awning",
+      "blade_sign",
+      "fascia_sign"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg. Four white bay stacks flank a central fire escape over a deep burgundy entrance hood."
+  }
+ ]
+}

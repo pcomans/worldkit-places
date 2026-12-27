@@ -1,0 +1,232 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w273072750",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:0401615cf83dc352e7c80241af65bb5c31f33da675d37777f0a716abafeab85e"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    12.274,
+    2.012,
+    1.871,
+    4.463,
+    0.705,
+    1.596,
+    2.584,
+    10.431,
+    4.452,
+    10.867,
+    10.734,
+    2.061,
+    14.803,
+    1.722,
+    10.679,
+    1.258,
+    0.828,
+    1.75,
+    0.912,
+    0.651,
+    0.989,
+    5.804
+   ],
+   "turns_deg": [
+    90.05,
+    -0.016,
+    89.819,
+    -89.807,
+    89.985,
+    -89.87,
+    -90.308,
+    90.197,
+    0.032,
+    89.942,
+    90.054,
+    90.191,
+    -90.23,
+    -89.775,
+    89.813,
+    90.042,
+    -49.201,
+    45.135,
+    59.196,
+    -55.438,
+    90.413,
+    -90.222
+   ],
+   "e0_bearing_deg": 170.92
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e21"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "light_grey"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ],
+      "better_option": "The close pair behind the stair is separated from the three windows of the projecting bay by a wide blind strip."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "small_pane_grid"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "vehicle_entry",
+      "blank_wall"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "pitched_roof"
+     ],
+     "better_option": "Only the projecting half rises to a point, while a lower horizontal tiled eave runs over the recessed half."
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "fire_escape"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A pale stucco front pairs a gabled bay over a garage with a recessed entrance wing crossed by white iron stairs."
+  }
+ ]
+}

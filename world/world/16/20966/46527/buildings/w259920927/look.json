@@ -1,0 +1,234 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w259920927",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:f2753848d0fa37ecefcf9c51e3d8f39bda6ec2147f63ae9bca439d203fe88f60"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    1.156,
+    8.726,
+    1.566,
+    1.863,
+    1.061,
+    3.189,
+    0.624,
+    3.46,
+    1.94,
+    0.787,
+    10.771,
+    7.446,
+    8.019,
+    0.886,
+    2.731,
+    0.886,
+    4.75,
+    1.809,
+    2.582,
+    1.096,
+    3.021,
+    1.104,
+    5.266,
+    7.517
+   ],
+   "turns_deg": [
+    90.092,
+    0.013,
+    89.787,
+    -89.85,
+    90.297,
+    -90.271,
+    -89.509,
+    89.558,
+    -90.244,
+    90.46,
+    -0.205,
+    89.868,
+    90.121,
+    -0.211,
+    0.341,
+    -0.341,
+    0.173,
+    0.194,
+    -0.295,
+    90.073,
+    -89.841,
+    -90.17,
+    90.046,
+    89.913
+   ],
+   "e0_bearing_deg": 171.246
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e11"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "taupe"
+      ]
+     },
+     "body": {
+      "pick": [
+       "tan"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "grid_infill"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "ornate"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "vehicle_entry"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "canopy"
+     ],
+     "better_option": "A rounded fabric awning with a scalloped valance shelters the recessed door."
+    },
+    "roofline": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "awning"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg. Twin shingled bays stand out over cream diagonal trim and a burgundy entrance awning."
+  }
+ ]
+}

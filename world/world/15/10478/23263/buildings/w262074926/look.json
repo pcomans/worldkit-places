@@ -1,0 +1,244 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w262074926",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:19c1e4979d43c22ea05ece74306f523d671ce1a8f0d474cd5744a0303c3026e0"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    9.74,
+    24.412,
+    2.731,
+    10.245,
+    11.256,
+    4.086,
+    1.932,
+    0.641,
+    0.704,
+    0.877,
+    0.579,
+    4.123,
+    0.838,
+    0.909,
+    0.974,
+    0.972,
+    0.955,
+    0.641,
+    0.829,
+    0.89,
+    0.772,
+    1.732,
+    14.674,
+    4.83,
+    0.98,
+    2.967,
+    5.809,
+    4.224,
+    14.558
+   ],
+   "turns_deg": [
+    90.074,
+    89.926,
+    -89.925,
+    89.897,
+    90.075,
+    91.145,
+    -91.105,
+    -32.347,
+    16.916,
+    15.777,
+    64.101,
+    -64.503,
+    -102.678,
+    -16.119,
+    32.403,
+    17.015,
+    37.216,
+    -0.128,
+    31.35,
+    33.632,
+    17.244,
+    -56.433,
+    96.483,
+    89.969,
+    89.709,
+    -89.629,
+    -90.089,
+    90.088,
+    -90.065
+   ],
+   "e0_bearing_deg": 171.111
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e4"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "masonry_block"
+     ],
+     "better_option": "The formal window grid and cornice sit on a smooth white house front with a rounded balcony corner and no visible masonry joints."
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "white"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "small_pane_grid"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows",
+      "vehicle_entry"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "recessed"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "balconies_projecting"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A smooth white front has tall small-paned windows, a rounded corner balcony and a low garage framed by greenery."
+  }
+ ]
+}

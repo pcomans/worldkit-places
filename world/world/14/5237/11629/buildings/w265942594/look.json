@@ -1,0 +1,268 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w265942594",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:687966430908150e635fdde64b769efa4ca45e39d3d3446ba7fc5115eb02f1f0"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    2.3,
+    1.044,
+    2.723,
+    1.085,
+    1.251,
+    1.223,
+    1.105,
+    1.544,
+    0.54,
+    1.109,
+    5.378,
+    1.159,
+    1.552,
+    1.267,
+    1.331,
+    1.052,
+    1.728,
+    1.181,
+    5.334,
+    0.877,
+    1.772,
+    1.028,
+    1.126,
+    0.912,
+    0.991,
+    0.561,
+    3.167,
+    1.203,
+    1.945,
+    1.306,
+    0.989,
+    1.596,
+    0.301,
+    8.057,
+    1.479,
+    5.184,
+    1.478,
+    8.199,
+    0.268,
+    1.224,
+    1.322,
+    0.987
+   ],
+   "turns_deg": [
+    57.298,
+    51.844,
+    -51.94,
+    -44.681,
+    29.109,
+    31.942,
+    29.88,
+    36.659,
+    19.601,
+    31.494,
+    -44.02,
+    -50.469,
+    50.398,
+    45.287,
+    -45.324,
+    -60.422,
+    60.531,
+    51.003,
+    -51.096,
+    -44.02,
+    38.283,
+    39.291,
+    31.531,
+    18.723,
+    18.842,
+    42.302,
+    -54.951,
+    -51.163,
+    51.427,
+    45.322,
+    -45.376,
+    89.731,
+    90.632,
+    -90.517,
+    90.145,
+    -90.12,
+    -89.878,
+    89.887,
+    -89.094,
+    88.765,
+    90.022,
+    -56.877
+   ],
+   "e0_bearing_deg": 176.935
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e10"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "no_distinct_base"
+     ]
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "white"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid"
+     ],
+     "better_option": "The corner bay is curved while the two bays flanking the entry are faceted, all starting above the first window row."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. Off-white stucco bays rise above a raised first floor to a bracketed cornice."
+  }
+ ]
+}

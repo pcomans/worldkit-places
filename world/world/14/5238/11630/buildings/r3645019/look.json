@@ -1,0 +1,244 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "r3645019",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:6a66381b1bbadbb6862077097ecbce12fa818a075f5526f8c4d7955fb9f89287"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    70.253,
+    15.256,
+    2.477,
+    4.214,
+    5.685,
+    0.946,
+    1.035,
+    13.04,
+    10.174,
+    2.803,
+    28.194,
+    2.251,
+    32.369,
+    26.259,
+    0.823,
+    8.489,
+    0.822,
+    4.007
+   ],
+   "turns_deg": [
+    90.128,
+    89.972,
+    -89.886,
+    89.925,
+    -0.111,
+    90.236,
+    -0.382,
+    -89.835,
+    90.056,
+    -89.941,
+    89.975,
+    90.123,
+    -90.134,
+    89.931,
+    -89.602,
+    89.623,
+    90.389,
+    -90.467
+   ],
+   "e0_bearing_deg": 170.464
+  },
+  "courtyards": [
+   [
+    [
+     15.205,
+     -14.096
+    ],
+    [
+     24.942,
+     -12.464
+    ],
+    [
+     27.583,
+     -28.237
+    ],
+    [
+     17.855,
+     -29.857
+    ]
+   ]
+  ],
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e0"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "midcentury_modern"
+     ],
+     "better_option": "The plain modern front has broad three-light openings separated by substantial smooth wall piers instead of a continuous metal grid."
+    },
+    "base_height": {
+     "pick": [
+      "multi_storey"
+     ],
+     "better_option": "The lower two tiers comprise a low vented plinth and a much taller row of railed windows, with the plinth partly screened by greenery.",
+     "storeys": 2,
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "cannot_tell"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "cream"
+      ]
+     },
+     "top": {
+      "pick": [
+       "cannot_tell"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "cannot_tell"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "wide"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "service_doors",
+      "blank_wall"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "none"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A long cream wall has short three-light windows aligned over tall railed glazing and an ivy-covered vented base."
+  }
+ ]
+}

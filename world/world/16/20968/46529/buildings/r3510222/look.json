@@ -1,0 +1,251 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "r3510222",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:e0864318e7c6b161eeb5a0c2590a31b614100258d98fc53ac7af3c66e38ea67d"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    11.473,
+    4.812,
+    1.575,
+    30.415,
+    1.112,
+    7.191,
+    42.317,
+    18.652,
+    17.831,
+    10.978,
+    2.014,
+    20.384,
+    7.94
+   ],
+   "turns_deg": [
+    90.08,
+    90.552,
+    89.761,
+    -90.418,
+    -90.26,
+    90.239,
+    90.085,
+    89.933,
+    -0.016,
+    90.069,
+    89.931,
+    -89.913,
+    -90.043
+   ],
+   "e0_bearing_deg": 170.994
+  },
+  "courtyards": [
+   [
+    [
+     15.125,
+     21.411
+    ],
+    [
+     33.183,
+     24.23
+    ],
+    [
+     33.711,
+     20.856
+    ],
+    [
+     15.654,
+     18.026
+    ]
+   ],
+   [
+    [
+     15.838,
+     5.85
+    ],
+    [
+     35.41,
+     8.913
+    ],
+    [
+     35.85,
+     6.161
+    ],
+    [
+     16.27,
+     3.097
+    ]
+   ]
+  ],
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e7"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "masonry_block"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "brick"
+      ]
+     },
+     "top": {
+      "pick": [
+       "painted_smooth"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "beige"
+      ]
+     },
+     "top": {
+      "pick": [
+       "cream"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ],
+      "better_option": "The separate openings form tight pairs with substantially wider piers between successive pairs."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "arched"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "ornate"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ],
+     "better_option": "The deep bracketed cornice occurs a full storey below the plain parapet."
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "blade_sign",
+      "fascia_sign"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg. Paired dark sashes punctuate pale brick above shopfronts, with a smooth upper floor above a heavy cornice."
+  }
+ ]
+}

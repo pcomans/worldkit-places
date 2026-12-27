@@ -1,0 +1,241 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w260122772",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:28f369b4402794759ece72f9a3899eff036ace026f8ddff804c744329cda15de"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    3.487,
+    1.249,
+    3.093,
+    1.248,
+    2.79,
+    0.892,
+    15.807,
+    9.6,
+    3.251,
+    0.989,
+    2.339,
+    0.99,
+    3.78,
+    4.201,
+    0.596,
+    1.471,
+    0.596,
+    9.01,
+    0.822,
+    1.579,
+    0.822,
+    2.935,
+    0.899,
+    3.15,
+    0.901,
+    3.942
+   ],
+   "turns_deg": [
+    90.052,
+    89.921,
+    -89.891,
+    -90.101,
+    90.228,
+    89.844,
+    -0.039,
+    0.055,
+    90.055,
+    89.651,
+    -89.689,
+    -90.263,
+    90.332,
+    89.879,
+    89.999,
+    -90.156,
+    -89.749,
+    89.919,
+    90.519,
+    -90.511,
+    -89.42,
+    89.478,
+    89.669,
+    -89.686,
+    -89.749,
+    89.652
+   ],
+   "e0_bearing_deg": 170.708
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e17"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "postmodern_clad"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ],
+      "better_option": "Smooth bay faces alternate with deeply set wall panels lined with fine vertical grooves."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "beige"
+      ]
+     },
+     "body": {
+      "pick": [
+       "tan"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "wide"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "three_part"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "vertical"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "vehicle_entry",
+      "large_glazing"
+     ],
+     "better_option": "The vehicle openings are open parking stalls directly under the upper floors on both sides of the lobby."
+    },
+    "main_entrance": {
+     "pick": [
+      "canopy"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "shaped_parapet"
+     ],
+     "better_option": "The raised sections are the flat heads of projecting rectangular bays repeated across the front."
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "canopy"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. Tan box bays with wide windows rise above open parking and a hooded glass entry."
+  }
+ ]
+}

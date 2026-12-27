@@ -1,0 +1,233 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w263843686",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:d2eef64af17a112bfa3a65b99568190c5a7657cb4d4c82fcc20b29158b674e1b"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    12.065,
+    3.528,
+    5.853,
+    7.405,
+    12.098,
+    4.582,
+    0.445,
+    2.657,
+    0.452,
+    0.665,
+    0.657,
+    0.602,
+    0.68,
+    1.015,
+    1.063,
+    0.753,
+    0.766,
+    0.721,
+    2.141,
+    0.925,
+    2.586,
+    0.938,
+    0.624
+   ],
+   "turns_deg": [
+    90.017,
+    0.817,
+    -0.525,
+    89.789,
+    89.895,
+    -1.486,
+    90.931,
+    -89.104,
+    -86.778,
+    35.819,
+    9.02,
+    36.578,
+    14.694,
+    25.752,
+    35.773,
+    30.285,
+    25.73,
+    29.362,
+    -66.544,
+    -93.789,
+    93.687,
+    91.673,
+    -91.598
+   ],
+   "e0_bearing_deg": 170.762
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e4"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "light_grey"
+      ],
+      "better_option": "The pale grey boards have a muted olive cast."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ],
+     "better_option": "The tall two-sash windows also have a short separate transom above the upper sash."
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "ornate"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "none"
+     ],
+     "better_option": "The otherwise flat marked wall has a shallow continuous skirt of red scalloped shingles projecting between the two upper floors."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. Olive-grey siding, burgundy and white trim and two miniature pedimented windows distinguish this long timber front."
+  }
+ ]
+}

@@ -1,0 +1,242 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w262566677",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:5a59653d9b9a202adcd6cb594ec2371078a7591d53fab21bc98189797285334f"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    3.907,
+    1.018,
+    1.035,
+    0.696,
+    0.858,
+    0.539,
+    0.898,
+    0.842,
+    1.284,
+    1.23,
+    0.518,
+    0.721,
+    2.857,
+    0.855,
+    8.822,
+    0.845,
+    3.474,
+    0.89,
+    3.401,
+    0.89,
+    6.009,
+    11.755,
+    5.786,
+    4.696,
+    14.492,
+    1.09,
+    8.294
+   ],
+   "turns_deg": [
+    90.175,
+    89.663,
+    -90.099,
+    -44.875,
+    21.355,
+    5.694,
+    26.244,
+    33.993,
+    15.967,
+    33.769,
+    25.476,
+    16.264,
+    -43.567,
+    -90.115,
+    90.136,
+    89.909,
+    -89.796,
+    -90.038,
+    89.873,
+    90.064,
+    -90.072,
+    90.087,
+    89.953,
+    90.099,
+    -90.1,
+    -90.319,
+    90.26
+   ],
+   "e0_bearing_deg": 170.275
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e14"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "brick"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "tan"
+      ]
+     },
+     "body": {
+      "pick": [
+       "green"
+      ],
+      "better_option": "The wall is a very pale blue mint, considerably lighter than the green swatch."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ],
+     "better_option": "Each pair has two tall lights divided by a broad cream post with a short transom above each light."
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "vehicle_entry",
+      "service_doors"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ],
+     "better_option": "The block brackets and fine dentils turn out over each square bay and back into the gaps."
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg. Pale mint square bays rise above orange brick garages to a heavily bracketed cornice."
+  }
+ ]
+}

@@ -1,0 +1,243 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w741161815",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:e79bb319dc06edbe55665d3dfe1ae5476b288ef8a8cd4a85636f4b287b0524a5"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    7.008,
+    3.389,
+    1.183,
+    4.043,
+    1.212,
+    3.783,
+    0.894,
+    3.996,
+    0.934,
+    2.947,
+    1.369,
+    3.775,
+    1.809,
+    5.439,
+    0.764,
+    4.1,
+    1.065,
+    3.26,
+    1.125,
+    3.929,
+    1.125,
+    3.977,
+    8.373,
+    5.682,
+    1.11,
+    6.714,
+    0.82,
+    6.42,
+    23.099
+   ],
+   "turns_deg": [
+    91.405,
+    -0.233,
+    -90.449,
+    89.565,
+    88.143,
+    -88.289,
+    -87.435,
+    87.41,
+    90.728,
+    -90.292,
+    -50.353,
+    92.365,
+    90.134,
+    -42.182,
+    -89.201,
+    88.653,
+    90.786,
+    -89.472,
+    -89.165,
+    88.497,
+    91.503,
+    -93.211,
+    91.788,
+    -0.027,
+    89.44,
+    -88.782,
+    -83.752,
+    84.233,
+    88.194
+   ],
+   "e0_bearing_deg": 171.25
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e0"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "cannot_tell"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "cannot_tell"
+      ]
+     },
+     "body": {
+      "pick": [
+       "light_grey"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "ornate"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "vehicle_entry"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "flush"
+     ],
+     "better_option": "A narrow panelled door lies beside the garage in the plane of A, though its role as the principal entry is uncertain."
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ],
+     "better_option": "The bracketed cornice projects farther over each square bay and drops to a separate low cap over the garage."
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "some_windows"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A low grey garage abuts a tall clapboard front with square window bays and a bracketed cornice."
+  }
+ ]
+}

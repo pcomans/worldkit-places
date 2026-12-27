@@ -1,0 +1,241 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w264528008",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:a7275d50805acd7ab20a900b6c6de87cb676e7a0d615d9b71bd379eaef48dc78"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    2.004,
+    4.981,
+    0.98,
+    2.204,
+    1.068,
+    3.219,
+    1.058,
+    1.432,
+    1.227,
+    7.313,
+    0.932,
+    1.794,
+    1.39,
+    1.435,
+    1.182,
+    3.81,
+    0.954,
+    2.302,
+    1.018,
+    2.248,
+    0.877,
+    1.674,
+    1.046,
+    0.894,
+    3.301,
+    3.924,
+    3.229,
+    7.849
+   ],
+   "turns_deg": [
+    88.375,
+    1.593,
+    89.993,
+    -89.966,
+    89.207,
+    -88.954,
+    46.808,
+    44.008,
+    33.916,
+    -35.008,
+    -57.778,
+    59.665,
+    48.527,
+    33.936,
+    59.745,
+    -56.631,
+    -54.179,
+    56.344,
+    51.09,
+    -50.876,
+    -62.493,
+    62.591,
+    48.144,
+    -45.904,
+    87.926,
+    0.008,
+    90.128,
+    -90.216
+   ],
+   "e0_bearing_deg": 172.432
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e15"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "light_grey"
+      ],
+      "better_option": "The light grey siding has a faint sage green cast."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "ornate"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A pale clapboard corner building has faceted bays with dark panels and white mouldings."
+  }
+ ]
+}

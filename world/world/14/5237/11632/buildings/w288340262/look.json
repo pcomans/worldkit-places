@@ -1,0 +1,245 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w288340262",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:28906c9391ceee9398a8037ab44cd924c4f9ea718f2ba08b69b6a77d4e1f2d15"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    10.553,
+    1.417,
+    9.205,
+    3.461,
+    18.234,
+    16.209,
+    0.688,
+    13.697,
+    0.689,
+    15.598,
+    0.69,
+    2.72,
+    0.925,
+    15.493,
+    0.93,
+    0.69,
+    1.817,
+    8.891,
+    1.817,
+    10.909,
+    12.297,
+    15.661,
+    4.076,
+    4.856,
+    10.973,
+    4.849,
+    3.747,
+    15.659,
+    12.383
+   ],
+   "turns_deg": [
+    90.179,
+    89.512,
+    -89.471,
+    -90.202,
+    90.153,
+    89.82,
+    90.057,
+    -90.081,
+    -89.876,
+    89.905,
+    -0.418,
+    90.598,
+    -90.662,
+    90.656,
+    90.224,
+    -0.816,
+    0.324,
+    -89.729,
+    -90.271,
+    90.306,
+    89.746,
+    90.251,
+    -90.309,
+    90.269,
+    -90.201,
+    -89.848,
+    89.885,
+    -89.848,
+    89.845
+   ],
+   "e0_bearing_deg": 120.947
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e5"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "masonry_block"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "no_distinct_base"
+     ]
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "brick"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "red_brick"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "arched"
+     ],
+     "better_option": "Only the brick head curves slightly above the straight-topped sash."
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows",
+      "open_colonnade"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "pitched_roof"
+     ],
+     "better_option": "Wide low dormers with rounded cheeks interrupt the red hip slopes above bracketed white eaves."
+    },
+    "rooftop_features": {
+     "pick": [
+      "vents"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "complex"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "canopy"
+     ],
+     "better_option": "The sloping roof covers a continuous raised veranda supported on slender posts."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg. A long red brick front has a white-posted veranda and squat dormers in a red pitched roof."
+  }
+ ]
+}

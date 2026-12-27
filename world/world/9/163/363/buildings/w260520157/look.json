@@ -1,0 +1,229 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w260520157",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:eec23a4e05bea67dcae4f1456f98c470c959581ffbb8ea4567e9deec7358ad60"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    26.456,
+    44.854,
+    5.347,
+    0.685,
+    4.732,
+    0.696,
+    6.087,
+    0.867,
+    4.697,
+    0.877,
+    5.125,
+    6.754,
+    0.946,
+    5.07,
+    0.944,
+    27.762,
+    1.088,
+    4.676,
+    1.087,
+    27.003,
+    26.81
+   ],
+   "turns_deg": [
+    90.081,
+    0.854,
+    89.072,
+    -90.063,
+    90,
+    89.778,
+    -89.755,
+    -89.558,
+    89.614,
+    90.204,
+    -90.213,
+    90.102,
+    -89.58,
+    89.599,
+    89.743,
+    -89.783,
+    -89.692,
+    89.747,
+    89.68,
+    -90.105,
+    90.273
+   ],
+   "e0_bearing_deg": 170.964
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e15"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "postmodern_clad"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "multi_storey"
+     ],
+     "tall_ground_storey": true,
+     "storeys": 2
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "smooth_panel"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "beige"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "ribbon"
+      ],
+      "better_option": "A tall gridded glass front is capped by a single shallow strip of glazing between broad stone piers."
+     },
+     "body": {
+      "pick": [
+       "curtain_wall"
+      ],
+      "better_option": "The central curtain wall is divided into several-storey fields by stone belts and flanked by stacks of punched windows."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "full_height"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "mirror"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "fascia_sign"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. Pink-beige stone piers frame broad reflective glass grids and narrow flanking window stacks."
+  }
+ ]
+}

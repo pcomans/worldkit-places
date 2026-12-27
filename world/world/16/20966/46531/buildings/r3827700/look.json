@@ -1,0 +1,242 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "r3827700",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:8f833cb929d8e564f90f2a6b5085bf072116dd7cb484620d701e2012840b56f1"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    3.596,
+    4.244,
+    4.61,
+    3.247,
+    22.754,
+    33.401,
+    0.508,
+    1.323,
+    1.314,
+    1.312,
+    1.312,
+    1.311,
+    1.319,
+    1.314,
+    0.758,
+    39.955,
+    8.94,
+    0.306,
+    4.286
+   ],
+   "turns_deg": [
+    90.12,
+    0.239,
+    -0.463,
+    90.255,
+    -91.736,
+    89.986,
+    -55.41,
+    31.041,
+    30.255,
+    30.068,
+    29.594,
+    30.33,
+    29.86,
+    29.791,
+    30.407,
+    -56.574,
+    50.348,
+    -87.326,
+    89.216
+   ],
+   "e0_bearing_deg": 168.987
+  },
+  "courtyards": [
+   [
+    [
+     14.906,
+     -12.099
+    ],
+    [
+     25.832,
+     -21.611
+    ],
+    [
+     16.57,
+     -23.065
+    ]
+   ]
+  ],
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e15"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "masonry_block"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "body": {
+      "pick": [
+       "brick"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "red_brick"
+      ],
+      "better_option": "The painted base is deep wine red with a short contrasting lime-green fascia at the left."
+     },
+     "body": {
+      "pick": [
+       "tan"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ],
+      "better_option": "The openings come mostly in pairs with much less brick between the two sashes than between successive pairs."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "blank_wall"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "recessed"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "awning",
+      "blade_sign",
+      "fascia_sign"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg. Paired sash windows and a block cornice run above a mostly blind red frontage in a buff brick wedge."
+  }
+ ]
+}

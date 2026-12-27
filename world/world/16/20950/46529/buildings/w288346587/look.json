@@ -1,0 +1,237 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w288346587",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:80aa94494384a3bfb2833945baf4575e640c870760dbf24cd2cc3998b47af8ba"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    4.577,
+    1.23,
+    6.487,
+    2.101,
+    3.292,
+    8.128,
+    2.804,
+    0.667,
+    1.318,
+    0.949,
+    3.154,
+    0.939,
+    5.867,
+    1.744,
+    1.187,
+    3.811,
+    1.187,
+    10.633,
+    1.282,
+    0.63,
+    6.898,
+    0.639,
+    7.785,
+    1.103,
+    4.974,
+    7.63
+   ],
+   "turns_deg": [
+    90.245,
+    89.763,
+    -89.808,
+    -90.044,
+    -90.04,
+    89.905,
+    90.102,
+    -90.135,
+    90.271,
+    -90.259,
+    90.3,
+    89.363,
+    -89.45,
+    89.832,
+    -89.757,
+    89.666,
+    90.4,
+    -90.369,
+    89.961,
+    -90.125,
+    90.305,
+    90.191,
+    -90.108,
+    -90.303,
+    90.301,
+    89.79
+   ],
+   "e0_bearing_deg": 119.809
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e17"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ],
+     "better_option": "This is a freestanding boarded house with a projecting gabled wing and a dormer in place of the usual flat cornice and bay stacks."
+    },
+    "base_height": {
+     "pick": [
+      "no_distinct_base"
+     ]
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "white"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "small_pane_grid"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "canopy"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "pitched_roof"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "vents"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "complex"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "canopy"
+     ],
+     "better_option": "The cover is a long raised porch with decorative posts, steps and cross-braced railings."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg. A white clapboard house has a red cross-gabled roof and a porch with crossed rails."
+  }
+ ]
+}

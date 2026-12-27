@@ -1,0 +1,275 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "r10091374",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:f10fe8445bea8e3bf132ee6738a02cc96862c4ffc531b6274cdbc09d8dd946da"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    8.008,
+    5.182,
+    3.204,
+    5.159,
+    18.919,
+    15.935,
+    9.111,
+    7.033,
+    1.221,
+    3.396,
+    1.32,
+    11.594,
+    8.247,
+    10.331,
+    3.075,
+    6.327,
+    3.485,
+    1.672
+   ],
+   "turns_deg": [
+    92.256,
+    89.59,
+    -90.678,
+    -89.142,
+    88.42,
+    90.883,
+    0.341,
+    90.856,
+    -91.63,
+    90.345,
+    89.947,
+    -90.332,
+    -0.458,
+    92.301,
+    -1.769,
+    0.446,
+    -0.407,
+    -0.972
+   ],
+   "e0_bearing_deg": 169.735
+  },
+  "courtyards": [
+   [
+    [
+     12.67,
+     -6.049
+    ],
+    [
+     18.709,
+     -5.106
+    ],
+    [
+     19.018,
+     -7.004
+    ],
+    [
+     16.984,
+     -7.326
+    ],
+    [
+     17.169,
+     -8.435
+    ],
+    [
+     13.154,
+     -9.068
+    ]
+   ]
+  ],
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e5"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ],
+     "note": "The taller bay-fronted section shares its street frontage with a low range of arched shops."
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "blue_grey"
+      ],
+      "better_option": "The shop surrounds are painted in alternating saturated blue, yellow, black and rainbow designs across the frontage."
+     },
+     "body": {
+      "pick": [
+       "beige"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "recessed"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "fascia_sign"
+     ],
+     "better_option": "Hand-painted lettering and pictures fill the spandrels and continue down the shop piers."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "lower_part"
+     ]
+    }
+   },
+   "second_part_details": {
+    "wall_material": {
+     "pick": [
+      "painted_smooth"
+     ]
+    },
+    "wall_colour": {
+     "pick": [
+      "blue_grey"
+     ],
+     "better_option": "Bright blue mural fields alternate with charcoal and yellow across the low wing."
+    },
+    "window_arrangement": {
+     "pick": [
+      "grid_infill"
+     ]
+    },
+    "window_shape": {
+     "pick": [
+      "arched"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A low row of brightly painted arched shops meets a taller buff block with a bracketed window bay."
+  }
+ ]
+}

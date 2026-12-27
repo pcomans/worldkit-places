@@ -1,0 +1,236 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w256495503",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:d76d889f0fc3bf3f7c3c3346904d6b9f5645fd093e4c1fe2efaf4a308eaeb0ff"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    4.923,
+    1.213,
+    20.456,
+    8.095,
+    1.989,
+    0.828,
+    3.416,
+    0.828,
+    1.507,
+    0.971,
+    3.44,
+    0.97,
+    3.641,
+    0.67,
+    3.339,
+    0.668,
+    1.316,
+    0.83,
+    3.743,
+    0.828,
+    1.798,
+    5.205,
+    1.135,
+    4.098
+   ],
+   "turns_deg": [
+    90.174,
+    89.92,
+    -89.903,
+    90.014,
+    90.093,
+    -90.696,
+    90.571,
+    89.429,
+    -89.423,
+    -89.869,
+    89.953,
+    89.406,
+    -89.486,
+    -89.521,
+    89.583,
+    89.5,
+    -89.39,
+    -90.002,
+    89.846,
+    89.403,
+    -89.45,
+    89.942,
+    -89.992,
+    89.899
+   ],
+   "e0_bearing_deg": 170.955
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e3"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "row_housing"
+     ],
+     "better_option": "The visible elevation is a shingled residential end wall with a shallow upper projection, with no repeated entrances visible to establish a row."
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "beige"
+      ]
+     },
+     "body": {
+      "pick": [
+       "brown"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ],
+     "better_option": "The upper sash has smaller divided lights above the main horizontal rail."
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows",
+      "blank_wall"
+     ],
+     "better_option": "The base windows are unusually small and high, in a group of three and a single well to the right."
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "pitched_roof"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "gabled"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A brown shingled gable end rises above a beige stucco base with high square windows."
+  }
+ ]
+}

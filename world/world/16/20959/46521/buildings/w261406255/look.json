@@ -1,0 +1,239 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w261406255",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:30642c9a0277155675cf6952fc873dee2b8eb7bd1113674b784955fa778815d7"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    2.712,
+    0.927,
+    4.423,
+    1.365,
+    3.105,
+    1.394,
+    3.039,
+    1.394,
+    2.791,
+    1.285,
+    2.352,
+    1.285,
+    7.338,
+    3.32,
+    3.13,
+    2.989,
+    1.058,
+    3.409,
+    1.361,
+    10.399,
+    12.662,
+    4.682,
+    5.649,
+    0.844,
+    3.632
+   ],
+   "turns_deg": [
+    90.211,
+    89.406,
+    -89.421,
+    -90.155,
+    90.094,
+    90.171,
+    -90.116,
+    -89.884,
+    89.821,
+    90.002,
+    -89.977,
+    -90.067,
+    90.127,
+    89.901,
+    -89.866,
+    89.831,
+    -89.818,
+    89.79,
+    89.935,
+    0.201,
+    0.025,
+    0,
+    89.855,
+    -89.832,
+    89.765
+   ],
+   "e0_bearing_deg": 170.472
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e22"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "green"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "paired"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "blank_wall"
+     ],
+     "better_option": "A high solid plinth meets the street beside a broad flight of stairs to the elevated entrance."
+    },
+    "main_entrance": {
+     "pick": [
+      "canopy"
+     ],
+     "better_option": "A flared fabric hood with a scalloped edge marks the recessed doorway at the head of the stairs."
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "fire_escape",
+      "awning",
+      "fascia_sign"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A grey-green front pairs a raised red entrance under a scalloped hood with a faceted bay and bracketed cornice."
+  }
+ ]
+}

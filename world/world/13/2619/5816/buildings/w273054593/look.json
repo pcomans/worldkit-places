@@ -1,0 +1,238 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w273054593",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:3a4657b9c7f64eaa2edf2d1467064cc5c2cbed7a5e3a85fc5ec381387d18da7b"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    2.575,
+    0.761,
+    8.683,
+    0.629,
+    2.417,
+    1.203,
+    2.543,
+    0.74,
+    5.353,
+    0.878,
+    2.443,
+    0.934,
+    1.657,
+    1.193,
+    2.338,
+    1.115,
+    4.746,
+    1.036,
+    2.525,
+    1.471,
+    15.634,
+    5.37,
+    21.334,
+    0.854,
+    0.697
+   ],
+   "turns_deg": [
+    60.834,
+    64.722,
+    -64.693,
+    -57.177,
+    57.111,
+    49.66,
+    40.426,
+    59.057,
+    -59.046,
+    -55.465,
+    55.316,
+    56.907,
+    -57.181,
+    -47.458,
+    47.851,
+    56.981,
+    -56.974,
+    -55.109,
+    55.168,
+    31.132,
+    58.823,
+    89.978,
+    -0.09,
+    89.699,
+    -60.473
+   ],
+   "e0_bearing_deg": 170.75
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e2"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "blue_grey"
+      ],
+      "better_option": "The base is a deeper, more saturated teal blue than the pale blue-grey upper wall."
+     },
+     "body": {
+      "pick": [
+       "blue_grey"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "ornate"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows",
+      "vehicle_entry",
+      "blank_wall"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid"
+     ],
+     "better_option": "Tall faceted bays alternate with much shallower individually hooded bows in the centre of A."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg. A blue corner block has white-trimmed sash windows, stacked polygonal bays and patterned bands above the base and below the cornice."
+  }
+ ]
+}

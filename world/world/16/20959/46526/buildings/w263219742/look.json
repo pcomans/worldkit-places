@@ -1,0 +1,247 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w263219742",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:3cf2e19ec5688e9a3283033cca3cad9349df1589f9a7d6c6ee478a9804f0e7c5"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    3.344,
+    1.301,
+    4.366,
+    1.211,
+    6.969,
+    1.211,
+    1.144,
+    3.12,
+    1.034,
+    3.434,
+    16.751,
+    1.685,
+    0.712,
+    0.855,
+    12.407,
+    9.608,
+    12.442,
+    0.794,
+    0.738,
+    3.063,
+    0.551,
+    0.849,
+    12.371,
+    9.695,
+    12.434,
+    0.821,
+    0.633,
+    0.909,
+    15.604,
+    1.414
+   ],
+   "turns_deg": [
+    90.349,
+    90.361,
+    -90.37,
+    -90.019,
+    90.049,
+    89.905,
+    -90.012,
+    0.216,
+    -89.929,
+    89.878,
+    89.864,
+    90.32,
+    -90.668,
+    -46.618,
+    46.98,
+    90.107,
+    89.87,
+    50.142,
+    -49.907,
+    -90.217,
+    -90.284,
+    -47.985,
+    48.249,
+    90.049,
+    89.964,
+    58.197,
+    -57.528,
+    -90.737,
+    90.116,
+    -0.339
+   ],
+   "e0_bearing_deg": 171.521
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e4"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "light_grey"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "grid_infill"
+      ],
+      "better_option": "Pairs fill the projecting faces while single windows occupy the narrow returns and recessed wall."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "arched"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "recessed"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "fire_escape",
+      "fascia_sign"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg. Grey boarded bays with arched windows step in and out above glazed shops under a deep panelled cornice."
+  }
+ ]
+}

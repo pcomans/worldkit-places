@@ -1,0 +1,253 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w264459021",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:1d745cbc30daea7f6640802ede926378222dcec09484978099aae432aa2f0cf7"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    7.33,
+    11.1,
+    12.341,
+    0.866,
+    11.674,
+    0.694,
+    2.32,
+    0.945,
+    0.775,
+    1.091,
+    2.473,
+    1.033,
+    0.758,
+    0.965,
+    2.57,
+    1.25,
+    0.878,
+    2.419,
+    1.073,
+    0.472,
+    1.109,
+    2.178,
+    1.138,
+    0.803,
+    0.72,
+    1.887,
+    1.237,
+    1.065,
+    1.155,
+    0.723,
+    0.877,
+    0.512,
+    1.051
+   ],
+   "turns_deg": [
+    89.982,
+    89.97,
+    0.014,
+    0.53,
+    88.951,
+    36.705,
+    54.061,
+    58.722,
+    -59.014,
+    -63.536,
+    64.04,
+    71.583,
+    -71.885,
+    -70.307,
+    70.495,
+    46.21,
+    -105.004,
+    58.859,
+    44.275,
+    -44.41,
+    -56.32,
+    56.317,
+    54.438,
+    -54.215,
+    -57.361,
+    51.13,
+    46.283,
+    20.022,
+    20.323,
+    29.116,
+    14.683,
+    -38.868,
+    -85.791
+   ],
+   "e0_bearing_deg": 170.878
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e0"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "light_grey"
+      ],
+      "better_option": "The pale grey siding has a soft sage-green cast."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ],
+     "better_option": "The arched portal opens into a recessed porch with another arch on its side."
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid"
+     ],
+     "better_option": "The two canted bay stacks on the flat front give way to a continuous curved bay at the corner."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg. Twin grey-green bays with white trim rise over a round-arched porch beside a rounded corner bay."
+  }
+ ]
+}

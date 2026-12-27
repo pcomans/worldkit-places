@@ -1,0 +1,253 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w262601255",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:2d1c1a8776331f7dba917ba642a9253339b1d151da60113ab771a1e41197f830"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    2.292,
+    1.912,
+    3.427,
+    5.031,
+    2.705,
+    4.968,
+    1.138,
+    1.593,
+    1.314,
+    0.929,
+    1.733,
+    1.231,
+    6.935,
+    1.559,
+    1.336,
+    8.342,
+    1.323,
+    4.506,
+    0.685,
+    8.309,
+    5.842,
+    1.764,
+    5.77,
+    8.163,
+    0.792,
+    7.347,
+    1.663,
+    6.741,
+    1.683,
+    1.256,
+    6.669,
+    0.888
+   ],
+   "turns_deg": [
+    40.087,
+    42.838,
+    -37.871,
+    86.623,
+    -90.022,
+    -89.996,
+    71.569,
+    20.635,
+    13.31,
+    -35.618,
+    14.138,
+    27.376,
+    68.536,
+    0.04,
+    90.096,
+    -90.125,
+    -90.139,
+    90.211,
+    -0.251,
+    90.325,
+    89.918,
+    -89.732,
+    -90.27,
+    90.05,
+    89.377,
+    0.631,
+    90.133,
+    -90.205,
+    -90.212,
+    90.248,
+    0.441,
+    47.861
+   ],
+   "e0_bearing_deg": 172.959
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e19"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ],
+     "better_option": "The square bays over garages resemble this family in outline, but the block-patterned walls and thin extended roof slab give the front a different character."
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "concrete_block"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "beige"
+      ]
+     },
+     "body": {
+      "pick": [
+       "cream"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows",
+      "blank_wall",
+      "vehicle_entry",
+      "service_doors"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "overhanging_eave"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid"
+     ],
+     "better_option": "The box bays have white-framed windows turning the corners and continuous solid bands below the sills."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. Twin cream fronts with box bays and broad thin eaves flank a narrow arched passage on a slope."
+  }
+ ]
+}

@@ -1,0 +1,241 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w262541785",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:1d6f54beb70fda872180136038b8d740608fb6fa7aec6c46447632b2104df40f"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    9.275,
+    1.045,
+    2.577,
+    2.455,
+    1.238,
+    0.724,
+    1.928,
+    0.946,
+    1.063,
+    4.919,
+    1.169,
+    3.105,
+    3.724,
+    3.511,
+    2.553,
+    5.707,
+    1.279,
+    1.114,
+    1.123,
+    0.405,
+    1.284,
+    8.036,
+    3.24,
+    0.598,
+    0.955,
+    0.597,
+    3.24
+   ],
+   "turns_deg": [
+    90.113,
+    90.187,
+    -90.124,
+    89.985,
+    -90.172,
+    -45.17,
+    -44.655,
+    -89.942,
+    89.968,
+    89.945,
+    89.668,
+    -89.8,
+    90.146,
+    89.925,
+    -90.01,
+    90.079,
+    61.136,
+    -61.224,
+    -90.386,
+    90.832,
+    -0.444,
+    0.078,
+    89.866,
+    90.751,
+    -90.858,
+    -89.125,
+    89.232
+   ],
+   "e0_bearing_deg": 170.436
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e22"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "brick"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "charcoal"
+      ]
+     },
+     "body": {
+      "pick": [
+       "blue_grey"
+      ],
+      "better_option": "The upper walls are a stronger periwinkle blue than the grey swatch."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "vehicle_entry"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "recessed"
+     ],
+     "better_option": "The door is up several steps inside a broad segmental arch."
+    },
+    "roofline": {
+     "pick": [
+      "plain_parapet"
+     ],
+     "better_option": "The two straight bay tops are separated by a narrow lower notch."
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. Twin blue box bays with white divided windows rise over an arched entry and garage."
+  }
+ ]
+}

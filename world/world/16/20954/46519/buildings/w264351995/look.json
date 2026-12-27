@@ -1,0 +1,252 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w264351995",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:2e2d4060bc17c6bc7cffb9aae3f5f7d316369341615c81b641f3624a5af6a476"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    5.113,
+    0.736,
+    0.593,
+    0.666,
+    0.773,
+    0.762,
+    0.87,
+    1.207,
+    1.296,
+    0.658,
+    11.795,
+    1.191,
+    2.658,
+    1.266,
+    5.099,
+    1.001,
+    2.752,
+    1.294,
+    3.094,
+    1.135,
+    7.529,
+    2.758,
+    0.841,
+    1.23,
+    0.843,
+    3.894,
+    1.257,
+    1.156,
+    6.101,
+    0.852,
+    3.341,
+    11.965,
+    0.527
+   ],
+   "turns_deg": [
+    90.111,
+    -50.807,
+    23.817,
+    17.273,
+    8.476,
+    38.279,
+    12.552,
+    23.839,
+    39.502,
+    28.568,
+    -53.317,
+    -69.139,
+    71.599,
+    51.923,
+    -53.266,
+    -65.341,
+    64.915,
+    45.116,
+    -48.55,
+    93.767,
+    -1.128,
+    94.538,
+    86.077,
+    -89.568,
+    -89.837,
+    85.252,
+    4.899,
+    89.599,
+    -90.071,
+    -90.381,
+    90.479,
+    0.566,
+    0.259
+   ],
+   "e0_bearing_deg": 170.283
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e10"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "blue_grey"
+      ],
+      "better_option": "The shop surrounds change from powder blue on the left to pale pinkish cream on the right."
+     },
+     "body": {
+      "pick": [
+       "cream"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "ornate"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "recessed"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "awning"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg. Cream siding, intricately trimmed sash windows and canted bays rise above pastel shops."
+  }
+ ]
+}

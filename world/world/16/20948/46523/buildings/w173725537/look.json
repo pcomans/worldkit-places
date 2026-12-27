@@ -1,0 +1,238 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w173725537",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:b366dee935995f340116d6ee6e2bf7458d50cca1afcd067da2d8dd300d423026"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    14.438,
+    17.227,
+    19.717,
+    3.226,
+    13.771,
+    2.662,
+    4.024,
+    35.981,
+    31.043,
+    10.192,
+    18.728,
+    2.856,
+    7.38,
+    8.005,
+    3.227,
+    5.224,
+    9.425,
+    5.713,
+    3.596,
+    5.724,
+    15.12,
+    5.333,
+    2.019,
+    2.133,
+    5.35,
+    17.826
+   ],
+   "turns_deg": [
+    90.044,
+    89.95,
+    -89.997,
+    89.955,
+    -89.944,
+    -90.142,
+    90.143,
+    90,
+    90.018,
+    -90.027,
+    90.02,
+    -89.887,
+    89.875,
+    89.937,
+    0.005,
+    90.047,
+    -89.961,
+    -75.555,
+    74.815,
+    77.785,
+    -77.089,
+    -75.409,
+    75.569,
+    -0.465,
+    75.054,
+    -74.744
+   ],
+   "e0_bearing_deg": 176.959
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e8"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "heavy_concrete"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "cannot_tell"
+      ]
+     },
+     "body": {
+      "pick": [
+       "smooth_panel"
+      ],
+      "better_option": "The jointed panels have a coarse, speckled aggregate surface instead of a smooth finish."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "cannot_tell"
+      ]
+     },
+     "body": {
+      "pick": [
+       "beige"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "cannot_tell"
+      ]
+     },
+     "body": {
+      "pick": [
+       "grid_infill"
+      ],
+      "better_option": "The regular grid has much wider solid piers between pairs of windows than within each pair."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "service_doors"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "plain_parapet"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "equipment"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "balconies_recessed"
+     ],
+     "better_option": "Besides the open galleries between end walls, shallow metal cages with slatted hoods project around individual windows."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A stepped pale block has rows of barred window hoods beside open galleries and a low louvred section."
+  }
+ ]
+}

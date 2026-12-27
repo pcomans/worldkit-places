@@ -1,0 +1,266 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w265489017",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:98b8c3ae592fb5249bd5cd441a71776a073fe477f20c03b025bbca168dbaab98"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    4.412,
+    0.705,
+    4.522,
+    1.087,
+    4.68,
+    4.48,
+    0.856,
+    1.392,
+    1.083,
+    1.551,
+    0.926,
+    0.553,
+    0.788,
+    1.803,
+    0.776,
+    0.74,
+    0.728,
+    1.776,
+    1.034,
+    2.436,
+    1.193,
+    5.139,
+    5.086,
+    1.043,
+    4.218,
+    0.983,
+    4.894,
+    4.132,
+    0.664,
+    5.273,
+    0.755,
+    1.598,
+    1.09,
+    0.866,
+    0.873,
+    1.436,
+    0.753,
+    3.713,
+    0.821,
+    3.667
+   ],
+   "turns_deg": [
+    90.108,
+    89.537,
+    -89.655,
+    -90.568,
+    90.582,
+    89.983,
+    90.081,
+    -90.306,
+    -48.631,
+    48.503,
+    45.528,
+    -45.422,
+    90.486,
+    -90.064,
+    -90.382,
+    90.293,
+    -60.508,
+    60.387,
+    45.237,
+    -45.153,
+    -90.091,
+    89.969,
+    90.132,
+    89.749,
+    -89.837,
+    -89.595,
+    89.653,
+    89.999,
+    -90.238,
+    90.139,
+    90.742,
+    -90.458,
+    45.965,
+    -46.01,
+    -59.312,
+    59.078,
+    -89.938,
+    90.055,
+    89.801,
+    -89.84
+   ],
+   "e0_bearing_deg": 170.476
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e21"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "blue_grey"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "three_part"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "recessed"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "canopy"
+     ],
+     "better_option": "The entry shelter on E is an open trellis with exposed projecting rafters."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A blue-grey boarded projection has stacked three-part windows over a raised entrance."
+  }
+ ]
+}

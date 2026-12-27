@@ -1,0 +1,260 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w264371912",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:5ce2a84ddbe40b1a37ff942d311eff724511709004be356200809dea36cf7951"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    0.594,
+    0.718,
+    0.751,
+    0.48,
+    0.854,
+    0.629,
+    0.924,
+    0.668,
+    0.575,
+    0.659,
+    0.903,
+    0.562,
+    0.977,
+    0.987,
+    1.104,
+    3.372,
+    0.78,
+    1.967,
+    0.897,
+    6.287,
+    1.002,
+    2.228,
+    1.052,
+    3.203,
+    0.508,
+    2.089,
+    1.768,
+    4.394,
+    9.528,
+    2.945,
+    1.547,
+    1.964,
+    25.444,
+    0.659,
+    0.845,
+    1.055
+   ],
+   "turns_deg": [
+    13.638,
+    12.57,
+    14.849,
+    35.573,
+    -74.886,
+    -49.58,
+    29.48,
+    22.907,
+    10.574,
+    20.859,
+    3.311,
+    26.195,
+    11.372,
+    15.695,
+    37.523,
+    -30.794,
+    -58.34,
+    55.538,
+    50.802,
+    -48.141,
+    -35.452,
+    31.744,
+    53.294,
+    -52.959,
+    -28.953,
+    32.664,
+    53.578,
+    -51.546,
+    87.424,
+    91.492,
+    87.749,
+    -88.739,
+    -0.024,
+    23.263,
+    32.121,
+    25.201
+   ],
+   "e0_bearing_deg": 166.362
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e19"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "mid_grey"
+      ]
+     },
+     "body": {
+      "pick": [
+       "light_grey"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "grid_infill"
+      ],
+      "better_option": "Close groups of three sashes alternate with projecting bays and a single oval light breaks the lower row."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "ornate"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing",
+      "service_doors"
+     ],
+     "better_option": "The shopfronts share a continuous arcade of glazed fanlights with ornamental swags between the arches."
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "awning"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A pale clapboard corner block has two tiers of ornamented bays above a row of broad glazed arches."
+  }
+ ]
+}

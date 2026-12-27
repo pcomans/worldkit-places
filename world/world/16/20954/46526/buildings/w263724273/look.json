@@ -1,0 +1,249 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w263724273",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:82a014787ad8b2c43efb4868d6e567f9cf0d6bc18350c71e8c5a8a95810d728a"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    3.123,
+    0.801,
+    3.393,
+    4.001,
+    0.899,
+    1.452,
+    0.953,
+    0.697,
+    8.609,
+    0.787,
+    2.488,
+    1.506,
+    0.596,
+    2.993,
+    0.584,
+    1.56,
+    3.957,
+    1.309,
+    4.45,
+    1.309,
+    4.268,
+    8.717,
+    1.27,
+    6.728,
+    1.158,
+    4.099,
+    1.226,
+    1.955,
+    1.559,
+    2.684,
+    2.319
+   ],
+   "turns_deg": [
+    89.83,
+    89.823,
+    -89.805,
+    89.976,
+    90.031,
+    -90.165,
+    -0.043,
+    -90.086,
+    90.236,
+    -89.906,
+    90.001,
+    -0.097,
+    90.468,
+    -90.623,
+    -90.073,
+    90.326,
+    90.091,
+    89.654,
+    -89.744,
+    -90.213,
+    90.109,
+    90.041,
+    90.259,
+    -90.278,
+    -89.724,
+    89.689,
+    41.377,
+    48.802,
+    -90.023,
+    89.833,
+    -89.768
+   ],
+   "e0_bearing_deg": 171.066
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e18"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "cream"
+      ]
+     },
+     "body": {
+      "pick": [
+       "beige"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "ornate"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "blank_wall"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ],
+     "better_option": "A single colonnaded porch with a central pediment shelters a row of doors reached by a lateral stair."
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ],
+     "better_option": "A dentilled ledge runs below a strip of sunburst openings with a higher section partly visible behind."
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "fire_escape"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A raised white pedimented porch sits between projecting clapboard bays with a black fire escape above."
+  }
+ ]
+}

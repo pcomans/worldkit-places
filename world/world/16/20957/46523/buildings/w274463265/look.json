@@ -1,0 +1,263 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w274463265",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:eb9108f5024fe33846538d80cda8c94affbc8e3253f79cd0528523e0ed7881f3"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    10.061,
+    0.953,
+    2.579,
+    6.538,
+    1.868,
+    4.812,
+    4.447,
+    5.844,
+    2.624,
+    0.528,
+    3.096,
+    1.403,
+    3.565,
+    0.535,
+    2.573,
+    1.036,
+    1.005,
+    1.075,
+    6.058,
+    1.514,
+    3.334,
+    6.225,
+    0.293,
+    4.756,
+    1.291,
+    6.416,
+    1.06,
+    5.821,
+    6.733,
+    1.974,
+    1.04,
+    2.558,
+    0.328,
+    1.761,
+    1.129,
+    2.928,
+    10.328,
+    3.813,
+    2.162
+   ],
+   "turns_deg": [
+    90.035,
+    -0.343,
+    90.22,
+    -89.976,
+    89.982,
+    -89.869,
+    -90.134,
+    90.13,
+    89.968,
+    -89.675,
+    89.639,
+    -89.925,
+    87.233,
+    -50.478,
+    50.121,
+    48.321,
+    -45.282,
+    -0.535,
+    0.518,
+    90.136,
+    -90.303,
+    90.242,
+    90.526,
+    -90.515,
+    90.069,
+    -90.095,
+    90.186,
+    -90.21,
+    89.897,
+    -89.942,
+    89.801,
+    -89.696,
+    89.393,
+    -89.35,
+    89.533,
+    -89.605,
+    89.929,
+    90.016,
+    -89.963
+   ],
+   "e0_bearing_deg": 171.697
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e18"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "cannot_tell"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "cannot_tell"
+      ]
+     },
+     "body": {
+      "pick": [
+       "white"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ],
+      "better_option": "A stack of nearly wall-width windows contrasts with isolated narrow openings on the adjoining facets."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "small_pane_grid"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "shaped_parapet"
+     ],
+     "better_option": "A shallow triangular head over the faceted section joins the square steps of the parapet."
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A white front combines an angled bay with broad divided windows under a stepped edge."
+  }
+ ]
+}

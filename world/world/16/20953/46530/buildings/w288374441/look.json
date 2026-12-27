@@ -1,0 +1,281 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w288374441",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:1f30ce2abcec7a50d1c2a7061b6bce071ba28395f0878aecd2f789d8c77db8de"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    4.271,
+    6.078,
+    5.819,
+    4.094,
+    22.312,
+    6.047,
+    4.309,
+    37.259,
+    21.151,
+    14.075,
+    33.647,
+    5.148,
+    10.609,
+    10.619,
+    14.267,
+    33.681,
+    5.143,
+    1.259,
+    2.689,
+    1.695,
+    18.67,
+    1.706,
+    2.749,
+    1.528,
+    5.43,
+    2.752,
+    41.456,
+    2.785,
+    5.703,
+    1.99,
+    19.315,
+    5.341,
+    2.973,
+    9.129,
+    18.765,
+    9.396,
+    11.986,
+    5.247,
+    5.642,
+    4.463,
+    19.297,
+    9.584,
+    30.067,
+    5.528,
+    5.515,
+    4.271,
+    9.567
+   ],
+   "turns_deg": [
+    90.135,
+    -89.927,
+    90.024,
+    -90.664,
+    90.117,
+    0.269,
+    91.214,
+    -90.979,
+    89.995,
+    89.956,
+    -89.846,
+    -90.241,
+    89.954,
+    0.025,
+    90.126,
+    -90.167,
+    -89.827,
+    90.087,
+    -90.103,
+    -1.139,
+    90.922,
+    89.706,
+    0.82,
+    -87.038,
+    86.846,
+    -87.805,
+    87.661,
+    88.673,
+    -88.115,
+    87.545,
+    1.655,
+    90.215,
+    -91.405,
+    -88.601,
+    89.387,
+    90.927,
+    -90.573,
+    -89.813,
+    90.115,
+    -89.938,
+    90.035,
+    90.249,
+    -90.185,
+    -90.058,
+    90.288,
+    -90.372,
+    89.853
+   ],
+   "e0_bearing_deg": 114.909
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e30"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "industrial_loft"
+     ],
+     "better_option": "This industrial range combines a broad shallow gable and recessed loggia with paired upright factory windows and loading bays."
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "smooth_panel"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "white"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ],
+      "better_option": "The two outer window pairs continue around a single deep central opening replacing both inner pairs."
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "small_pane_grid"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "vehicle_entry",
+      "service_doors"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "pitched_roof"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "balconies_recessed"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A broad white gable crowns paired multi-pane windows and a recessed balcony aligned over an open vehicle bay."
+  }
+ ]
+}

@@ -1,0 +1,243 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w264963211",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:9991c088e3d060e1256a06d06dad2b06ad15943a9ba6667c7f96c65867399900"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    1.623,
+    16.804,
+    0.619,
+    1.212,
+    1.413,
+    1.291,
+    1.942,
+    0.42,
+    3.355,
+    0.399,
+    2.294,
+    1.108,
+    1.413,
+    1.248,
+    0.618,
+    12.949,
+    5.285,
+    1.609,
+    1.763,
+    1.264,
+    0.88,
+    1.973,
+    4.943,
+    2.156,
+    1.059,
+    1.263,
+    1.942,
+    1.298
+   ],
+   "turns_deg": [
+    57.544,
+    1.097,
+    89.875,
+    -47.507,
+    47.488,
+    42.95,
+    -42.758,
+    -82.166,
+    82.103,
+    85.812,
+    -86.101,
+    -54.431,
+    54.592,
+    46.564,
+    -47.469,
+    90.747,
+    -0.082,
+    57.337,
+    32.063,
+    36.708,
+    -38.495,
+    -86.314,
+    88.872,
+    88.349,
+    -88.169,
+    -44.063,
+    43.821,
+    31.635
+   ],
+   "e0_bearing_deg": 176.893
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e8"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "light_grey"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "recessed"
+     ],
+     "better_option": "The recess has a glass-block back wall and a yellow door with fan-shaped metalwork."
+    },
+    "roofline": {
+     "pick": [
+      "shaped_parapet"
+     ],
+     "better_option": "A rectangular step lifts the centre over the fire escape between the two polygonal bays."
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "fire_escape"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. Grey faceted bays with blue accents flank a raised centre with a white fire escape and yellow door."
+  }
+ ]
+}

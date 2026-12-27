@@ -1,0 +1,263 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w273273729",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:8b84aeb27e7d5ae13724f6c6623df11f9a8b3ac3ccb0b67602b6a3c7e31701fa"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    6.63,
+    0.864,
+    2.372,
+    0.873,
+    6.709,
+    0.597,
+    12.554,
+    3.369,
+    5.764,
+    20.053,
+    19.847,
+    16.293,
+    11.846,
+    16.836,
+    1.192,
+    11.748,
+    1.17,
+    16.944,
+    0.484,
+    2.621,
+    5.642,
+    4.76,
+    9.425,
+    18.25,
+    5.029,
+    15.233,
+    3.46,
+    19.243,
+    3.388,
+    10.598,
+    0.935,
+    7.945,
+    4.844,
+    3.636,
+    0.551,
+    59.655,
+    0.731,
+    3.815
+   ],
+   "turns_deg": [
+    90.149,
+    89.836,
+    -89.66,
+    -90.431,
+    90.225,
+    89.592,
+    -89.541,
+    89.877,
+    90.048,
+    -90.014,
+    -89.938,
+    -90.037,
+    90.052,
+    89.925,
+    -89.582,
+    89.599,
+    90.133,
+    -90.133,
+    90.554,
+    -90.5,
+    -89.955,
+    89.928,
+    89.869,
+    0.131,
+    0.471,
+    89.505,
+    -90.041,
+    -89.969,
+    0.091,
+    89.982,
+    89.885,
+    -89.924,
+    -0.002,
+    89.963,
+    -89.766,
+    89.77,
+    90.091,
+    -90.183
+   ],
+   "e0_bearing_deg": 170.984
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e17"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "masonry_block"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "cream"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "small_pane_grid"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "vertical"
+     ],
+     "better_option": "The vertical shadows come from shallow rectangular recesses that stop below a broad smooth head band."
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "vehicle_entry",
+      "service_doors"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "canopy"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "shaped_parapet"
+     ],
+     "better_option": "The shaped crest is confined to the centre over the entrance while the wings end in straight parapets."
+    },
+    "rooftop_features": {
+     "pick": [
+      "equipment"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "canopy"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A long pale block has tall buff-framed window recesses and a raised ornamental centre over the entrance."
+  }
+ ]
+}

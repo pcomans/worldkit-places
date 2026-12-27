@@ -1,0 +1,231 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w288346584",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:3d662bbccd0437d4d915cb5ad7b400c4a318443019ecc0346183362bd58cf90b"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    3.045,
+    0.564,
+    7.128,
+    1.965,
+    3.14,
+    8.28,
+    2.08,
+    0.409,
+    10.779,
+    1.546,
+    1.162,
+    1.982,
+    1.27,
+    10.879,
+    1.571,
+    0.677,
+    0.885,
+    1.471,
+    4.433,
+    1.471,
+    13.006,
+    5.319
+   ],
+   "turns_deg": [
+    90.275,
+    -90.527,
+    90.44,
+    -89.971,
+    -90.106,
+    89.954,
+    89.922,
+    -89.98,
+    90.213,
+    89.851,
+    -59.759,
+    61.664,
+    45.53,
+    -47.478,
+    90.092,
+    -90.022,
+    89.573,
+    -89.71,
+    90.247,
+    89.753,
+    -89.745,
+    89.783
+   ],
+   "e0_bearing_deg": 119.495
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e13"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ],
+     "better_option": "This detached boarded house has a deep veranda and dormered roof in place of the usual stacked bays and cornice."
+    },
+    "base_height": {
+     "pick": [
+      "no_distinct_base"
+     ]
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "white"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ],
+      "better_option": "The upper opening sits in a projecting gabled dormer within the roof slope."
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "small_pane_grid"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "canopy"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "pitched_roof"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "vents"
+     ],
+     "better_option": "A broad white chimney with a dark cap rises beside the dormer, much larger than a vent pipe."
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "canopy"
+     ],
+     "better_option": "The cover is a continuous porch roof supported by posts over a raised deck with cross-braced rails."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A low white boarded house has a full porch under a steep red slope with a gabled dormer."
+  }
+ ]
+}

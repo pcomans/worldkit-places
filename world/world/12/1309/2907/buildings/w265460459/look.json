@@ -1,0 +1,254 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w265460459",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:61eac3e49df18abee0f1219a168aab664474a00f62be2dc440241363ab42f8ee"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    13.231,
+    2.406,
+    5.025,
+    2.316,
+    8.757,
+    0.536,
+    0.838,
+    1.513,
+    0.977,
+    4.278,
+    1.095,
+    1.512,
+    0.922,
+    0.622,
+    8.177,
+    0.705,
+    2.049,
+    3.591,
+    0.535,
+    1.893,
+    1.426,
+    1.522,
+    10.542,
+    0.573,
+    1.07,
+    0.496,
+    2.139,
+    0.485,
+    5.526,
+    0.496,
+    1.783,
+    0.485,
+    0.891
+   ],
+   "turns_deg": [
+    90.155,
+    89.97,
+    -89.705,
+    -90.253,
+    89.854,
+    90.775,
+    -42.32,
+    41.31,
+    35.445,
+    -34.924,
+    -36.714,
+    36.199,
+    46.542,
+    -46.852,
+    91.166,
+    -2.121,
+    91.556,
+    -90.276,
+    -88.887,
+    88.447,
+    -89.061,
+    91.035,
+    -1.341,
+    0.19,
+    90.088,
+    -88.703,
+    88.734,
+    91.497,
+    -91.437,
+    -88.794,
+    88.717,
+    91.514,
+    -91.804
+   ],
+   "e0_bearing_deg": 171.196
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e28"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "masonry_block"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "multi_storey"
+     ],
+     "storeys": 2,
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "body": {
+      "pick": [
+       "brick"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "beige"
+      ]
+     },
+     "body": {
+      "pick": [
+       "red_brick"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "grid_infill"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ],
+     "better_option": "The upper sash has a fine grid of small panes above a single large lower pane."
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "ornate"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ],
+     "better_option": "The arch spans two levels and encloses a full stair up to the recessed door."
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "fire_escape"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg. Pale bays and a metal escape stand out against red brick above a tall arched entry and two shopfronts."
+  }
+ ]
+}

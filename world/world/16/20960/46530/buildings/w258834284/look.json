@@ -1,0 +1,250 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w258834284",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:95e18af2b84ddd210448d67c39a07db947e4119300a76204d049b01227a6c506"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    7.701,
+    11.456,
+    10.435,
+    9.192,
+    1.001,
+    1.563,
+    1.035,
+    2.034,
+    1.132,
+    0.701,
+    1.353,
+    0.87,
+    1.591,
+    1.18,
+    0.925,
+    2.291,
+    1.001,
+    2.228,
+    1.278,
+    3.768,
+    1.248,
+    2.22,
+    1.112,
+    6.095,
+    1.302,
+    2.408,
+    1.153,
+    0.76,
+    0.698,
+    1.248,
+    0.945,
+    1.621
+   ],
+   "turns_deg": [
+    45.867,
+    90.452,
+    0.196,
+    -2.298,
+    33.373,
+    62.484,
+    39.778,
+    -46.41,
+    -33.556,
+    23.24,
+    18.28,
+    34.744,
+    28.896,
+    36.113,
+    35.259,
+    -52.169,
+    -43.502,
+    41.127,
+    49.531,
+    -44.331,
+    -48.845,
+    50.033,
+    46.43,
+    -48.534,
+    -55.833,
+    55.671,
+    58.301,
+    -63.421,
+    -33.691,
+    18.267,
+    23.487,
+    41.065
+   ],
+   "e0_bearing_deg": 170.854
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e23"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "blue_grey"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ],
+      "better_option": "The central windows are staggered half a storey relative to the flanking groups and have separate short lights above them."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "ornate"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ],
+     "better_option": "The dark gate surround has rounded shoulders rising to a slight point at the centre."
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. Blue-grey siding and white dentil bands frame dark sashes staggered above an arched gate."
+  }
+ ]
+}

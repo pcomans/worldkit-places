@@ -1,0 +1,252 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w272700940",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:edee28a83f916cab078a5996c5fda3d846365b3704fb018bdf736ca24c739c72"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    1.832,
+    8.654,
+    1.188,
+    2.696,
+    3.601,
+    8.982,
+    2.14,
+    4.9,
+    2.172,
+    8.767,
+    0.367,
+    0.382,
+    0.961,
+    2.203,
+    0.827,
+    7.384,
+    1.071,
+    1.891,
+    0.965,
+    0.945,
+    0.679,
+    1.379,
+    1.972,
+    1.508,
+    4.901,
+    1.462,
+    1.706,
+    1.568,
+    6.241,
+    1.47,
+    1.696,
+    1.424,
+    3.089
+   ],
+   "turns_deg": [
+    91.554,
+    -2.002,
+    2.037,
+    88.368,
+    -89.921,
+    89.97,
+    90.184,
+    -90.199,
+    -89.948,
+    89.98,
+    0.968,
+    88.825,
+    -48.595,
+    48.474,
+    62.018,
+    -61.695,
+    -43.543,
+    43.653,
+    48.387,
+    -48.417,
+    89.785,
+    -57.846,
+    57.834,
+    50.86,
+    -50.743,
+    -49.102,
+    49.345,
+    43.331,
+    -43.568,
+    -54.105,
+    53.988,
+    55.329,
+    -55.207
+   ],
+   "e0_bearing_deg": 168.923
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e28"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "brick"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "tan"
+      ]
+     },
+     "body": {
+      "pick": [
+       "white"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ],
+     "better_option": "The sash has an eight-light grid in its upper half and an undivided lower pane."
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "ornate"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "vehicle_entry"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "fire_escape"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. Three floors of pale sash windows and panelled bays rise over a buff brick garage front."
+  }
+ ]
+}

@@ -1,0 +1,241 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w263523790",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:f619ec06fba58e8a147aac4a1c8dec80d0d49fcc928fd3be8f8e2c310a7b1769"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    30.859,
+    9.094,
+    0.696,
+    0.967,
+    2.336,
+    1.085,
+    7.635,
+    1.054,
+    1.966,
+    1.309,
+    0.954,
+    1.148,
+    2.077,
+    1.203,
+    9.254,
+    1.039,
+    1.408,
+    1.302,
+    0.774,
+    0.989,
+    0.737,
+    0.635,
+    0.525,
+    2.457,
+    1.082,
+    2.137,
+    1.172,
+    0.562
+   ],
+   "turns_deg": [
+    89.62,
+    89.979,
+    89.968,
+    -72.88,
+    72.871,
+    59.07,
+    -59.051,
+    -66.203,
+    66.265,
+    47.817,
+    -48.07,
+    -67.685,
+    67.968,
+    61.809,
+    -61.828,
+    -44.558,
+    29.357,
+    50.043,
+    23.581,
+    13.805,
+    32.03,
+    32.319,
+    9.907,
+    -56.675,
+    -59.757,
+    59.856,
+    53.064,
+    -52.619
+   ],
+   "e0_bearing_deg": 171.269
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e14"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "no_distinct_base"
+     ]
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "blue_grey"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ],
+      "better_option": "The two wider openings over the portal sit half a storey out of register with the flanking sash windows."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "ornate"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid"
+     ],
+     "better_option": "A cylindrical corner bay and a faceted bay both project only above the lowest row of windows."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg. A blue-grey corner block has white sash surrounds, staggered central windows and a rounded projecting bay."
+  }
+ ]
+}

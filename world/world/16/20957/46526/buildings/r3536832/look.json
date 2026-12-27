@@ -1,0 +1,272 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "r3536832",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:5e6242e006883f9277e3f08ac4ed1d10a35b733c92cf8fd4e497d6e52a97c823"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    0.913,
+    14.108,
+    1.104,
+    1.305,
+    0.512,
+    3.128,
+    1.713,
+    0.533,
+    2.416,
+    0.999,
+    3.938,
+    1.681,
+    6.343,
+    1.853,
+    0.792,
+    0.674,
+    2.298,
+    14.49,
+    5.96,
+    0.742,
+    7.036,
+    0.798,
+    2.781,
+    0.877,
+    6.993,
+    0.67,
+    0.618,
+    1.058,
+    0.657,
+    0.752,
+    0.92
+   ],
+   "turns_deg": [
+    46.655,
+    -20.267,
+    41.378,
+    43.504,
+    -27.786,
+    38.121,
+    -1.421,
+    89.139,
+    -92.5,
+    89.654,
+    -89.883,
+    -42.884,
+    42.885,
+    40.275,
+    -40.17,
+    90.187,
+    -90.434,
+    90.235,
+    89.938,
+    -89.943,
+    89.874,
+    90.158,
+    -89.914,
+    -89.71,
+    89.521,
+    87.231,
+    -115.959,
+    16.329,
+    32.964,
+    26.511,
+    16.311
+   ],
+   "e0_bearing_deg": 151.189
+  },
+  "courtyards": [
+   [
+    [
+     20.426,
+     -4.396
+    ],
+    [
+     20.84,
+     -3.73
+    ],
+    [
+     24.018,
+     -3.275
+    ],
+    [
+     24.282,
+     -5.095
+    ],
+    [
+     20.602,
+     -5.628
+    ]
+   ]
+  ],
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e1"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "taupe"
+      ]
+     },
+     "body": {
+      "pick": [
+       "light_grey"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "grid_infill"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "ornate"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "recessed"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "pitched_roof"
+     ],
+     "better_option": "Two matching gables with pendant peaks sit between round turrets with pointed caps, a combination the generic pitch misses."
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "fire_escape"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg. Twin gables and round corner turrets crown a grey boarded front with two faceted bays."
+  }
+ ]
+}

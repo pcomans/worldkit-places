@@ -1,0 +1,244 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w288352532",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:fb4567563b6d2bedc608779f4f889ae1aa8e4959eeca0a7b39726a2df76a9734"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    7.175,
+    1.822,
+    3.025,
+    3.646,
+    3.247,
+    5.683,
+    3.282,
+    0.974,
+    3.838,
+    1.266,
+    0.648,
+    2.965,
+    1.73,
+    2.965,
+    1.15,
+    3.116,
+    1.618,
+    3.116,
+    0.402,
+    1.257,
+    3.672,
+    0.974,
+    3.493,
+    5.683,
+    3.292,
+    3.648,
+    3.068,
+    1.814
+   ],
+   "turns_deg": [
+    90.288,
+    89.688,
+    -89.591,
+    89.745,
+    -89.857,
+    90.035,
+    90.078,
+    -90.124,
+    90.029,
+    -89.891,
+    90.261,
+    -90.504,
+    90.085,
+    90.148,
+    -89.878,
+    -90.21,
+    89.994,
+    89.988,
+    -89.479,
+    89.639,
+    -90.164,
+    89.983,
+    -89.959,
+    90.007,
+    89.901,
+    -89.908,
+    89.997,
+    -90.298
+   ],
+   "e0_bearing_deg": 174.08
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e8"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "masonry_block"
+     ],
+     "better_option": "The brickwork and regular sash openings belong to a low house with twin stoops and a pitched roof, a form missing from the block category."
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "brick"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "red_brick"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "small_pane_grid"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "canopy"
+     ],
+     "better_option": "One flared roof shelters two separate round-arched portals reached by parallel stairs."
+    },
+    "roofline": {
+     "pick": [
+      "pitched_roof"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "vents"
+     ],
+     "better_option": "Two broad capped brick chimneys rise near the roof ends, much heavier than pipe vents."
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "canopy"
+     ],
+     "better_option": "The shallow metal roof flares out over a shared projecting brick vestibule with two doors."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A red brick two-storey block has paired fanlit entrances, twin chimneys and a low white wing."
+  }
+ ]
+}

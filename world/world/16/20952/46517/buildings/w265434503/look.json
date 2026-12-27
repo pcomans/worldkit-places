@@ -1,0 +1,265 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w265434503",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:075c9de1d50a5bc3cdf09209322f91bcc79390da4ea9a7e9c05c5d29d3580ba2"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    9.142,
+    1.247,
+    2.998,
+    0.66,
+    2.629,
+    0.687,
+    2.257,
+    1.104,
+    11.656,
+    0.531,
+    6.191,
+    2.741,
+    1.346,
+    1.404,
+    1.254,
+    1.595,
+    1.146,
+    3.954,
+    0.869,
+    1.965,
+    0.91,
+    2.953,
+    0.78,
+    1.9,
+    0.88,
+    4.065,
+    1.02,
+    1.618,
+    0.907,
+    1.427,
+    0.9,
+    1.04,
+    1.977,
+    0.976,
+    0.741,
+    0.87,
+    1.96,
+    0.958,
+    0.365
+   ],
+   "turns_deg": [
+    89.991,
+    89.86,
+    -89.901,
+    89.952,
+    -89.859,
+    -89.563,
+    89.443,
+    -90.089,
+    90.078,
+    87.218,
+    2.823,
+    90.087,
+    -89.836,
+    89.992,
+    -40.776,
+    40.635,
+    45.608,
+    -45.634,
+    -59.166,
+    59.074,
+    56.709,
+    -56.718,
+    -56.861,
+    57.172,
+    48.049,
+    -48.247,
+    -40.708,
+    40.632,
+    47.827,
+    -47.74,
+    89.694,
+    -52.549,
+    52.715,
+    58.412,
+    -57.666,
+    -60.589,
+    59.918,
+    51.473,
+    -51.46
+   ],
+   "e0_bearing_deg": 171.191
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e25"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "beige"
+      ],
+      "better_option": "The stucco is a distinctly pink salmon colour, warmer and redder than beige."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows",
+      "blank_wall",
+      "vehicle_entry"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A salmon-coloured corner building has white-trimmed windows, angled bays and a tall arched gate."
+  }
+ ]
+}

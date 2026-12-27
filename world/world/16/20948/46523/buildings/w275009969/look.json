@@ -1,0 +1,252 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w275009969",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:0ad8cef54591f0a3a7a094a36b771534fe6ea1d3f5b462d652d7711915d781cd"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    5.751,
+    1.788,
+    1.921,
+    1.33,
+    9.816,
+    0.951,
+    0.775,
+    3.047,
+    1.009,
+    2.563,
+    0.999,
+    3.136,
+    1.2,
+    0.599,
+    4.453,
+    0.925,
+    3.053,
+    0.967,
+    3.464,
+    0.52,
+    3.142,
+    1.008,
+    2.987,
+    1.015,
+    2.876,
+    0.942,
+    3.153,
+    1.665,
+    0.455,
+    8.068,
+    5.74,
+    0.977
+   ],
+   "turns_deg": [
+    90.374,
+    48.555,
+    -48.668,
+    -89.655,
+    89.75,
+    89.679,
+    -65.786,
+    66.134,
+    73.629,
+    -73.805,
+    -76.711,
+    77.04,
+    89.844,
+    -90.62,
+    90.531,
+    -77.697,
+    77.766,
+    69.595,
+    -69.642,
+    -90.393,
+    90.393,
+    69.097,
+    -69.014,
+    -68.534,
+    68.42,
+    89.764,
+    -89.575,
+    90.13,
+    89.24,
+    -89.471,
+    90.005,
+    -90.377
+   ],
+   "e0_bearing_deg": 178.336
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e14"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "red_brick"
+      ]
+     },
+     "body": {
+      "pick": [
+       "light_grey"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "blank_wall",
+      "ordinary_windows"
+     ],
+     "better_option": "Small round-headed windows sit high in the red wall and differ from the tall square-headed sashes above."
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "blade_sign",
+      "fascia_sign"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A red corner frontage with an arched doorway carries pale window bays under a red and white cornice."
+  }
+ ]
+}

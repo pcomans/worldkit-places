@@ -1,0 +1,243 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w262078840",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:df0c16a7ec66169bb4f07da9bb6cadad29be84a1ebafaa5fe65e201cc1386625"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    6.164,
+    1,
+    1.811,
+    1.182,
+    6.58,
+    7.255,
+    2.694,
+    13.338,
+    2.65,
+    0.756,
+    6.26,
+    16.145,
+    1.061,
+    0.957,
+    1.658,
+    0.974,
+    4.88,
+    0.953,
+    1.619,
+    0.987,
+    3.845,
+    0.597,
+    1.952,
+    0.972,
+    4.974,
+    0.653,
+    1.819,
+    0.895,
+    0.986
+   ],
+   "turns_deg": [
+    98.631,
+    -48.642,
+    42.512,
+    53.218,
+    -46.395,
+    89.213,
+    90.111,
+    -90.08,
+    -89.777,
+    89.65,
+    0.122,
+    90.094,
+    90.397,
+    -35.94,
+    30.344,
+    50.567,
+    -45.398,
+    -37.155,
+    36.804,
+    50.532,
+    -50.342,
+    -58.082,
+    56.797,
+    40.697,
+    -41.076,
+    -38.592,
+    36.333,
+    65.87,
+    -70.411
+   ],
+   "e0_bearing_deg": 171.369
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e24"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "masonry_block"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "brick"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "red_brick"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "small_pane_grid"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "ornate"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid"
+     ],
+     "better_option": "The pale canted bay spans only the upper two window rows and has relief panels between them."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A red-brown brick block has pale quoining, decorated canted bays and a shield frieze."
+  }
+ ]
+}

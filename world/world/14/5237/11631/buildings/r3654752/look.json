@@ -1,0 +1,258 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "r3654752",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:ca4208abcd6fa063d4b082c741a02311518d2fe75a332aef1404114d9cce6ab0"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    19.646,
+    0.804,
+    6.725,
+    72.411,
+    41.776,
+    0.406,
+    6.447,
+    0.352,
+    37.309,
+    8.533,
+    2.445,
+    19.764,
+    2.356,
+    7.855,
+    7.601,
+    0.264,
+    36.269,
+    0.379,
+    15.052,
+    27.017,
+    0.834,
+    9.577,
+    0.711,
+    0.467
+   ],
+   "turns_deg": [
+    90.635,
+    38.538,
+    -38.722,
+    90.01,
+    90.027,
+    -90.081,
+    89.94,
+    88.74,
+    -88.854,
+    89.973,
+    -90.002,
+    89.99,
+    90.119,
+    -90.098,
+    90.067,
+    -90.384,
+    90.473,
+    90.406,
+    -90.294,
+    -90.033,
+    -89.51,
+    89.546,
+    90.356,
+    -90.843
+   ],
+   "e0_bearing_deg": 176.662
+  },
+  "courtyards": [
+   [
+    [
+     46.055,
+     5.494
+    ],
+    [
+     63.153,
+     6.493
+    ],
+    [
+     64.341,
+     -13.885
+    ],
+    [
+     47.243,
+     -14.873
+    ]
+   ]
+  ],
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e3"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "masonry_block"
+     ],
+     "better_option": "The smooth monumental walls have a giant recessed arch and unequal wings outside the regular masonry block pattern."
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "beige"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "small_pane_grid"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows",
+      "blank_wall",
+      "service_doors"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ],
+     "better_option": "The bracketed cornices stand at very different heights with a low tiled eave between them."
+    },
+    "rooftop_features": {
+     "pick": [
+      "equipment",
+      "vents"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "fascia_sign"
+     ],
+     "better_option": "Thin metal guards run across the tall openings within shallow recesses without a clear projecting balcony slab."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. Pale bracketed wings step down to two railed arch bays beside a towering concentric arch."
+  }
+ ]
+}

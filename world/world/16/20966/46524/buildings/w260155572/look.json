@@ -1,0 +1,245 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w260155572",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:9a99210868d80767e0b38f8371899ee75f9135f3559a7b99673bdf9f543cd7b1"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    1.147,
+    8.286,
+    22.178,
+    7.723,
+    3.373,
+    15.325,
+    17.828,
+    44.468,
+    9.194,
+    2.506,
+    6.419,
+    6.641,
+    2.26,
+    12.855,
+    1.472,
+    3.011,
+    20.448,
+    0.738,
+    2.688,
+    1.881,
+    1.798,
+    1.89,
+    2.822,
+    0.759,
+    13.513,
+    84.833
+   ],
+   "turns_deg": [
+    90.249,
+    -0.171,
+    -0.02,
+    0.029,
+    0.041,
+    89.884,
+    90.076,
+    -90.087,
+    -89.947,
+    90.075,
+    -90,
+    89.874,
+    -89.844,
+    89.85,
+    89.871,
+    -90.01,
+    90.214,
+    89.529,
+    -89.397,
+    89.928,
+    -90.155,
+    -89.919,
+    90.052,
+    -89.904,
+    89.861,
+    89.921
+   ],
+   "e0_bearing_deg": 170.718
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e25"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "postmodern_clad"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "multi_storey"
+     ],
+     "storeys": 4,
+     "tall_ground_storey": false,
+     "better_option": "On M the columned base runs to the underside of the projecting bays, while the rose facing steps down away from the entrance."
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "smooth_panel"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "taupe"
+      ]
+     },
+     "body": {
+      "pick": [
+       "beige"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "body": {
+      "pick": [
+       "grid_infill"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "ornate"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing",
+      "ordinary_windows",
+      "blank_wall"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "canopy"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ],
+     "better_option": "The two long dentilled cornices break at a lower stepped centre."
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "awning",
+      "canopy",
+      "fascia_sign"
+     ],
+     "better_option": "The bay pairs share a projecting ledge over a round column, and an open gabled frame with a ring projects independently above the entrance."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. Paired buff bays rise over giant columns either side of a white centre with a ring in a gable."
+  }
+ ]
+}

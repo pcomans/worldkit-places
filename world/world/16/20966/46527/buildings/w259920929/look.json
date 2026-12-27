@@ -1,0 +1,240 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w259920929",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:eadb03950a6ddfc6787a5502d2b7fa91ddf19b0a0d48f1c7981910304cc200af"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    3.684,
+    0.157,
+    1.025,
+    7.2,
+    1.177,
+    1.831,
+    1.184,
+    1.022,
+    10.907,
+    8.213,
+    8.311,
+    1.105,
+    1.224,
+    1.114,
+    2.65,
+    2.645,
+    1.212,
+    2.654,
+    4.493,
+    1.212,
+    1.931,
+    1.221,
+    4.773,
+    3.929,
+    0.82,
+    4.248
+   ],
+   "turns_deg": [
+    90.084,
+    0.732,
+    89.177,
+    -89.911,
+    89.913,
+    -89.872,
+    -90.186,
+    -0.545,
+    90.347,
+    90.259,
+    90.07,
+    89.919,
+    -90.002,
+    -90.068,
+    90.166,
+    89.885,
+    -89.897,
+    -90.111,
+    90.128,
+    90.177,
+    -90.305,
+    -89.76,
+    89.891,
+    89.972,
+    89.855,
+    -89.918
+   ],
+   "e0_bearing_deg": 171.21
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e9"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "multi_storey"
+     ],
+     "storeys": 2,
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ],
+      "better_option": "The plastered porch level sits on a garage surround of rough rectangular masonry with stepped margins."
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "white"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "ornate"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "vehicle_entry"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ],
+     "better_option": "The columned portal stands a full flight up from the iron street gate."
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ],
+     "better_option": "A curved crest rises above the projecting cornice of the right bay."
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "blank"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. Olive trim outlines two pale bays above a fanlight and an arched stair porch."
+  }
+ ]
+}

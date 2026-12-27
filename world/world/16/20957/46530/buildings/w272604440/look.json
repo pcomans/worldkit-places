@@ -1,0 +1,278 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w272604440",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:95dcf3c122bbd6e2f130c897c0d9efdc12542514ad960d250062154914cde98b"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    25.112,
+    0.838,
+    1.965,
+    0.625,
+    3.526,
+    3.76,
+    1.181,
+    3.948,
+    1.192,
+    2.334,
+    1.18,
+    3.636,
+    1.921,
+    1.817,
+    0.562,
+    0.631,
+    1.292,
+    3.092,
+    1.877,
+    2.014,
+    0.586,
+    3.298,
+    0.595,
+    1.193,
+    12.382,
+    1.623,
+    0.842,
+    2.253,
+    0.687,
+    2.166,
+    0.685,
+    2.342,
+    0.854,
+    2.79,
+    2.225,
+    1.052,
+    2.585,
+    1.061,
+    4.46,
+    1.042,
+    2.416,
+    1.052,
+    5.708,
+    13.972
+   ],
+   "turns_deg": [
+    90.07,
+    90.202,
+    -90.355,
+    -89.575,
+    77.087,
+    102.551,
+    -89.828,
+    89.888,
+    90.464,
+    -90.619,
+    -89.725,
+    89.931,
+    89.998,
+    -90.185,
+    -88.836,
+    88.083,
+    -89.019,
+    89.879,
+    90.016,
+    -90.008,
+    -89.452,
+    89.484,
+    89.598,
+    -89.933,
+    90.38,
+    90.081,
+    -90.024,
+    89.766,
+    90.777,
+    -90.422,
+    -90.238,
+    89.82,
+    90.171,
+    -89.98,
+    -89.806,
+    -89.971,
+    89.883,
+    90.04,
+    -90.194,
+    -90.302,
+    90.444,
+    90.075,
+    -90.117,
+    89.904
+   ],
+   "e0_bearing_deg": 171.065
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e0"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "postmodern_clad"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ],
+      "better_option": "Smooth scored walls alternate with horizontal siding on the projecting bays."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "white"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows",
+      "vehicle_entry",
+      "service_doors"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "canopy"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "shaped_parapet"
+     ],
+     "better_option": "Curved bay caps interrupt a straight coping with open horizontal slots below it."
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "balconies_recessed",
+      "canopy"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg. White window bays alternate with deep balconies on a four-storey front."
+  }
+ ]
+}

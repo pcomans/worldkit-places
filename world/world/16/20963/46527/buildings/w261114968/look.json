@@ -1,0 +1,278 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w261114968",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:8816d252daf5ad9cc22452a1f2069604d3f9bbcba6bd219fe375ed8efe753de2"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    0.192,
+    8.126,
+    3.162,
+    6.517,
+    1.644,
+    1.356,
+    1.674,
+    0.88,
+    0.683,
+    2.452,
+    1.725,
+    1.443,
+    1.529,
+    1.268,
+    2.636,
+    1.448,
+    0.439,
+    0.974,
+    2.349,
+    0.786,
+    2.671,
+    27.8,
+    7.511,
+    3.801,
+    19.636,
+    7.114,
+    22.864,
+    3.953,
+    8.663,
+    2.232,
+    4.722,
+    2.134,
+    0.662,
+    0.974,
+    0.788,
+    0.686,
+    0.887,
+    1.303,
+    1.059,
+    0.865,
+    1.473,
+    4.625,
+    0.938,
+    6.178,
+    6.087
+   ],
+   "turns_deg": [
+    91.045,
+    -0.95,
+    -0.076,
+    0.101,
+    38.49,
+    30.633,
+    25.878,
+    14.911,
+    0.766,
+    5.177,
+    -74.537,
+    26.708,
+    28.39,
+    9.431,
+    13.766,
+    -76.999,
+    12.306,
+    2.74,
+    45.562,
+    0.515,
+    10.523,
+    65.708,
+    -31.859,
+    -60.132,
+    2.22,
+    89.785,
+    90.629,
+    -1.609,
+    55.002,
+    -89.528,
+    35.427,
+    91.007,
+    -103.336,
+    15.368,
+    16.983,
+    18.638,
+    11.459,
+    26.139,
+    19.711,
+    20.675,
+    -116.538,
+    89.956,
+    -89.961,
+    89.94,
+    -90.066
+   ],
+   "e0_bearing_deg": 169.509
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e25"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "deco_vertical"
+     ],
+     "note": "The ornate street wall fronts a view of a much plainer modern glazed section above and behind it."
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "stone_terracotta"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "mid_grey"
+      ]
+     },
+     "body": {
+      "pick": [
+       "light_grey"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ],
+     "better_option": "The tall central opening has clipped upper corners and a flat crown."
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ],
+     "better_option": "An elaborate scrolling grille with a radial head covers the amber field and obscures the actual pane divisions."
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "vertical"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "ornate"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "canopy"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "shaped_parapet"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "canopy"
+     ],
+     "better_option": "The full-width marquee has a patterned fascia with a stepped central medallion and lights below."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A narrow ornamental front has a geometric marquee below a tall amber opening with elaborate ironwork."
+  }
+ ]
+}

@@ -1,0 +1,338 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w259218968",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:f401bb762ce3e04b49e40b6278358fadb8cbacd8e1c8d4b7e294dc9a99cbb090"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    2.054,
+    1.292,
+    3.407,
+    0.599,
+    0.681,
+    0.399,
+    0.459,
+    0.841,
+    0.795,
+    0.825,
+    0.955,
+    0.974,
+    1.641,
+    0.884,
+    3.727,
+    0.777,
+    0.862,
+    1.216,
+    2.019,
+    0.994,
+    1.008,
+    0.792,
+    3.792,
+    0.935,
+    1.097,
+    1.083,
+    1.473,
+    1.416,
+    1.371,
+    1.103,
+    4.77,
+    0.571,
+    0.678,
+    0.648,
+    0.991,
+    0.574,
+    0.424,
+    0.657,
+    0.693,
+    0.995,
+    0.883,
+    0.712,
+    1.215,
+    11.465,
+    1.447,
+    2.783,
+    1.277,
+    26.343,
+    7.138,
+    7.873,
+    4.735,
+    5.395,
+    4.985,
+    17.481,
+    2.832,
+    1.746,
+    6.529,
+    1.712,
+    4.768,
+    1.498,
+    3.09,
+    1.498,
+    10.46,
+    0.439,
+    0.649
+   ],
+   "turns_deg": [
+    61.771,
+    49.766,
+    -50.359,
+    -35.152,
+    11.349,
+    15.772,
+    7.76,
+    31.113,
+    17.198,
+    26.968,
+    12.308,
+    40.527,
+    -34.947,
+    -89.438,
+    89.15,
+    89.14,
+    -85.612,
+    -55.932,
+    54.123,
+    57.459,
+    -64.749,
+    -89.996,
+    92.34,
+    92.385,
+    -94.563,
+    -42.43,
+    44.569,
+    42.813,
+    -39.464,
+    -85.902,
+    89.469,
+    -40.807,
+    17.1,
+    21.268,
+    20.624,
+    26,
+    -13.375,
+    -102.711,
+    37.873,
+    19.743,
+    22.151,
+    13.125,
+    33.44,
+    31.057,
+    89.938,
+    -89.862,
+    -90.334,
+    90.26,
+    89.985,
+    90.026,
+    89.93,
+    -89.951,
+    -90.028,
+    90.065,
+    -90.083,
+    90.175,
+    -90.204,
+    -89.903,
+    89.859,
+    90.156,
+    -90.077,
+    -89.923,
+    89.907,
+    89.474,
+    -62.331
+   ],
+   "e0_bearing_deg": 171.377
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e30"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "cannot_tell"
+      ]
+     },
+     "body": {
+      "pick": [
+       "concrete_block"
+      ],
+      "better_option": "The painted facing has shallow staggered rectangular seams, with no exposed edges to confirm solid block construction."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "cannot_tell"
+      ]
+     },
+     "body": {
+      "pick": [
+       "blue_grey"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "cannot_tell"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ],
+     "better_option": "The shallow arch frames an ascending passage at A, while the taller eastern section has its own broad round-arched grille."
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid"
+     ],
+     "better_option": "Square and angled bays along the lower run give way to two adjoining round bays with a higher scalloped cornice."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "other_faces"
+     ]
+    }
+   },
+   "second_part_details": {
+    "wall_material": {
+     "pick": [
+      "painted_smooth"
+     ]
+    },
+    "wall_colour": {
+     "pick": [
+      "white"
+     ]
+    },
+    "window_arrangement": {
+     "pick": [
+      "grid_infill"
+     ]
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A long blue-grey front with angular bays steps up at the east end into twin white curves with red trim."
+  }
+ ]
+}

@@ -1,0 +1,257 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w262480466",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:c4fc4483bfb80dd8bd56e46082c42688dd85551a5520ecedb774c7486c9762e6"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    9.843,
+    4.165,
+    1.717,
+    3.88,
+    8.855,
+    4.317,
+    1.616,
+    4.211,
+    8.945,
+    4.148,
+    1.64,
+    4.024,
+    9.675,
+    6.881,
+    0.336,
+    3.855,
+    5.254,
+    1.193,
+    6.824,
+    2.278,
+    1.683,
+    0.525,
+    2.278,
+    2.234,
+    7.598,
+    2.641,
+    4.321,
+    1.746,
+    4.388,
+    2.803,
+    2.515,
+    2.064,
+    4.68,
+    13.273
+   ],
+   "turns_deg": [
+    90.027,
+    89.886,
+    -89.848,
+    -90.187,
+    90.134,
+    89.898,
+    -89.948,
+    -89.977,
+    90.057,
+    89.92,
+    -89.841,
+    -90.068,
+    89.969,
+    90.003,
+    -91.006,
+    90.916,
+    90.139,
+    -90.004,
+    89.959,
+    89.867,
+    -89.999,
+    -89.858,
+    89.886,
+    -45.795,
+    45.892,
+    53.935,
+    -53.907,
+    90.203,
+    -90.228,
+    -90.102,
+    90.215,
+    -90.288,
+    90.183,
+    89.969
+   ],
+   "e0_bearing_deg": 171.464
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e0"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "masonry_block"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "white"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "small_pane_grid"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "vehicle_entry",
+      "blank_wall",
+      "service_doors"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "flush"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "vents"
+     ],
+     "better_option": "The flues emerge from tall white chimney stacks with small tiled caps."
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "balconies_projecting"
+     ],
+     "better_option": "The bracketed window box on C doubles as the floor of the iron balcony above."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. White stucco fronts have dark bracketed bays, iron railings and arched openings beneath a dark tile edge."
+  }
+ ]
+}

@@ -1,0 +1,242 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w262056455",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:e5389fac2b6daf6ce4d3900cce853a28c65e76a9b8a87729a7dd64b255e48b86"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    2.1,
+    0.942,
+    1.877,
+    4.5,
+    0.967,
+    0.624,
+    5.277,
+    1.853,
+    1.317,
+    1.83,
+    0.766,
+    1.413,
+    6.198,
+    12.367,
+    5.197,
+    0.436,
+    11.518,
+    0.66,
+    0.853,
+    4.23,
+    5.928,
+    1.532,
+    0.225,
+    1.504,
+    7.915,
+    3.659,
+    0.942
+   ],
+   "turns_deg": [
+    43.022,
+    56.439,
+    -61.357,
+    96.731,
+    90.852,
+    -89.706,
+    -90.578,
+    -90.045,
+    45.419,
+    29.898,
+    40.335,
+    22.386,
+    -47.978,
+    89.912,
+    89.995,
+    -89.859,
+    89.907,
+    90.106,
+    -90.428,
+    90.316,
+    -89.973,
+    90.115,
+    -89.79,
+    89.526,
+    0.066,
+    90.03,
+    -45.342
+   ],
+   "e0_bearing_deg": 173.738
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e16"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "brick"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "red_brick"
+      ]
+     },
+     "body": {
+      "pick": [
+       "beige"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "ornate"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "blank_wall"
+     ],
+     "better_option": "The visible base is largely solid brick around a broad open entrance arch, much of it screened by shrubs."
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "pitched_roof"
+     ],
+     "better_option": "The pitched outline combines a broad cross gable, a smaller braced gable over the bay and a dormer on the adjoining slope."
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "complex"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "balconies_projecting"
+     ],
+     "better_option": "The projecting balcony forms the roof of the arched porch and the adjacent bay hangs from curved brackets."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. Dark bracing and a pair of unequal gables frame a pale stucco front with a hanging bay and balcony."
+  }
+ ]
+}

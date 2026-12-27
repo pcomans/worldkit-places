@@ -1,0 +1,241 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w259237573",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:2c76983297f7558c373b0621f542973237763e49fd1c4780e5582169bd527a02"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    12.234,
+    17.641,
+    3.437,
+    2.77,
+    8.088,
+    5.347,
+    6.482,
+    6.148,
+    7.403,
+    8.117,
+    1.966,
+    7.813,
+    2.315,
+    8.562,
+    6.234,
+    3.644,
+    16.838,
+    8.464,
+    7.28,
+    12.813,
+    21.244,
+    14.442,
+    7.393,
+    26.365,
+    7.358,
+    1.683,
+    6.404,
+    14.595
+   ],
+   "turns_deg": [
+    90.065,
+    89.929,
+    90.007,
+    -90.076,
+    -89.864,
+    -90.054,
+    90.066,
+    89.913,
+    -89.934,
+    89.919,
+    -89.797,
+    89.808,
+    90.15,
+    -90.169,
+    90.057,
+    -90.096,
+    90.11,
+    89.949,
+    -89.915,
+    -90.084,
+    90.071,
+    89.906,
+    90.111,
+    -90.071,
+    90.043,
+    89.831,
+    -89.774,
+    -90.102
+   ],
+   "e0_bearing_deg": 171.099
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e13"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "masonry_block"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "beige"
+      ]
+     },
+     "body": {
+      "pick": [
+       "cream"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "ornate"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ],
+     "better_option": "A two-tier columned porch with a balustraded balcony extends well beyond a doorway surround."
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "balconies_projecting"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A pale classical front has a columned porch, pedimented sashes and a short upper row under a deep cornice."
+  }
+ ]
+}

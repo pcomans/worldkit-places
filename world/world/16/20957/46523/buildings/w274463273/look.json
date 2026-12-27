@@ -1,0 +1,280 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w274463273",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:327b9384ec05769b743df8e6679fe09be9952ee1d917e8d7c700bb527d4ea99d"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    19.337,
+    1.389,
+    2.052,
+    1.629,
+    4.041,
+    1.456,
+    1.846,
+    1.362,
+    0.394,
+    8.943,
+    2.132,
+    8.932,
+    0.713,
+    1.359,
+    2.079,
+    1.353,
+    4.095,
+    1.376,
+    1.481,
+    1.183,
+    1.098,
+    1.311,
+    0.593,
+    1.848,
+    0.914,
+    1.238,
+    1.404,
+    1.587,
+    1.232,
+    2.217,
+    1.193,
+    1.867,
+    1.263,
+    1.158,
+    1.307,
+    1.778,
+    1.237,
+    0.607,
+    8.333,
+    3.307,
+    1.784,
+    3.307,
+    4.22,
+    3.093,
+    5.576,
+    3.082,
+    8.064
+   ],
+   "turns_deg": [
+    90.095,
+    38.502,
+    51.479,
+    42.244,
+    -42.255,
+    -47.464,
+    47.457,
+    35.859,
+    -35.381,
+    89.553,
+    -90.065,
+    -89.923,
+    89.598,
+    -46.757,
+    47.015,
+    47.668,
+    -47.541,
+    -38.816,
+    38.991,
+    46.052,
+    -49.767,
+    86.513,
+    -52.858,
+    54.916,
+    52.543,
+    -47.525,
+    -39.903,
+    40.084,
+    46.477,
+    -46.679,
+    -47.155,
+    46.997,
+    44.087,
+    -44.109,
+    -51.588,
+    51.815,
+    56.19,
+    -56.504,
+    90.169,
+    90.071,
+    -90.021,
+    -89.979,
+    89.887,
+    90.108,
+    -90.062,
+    -89.904,
+    89.889
+   ],
+   "e0_bearing_deg": 170.643
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e16"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ],
+      "better_option": "The base has long horizontal grooves across the painted surface that distinguish it from the smooth upper walls."
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "cream"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "blank_wall"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "fire_escape"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A cream corner block has paired angled bays above a scored base and a metal fire escape reaching the cornice."
+  }
+ ]
+}

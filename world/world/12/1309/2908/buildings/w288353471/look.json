@@ -1,0 +1,272 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w288353471",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:88d652f40baac27a5f46c548fe572ed6c761b4ed27c4e9febae42ca711124b66"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    7.098,
+    1.067,
+    3.495,
+    1.067,
+    12.148,
+    1.011,
+    3.472,
+    1.011,
+    12.194,
+    1.039,
+    3.899,
+    1.039,
+    6.037,
+    11.091,
+    8.005,
+    2.303,
+    1.827,
+    1.882,
+    2.391,
+    1.874,
+    1.918,
+    1.888,
+    2.274,
+    14.886,
+    2.677,
+    1.555,
+    1.701,
+    1.551,
+    0.902,
+    1.461,
+    1.861,
+    1.462,
+    2.516,
+    14.858,
+    2.544,
+    1.841,
+    1.812,
+    4.2,
+    1.827,
+    1.583,
+    2.544,
+    8.357,
+    11.09
+   ],
+   "turns_deg": [
+    90.23,
+    -90.341,
+    90.277,
+    89.723,
+    -89.683,
+    -89.924,
+    89.939,
+    90.061,
+    -90.111,
+    -90.09,
+    90.217,
+    89.783,
+    -89.956,
+    89.879,
+    90.153,
+    -90.485,
+    -89.377,
+    89.683,
+    90.22,
+    -0.109,
+    89.649,
+    90.378,
+    -90.347,
+    -89.56,
+    -90.189,
+    -89.865,
+    89.924,
+    89.821,
+    0.529,
+    -0.495,
+    90.028,
+    89.952,
+    -89.82,
+    -89.902,
+    -90.178,
+    -89.651,
+    89.694,
+    90.058,
+    89.701,
+    90.501,
+    -90.303,
+    -89.788,
+    89.774
+   ],
+   "e0_bearing_deg": 149.681
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e8"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "row_housing"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "smooth_panel"
+      ],
+      "better_option": "Broad smooth panels with vertical seams give way to fine vertical grooves at the projecting section."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "light_grey"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "wide"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "paired"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "blank_wall",
+      "service_doors"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "flush"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "overhanging_eave"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "vents"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "none"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A low grey block has widely separated white window pairs and a thin overhanging roof."
+  }
+ ]
+}

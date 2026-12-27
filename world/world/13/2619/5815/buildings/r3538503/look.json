@@ -1,0 +1,263 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "r3538503",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:3dbab733f67457bc3376f0755bfa280b6a21cae11fe787697d7ca75afd0d5e9e"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    22.158,
+    30.284,
+    8.075,
+    0.66,
+    8.817,
+    0.639,
+    5.481,
+    2.423,
+    0.449,
+    6.626,
+    0.506,
+    1.969,
+    8.781,
+    8.319,
+    8.771,
+    2.324,
+    0.505,
+    6.235,
+    0.673,
+    2.397
+   ],
+   "turns_deg": [
+    89.994,
+    89.93,
+    90.077,
+    -90.064,
+    90.075,
+    89.209,
+    -89.22,
+    89.905,
+    -89.729,
+    89.712,
+    90.307,
+    -90.243,
+    89.976,
+    -90.042,
+    -89.895,
+    89.739,
+    -90.544,
+    90.739,
+    89.578,
+    -89.504
+   ],
+   "e0_bearing_deg": 171.223
+  },
+  "courtyards": [
+   [
+    [
+     14.017,
+     -11.732
+    ],
+    [
+     19.784,
+     -10.866
+    ],
+    [
+     20.03,
+     -12.476
+    ],
+    [
+     19.643,
+     -12.531
+    ],
+    [
+     19.889,
+     -14.163
+    ],
+    [
+     14.968,
+     -14.906
+    ],
+    [
+     14.73,
+     -13.33
+    ],
+    [
+     14.263,
+     -13.397
+    ]
+   ]
+  ],
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e13"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "masonry_block"
+     ],
+     "better_option": "The regular sash openings and trimmed base resemble a masonry block, though the walls are smooth and the front splits around a deep court."
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "blue_grey"
+      ],
+      "better_option": "The walls are a very pale powder blue with a narrow dark teal band around the base."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "recessed"
+     ],
+     "better_option": "The glazed entry sits at the head of a raised approach deep between two projecting wings."
+    },
+    "roofline": {
+     "pick": [
+      "shaped_parapet"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "none"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. Two pale wings with dark sashes and a teal belt flank a deep entrance court."
+  }
+ ]
+}

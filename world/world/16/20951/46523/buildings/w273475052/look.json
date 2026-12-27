@@ -1,0 +1,369 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w273475052",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:1bfc359374af163a472c6d318068fc79fba7a7c8ba3307cc7ce2263b35df52b5"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    1.288,
+    1.113,
+    2.044,
+    1.023,
+    2.299,
+    1.149,
+    0.523,
+    1.064,
+    2.223,
+    1.2,
+    6.455,
+    0.927,
+    2.345,
+    1.001,
+    1.523,
+    1.632,
+    1.989,
+    1.305,
+    1.851,
+    1.029,
+    5.429,
+    0.93,
+    2.018,
+    1.465,
+    1.8,
+    1.089,
+    3.222,
+    0.772,
+    2.678,
+    0.855,
+    2.334,
+    0.794,
+    2.656,
+    1.073,
+    1.833,
+    1.18,
+    1.376,
+    0.931,
+    2.812,
+    1.053,
+    1.366,
+    1.124,
+    1.501,
+    1.097,
+    3.034,
+    1.013,
+    1.811,
+    1.223,
+    2.644,
+    1.14,
+    2.878,
+    1.127,
+    1.8,
+    1.72,
+    1.596,
+    0.973,
+    5.73,
+    0.873,
+    1.675,
+    1.714,
+    7.501,
+    0.978,
+    5.857,
+    1.026,
+    2.756,
+    1.02,
+    1.176,
+    2.7,
+    0.887,
+    1.767,
+    0.947,
+    1.8,
+    0.718,
+    1.727,
+    1.61,
+    3.561,
+    1.235,
+    2.547,
+    1.143,
+    3.137,
+    0.985,
+    1.78,
+    1.162,
+    3.244,
+    1.102,
+    2.574,
+    1.252,
+    3.843,
+    0.7,
+    1.296,
+    1.054
+   ],
+   "turns_deg": [
+    43.448,
+    63.739,
+    -63.778,
+    -64.149,
+    64.072,
+    53.253,
+    -53.043,
+    -57.877,
+    57.759,
+    48.964,
+    -49.034,
+    -57.55,
+    57.698,
+    51.212,
+    -51.388,
+    -49.795,
+    49.954,
+    51.249,
+    38.712,
+    54.589,
+    -54.653,
+    -59.361,
+    59.197,
+    46.099,
+    44.176,
+    42.496,
+    -42.63,
+    -54.507,
+    54.471,
+    47.871,
+    -47.679,
+    -54.886,
+    54.932,
+    59.419,
+    -59.787,
+    -52.727,
+    -36.983,
+    -75.232,
+    75.151,
+    58.266,
+    -58.165,
+    -41.965,
+    -48.173,
+    -51.591,
+    51.732,
+    57.608,
+    -57.638,
+    -47.686,
+    47.762,
+    51.385,
+    -51.458,
+    -49.981,
+    49.995,
+    45.072,
+    44.891,
+    56.16,
+    -56.154,
+    -59.791,
+    59.655,
+    46.647,
+    43.476,
+    58.056,
+    -58.055,
+    -48.945,
+    48.93,
+    48.981,
+    -90.097,
+    41.173,
+    60.46,
+    -60.407,
+    -50.894,
+    50.842,
+    52.402,
+    37.352,
+    45.592,
+    -45.283,
+    -47.373,
+    47.254,
+    51.909,
+    -52.006,
+    -65.538,
+    65.369,
+    51.834,
+    -51.574,
+    -51.788,
+    51.766,
+    43.157,
+    -43.054,
+    -67.461,
+    67.606,
+    46.346
+   ],
+   "e0_bearing_deg": 177.242
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e60"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "charcoal"
+      ]
+     },
+     "body": {
+      "pick": [
+       "white"
+      ],
+      "better_option": "The off-white wall is crossed by continuous dark slate-blue stripes of alternating widths that turn every bay corner."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "canopy",
+      "fascia_sign"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. Dark horizontal bands wrap pale faceted bays above a long suspended shop canopy."
+  }
+ ]
+}

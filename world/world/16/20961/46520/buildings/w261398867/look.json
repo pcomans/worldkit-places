@@ -1,0 +1,238 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w261398867",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:5acdd67f73f53460f9ba584cb90ec809fd0c28b7fbe9ec400a76cfc9aa20098b"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    2.932,
+    16.641,
+    4.821,
+    1.235,
+    1.497,
+    1.033,
+    0.756,
+    10.585,
+    1.132,
+    10.65,
+    0.828,
+    0.842,
+    2.246,
+    1.405,
+    3.608,
+    2.269,
+    0.517,
+    13.179,
+    4.223,
+    1.551,
+    6.898,
+    2.531,
+    1.763,
+    10.184,
+    5.179,
+    1.15
+   ],
+   "turns_deg": [
+    89.905,
+    0.141,
+    89.927,
+    89.738,
+    -89.663,
+    89.844,
+    -90.356,
+    90.505,
+    -89.95,
+    -90.105,
+    89.582,
+    -89.458,
+    89.797,
+    -89.806,
+    89.842,
+    90.074,
+    -90.244,
+    90.239,
+    -0.051,
+    90.183,
+    -90.167,
+    89.959,
+    90.066,
+    -90.067,
+    90.057,
+    -89.991
+   ],
+   "e0_bearing_deg": 171.19
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e2"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "no_distinct_base"
+     ]
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "white"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "grid_infill"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "ornate"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ],
+     "better_option": "The bracketed cornice steps forward over the bay and carries a triangular pediment there alone."
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "balconies_recessed"
+     ],
+     "better_option": "A narrow fixed ladder rises beside the square bay above the railed porch roof."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A white square bay rises to a triangular pediment beside a raised columned entrance with a curved crest."
+  }
+ ]
+}

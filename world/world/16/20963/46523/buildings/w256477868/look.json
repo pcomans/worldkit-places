@@ -1,0 +1,414 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w256477868",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:f648c9fc1a6bc5eea694e5d1d21952f3c30ef8baa6614560875ee1927e743161"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    2.094,
+    1.159,
+    2.089,
+    0.827,
+    0.336,
+    4.234,
+    2.48,
+    0.762,
+    2.157,
+    0.847,
+    1.035,
+    0.762,
+    2.157,
+    0.847,
+    1.504,
+    0.762,
+    2.157,
+    0.846,
+    1.398,
+    0.762,
+    2.157,
+    0.847,
+    16.337,
+    0.762,
+    2.157,
+    0.846,
+    3.76,
+    1.821,
+    1.751,
+    3.89,
+    0.744,
+    2.664,
+    0.743,
+    3.577,
+    0.75,
+    2.711,
+    0.74,
+    1.37,
+    0.739,
+    2.765,
+    0.732,
+    1.641,
+    0.725,
+    2.686,
+    0.722,
+    1.675,
+    0.713,
+    2.733,
+    0.708,
+    1.574,
+    0.705,
+    2.811,
+    0.687,
+    1.629,
+    0.678,
+    2.699,
+    0.669,
+    1.597,
+    0.672,
+    2.811,
+    0.661,
+    1.596,
+    0.662,
+    2.755,
+    0.668,
+    1.362,
+    0.671,
+    2.699,
+    0.687,
+    2.5,
+    3.916,
+    1.637,
+    1.014,
+    4.208,
+    0.964,
+    1.814,
+    2.849,
+    1.066,
+    4.836,
+    1.076,
+    2.014,
+    1.198,
+    5.036,
+    1.058,
+    2.182,
+    1.202,
+    5.005,
+    1.026,
+    2.232,
+    1.264,
+    4.632,
+    1.126,
+    1.395,
+    4.347,
+    6.374,
+    6.292,
+    4.443,
+    1.551,
+    1.138,
+    4.885,
+    1.259,
+    2.327,
+    1.159,
+    4.991,
+    1.193,
+    2.389,
+    1.242,
+    4.572,
+    1.245,
+    2.372,
+    2.481,
+    1.044
+   ],
+   "turns_deg": [
+    42.506,
+    45.431,
+    -43.974,
+    -90.466,
+    89.044,
+    1.194,
+    90.559,
+    -59.869,
+    59.47,
+    52.557,
+    -52.149,
+    -59.878,
+    59.47,
+    52.557,
+    -52.953,
+    -59.027,
+    59.423,
+    52.524,
+    -52.725,
+    -59.222,
+    59.423,
+    52.557,
+    -52.291,
+    -59.688,
+    59.423,
+    52.524,
+    -51.713,
+    89.47,
+    -91.153,
+    92.148,
+    -88.923,
+    87.881,
+    91.196,
+    -90.965,
+    -89.985,
+    90,
+    90.126,
+    -90.589,
+    -90.265,
+    90.522,
+    90.435,
+    -90.335,
+    -88.612,
+    88.419,
+    89.786,
+    -89.78,
+    -90.109,
+    90.306,
+    91.568,
+    -91.802,
+    -89.97,
+    90.13,
+    90.107,
+    -90.258,
+    -89.62,
+    89.769,
+    90.357,
+    -90.32,
+    -88.769,
+    88.734,
+    90.471,
+    -90.471,
+    -88.577,
+    88.574,
+    89.427,
+    -88.939,
+    -89.204,
+    88.717,
+    90.108,
+    -89.557,
+    89.56,
+    0.835,
+    52.44,
+    -52.71,
+    -57.304,
+    57.28,
+    89.756,
+    -44.317,
+    43.942,
+    44.014,
+    -43.919,
+    -38.813,
+    38.659,
+    46.275,
+    -46.153,
+    -40.118,
+    40.043,
+    48.092,
+    -47.316,
+    -39.613,
+    38.819,
+    45.933,
+    -45.676,
+    89.218,
+    -89.531,
+    -90.203,
+    -89.58,
+    89.697,
+    -49.094,
+    49.053,
+    43.511,
+    -43.446,
+    -49,
+    48.882,
+    47.913,
+    -47.79,
+    -45.83,
+    45.683,
+    46.139,
+    -45.927,
+    89.433,
+    -43.592
+   ],
+   "e0_bearing_deg": 172.508
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e22"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "postmodern_clad"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "multi_storey"
+     ],
+     "tall_ground_storey": false,
+     "storeys": 2
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "exposed_concrete"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "beige"
+      ]
+     },
+     "body": {
+      "pick": [
+       "white"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "grid_infill"
+      ],
+      "better_option": "The glazing continues behind round columns that span both levels and stand clear of the frames."
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "wide"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "paired"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "overhanging_eave"
+     ],
+     "better_option": "A row of short dark uprights projects above the thin overhanging edge."
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "balconies_recessed",
+      "canopy"
+     ],
+     "better_option": "The projecting bays start only above the recessed balcony tier, leaving their white undersides exposed."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. Two tiers of green-framed glass behind pale round columns support recessed balconies and white faceted bays."
+  }
+ ]
+}

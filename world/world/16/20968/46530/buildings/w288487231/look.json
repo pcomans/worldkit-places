@@ -1,0 +1,392 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w288487231",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:d76690b08c789a5a5b8382d24918b3bead8cda1070c08360118202ee5d14f021"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    1.328,
+    1.143,
+    4.047,
+    1.114,
+    1.631,
+    1.153,
+    4.936,
+    1.116,
+    2.09,
+    1.093,
+    3.45,
+    1.241,
+    1.483,
+    1.168,
+    1.617,
+    1.141,
+    1.82,
+    1.139,
+    2.821,
+    16.362,
+    6.066,
+    16.414,
+    0.112,
+    2.549,
+    1.178,
+    1.71,
+    1.115,
+    1.527,
+    1.054,
+    1.676,
+    1.072,
+    5.752,
+    1.006,
+    1.894,
+    0.966,
+    0.719,
+    8.513,
+    1.366,
+    2.563,
+    1.146,
+    6.866,
+    0.982,
+    1.722,
+    0.987,
+    5.788,
+    1.315,
+    1.228,
+    1.028,
+    2.929,
+    3.346,
+    0.794,
+    3.282,
+    0.784,
+    1.201,
+    0.939,
+    2.163,
+    1.021,
+    1.067,
+    0.992,
+    2.201,
+    2.388,
+    2.302,
+    1.012,
+    0.545,
+    2.583,
+    1.088,
+    2.313,
+    1.05,
+    7.113,
+    1.16,
+    1.596,
+    1.125,
+    8.604,
+    1.155,
+    1.726,
+    1.088,
+    1.685,
+    1.133,
+    1.815,
+    1.051,
+    1.382,
+    1.121,
+    1.691,
+    1.047,
+    17.139,
+    1.187,
+    1.563,
+    1.184,
+    1.54,
+    1.177,
+    1.795,
+    1.031,
+    3.839,
+    0.988,
+    1.457,
+    0.963,
+    1.077,
+    0.352,
+    1.342,
+    1.159,
+    1.322,
+    1.362
+   ],
+   "turns_deg": [
+    38.024,
+    51.053,
+    -47.961,
+    -47.215,
+    47.391,
+    44.717,
+    -44.895,
+    -55.011,
+    54.847,
+    56.429,
+    -56.433,
+    -47.069,
+    46.944,
+    52.176,
+    -52.27,
+    -52.722,
+    52.884,
+    53.801,
+    -53.74,
+    90.513,
+    -89.96,
+    -90.067,
+    89.75,
+    -0.477,
+    -45.448,
+    46.204,
+    47.333,
+    -48.2,
+    -49.313,
+    50.062,
+    46.656,
+    -47.137,
+    -47.31,
+    46.43,
+    53.142,
+    -52.031,
+    89.499,
+    -38.865,
+    38.703,
+    48.974,
+    -48.788,
+    -51.334,
+    50.095,
+    56.704,
+    -55.505,
+    -35.696,
+    35.38,
+    49.104,
+    -48.891,
+    -0.114,
+    -91.369,
+    92.135,
+    88.544,
+    -89.222,
+    -65.512,
+    65.598,
+    57.511,
+    -57.721,
+    -63.074,
+    61.956,
+    68.016,
+    60.421,
+    73.887,
+    -70.168,
+    -0.809,
+    -62.627,
+    62.959,
+    66.117,
+    -66.213,
+    -43.619,
+    42.954,
+    48.079,
+    -47.368,
+    -47.122,
+    47.28,
+    50.341,
+    -50.532,
+    -47.462,
+    47.342,
+    52.87,
+    -52.822,
+    -48.756,
+    49.99,
+    50.354,
+    -51.488,
+    -48.47,
+    47.7,
+    50.557,
+    -49.64,
+    -49.441,
+    49.958,
+    57.403,
+    -58.164,
+    -50.267,
+    50.04,
+    53.396,
+    -53.164,
+    -0.195,
+    -36.087,
+    40.44,
+    39.462,
+    55.642
+   ],
+   "e0_bearing_deg": 173.95
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e84"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "masonry_block"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "concrete_block"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "white"
+      ]
+     },
+     "body": {
+      "pick": [
+       "tan"
+      ],
+      "better_option": "The upper paint is a more yellow mustard than the tan swatch."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ],
+      "better_option": "The separate openings form close pairs with much wider wall strips between pairs."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "plain_parapet"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "awning",
+      "blade_sign",
+      "fascia_sign"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg. Paired dark sashes punctuate a mustard upper wall above striped burgundy shop awnings."
+  }
+ ]
+}

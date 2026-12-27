@@ -1,0 +1,252 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w263733968",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:086d6e2c4fc85be05185434b363f1decec0e36c7604f044be5d7befd40b863a4"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    18.565,
+    1.726,
+    12.76,
+    2.582,
+    38.6,
+    1.711,
+    2.25,
+    1.953,
+    1.665,
+    2.112,
+    1.773,
+    1.777,
+    2.412,
+    3.274,
+    1.612,
+    1.403,
+    35.665,
+    0.849,
+    2.243,
+    0.564,
+    1.792,
+    0.716,
+    9.855,
+    4.481,
+    9.316,
+    11.34,
+    5.39,
+    3.753,
+    1.831,
+    15.454,
+    21.097
+   ],
+   "turns_deg": [
+    90.082,
+    -90.043,
+    90.048,
+    89.844,
+    0.067,
+    26.668,
+    26.606,
+    32.46,
+    5.871,
+    34.923,
+    40.27,
+    12.919,
+    -89.586,
+    -89.949,
+    89.926,
+    -90.063,
+    89.291,
+    90.458,
+    -89.825,
+    90.277,
+    -90.315,
+    -89.2,
+    89.436,
+    89.994,
+    -0.108,
+    90.04,
+    -90.103,
+    90.033,
+    -90.208,
+    90.258,
+    -90.071
+   ],
+   "e0_bearing_deg": 169.949
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e4"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "postmodern_clad"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "multi_storey"
+     ],
+     "tall_ground_storey": false,
+     "storeys": 2,
+     "better_option": "The two-level base has a single tall glazed screen at left and separate window rows at right."
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "brick"
+      ],
+      "better_option": "Pale brick surrounds the stacked windows while a two-storey glass screen and a block-faced round column occupy the left portion."
+     },
+     "body": {
+      "pick": [
+       "smooth_panel"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "cream"
+      ]
+     },
+     "body": {
+      "pick": [
+       "light_grey"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "body": {
+      "pick": [
+       "grid_infill"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "wide"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing",
+      "ordinary_windows"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "plain_parapet"
+     ],
+     "better_option": "The straight panelled edge gives way to a broad curved overhang at the corner."
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "canopy",
+      "fascia_sign"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A buff brick and glass front has a silver panelled upper floor and a rounded pale stone corner."
+  }
+ ]
+}

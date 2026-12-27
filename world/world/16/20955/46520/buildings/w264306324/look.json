@@ -1,0 +1,309 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w264306324",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:cda5a561ade3a212a13f037bd3d2185fabb35f779e2ea5acc3c2e486dff5f083"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    1.439,
+    1.36,
+    4.54,
+    1.424,
+    1.486,
+    1.72,
+    3.473,
+    1.108,
+    1.515,
+    1.788,
+    0.664,
+    10.768,
+    7.014,
+    2.024,
+    7.025,
+    10.081,
+    12.037,
+    3.263,
+    2.529,
+    1.631,
+    1.753,
+    1.506,
+    1.045,
+    1.595,
+    1.169,
+    1.472,
+    1.085,
+    1.47,
+    1.25,
+    2.576,
+    2.765,
+    10.795,
+    0.696,
+    1.114,
+    1.921,
+    1.219,
+    4.394,
+    1.164,
+    1.621,
+    1.122,
+    0.483,
+    1.016,
+    1.72,
+    1.242,
+    0.619,
+    7.489,
+    2.721,
+    4.618,
+    2.719,
+    5.696,
+    2.057,
+    9.388,
+    2.058,
+    4.689,
+    4.113,
+    5.285,
+    4.103,
+    1.159,
+    11.723,
+    0.449,
+    1.445
+   ],
+   "turns_deg": [
+    42.383,
+    45.45,
+    -45.569,
+    -38.246,
+    38.743,
+    30.278,
+    -30.765,
+    -50.347,
+    49.652,
+    40.983,
+    -40.14,
+    89.821,
+    90.083,
+    -89.942,
+    -90.064,
+    89.903,
+    90.054,
+    -90.039,
+    -90.001,
+    90.021,
+    -90.072,
+    89.942,
+    -57.817,
+    57.718,
+    49.916,
+    -49.607,
+    -69.451,
+    69.027,
+    55.014,
+    -54.769,
+    -89.964,
+    90.023,
+    89.768,
+    -56.087,
+    56.281,
+    50.358,
+    -50.315,
+    -71.197,
+    71.578,
+    56.092,
+    -56.063,
+    -57.597,
+    57.327,
+    43.424,
+    -43.537,
+    90.021,
+    90.095,
+    -90.154,
+    -90.054,
+    90.041,
+    90.149,
+    -90.067,
+    -89.937,
+    89.88,
+    90.001,
+    -90.048,
+    -89.93,
+    89.819,
+    0.209,
+    89.914,
+    -42.188
+   ],
+   "e0_bearing_deg": 170.845
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e2"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "white"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "vehicle_entry",
+      "ordinary_windows"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "recessed"
+     ],
+     "better_option": "A shallow arch and a metal grille across the mouth of the recess frame the entrance beneath a bay."
+    },
+    "roofline": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "fire_escape"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A pale facade has dark sash windows, angled bays and metal fire escapes above garage and gated openings."
+  }
+ ]
+}

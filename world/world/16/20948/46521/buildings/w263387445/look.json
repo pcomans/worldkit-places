@@ -1,0 +1,262 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w263387445",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:be91fce8575785706d251d8ba8c83992dc9e5c68a97e3931848687868f5f9b10"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    1.663,
+    1.109,
+    8.481,
+    0.488,
+    2.054,
+    0.775,
+    1.813,
+    1.491,
+    0.468,
+    2.062,
+    0.774,
+    1.474,
+    0.558,
+    1.686,
+    1.138,
+    5.576,
+    0.667,
+    2.172,
+    1.029,
+    1.308,
+    0.663,
+    2.112,
+    0.823,
+    1.28,
+    0.497,
+    2.047,
+    7.376,
+    2.357,
+    7.009,
+    4.889,
+    1.135,
+    9.972,
+    1.135,
+    7.166,
+    0.678,
+    1.05,
+    1.18,
+    1.193
+   ],
+   "turns_deg": [
+    47.165,
+    37.027,
+    -42.094,
+    -36.162,
+    34.653,
+    47.07,
+    -42.647,
+    89.923,
+    -20.345,
+    24.528,
+    34.355,
+    -35.017,
+    -46.843,
+    43.253,
+    33.406,
+    -27.331,
+    -40.873,
+    35.142,
+    50.893,
+    -46.703,
+    -49.089,
+    45.912,
+    48.86,
+    -41.498,
+    67.303,
+    -76.074,
+    90.178,
+    90.161,
+    -90.177,
+    90.019,
+    90.137,
+    -90.144,
+    -90.313,
+    90.327,
+    -90.194,
+    90.488,
+    89.634,
+    -44.931
+   ],
+   "e0_bearing_deg": 173.926
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e15"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "cream"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ],
+     "better_option": "A short transom sits above the two main sash panes."
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "ornate"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "vehicle_entry"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid"
+     ],
+     "better_option": "The canted bays project only on the top two floors over flush arched window groups."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A pale four-level front has paired stacks of angled bays on either side of a gated entrance."
+  }
+ ]
+}

@@ -1,0 +1,249 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w273307207",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-26",
+  "catalogue": "1.6",
+  "run_record": "sha256:e710a3382db81d82e5876d404b0369c44ff65e212b2e14a10968c32e6cfa2e20"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    1.603,
+    0.544,
+    3.329,
+    7.751,
+    2.202,
+    2.339,
+    6.877,
+    5.781,
+    2.328,
+    2.284,
+    1.519,
+    1.315,
+    1.076,
+    0.405,
+    1.071,
+    1.328,
+    4.671,
+    0.72,
+    2.979,
+    0.772,
+    4.28,
+    1.621,
+    4.175,
+    0.967,
+    5.11,
+    0.696,
+    0.874,
+    1.578,
+    0.488,
+    0.63,
+    1.965
+   ],
+   "turns_deg": [
+    31.535,
+    -110.578,
+    89.874,
+    89.944,
+    -0.24,
+    -89.686,
+    89.886,
+    0.101,
+    90.081,
+    -90.121,
+    62.532,
+    27.453,
+    41.009,
+    -41.431,
+    -38.343,
+    39.066,
+    73.914,
+    105.741,
+    -89.975,
+    44.378,
+    -44.476,
+    -89.739,
+    89.956,
+    89.536,
+    -89.623,
+    -55.06,
+    40.698,
+    11.995,
+    39.783,
+    13.109,
+    28.684
+   ],
+   "e0_bearing_deg": 150.011
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e2"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "blue_grey"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ],
+      "better_option": "The close-set sashes around the rounded bay contrast with widely separated openings on the flat wall."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "ornate"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "vehicle_entry",
+      "ordinary_windows"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid"
+     ],
+     "better_option": "The rounded bay is paired with an exterior stair crossing the base diagonally and a balustrade beneath the broad right window."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg. A blue-grey sided front pairs a curved sash bay with a balustraded window over a garage."
+  }
+ ]
+}
