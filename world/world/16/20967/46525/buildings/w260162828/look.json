@@ -1,0 +1,197 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w260162828",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "claude-sonnet-5-6",
+  "date": "2026-12-27",
+  "catalogue": "1.6",
+  "run_record": "sha256:9000b7bbbca13cf8c1008166674e6bd0c7ffa5b0ef4b6e276fb2ac385216abb7"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    22.425,
+    3.217,
+    7.684,
+    22.425,
+    10.902
+   ],
+   "turns_deg": [
+    90.098,
+    89.986,
+    -0.118,
+    90.133,
+    89.902
+   ],
+   "e0_bearing_deg": 170.052
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e4"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "masonry_block"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "multi_storey"
+     ],
+     "storeys": 2,
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "cannot_tell"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "mid_grey"
+      ]
+     },
+     "body": {
+      "pick": [
+       "mid_grey"
+      ]
+     },
+     "top": {
+      "pick": [
+       "cannot_tell"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "ribbon"
+      ]
+     },
+     "body": {
+      "pick": [
+       "grid_infill"
+      ]
+     },
+     "top": {
+      "pick": [
+       "cannot_tell"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "horizontal"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing",
+      "service_doors"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "flush"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "fire_escape",
+      "fascia_sign"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A low grey-painted front with white trim, a row of eight small windows over glass doors and a small fire escape."
+  }
+ ]
+}

@@ -1,0 +1,247 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w257004437",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "claude-sonnet-5-6",
+  "date": "2026-12-27",
+  "catalogue": "1.6",
+  "run_record": "sha256:3dfb39792b040d3efad39b4dd51da2d44c9f03b8401f63315872294d31e36046"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    3.646,
+    1.281,
+    6.925,
+    1.023,
+    3.625,
+    1.014,
+    7.406,
+    0.864,
+    3.826,
+    0.872,
+    1.335,
+    18.282,
+    12.412,
+    4.057,
+    2.728,
+    4.058,
+    1.997,
+    10.56,
+    5.041,
+    0.775,
+    3.337,
+    0.773,
+    3.418,
+    0.618,
+    3.356,
+    0.616,
+    3.114,
+    0.774,
+    1.272
+   ],
+   "turns_deg": [
+    90.296,
+    90.141,
+    -89.997,
+    -90.396,
+    90.429,
+    89.643,
+    -89.683,
+    -89.562,
+    89.545,
+    89.584,
+    -89.692,
+    90.094,
+    90.04,
+    89.86,
+    -89.811,
+    -90.05,
+    89.862,
+    0.141,
+    92.038,
+    -91.989,
+    89.888,
+    89.379,
+    -89.41,
+    -89.452,
+    89.418,
+    89.847,
+    -89.808,
+    90.064,
+    -90.418
+   ],
+   "e0_bearing_deg": 171.657
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e18"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "multi_storey"
+     ],
+     "storeys": 2,
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "taupe"
+      ],
+      "better_option": "Salmon rose, warmer and redder than the taupe swatch."
+     },
+     "body": {
+      "pick": [
+       "tan"
+      ],
+      "better_option": "A light sandy tan, between beige and tan."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "wide"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "paired"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "vehicle_entry",
+      "blank_wall"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "plain_parapet"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "fire_escape"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A five-storey stucco apartment building, salmon below and tan above, with wide windows and a garage."
+  }
+ ]
+}
