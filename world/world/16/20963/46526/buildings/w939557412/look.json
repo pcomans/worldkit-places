@@ -1,0 +1,199 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w939557412",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "claude-sonnet-5-6",
+  "date": "2026-12-27",
+  "catalogue": "1.6",
+  "run_record": "sha256:bf5e8341482b084e85ad840fc6d7ed8795d654b6e11fa64ca873497a88d7e45f"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    8.406,
+    24.774,
+    15.243,
+    6.885,
+    6.746,
+    17.866
+   ],
+   "turns_deg": [
+    89.989,
+    89.859,
+    90.254,
+    90.11,
+    89.846,
+    -90.058
+   ],
+   "e0_bearing_deg": 171.51
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e1"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "masonry_block"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "multi_storey"
+     ],
+     "storeys": 2,
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "cream"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "grid_infill"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "blank_wall",
+      "service_doors"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "fire_escape"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A six-storey cream masonry block with a bracketed cornice, bay windows and black fire escapes over a mural-covered base."
+  }
+ ]
+}

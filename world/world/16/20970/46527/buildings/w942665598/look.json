@@ -1,0 +1,215 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w942665598",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "claude-sonnet-5-6",
+  "date": "2026-12-27",
+  "catalogue": "1.6",
+  "run_record": "sha256:1b6ff86744c0df5d6c03895f4d4bed0dcdbd7a0a7096c44f796a6e9ef5bf81fb"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    10.861,
+    26.935,
+    10.872,
+    26.937
+   ],
+   "turns_deg": [
+    90.069,
+    89.908,
+    90.083,
+    89.94
+   ],
+   "e0_bearing_deg": 171.187
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e0"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "deco_vertical"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": true
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "stone_terracotta"
+      ]
+     },
+     "top": {
+      "pick": [
+       "cannot_tell"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "beige"
+      ]
+     },
+     "top": {
+      "pick": [
+       "cannot_tell"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "vertical_strips"
+      ]
+     },
+     "top": {
+      "pick": [
+       "cannot_tell"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "vertical"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "ornate"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "canopy"
+     ],
+     "better_option": "A shallow curved metal ledge like a small balcony over the window in the white panelled strip, which a canopy only approximates."
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "other_faces"
+     ]
+    }
+   },
+   "second_part_details": {
+    "wall_material": {
+     "pick": [
+      "smooth_panel"
+     ]
+    },
+    "wall_colour": {
+     "pick": [
+      "white"
+     ]
+    },
+    "window_arrangement": {
+     "pick": [
+      "punched"
+     ]
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A narrow Art Deco front in pale stone with a tall pointed carved entrance and unbroken piers, next to a white panelled strip."
+  }
+ ]
+}

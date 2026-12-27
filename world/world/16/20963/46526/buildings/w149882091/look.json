@@ -1,0 +1,219 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w149882091",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "claude-sonnet-5-6",
+  "date": "2026-12-27",
+  "catalogue": "1.6",
+  "run_record": "sha256:4be7bbed2447028478c5e017361e5864858e02b18a92e2e6bdc74eb66f6efb4c"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    36.208,
+    26.013,
+    36.198,
+    26.012
+   ],
+   "turns_deg": [
+    90.078,
+    89.946,
+    90.057,
+    89.919
+   ],
+   "e0_bearing_deg": 170.665
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e1",
+  "e3"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "masonry_block"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": true
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "mid_grey"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "arched"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ],
+     "better_option": "The sashes are further divided by thin glazing bars into several small panes."
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "ornate"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing",
+      "service_doors",
+      "blank_wall"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "fire_escape"
+     ],
+     "better_option": "A long railed metal balcony-walkway runs across the front with no visible ladders."
+    },
+    "side_walls": {
+     "pick": [
+      "some_windows"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "other_faces"
+     ]
+    }
+   },
+   "second_part_details": {
+    "wall_material": {
+     "pick": [
+      "brick"
+     ]
+    },
+    "wall_colour": {
+     "pick": [
+      "red_brick"
+     ]
+    },
+    "window_arrangement": {
+     "pick": [
+      "punched"
+     ]
+    },
+    "window_shape": {
+     "pick": [
+      "arched"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg, s2.jpg. A grey-painted ornate front with arched windows and a bracketed cornice, with a plain red-brick rear."
+  }
+ ]
+}

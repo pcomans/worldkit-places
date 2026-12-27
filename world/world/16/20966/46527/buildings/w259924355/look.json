@@ -1,0 +1,243 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w259924355",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "claude-sonnet-5-6",
+  "date": "2026-12-27",
+  "catalogue": "1.6",
+  "run_record": "sha256:59a047bf977d442b6446bd4a1fabbcb52905c9b170cdc885dd6ad0d480cca149"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    4.053,
+    0.989,
+    5.302,
+    0.99,
+    2.374,
+    1.143,
+    9.127,
+    1.143,
+    3.388,
+    1.766,
+    4.132,
+    0.742,
+    2.964,
+    0.743,
+    4.597,
+    1.024,
+    4.13,
+    1.072,
+    9.566,
+    1.043,
+    2.16,
+    0.689,
+    4.852,
+    0.714,
+    0.551,
+    3.759,
+    11.694
+   ],
+   "turns_deg": [
+    90.125,
+    89.442,
+    -89.507,
+    -90.56,
+    90.401,
+    90.064,
+    -89.923,
+    -90.028,
+    90.045,
+    -0.082,
+    89.947,
+    90.108,
+    -90.041,
+    -89.972,
+    89.926,
+    89.992,
+    0.116,
+    89.946,
+    -89.969,
+    -90.328,
+    90.17,
+    90.903,
+    -90.673,
+    -90.662,
+    90.241,
+    0.396,
+    89.92
+   ],
+   "e0_bearing_deg": 170.37
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e14"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "brick"
+      ],
+      "better_option": "White painted brick on the right side and smooth grey-green painted wall on the left."
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "white"
+      ],
+      "better_option": "White painted brick on the right, grey-green on the left."
+     },
+     "body": {
+      "pick": [
+       "cream"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "grid_infill"
+      ],
+      "better_option": "Bay windows with paired openings filling most of each projecting bay."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "light"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "horizontal"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "ornate"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows",
+      "service_doors"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "recessed"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid",
+      "fire_escape"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A narrow two-bay flats building with bay windows, bracketed cornices and a fire escape."
+  }
+ ]
+}

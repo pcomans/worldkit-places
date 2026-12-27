@@ -1,0 +1,238 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w1072899109",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "claude-sonnet-5-6",
+  "date": "2026-12-27",
+  "catalogue": "1.6",
+  "run_record": "sha256:76908f752fa05d3a234fd16a8c1dafb9cd05c3d3ae678117e08e023235955254"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    23.454,
+    42.805,
+    1.307,
+    9.456,
+    6.485,
+    15.191,
+    3.627,
+    3.271,
+    61.234,
+    1.835,
+    2.2,
+    2.051,
+    2.755,
+    23.766,
+    3.05,
+    2.503,
+    15.475,
+    2.289,
+    2.684,
+    2.056,
+    9.399,
+    3.363,
+    58.85
+   ],
+   "turns_deg": [
+    90.293,
+    90.847,
+    -94.006,
+    36.911,
+    93.281,
+    -91.576,
+    33.176,
+    29.191,
+    27.646,
+    33.579,
+    32.693,
+    43.251,
+    30.045,
+    4.769,
+    14.21,
+    20.771,
+    1.45,
+    -19.721,
+    -36.13,
+    -39.771,
+    5.578,
+    20.502,
+    33.011
+   ],
+   "e0_bearing_deg": 170.646
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e8",
+  "e22"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "contemporary_glass"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "multi_storey"
+     ],
+     "storeys": 2,
+     "tall_ground_storey": true,
+     "better_option": "Two storeys on side F, only the street storey differs on side J."
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "smooth_panel"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "white"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "grid_infill"
+      ],
+      "better_option": "Wide windows in panel wall, staggered from floor to floor, with folded triangular panels between them on one front."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "wide"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "few_lights"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "dark_tinted"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ],
+     "better_option": "Flat on side J, but side F has folded faceted panels."
+    },
+    "ornament": {
+     "pick": [
+      "plain"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing",
+      "vehicle_entry",
+      "service_doors"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "canopy"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "plain_parapet"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "equipment"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "canopy",
+      "fascia_sign"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg, s2.jpg. A twelve-storey white-panelled apartment block with wide dark windows and faceted panels on one front."
+  }
+ ]
+}

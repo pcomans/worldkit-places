@@ -1,0 +1,266 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w41692824",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "claude-sonnet-5-6",
+  "date": "2026-12-27",
+  "catalogue": "1.6",
+  "run_record": "sha256:2de4d5394c4667c4123d779b9b94ef29787cc708ab631295edac20f538a7d7f4"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    65.14,
+    4.047,
+    44.893,
+    2.864,
+    2.751,
+    37.833,
+    26.646,
+    7.421,
+    12.016,
+    1.071,
+    12.357,
+    6.709,
+    10.932,
+    3.146,
+    1.773,
+    4.019,
+    4.76,
+    33.845,
+    15.323,
+    7.557,
+    27.711,
+    4.612,
+    11.2,
+    11.252,
+    9.671,
+    12.25
+   ],
+   "turns_deg": [
+    89.662,
+    89.221,
+    0.811,
+    -88.976,
+    -1.014,
+    -0.005,
+    90.711,
+    83.5,
+    0.488,
+    0.402,
+    -0.017,
+    -1.171,
+    4.036,
+    -0.503,
+    0.682,
+    1.461,
+    -89.752,
+    90.688,
+    -0.022,
+    89.939,
+    0.059,
+    -0.027,
+    -2,
+    1.953,
+    -1.015,
+    0.888
+   ],
+   "e0_bearing_deg": 135.292
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e0",
+  "e20"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "postmodern_clad"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": true
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "smooth_panel"
+      ]
+     },
+     "body": {
+      "pick": [
+       "brick"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "charcoal"
+      ],
+      "better_option": "Round columns and jambs in alternating black and pale grey horizontal bands."
+     },
+     "body": {
+      "pick": [
+       "red_brick"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "none_blank"
+      ],
+      "better_option": "A blank brick wall cut by one tall narrow glazed slot over the entrance."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "none"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "none"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "none"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "none"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "large_glazing",
+      "open_colonnade",
+      "vehicle_entry",
+      "blank_wall"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "recessed"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "plain_parapet"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "none"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "other_faces"
+     ]
+    }
+   },
+   "second_part_details": {
+    "wall_material": {
+     "pick": [
+      "stone_terracotta"
+     ],
+     "better_option": "Rough split-faced stone below a sheer volume of white flat panels."
+    },
+    "wall_colour": {
+     "pick": [
+      "mid_grey"
+     ]
+    },
+    "window_arrangement": {
+     "pick": [
+      "none_blank"
+     ],
+     "better_option": "Blank walls with one horizontal recessed strip window and a narrow vertical one."
+    },
+    "window_shape": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "high",
+   "summary": "Seen in: s1.jpg, s2.jpg. A blank red brick block on striped columns, with grey stone and white panel faces on the other side."
+  }
+ ]
+}
