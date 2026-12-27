@@ -1,0 +1,233 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w263349524",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "claude-sonnet-5-6",
+  "date": "2026-12-27",
+  "catalogue": "1.6",
+  "run_record": "sha256:df2b85ee1122ddc60b1643aed395fdd058250040af538554b074ba64701f2df0"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    19.427,
+    4.625,
+    9.9,
+    1.515,
+    9.718,
+    9.579,
+    9.854,
+    0.873,
+    2.225,
+    7.181,
+    0.447,
+    0.989,
+    2.085,
+    1.323,
+    4.098,
+    1.128,
+    2.085,
+    1.131,
+    0.373,
+    1.019,
+    2.085,
+    1.033,
+    2.273
+   ],
+   "turns_deg": [
+    89.957,
+    89.888,
+    90.124,
+    -90.108,
+    -89.938,
+    89.955,
+    90.081,
+    -90.118,
+    90.302,
+    -0.171,
+    91.095,
+    -72.477,
+    71.309,
+    44.783,
+    -44.795,
+    -63.576,
+    63.588,
+    63.402,
+    -63.809,
+    -65.489,
+    65.896,
+    64.225,
+    -64.124
+   ],
+   "e0_bearing_deg": 171.057
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e14"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "wood_siding"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "light_grey"
+      ],
+      "better_option": "A pale grey-green, warmer and greener than neutral light grey."
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "ornate"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows",
+      "vehicle_entry"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "portal"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ],
+     "better_option": "A bracketed cornice with small pediments over the bays and a shingled band above."
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A pale boarded Victorian with arched raised porches, angled bays and a bracketed cornice."
+  }
+ ]
+}

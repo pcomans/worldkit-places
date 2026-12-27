@@ -1,0 +1,268 @@
+{
+ "format": "worldkit/look",
+ "version": 2,
+ "key": {
+  "map_id": "w273586428",
+  "snapshot": "2026-12-25"
+ },
+ "written": {
+  "model": "claude-sonnet-5-6",
+  "date": "2026-12-27",
+  "catalogue": "1.6",
+  "run_record": "sha256:7c0cba6eef505086b91b9e58d39331faed147585410ad39c41697cdd8cf81a26"
+ },
+ "fit": {
+  "outline": {
+   "lengths_m": [
+    6.64,
+    1.607,
+    10.995,
+    1.658,
+    7.9,
+    0.588,
+    0.806,
+    2.115,
+    1.047,
+    3.365,
+    0.603,
+    1.215,
+    1.759,
+    1.395,
+    0.78,
+    2.34,
+    1.112,
+    2.114,
+    1.075,
+    3.667,
+    1.098,
+    1.947,
+    1.048,
+    1.339,
+    0.965,
+    2.083,
+    1.131,
+    6.674,
+    0.616,
+    1.159,
+    0.601,
+    1.166,
+    1.788,
+    0.704,
+    1.054,
+    1.365,
+    1.305,
+    2.499,
+    1.02,
+    3.397,
+    1.198
+   ],
+   "turns_deg": [
+    53.26,
+    89.982,
+    -90.035,
+    -90.262,
+    90.264,
+    89.216,
+    -61.782,
+    62.433,
+    43.365,
+    -43.232,
+    -53.889,
+    51.205,
+    40.264,
+    52.375,
+    24.893,
+    -24.799,
+    -51.882,
+    51.704,
+    54.881,
+    -54.845,
+    -58.352,
+    58.322,
+    42.798,
+    -42.713,
+    -54.875,
+    54.928,
+    43.724,
+    -43.658,
+    -22.798,
+    7.976,
+    24.979,
+    30.627,
+    38.232,
+    31.69,
+    31.843,
+    -52.764,
+    -54.266,
+    54.373,
+    40.146,
+    45.302,
+    -48.628
+   ],
+   "e0_bearing_deg": 170.455
+  },
+  "stands_on": "ground"
+ },
+ "seen_faces": [
+  "e27"
+ ],
+ "parts": [
+  {
+   "id": "whole",
+   "covers": "outline",
+   "answers": {
+    "family": {
+     "pick": [
+      "wood_frame_bays"
+     ]
+    },
+    "base_height": {
+     "pick": [
+      "one_storey"
+     ],
+     "tall_ground_storey": false
+    },
+    "wall_material": {
+     "base": {
+      "pick": [
+       "painted_smooth"
+      ],
+      "better_option": "Painted rough masonry whose small joints show through, unlike the smoother wall above."
+     },
+     "body": {
+      "pick": [
+       "painted_smooth"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "wall_colour": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "white"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_arrangement": {
+     "base": {
+      "pick": [
+       "same_as_body"
+      ]
+     },
+     "body": {
+      "pick": [
+       "punched"
+      ]
+     },
+     "top": {
+      "pick": [
+       "same_as_body"
+      ]
+     }
+    },
+    "window_shape": {
+     "pick": [
+      "upright"
+     ]
+    },
+    "window_panes": {
+     "pick": [
+      "sash"
+     ]
+    },
+    "frame_colour": {
+     "pick": [
+      "dark"
+     ]
+    },
+    "glass_look": {
+     "pick": [
+      "ordinary"
+     ]
+    },
+    "relief": {
+     "pick": [
+      "flat"
+     ]
+    },
+    "ornament": {
+     "pick": [
+      "modest"
+     ]
+    },
+    "ground_frontage": {
+     "pick": [
+      "ordinary_windows",
+      "service_doors"
+     ]
+    },
+    "main_entrance": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roofline": {
+     "pick": [
+      "projecting_cornice"
+     ]
+    },
+    "rooftop_features": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_material": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_colour": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "roof_shape": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "ridge_axis": {
+     "pick": [
+      "cannot_tell"
+     ]
+    },
+    "projections": {
+     "pick": [
+      "bay_windows_solid"
+     ]
+    },
+    "side_walls": {
+     "pick": [
+      "not_exposed"
+     ]
+    },
+    "second_part": {
+     "pick": [
+      "none"
+     ]
+    }
+   },
+   "confidence": "medium",
+   "summary": "Seen in: s1.jpg. A tall white flats building with sash windows, belt courses, a dentil cornice and a painted lower storey."
+  }
+ ]
+}
