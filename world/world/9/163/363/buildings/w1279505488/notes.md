@@ -1,5 +1,8 @@
-# 101 California, revision 1
+# 101 California Street
 
-The four mapped parts share a 3.666 m ground base. The round tower keeps the 159-point fluted plan, diagonal cut and 183 m map height. September 2026 photographs show the west and southern wings, square upper bays, dark service openings and smaller top lights. Only portions of the shaft are visible behind them. Its alternating glazing, ribs and transoms are estimates. The dark vehicle bays suggest recessed doors without adding a traversable way.
+Drawn by the landmark model `101-california-street` since 27 December 2026.
 
-The two wings have four mapped levels each. Local 2023 USGS B23 roof returns support about 28 m above base rather than the automatic 12 m estimate. The internal part w1089398909 has no independent height and would inherit the full 183 m. A low well approximates the stepped recess shown by returns there. The 9.2 m inner floor, hidden wall treatments and glazing layout are approximate.
+- **Measured:** the tower's sawtooth plan with its 159 corners, the diagonal cut and the roof heights.
+- **Estimated:** the depth of the upper setbacks, the roof equipment, the service doors and the two 10 cm steps at the entrance.
+- **Left out:** most of the plaza garden, the folded sculptures, the pool, the kiosk and the address monument, which stand outside the mapped outline.
+- **Made up:** the shop signs.
