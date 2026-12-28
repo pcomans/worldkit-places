@@ -50,6 +50,8 @@ Please share only data and pictures you have the right to share.
   [WORLD.md](https://github.com/pcomans/worldkit-harness/blob/main/docs/WORLD.md).
 - `world/downloads.lock.json` pins survey and map files to the source record.
   `world/ATTRIBUTION.md` records attribution.
+- `hydrant-tops.json` says where a high-pressure hydrant's top is blue, red or
+  black, and how we know. The hydrant lists are derived with it.
 - `assets.lock.json` pins the [asset repository](https://github.com/pcomans/worldkit-assets)
   by commit and checksums for the tree models and textures.
 
