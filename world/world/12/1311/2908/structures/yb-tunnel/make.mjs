@@ -137,9 +137,9 @@ for (let i=0; i<bays; i++) {
 for (const s of [0,end]) {
   // Reveal and two raised concentric cast bands at each mouth.
   for(let n=0;n<8;n++) bar("spandrel",[2.04,0.86],cement,2,arch(s,0.36+0.78*n));
-  bar("ring-inner",[2.54,0.42],"#bcb5a9",3,arch(s,0.21));
+  bar("ring-inner",[2.54,0.42],"#bcb5a9",2,arch(s,0.21));
   bar("shadow",[2.57,0.11],"#595853",2,arch(s,0.56));
-  bar("ring-outer",[2.4,0.59],"#b3ac9e",3,arch(s,0.94));
+  bar("ring-outer",[2.4,0.59],"#b3ac9e",2,arch(s,0.94));
 }
 for (const [level,road] of [["upper",upper],["lower",lower]]) {
   along=level;
