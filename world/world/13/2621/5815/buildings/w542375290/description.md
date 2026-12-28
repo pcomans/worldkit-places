@@ -20,11 +20,11 @@ of this directory. Its generator describes that earlier study only.
   of the openings. Individual perforations are tonal. The proportions
   of window bays and joints are inferred.
 - The park walk, June and July 2023, and the aerial view informed the
-  planting, seats and handrails. Olive, maple, live oak and palm crown
-  distributions and branch positions come from the procedural trees.
-  The shrubs use the low and tall undergrowth variants. Closed clusters
-  approximate the source leaf cards. The size, species placement, play
-  structure, fountain jets and furniture positions are illustrative.
+  planting, seats and handrails. The park uses the ordinary lawn, scrub,
+  woodland and paving materials. Asset anchors place procedural olives,
+  maples, live oaks and date palms, benches, the play structure and café
+  furniture on the roof. Species, sizes, planting and seating positions,
+  the exact path width and fountain jets are inferred.
 - Bay names follow mapped local references, with the actual passenger
   platform points distinguished from bus stopping points. Signs use Open
   Sans SemiBold converted to solid outlines. The hall clock, shopfronts,
