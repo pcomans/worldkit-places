@@ -271,3 +271,34 @@ readings (271 versus 266), with 340 crossfall readings in each.
 The build exits nonzero. The ground mesh checks passed at all five
 levels. Daylight captures use the gameplay tint #788678 for unknown
 ground. Water stops at the edge of the exported cells.
+
+### Portal survey and support check, 28 December 2026
+
+See the dated views and map offsets in yb-tunnel/notes.md. The tube
+keeps the arch, slab and openings. The two approaches carry the side
+walls from Blender. The old east panels, piers and floating recess
+strips are gone. Both ends use the upper way's station at the shared
+node. The west way points away from the portal.
+
+Set WK_PYTHON to Python with bpy and run the same make.mjs command as
+above. It reads the evaluated Blender boxes from world/generators/yb-portals.py.
+To save the editable source scene, run
+`"$WK_PYTHON" -B world/generators/yb-portals.py "$WK_ASSETS"`
+from the places checkout. Each end has its own collection. Show one
+at a time, with the chosen level visible. The exported members use
+through_level for distance and the normal bridge collision.
+
+The old tubular rail centred at 1.10 m cleared its parapet by 57.5 mm.
+At 1.025 m it seats into the 0.995 m top. The cycle deck started at
+12.55 m, 145 mm outside the edge beam. Moving the strip and both rails
+250 mm towards the beam gives 105 mm nominal bearing. The rail now
+leaves view with its posts. These are section checks, not measurements
+of the real fastenings. Longitudinal joints on curves still depend on
+the individual chords.
+
+The typical Skyway spacing, hanger pitch, hidden profiles, lower road
+offsets, truss sizes, lighting and assumed water footings remain fits.
+The cable and box alignments on the east span use different roadway
+frames. Individual bearing seats, the loaded shape of the cables and
+the connection of the far hanger feet to the opposite deck have not
+been surveyed.
