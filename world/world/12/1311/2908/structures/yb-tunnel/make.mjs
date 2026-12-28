@@ -75,11 +75,11 @@ const upperClear = round(OUTER_HEIGHT - SEP - THICK - INVERT - ROOF);
 // the slab drawn 6.6 m off, through the shell's wall under the hill; the owner's review).
 const lowerU = 3.3;
 // replaces: the map's headwall each face's footprint holds (its stretch there cut; notes.md, The map's headwalls).
-const portal = (ev, replaces) => ({ outline: [[-13, -9], [13, -9], [13, 17], [-13, 17]], depth: 1.0, replaces, colour: "#9e9a90", ev });
+const portal = (ev, replaces, lo, hi) => ({ outline: [[lo, -9], [hi, -9], [hi, 15.4], [lo, 15.4]], depth: 1.0, replaces, colour: "#9e9a90", ev });
 const body = {
   format: "world-harness/structure", version: 1, id: "yb-tunnel",
   note: "The Yerba Buena Island tunnel of the Bay Bridge: one bore, the westbound upper deck over the eastbound lower (bridge step S5, slice 1, the closed bore). Daylight portal rings and vaulted lining above the exposed lower framing.",
-  written: { model: "GPT-6", date: "2026-12-14", description: "The owner's one bore (2026-12-09: 160 m long, 23 m wide, 18 m high, both decks stacked, two portals), HAER CA-32 sheet 20's 6.32 m between the decks, the map's ways (their whole lengths: the faces' own stations are not known, so the bore runs the upper way's 170.5 m and its two openings take the rest), the 16 ft design headroom. See notes.md." },
+  written: { model: "GPT-6", date: "2026-12-28", description: "Portal widths fitted to mapped returns. The owner's one bore (2026-12-09: 160 m long, 23 m wide, 18 m high, both decks stacked, two portals), HAER CA-32 sheet 20's 6.32 m between the decks, the map's ways (their whole lengths: the faces' own stations are not known, so the bore runs the upper way's 170.5 m and its two openings take the rest), the 16 ft design headroom. See notes.md." },
   made_by: { script: "make.mjs", sha256: createHash("sha256").update(readFileSync(fileURLToPath(import.meta.url))).digest("hex") },
   roadways: [
     { id: "upper", ways: [{ key: UPPER, line_digest: lineDigest(upper) }], width_m: 17.7, u_m: 0, thickness_m: THICK, clearance_m: CLEARANCE, colour: "#55565a",
@@ -96,7 +96,7 @@ const body = {
     section: { kind: "box", inner_width_m: round(OUTER_WIDTH - 2 * WALL), wall_m: WALL, invert_m: INVERT },
     levels: [{ roadway: "lower", clear_m: 5.32 }, { roadway: "upper", clear_m: upperClear, top: { roof_m: ROOF } }],
     sides: { left: [{ s: [0, round(length(upper))], is: "wall" }], right: [{ s: [0, round(length(upper))], is: "wall" }] },
-    ends: { start: { portal: portal("inferred: cast headwall from September 2026 approach, fitted around the existing bore", ["w643588094"]) }, end: { portal: portal("inferred: west headwall repeats the east face, with mapped wall replacement", ["w643588092"]) } },
+    ends: { start: { portal: portal("inferred: cast headwall from September 2026 approach, fitted around the existing bore", ["w643588094"], -13.34, 15.95) }, end: { portal: portal("inferred: west arch from May 2023 and September 2026 views, width from the mapped returns", ["w643588092"], -13.34, 15.65) } },
     colour: "#8f8b84", inner_colour: "#6e6a64",
     ev: "guess: a box for the bore's arch, 23 m wide and 18 m high overall (the owner, 2026-12-09), its walls 0.8 m, its invert and roof 1.0 m; the upper level's room the rest of the height",
     ev_by: { "levels.0.clear_m": "inferred: 5.32 m to the underside with exposed framing below, retaining the 4.88 m traffic envelope within HAER's 6.32 m separation" },
@@ -137,16 +137,9 @@ for (let i=0; i<bays; i++) {
 for (const s of [0,end]) {
   // Reveal and two raised concentric cast bands at each mouth.
   for(let n=0;n<8;n++) bar("spandrel",[2.04,0.86],cement,2,arch(s,0.36+0.78*n));
-  bar("ring-inner",[2.54,0.42],"#bcb5a9",3,arch(s,0.21));
+  bar("ring-inner",[2.54,0.42],"#bcb5a9",2,arch(s,0.21));
   bar("shadow",[2.57,0.11],"#595853",2,arch(s,0.56));
-  bar("ring-outer",[2.4,0.59],"#b3ac9e",3,arch(s,0.94));
-  for(const side of sides){
-    const u=side*11.94;
-    bar("pylon",[3.55,2.22],cement,3,[[s,u,-8.5],[s,u,17.4]]);
-    bar("plinth",[3.9,2.45],"#85837d",2,[[s,u,-8.5],[s,u,3.5]]);
-    bar("cap",[3.8,2.45],"#b8b7af",2,[[s,u,17.4],[s,u,17.87]]);
-    bar("rail",[2.58,0.15],metal,2,[[s,side*11,17.4],[s,0,17.4]]);
-  }
+  bar("ring-outer",[2.4,0.59],"#b3ac9e",2,arch(s,0.94));
 }
 for (const [level,road] of [["upper",upper],["lower",lower]]) {
   along=level;
@@ -160,10 +153,10 @@ for (const [level,road] of [["upper",upper],["lower",lower]]) {
       span("edge",[0.16,0.014],"#f9f6e6",1,a,b,side*8.52,0.02);
       span("liner",[0.14,hi?4.1:4.86],hi?porcelain:"#a19b88",2,a,b,side*10.58,hi?2.02:2.43);
       span("service",[0.14,0.115],metal,1,a,b,side*10.45,3.24);
-      span("channel",[0.36,0.16],metal,2,a,b,side*(hi?6.55:7.18),hi?6.88:5.09);
+      span("channel",[0.36,0.16],metal,2,a,b,side*(hi?6.55:7.18),hi?7.01:5.09);
       if(hi)for(const d of [0.18,0.5,0.82]){
         const c=a+(b-a)*d;
-        span("lamp",[0.24,0.11],lens,1,c-.26,c+.26,side*6.55,6.76);
+        span("lamp",[0.24,0.11],lens,1,c-.26,c+.26,side*6.55,6.89);
       }
     }
     if(!hi){
