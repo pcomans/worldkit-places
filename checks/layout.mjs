@@ -2,7 +2,7 @@
 //   node checks/layout.mjs [folder]
 import { execFileSync } from "node:child_process";
 
-const TOP = new Set([".github", ".gitignore", "AGENTS.md", "CLAUDE.md", "LICENSE-MIT", "LICENSE-ODbL.txt", "LICENSE.md", "README.md", "assets.lock.json", "checks", "teleports.txt", "world"]);
+const TOP = new Set([".github", ".gitignore", "AGENTS.md", "CLAUDE.md", "LICENSE-MIT", "LICENSE-ODbL.txt", "LICENSE.md", "README.md", "assets.lock.json", "checks", "hydrant-tops.json", "teleports.txt", "world"]);
 const files = execFileSync("git", ["-C", process.argv[2] ?? ".", "ls-files", "-z"], { encoding: "utf8", maxBuffer: 256 << 20 }).split("\0").filter(Boolean);
 if (files.length === 0) throw Error("No tracked files to check");
 

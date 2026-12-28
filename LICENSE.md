@@ -21,7 +21,14 @@ When you use the data, or a game or picture made from it, credit:
 
 Elevation and lidar come from the U.S. Geological Survey's 3D Elevation
 Program. They are in the public domain; please credit "USGS 3D Elevation
-Program". Each place's `ATTRIBUTION.md` and `sources.json` give its exact
+Program".
+
+The positions of San Francisco's fire hydrants (`hydrants.json`) come in part
+from the San Francisco Department of Emergency Management's public map layer
+"Firefighting (ESF 4)", data of 19 September 2018. The Department states no
+licence for it, so we can grant none for those positions. Please credit it.
+
+Each place's `ATTRIBUTION.md` and `sources.json` give its exact
 sources.
 
 ## Code: MIT
