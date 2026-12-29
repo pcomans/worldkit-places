@@ -6,6 +6,7 @@
 // Reads the place's map with the harness's own reader (the lines and their digests are the build's) and the
 // lower level's two neighbours' hand profiles (world/generators/bay-bridge-lower-deck, bridge step S4). Writes structure.json beside
 // it (made_by: this script's SHA-256) and ../../decks/w50691047/profile.json. See notes.md.
+import { portalMembers } from "../../../../../../generators/yb-portals.mjs";
 import { createHash } from "node:crypto";
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
@@ -136,10 +137,27 @@ for (let i=0; i<bays; i++) {
 }
 for (const s of [0,end]) {
   // Reveal and two raised concentric cast bands at each mouth.
-  for(let n=0;n<8;n++) bar("spandrel",[2.04,0.86],cement,2,arch(s,0.36+0.78*n));
+  // The highest backing is needed only at the springings. Remove the
+  // redundant crown behind the solid headwall so it clears the path.
+  for (let n = 0; n < 7; n++) {
+    const band = arch(s, 0.36 + 0.78*n);
+    const runs = n === 6 ? [band.slice(0, 9), band.slice(-9)] : [band];
+    for (const run of runs) bar("spandrel", [2.04, 0.86], cement, 2, run);
+  }
   bar("ring-inner",[2.54,0.42],"#bcb5a9",2,arch(s,0.21));
   bar("shadow",[2.57,0.11],"#595853",2,arch(s,0.56));
   bar("ring-outer",[2.4,0.59],"#b3ac9e",2,arch(s,0.94));
+}
+// The roof fill is behind the common node, on the bore's own way.
+const { bore } = portalMembers();
+for (const [mouth, s, direction] of [["east", 0, 1], ["west", end, -1]]) {
+  for (const [i, part] of bore[mouth].entries()) {
+    const name = mouth + "-" + part.name + "-" + i;
+    const station = s - direction * part.out, u = -direction * part.right;
+    bar(name, part.size, part.colour, part.level,
+        [[station, u, part.bottom], [station, u, part.top]]);
+    groups.get("upper-" + name).ev = "inferred: Blender fill behind the parapet, height from the adjacent path and survey raster";
+  }
 }
 for (const [level,road] of [["upper",upper],["lower",lower]]) {
   along=level;

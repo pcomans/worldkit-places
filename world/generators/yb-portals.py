@@ -18,6 +18,7 @@ scene.unit_settings.system = 'METRIC'
 materials = {}
 concrete = '#9e9a90'
 steel = '#929fa0'
+earth = '#393932'
 
 
 def block(name, x0, x1, front, back, base, top, colour, through=2):
@@ -52,6 +53,13 @@ def rail(a, b, out, z):
               z - .1, z + .7, '#717979', 1)
 
 
+def courses(outside):
+    # Inner and outer offset, projection, wall height and concrete finish.
+    return [(11.18, 13.06, 18, 2.1, '#88867d'),
+            (13.06, 15.05, 14, 4.45, '#999489'),
+            (15.05, outside, 10.4, 6.82, '#aaa499')]
+
+
 def corner(sign, inside, outside, out, run, end, height, east):
     def wall(name, a, b, front, back, bottom, top, colour, level=3):
         block(name, sign * a, sign * b, front, back, bottom, top, colour, level)
@@ -72,10 +80,7 @@ def corner(sign, inside, outside, out, run, end, height, east):
         wall('end', outside - .55, outside + .55, out + .44, .12, -8, height, concrete)
 
     # Back risers connect the narrow longitudinal courses to the returns.
-    for i, (a, reach, h, colour) in enumerate([
-            (11.18, 18, 2.1, '#88867d'), (13.06, 14, 4.45, '#999489'),
-            (15.05, 10.4, 6.82, '#aaa499')]):
-        b = [13.06, 15.05, outside][i]
+    for i, (a, b, reach, h, colour) in enumerate(courses(outside)):
         wall('course', a, a + .49, reach, .58, -8, h, colour, 2)
         wall('riser', a, b + .1, out + 1.55 - i * .43, out - .1, -8, h, colour, 2)
         wall('coping', a - .04, a + .53, reach, out, h - .06, h + .08, '#b7b2a6', 1)
@@ -93,6 +98,27 @@ def model(east):
         x = i * 3.72
         block('form-joint', x - .022, x + .022, 1.04, .67,
               10.55 - .035 * x * x, 15.37, '#79776f', 0)
+
+    # Retained soil between the courses, set down below their coping.
+    # Overlap the concrete on both sides and run into the back risers.
+    for sign, (inside, outside, out, _, _) in zip((-1, 1), corners):
+        for a, b, reach, h, colour in courses(outside):
+            block('fill', sign * (a + .32), sign * (b + .18),
+                  reach - .35, .67, -7.8, h - .26, earth, 2)
+            block('toe', sign * (a + .28), sign * b,
+                  reach - .12, reach - .54, -8, h - .18, colour, 2)
+
+        # At either side the shoulder bears down outside the bore wall.
+        # The short return retains the land beyond the end of the parapet.
+        block('shoulder', sign * 11.34, sign * (inside + .36),
+              .62, -6, -7.8, 14.12 if east else 12.56, earth, 2)
+        block('bank', sign * (inside + .24), sign * (outside - .25),
+              out, -5.75, -7.7, 14.04 if east else 12.48, earth, 2)
+
+    # The first 2 m (east) and 3.65 m (west) of the bore are open above.
+    # Seat in the roof slab and bury the heel under uninterrupted ground.
+    block('cover', -corners[0][0] + .20, corners[1][0] - .20,
+          .42, -9 if east else -8, 9.92, 14.22 if east else 14.54, earth, 2)
 
 
 def members(collection):

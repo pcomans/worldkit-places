@@ -7,7 +7,7 @@
 // roadway's width is the roadway width (item 51, curb to curb) of the US National Bridge Inventory record whose
 // structure it lies on (FHWA NBI 2025, California file CA25.txt, the file pinned in docs/DECKS.md, The inventory
 // of structures); a record over two levels or two decks gives both, so one deck is half of it. See notes.md.
-import { execFileSync } from "node:child_process";
+import { portalMembers } from "../../../../../../generators/yb-portals.mjs";
 import { createHash } from "node:crypto";
 import { readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
@@ -366,11 +366,7 @@ for(const sign of sides){
 // Both upper approaches meet the tunnel at a node. Looking into the
 // east face we travel with the way, into the west face against it.
 // The Blender model supplies evaluated sections in the approach frame.
-const python = process.env.WK_PYTHON;
-if (!python) throw Error("Set WK_PYTHON to the Blender Python executable");
-const portals = JSON.parse(execFileSync(python, [
-  "-B", join(dirname(placePath), "generators/yb-portals.py"),
-], { encoding: "utf8" }));
+const { approach: portals } = portalMembers();
 for (const [end, direction] of [["east", 1], ["west", -1]]) {
   frame("ybi-" + end + "-upper");
   source = "Blender " + end + " portal, mapped bends and photos in yb-tunnel/notes.md";

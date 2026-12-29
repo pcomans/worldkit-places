@@ -302,3 +302,9 @@ The cable and box alignments on the east span use different roadway
 frames. Individual bearing seats, the loaded shape of the cables and
 the connection of the far hanger feet to the opposite deck have not
 been surveyed.
+
+The steps retain solid fill behind each course. Its height below the
+coping and the concrete ends are estimates from the approach photos
+and the aerial view. The same Blender scene supplies the backing on
+the tunnel way. Regenerate both structures together as described in
+yb-tunnel/notes.md.

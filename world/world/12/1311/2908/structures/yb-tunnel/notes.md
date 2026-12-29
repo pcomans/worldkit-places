@@ -145,3 +145,23 @@ The reverse view at 37.8100653, -122.3652359 facing 64.8°, +1°
 in September 2026 shows the individual steps meeting the cut.
 The upper light channels now meet the underside of the vault.
 The markings retain the small draw offset above the pavement.
+
+## Roof fill and returns, 28 December 2026
+
+The deck and the tunnel share a portal scene. Set WK_PYTHON to Python
+with bpy when running either make.mjs. Regenerate both structure files
+after editing world/generators/yb-portals.py. The centre of each box
+determines its station. The approach way carries the steps, and the
+bore carries the cover and the shoulders behind the face.
+
+The April 2024 aerial view shows a planted setback beside the path.
+The 2023 elevation raster puts the path about 14 to 15 m above the
+east road. At the west end the bank rises to about 18 m above the
+road. In a local block built with the map and rasters, the ground
+opening reaches 1.99 m into the east end and 3.65 m into the west.
+The original roof is lower than the ground and daylight shows along
+its edges. The new fill overlaps the headwall by 0.42 m and the roof
+by about 0.36 m at its centre. It reaches 9 m into the east hillside
+and 8 m into the west. The slab dimensions, fill colour and buried
+supports are inferred. Redundant arch backing projecting
+through the fill was removed at the crown. The bore section is unchanged.
