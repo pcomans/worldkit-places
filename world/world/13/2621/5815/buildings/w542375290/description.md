@@ -20,11 +20,17 @@ of this directory. Its generator describes that earlier study only.
   of the openings. Individual perforations are tonal. The proportions
   of window bays and joints are inferred.
 - The park walk, June and July 2023, and the aerial view informed the
-  planting, seats and handrails. The park uses the ordinary lawn, scrub,
-  woodland and paving materials. Asset anchors place procedural olives,
-  maples, live oaks and date palms, benches, the play structure and café
-  furniture on the roof. Species, sizes, planting and seating positions,
-  the exact path width and fountain jets are inferred.
+  planting, seats and handrails. The park uses ordinary lawn, scrub and
+  woodland. There are 600 trees, the count given by the Transbay Joint
+  Powers Authority. Species, sizes and individual placements are estimates.
+  The public tree count includes small trees. The walk has timber seats,
+  low edging and luminaires. Café furniture, the play structure, fountain
+  jets and planting divisions are interpretations of the views.
+- Granite paving in the open concourses and aggregate on the rooftop
+  walk use two fal PATINA materials. The paving height is inferred from
+  the local graded ground. This is a finish over the player's walkable
+  ground. It does not claim an interior survey. First and Fremont remain
+  open through the building.
 - Bay names follow mapped local references, with the actual passenger
   platform points distinguished from bus stopping points. Signs use Open
   Sans SemiBold converted to solid outlines. The hall clock, shopfronts,
