@@ -7,6 +7,7 @@
 // roadway's width is the roadway width (item 51, curb to curb) of the US National Bridge Inventory record whose
 // structure it lies on (FHWA NBI 2025, California file CA25.txt, the file pinned in docs/DECKS.md, The inventory
 // of structures); a record over two levels or two decks gives both, so one deck is half of it. See notes.md.
+import { portalMembers } from "../../../../../../generators/yb-portals.mjs";
 import { createHash } from "node:crypto";
 import { readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
@@ -101,7 +102,7 @@ const roadway = (id, ways, width_m, ev, lower = false) => {
 const body = {
   format: "world-harness/structure", version: 1, id: "bay-bridge-decks", geometry_budget: "unlimited",
   note: "The Bay Bridge's road decks at their real widths, from the US National Bridge Inventory's roadway widths (curb to curb): the west span's two stacked levels and the island's viaducts 17.7 m each, the east span's two side-by-side decks 24 m each. The heights are the build's plan; the tunnel is yb-tunnel's. Ways without a record (the approaches on land, the ramps) keep the build's own width.",
-  written: { model: "GPT-6", date: "2026-12-14", description: "Bridge members from drawings, dated photographs and mapped axes in notes.md. Roads from FHWA National Bridge Inventory 2025, California (CA25.txt, SHA-256 6f9cf692...b465f5, fetched 2026-11-27): records 34 0003, 34 0004F, 34 0004G, 34 0006, matched to the map's ways by position, length and lane count; the map's ways (bridge:name San Francisco-Oakland Bay Bridge, lanes=5 each). See notes.md." },
+  written: { model: "GPT-6", date: "2026-12-28", description: "Blender approach walls from mapped headwalls and dated views. Bridge members from drawings, dated photographs and mapped axes in notes.md. Roads from FHWA National Bridge Inventory 2025, California (CA25.txt, SHA-256 6f9cf692...b465f5, fetched 2026-11-27): records 34 0003, 34 0004F, 34 0004G, 34 0006, matched to the map's ways by position, length and lane count; the map's ways (bridge:name San Francisco-Oakland Bay Bridge, lanes=5 each). See notes.md." },
   made_by: { script: "make.mjs", sha256: createHash("sha256").update(readFileSync(fileURLToPath(import.meta.url))).digest("hex") },
   roadways: [
     roadway("west-upper", [way("w8921938")], WEST, `inferred: the upper level of ${NBI["34 0003"]}; one level is half its roadway (the record's 10 lanes are 5 a level, as the map's lanes=5)`),
@@ -159,7 +160,7 @@ function finish(a,b,half,east=false,lower=false) {
   for(const side of sides){
     const u=side*(half+0.2);
     strip("parapet",[0.42,1.03],east?"#cbcac1":steel,3,a,b,u,0.48);
-    strip("rail",0.095,pale,1,a,b,u,1.1);
+    strip("rail",0.095,pale,1,a,b,u,1.025);
     strip("curb",[0.33,0.16],"#91948e",2,a,b,side*(half-0.15),0.079);
     strip(side>0?"yellow-line":"edge-line",[0.15,0.014],side>0?"#f0c24e":"#efeee4",1,a,b,side*(east?9.3:8.22),0.018,3);
   }
@@ -309,9 +310,9 @@ for(const [id,i,a,b] of [
   // Bicycle and pedestrian path on the outside of the eastbound box.
   if(eb){
     const end=across(155);
-    strip("path",[4.9,0.49],shell,3,across(3000),end,-15,-0.15);
-    for(const u of [-17.37,-12.65]){
-      for(const z of [0.5,1,1.54])strip("path-rail",0.095,white,2,across(3000),end,u,z);
+    strip("path",[4.9,0.49],shell,3,across(3000),end,-14.75,-0.15);
+    for(const u of [-17.12,-12.4]){
+      for(const z of [0.5,1,1.54])strip("path-rail",0.095,white,1,across(3000),end,u,z);
       run(across(3000),end,3.6,s=>line("path-post",[0.09,0.09],shade,1,[s,u,0],[s,u,1.56]));
     }
   }
@@ -362,38 +363,21 @@ for(const sign of sides){
   member("return",0.78,white,4,[[3004,outer,0.65],[3006,outer,-2],[3007,outer-sign*2,-5],[3007,axis,-5]]);
 }
 
-// The eastern approach has three terraces and a fenced cap over
-// the portal. Keep the flanking walls beyond both carriageways.
-frame("ybi-east-upper");
-source="September 2026 east portal observation in yb-tunnel/notes.md";
-const mouth=81.22;
-for(const side of sides){
-  for(let j=0;j<3;j++) {
-    const u=side*(12.5+2.1*j), a=mouth-[19,15,10][j],h=[1.2,3.6,7.9][j];
-    const c=["#91887a","#9d978c","#aea698"][j];
-    line("terrace"+j,[2.22,h+2],c,2,[a,u,(h-2)/2],[mouth,u,(h-2)/2]);
-    line("coping"+j,[2.34,0.13],stone,2,[a,u,h],[mouth,u,h]);
-    run(a,mouth,4,(s,t)=>line("form"+j,[0.045,0.045],"#676460",1,[s,u-side*1.11,0],[s,u-side*1.11,h]));
-  }
-  const axis=side*13.72;
-  line("pier",[4.8,4.32],"#a69e91",3,[mouth-2.4,axis,-2],[mouth-2.4,axis,16.94]);
-  line("pier-cap",[5.14,4.65],stone,2,[mouth-2.4,axis,16.94],[mouth-2.4,axis,17.3]);
-  line("recess",[0.07,0.07],shadow,1,[mouth-4.82,side*11.71,3.65],[mouth-4.82,side*11.71,16.93]);
-  for(let j=0;j<5;j++){
-    const a=mouth-4.88-j*2.85;
-    line("wing",[0.78,4.7],"#a5a097",2,[a,side*15.52,10.05],[a,side*15.52,14.75]);
-    line("wing-panel",[0.64,7.32],"#aaa395",2,[a-2.85,side*15.52,10.95],[a,side*15.52,10.95]);
-    line("wing-rail",[0.31,0.21],pale,2,[a-2.85,side*15.52,14.94],[a,side*15.52,14.94]);
+// Both upper approaches meet the tunnel at a node. Looking into the
+// east face we travel with the way, into the west face against it.
+// The Blender model supplies evaluated sections in the approach frame.
+const { approach: portals } = portalMembers();
+for (const [end, direction] of [["east", 1], ["west", -1]]) {
+  frame("ybi-" + end + "-upper");
+  source = "Blender " + end + " portal, mapped bends and photos in yb-tunnel/notes.md";
+  const mouth = alongTo(mapWay, "w11415208");
+  for (const [i, part] of portals[end].entries()) {
+    const s = mouth - direction * part.out;
+    const u = -direction * part.right;
+    line("portal-" + part.name + "-" + i, part.size, part.colour, part.level,
+      [s, u, part.bottom], [s, u, part.top]);
   }
 }
-for(let j=-2;j<=2;j++){
-  const u=4.1*j;
-  line("cast-joint",[0.047,0.046],"#736f68",1,[mouth-1.06,u,10.6-0.045*u*u],[mouth-1.06,u,16.9]);
-}
-for(let j=-6;j<=6;j++){
-  line("rail-post",[0.13,0.12],pale,1,[mouth-0.7,j*1.81,17],[mouth-0.7,j*1.81,17.8]);
-}
-line("top-rail",[0.31,0.21],pale,2,[mouth-0.7,-11.6,17.8],[mouth-0.7,11.6,17.8]);
 
 body.parts = Array.from(batches.values());
 const base = JSON.stringify({...body,parts:[]},null,1);

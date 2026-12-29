@@ -105,3 +105,63 @@ over the upper road in the last metre before the face, under the face's slab.
 The opening now runs on under the slab (harness, the lead's option a), so the
 lip is gone; the face's floor shows at road height. The lower level drives
 through both portals; see the S5 reports.
+
+## Portal survey, 28 December 2026
+
+Street View, September 2026, via Browserbase. The first camera in
+the earlier survey also shows the right return at 209.4° and +7°.
+At 37.8105737, -122.3647232 looking 220.3°, +7°, the top rail steps
+up at the ends. It stands on individual brackets. Two recessed arch
+bands rise above the tiled lining. Three lower courses project into
+the cut below the short high returns. The April 2024 aerial reference
+shows the thin plan of the cap, with vegetation in the setbacks.
+The sideways view of the returns from the roadway made them look
+longer. There is no free span above the terraces.
+
+At 37.8088808, -122.3665113 looking 52.5°, +7°, the west face also
+has concentric stepped bands, vertical joints and a tall return over
+three courses. The exposed approach below at 37.8083057, -122.3668985
+looking 35.6°, +7°, has a low curb and fence, transverse girders on
+columns and several rows of lights inside. The open side is distinct
+from the upper cut.
+
+Projected onto the upper axis, w643588094 steps out at 16.0 m on
+the left facing the arch and 13.3 m on the right. The returns reach
+2.2 and 3.1 m forward, with another leg on the left reaching 11.2 m.
+At w643588092 the offsets are 13.3 and 15.7 m, then both sides run
+to about 10.4 m. These are map measurements. The 2023 terrain raster
+suggests about 14 m of retained ground on the east. Heights, sections,
+colours, back faces and the ends under vegetation are inferred.
+
+The May 2023 view from 37.808584, -122.3669174 at 45.8°, +7°
+shows a plain west parapet with a lower top on each return. There
+is no clear evidence for the east rail here. An undated satellite
+view of the west end also shows the bent walls beside the road
+above. It provides context, not a height measurement.
+
+A June 2025 panorama at 37.8103748, -122.3648612 facing 207.5°,
++7° shows the same raised ends before the upper rail was visible.
+The reverse view at 37.8100653, -122.3652359 facing 64.8°, +1°
+in September 2026 shows the individual steps meeting the cut.
+The upper light channels now meet the underside of the vault.
+The markings retain the small draw offset above the pavement.
+
+## Roof fill and returns, 28 December 2026
+
+The deck and the tunnel share a portal scene. Set WK_PYTHON to Python
+with bpy when running either make.mjs. Regenerate both structure files
+after editing world/generators/yb-portals.py. The centre of each box
+determines its station. The approach way carries the steps, and the
+bore carries the cover and the shoulders behind the face.
+
+The April 2024 aerial view shows a planted setback beside the path.
+The 2023 elevation raster puts the path about 14 to 15 m above the
+east road. At the west end the bank rises to about 18 m above the
+road. In a local block built with the map and rasters, the ground
+opening reaches 1.99 m into the east end and 3.65 m into the west.
+The original roof is lower than the ground and daylight shows along
+its edges. The new fill overlaps the headwall by 0.42 m and the roof
+by about 0.36 m at its centre. It reaches 9 m into the east hillside
+and 8 m into the west. The slab dimensions, fill colour and buried
+supports are inferred. Redundant arch backing projecting
+through the fill was removed at the crown. The bore section is unchanged.
