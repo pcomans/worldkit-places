@@ -18,7 +18,7 @@ scene.unit_settings.system = 'METRIC'
 materials = {}
 concrete = '#9e9a90'
 steel = '#929fa0'
-earth = '#716849'
+earth = '#393932'
 
 
 def block(name, x0, x1, front, back, base, top, colour, through=2):
@@ -118,7 +118,7 @@ def model(east):
     # The first 2 m (east) and 3.65 m (west) of the bore are open above.
     # Seat in the roof slab and bury the heel under uninterrupted ground.
     block('cover', -corners[0][0] + .20, corners[1][0] - .20,
-          .42, -9 if east else -8, 9.92, 14.71 if east else 14.54, earth, 2)
+          .42, -9 if east else -8, 9.92, 14.22 if east else 14.54, earth, 2)
 
 
 def members(collection):

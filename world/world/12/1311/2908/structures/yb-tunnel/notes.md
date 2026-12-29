@@ -163,5 +163,5 @@ The original roof is lower than the ground and daylight shows along
 its edges. The new fill overlaps the headwall by 0.42 m and the roof
 by about 0.36 m at its centre. It reaches 9 m into the east hillside
 and 8 m into the west. The slab dimensions, fill colour and buried
-supports are inferred. The uppermost redundant arch backing extended
-through the fill and was removed. The bore section is unchanged.
+supports are inferred. Redundant arch backing projecting
+through the fill was removed at the crown. The bore section is unchanged.
