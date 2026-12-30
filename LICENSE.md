@@ -1,6 +1,6 @@
 # Licences
 
-This repository holds places built with the WorldKit harness. Its contents
+This repository holds places built with the Worldkit harness. Its contents
 fall under two licences.
 
 ## Data: ODbL 1.0

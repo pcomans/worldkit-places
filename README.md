@@ -1,6 +1,6 @@
-# WorldKit places
+# Worldkit places
 
-The open data behind the WorldKit world, starting with the San Francisco Bay
+The open data behind the Worldkit world, starting with the San Francisco Bay
 Area. It says which buildings, trees, bridges and corrections belong where,
 and how we know.
 
