@@ -11,3 +11,4 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - run: node checks/layout.mjs
+      - run: node checks/cities.mjs

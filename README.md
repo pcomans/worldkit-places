@@ -50,6 +50,10 @@ Please share only data and pictures you have the right to share.
   [WORLD.md](https://github.com/pcomans/worldkit-harness/blob/main/docs/WORLD.md).
 - `world/downloads.lock.json` pins survey and map files to the source record.
   `world/ATTRIBUTION.md` records attribution.
+- `cities.txt` lists the cities with a link of their own, such as
+  [worldkit.build/play/san-francisco](https://worldkit.build/play/san-francisco),
+  and where each begins. Before the website is published,
+  `node checks/cities.mjs path/to/vercel.json` writes the links into its settings.
 - `hydrant-tops.json` says where a high-pressure hydrant's top is blue, red or
   black, and how we know. The hydrant lists are derived with it.
 - `assets.lock.json` pins the [asset repository](https://github.com/pcomans/worldkit-assets)
