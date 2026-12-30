@@ -24,4 +24,4 @@ if (site) {
   const links = cities.flatMap(({ city, at }) => ["", "/"].map((end) => ({ source: `/play/${city}${end}`, destination: `/play/?at=${at}`, permanent: false })));
   writeFileSync(site, `${JSON.stringify({ ...config, redirects: [...others, ...links] }, null, 1)}\n`);
 }
-console.log(`Links for ${names.join(", ")}`);
+console.log(`${site ? `Wrote links into ${site}` : "The list is right"}: ${names.join(", ")}`);
