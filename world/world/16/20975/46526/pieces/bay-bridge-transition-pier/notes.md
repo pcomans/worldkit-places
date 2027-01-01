@@ -1,24 +1,25 @@
-# Bay Bridge transition pier at Spear Street
+# Transition pier at Spear Street
 
-Run `node make.mjs` to regenerate `piece.json`. The footprint and footing
-use all eight nodes of [OSM way 236373807](https://www.openstreetmap.org/way/236373807)
-in reverse order, omitting the duplicate closing node. The long sides run
-across the roadway. Only the interior steps use the four-corner interpolation.
-The footing starts at 2.9 m within the local terrain (roughly 3.5–3.9 m).
-The piece makes no changes to terrain.
+The footprint is the eight vertices of OpenStreetMap way 236373807 v2.
+Ground, spot decisions and both deck profiles are unchanged. The Blender
+landmark uses the midpoint of opposite corners at 2.9 m, with local X
+toward the southeast and local Y toward the bay. Keep the footprint and
+this frame together when revisiting the map.
 
-The stepped profile is a visual interpretation. The back face mirrors the
-visible face. The opening and simple bearing seats fit the WorldKit slabs.
-Neither the crossbeam nor the end heights are surveyed. The tops stop near
-the upper slab, omitting cable fittings and steelwork.
+Street View shows pale concrete with dark lift joints, stepped returns,
+a recessed web above a substantial plinth, and narrower end posts at the
+lower road. The model estimates lift spacing, weathering, setbacks and
+chamfers. The hidden back mirrors the street face. The steelwork hides the
+bearings. The headstock stands in for the transverse framing. Fences,
+independent truss work and maintenance platforms are outside this piece.
 
-For a refit, sample the generated deck rows at the middle of the footing
-and fit each seat to the underside. The lower road w661905446 is about
-46.08 m high there and the upper w8921938 about 54.05 m (world elevations).
-Each slab is 1 m thick. Across the 3.3 m deep seats the nominal embed is
-9 mm. Keep the lower lane clear through the opening and check both slopes
-again if the road profiles or slab depths change.
+The 16 collision prisms follow the Blender collision collection, without
+chamfers or joint grooves. They leave a 20.26 m opening through the lower
+road. The 3.3 m deep seats meet the one-metre slabs of lower w661905446
+and upper w8921938. At local (x,y) their absolute tops in metres are
 
-The lower bridge item records this contact. The upper item already has a
-decision for another pier at Bryant Street. No other pier, anchorage or
-unmapped support is supplied here.
+    45.085 + 0.0272 (y + 0.0103 (x - 2.31))
+    53.063 + 0.0295 (y + 0.0103 (x + 1.14))
+
+Recheck contact across the full width after any change to the grade,
+width or slab depth. The lower bridge decision records this support.
