@@ -308,3 +308,13 @@ coping and the concrete ends are estimates from the approach photos
 and the aerial view. The same Blender scene supplies the backing on
 the tunnel way. Regenerate both structures together as described in
 yb-tunnel/notes.md.
+
+## Landward cable ends
+
+At station 2878.9 the 56 by 41 m anchorage envelope concealed the
+mapped Spear Street pier. Street View from Spear and the upper deck
+(September 2026) and the Embarcadero (January and May 2025) shows a
+narrow support and no enclosing roof across the upper roadway. Omit
+the six speculative paths here. Keep the offshore anchorage, both
+roadways, their finishes and the cable paths. The transition pier
+piece receives the cable ends.

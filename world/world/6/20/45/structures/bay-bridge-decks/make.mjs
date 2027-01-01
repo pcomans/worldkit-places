@@ -235,7 +235,8 @@ for(const [i,s] of towers.entries()){
     for(const z of [a,b])line("strut",[4.3,2.05],steel,4,[s,-width(z),z],[s,width(z),z]);
   }
 }
-for(const s of [1438.9,2878.9]){
+// The offshore anchorage only. The Spear Street pier occupies the landward station.
+for(const s of [1438.9]){
   line("anchor-base",[56,41],concrete,4,[s,0,"water"],[s,0,-11]);
   for(const sign of sides)line("anchor-side",[47,6.4],stone,4,[s,sign*13,-11],[s,sign*13,6]);
   line("anchor-roof",[48,3.75],stone,4,[s,-16,7.75],[s,16,7.75]);
