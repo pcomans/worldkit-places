@@ -23,3 +23,12 @@ and upper w8921938. At local (x,y) their absolute tops in metres are
 
 Recheck contact across the full width after any change to the grade,
 width or slab depth. The lower bridge decision records this support.
+
+The upper road in Street View (September 2026, 37.7884094,-122.3883864)
+shows ribbed cable sleeves. The sockets and bearing blocks are an
+interpretation fitted to the existing main cables 4 m over the slab.
+They have no collision. Across their length the outer parapet edges
+are near local x -10.40 and +8.12 m. The pedestals start at -12.8 and
++11.07 m. The closest clamp edges are at -10.73 and +8.46 m, with
+their lowest points above 57.30 m, over 2 m above even the top rail.
+All are outside the deck and beyond a standing pedestrian on the rail.
