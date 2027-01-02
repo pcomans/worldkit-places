@@ -1,0 +1,209 @@
+{
+  "format": "world-harness/piece",
+  "version": 2,
+  "id": "sixth-ramp-landing",
+  "note": "Land the I-80 ramp past the service road terminus, carrying the raised surface to both ground exits. The concrete abutment replaces the 7 m of fence along its face. Keep the street underneath open.",
+  "footprint": [
+    [
+      -122.4061554395,
+      37.7737577391
+    ],
+    [
+      -122.4059619297,
+      37.773969174
+    ],
+    [
+      -122.4060262698,
+      37.7740062249
+    ],
+    [
+      -122.4062197796,
+      37.77379479
+    ]
+  ],
+  "max_move_m": 0.5,
+  "ground": [],
+  "replaces": [
+    "w1271901457"
+  ],
+  "solids": [
+    {
+      "name": "Abutment beyond the service lane",
+      "colour": "#968e84",
+      "prism": {
+        "ring": [
+          [
+            -122.4061088504,
+            37.7738086439
+          ],
+          [
+            -122.4060402178,
+            37.7738914553
+          ],
+          [
+            -122.4060951826,
+            37.7739231073
+          ],
+          [
+            -122.4061716824,
+            37.7738473425
+          ]
+        ],
+        "bottom": 6.7,
+        "top": [
+          10.5,
+          9.75,
+          9.75,
+          10.5
+        ]
+      },
+      "evidence": {
+        "guess": "Continue the surveyed elevated end across the dip until both fork surfaces rise to the pavement. Place the abutment after the service lane ends.",
+        "settle": "Measure the joint width, bank and headwall at the end of the service lane."
+      }
+    },
+    {
+      "name": "Landing 1",
+      "colour": "#696a6d",
+      "prism": {
+        "ring": [
+          [
+            -122.406040593,
+            37.773890892
+          ],
+          [
+            -122.406025661,
+            37.7739056735
+          ],
+          [
+            -122.406082648,
+            37.77393849
+          ],
+          [
+            -122.4060957416,
+            37.7739226499
+          ]
+        ],
+        "bottom": 8.55,
+        "top": [
+          10.71,
+          10.533,
+          10.58,
+          10.71
+        ]
+      },
+      "evidence": {
+        "guess": "Continue the surveyed elevated end across the dip until both fork surfaces rise to the pavement. Place the abutment after the service lane ends.",
+        "settle": "Measure the joint width, bank and headwall at the end of the service lane."
+      }
+    },
+    {
+      "name": "Landing 2",
+      "colour": "#696a6d",
+      "prism": {
+        "ring": [
+          [
+            -122.406025661,
+            37.7739056735
+          ],
+          [
+            -122.4060042641,
+            37.7739267521
+          ],
+          [
+            -122.4060640084,
+            37.7739611565
+          ],
+          [
+            -122.406082648,
+            37.77393849
+          ]
+        ],
+        "bottom": 8.55,
+        "top": [
+          10.533,
+          10.217,
+          10.362,
+          10.58
+        ]
+      },
+      "evidence": {
+        "guess": "Continue the surveyed elevated end across the dip until both fork surfaces rise to the pavement. Place the abutment after the service lane ends.",
+        "settle": "Measure the joint width, bank and headwall at the end of the service lane."
+      }
+    },
+    {
+      "name": "Landing 3",
+      "colour": "#696a6d",
+      "prism": {
+        "ring": [
+          [
+            -122.4060042641,
+            37.7739267521
+          ],
+          [
+            -122.4059833267,
+            37.7739480954
+          ],
+          [
+            -122.4060449093,
+            37.7739835584
+          ],
+          [
+            -122.4060640084,
+            37.7739611565
+          ]
+        ],
+        "bottom": 8.55,
+        "top": [
+          10.217,
+          9.86,
+          10.149,
+          10.362
+        ]
+      },
+      "evidence": {
+        "guess": "Continue the surveyed elevated end across the dip until both fork surfaces rise to the pavement. Place the abutment after the service lane ends.",
+        "settle": "Measure the joint width, bank and headwall at the end of the service lane."
+      }
+    },
+    {
+      "name": "Landing 4",
+      "colour": "#696a6d",
+      "prism": {
+        "ring": [
+          [
+            -122.4059833267,
+            37.7739480954
+          ],
+          [
+            -122.4059637238,
+            37.7739679805
+          ],
+          [
+            -122.4060271447,
+            37.7740045021
+          ],
+          [
+            -122.4060449093,
+            37.7739835584
+          ]
+        ],
+        "bottom": 8.55,
+        "top": [
+          9.86,
+          9.472,
+          9.94,
+          10.149
+        ]
+      },
+      "evidence": {
+        "guess": "Continue the surveyed elevated end across the dip until both fork surfaces rise to the pavement. Place the abutment after the service lane ends.",
+        "settle": "Measure the joint width, bank and headwall at the end of the service lane."
+      }
+    }
+  ],
+  "touches": [
+    "bridge_end:w8915062"
+  ]
+}
