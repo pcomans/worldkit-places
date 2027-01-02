@@ -56,7 +56,7 @@ def export(record,road,evidence):
         bpy.data.libraries.write(str(Path(sys.argv[1]).resolve()),{scene,*bpy.data.texts},fake_user=True,compress=True)
     print(record['id'],len(groups),'sections',sum(len(o.data.splines) for o in groups.values()),'members')
 
-cfg={'key': 'w251506305', 'digest': 'sha256:7519cf3ab13e89aa42ead343c8d6a0bb', 'length': 288.948, 'name': 'presidio-west-eastbound', 'lanes': 4, 'lane': 3.5, 'start': 8, 'end': 282, 'height': 5.2, 'outer': 8.4, 'replaces': {'end': ['w1415783038']}}
+cfg={'key': 'w251506305', 'digest': 'sha256:7519cf3ab13e89aa42ead343c8d6a0bb', 'length': 288.948, 'name': 'presidio-west-eastbound', 'lanes': 4, 'lane': 3.5, 'start': 20, 'end': 282, 'height': 5.2, 'outer': 8.4, 'replaces': {'end': ['w1415783038']}}
 L=cfg['length']
 n=cfg['lanes']
 width=n*cfg['lane']
@@ -97,7 +97,7 @@ for side in (-1,1):
         bar('fixture',(.21,.07),'#ffeccb',1,[(s-.77,side*(radius-.6),height-.29),(s+.77,side*(radius-.6),height-.29)])
 for lane in range(1,n):
     u=lane*cfg['lane']-width/2
-    for i in range(1,int(L)-3,8):
+    for i in range(17,int(L)-3,8):
         bar('dash',(.12,.009),'#eae9db',1,[(i,u,.014),(i+3,u,.014)])
 for s,sign in [(start,-1),(end,1)]:
     front=s+sign*.68
