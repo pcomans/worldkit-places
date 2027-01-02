@@ -117,9 +117,8 @@ const body = {
     roadway("east-eastbound-on", [way("w237731428", [RAMP, round(lengthOf("w237731428"))])], EAST, `inferred: the eastbound deck of ${NBI["34 0006"]}, half its roadway; from the on-ramp w329394287's join on`),
   ],
   frame: { roadway: "west-upper", offset_m: 0, ev: "plain: the upper road's line" },
-  // A deck way the build draws through the roadways' strips at another height: the lower approach under the
-  // upper deck's west end (w50690291).
-  crosses: ["w50690291","w237731428"], panels: {}, parts: [],
+  // The lower approach now owns the crossing with w8921938 in eastbound-bay-approach.
+  crosses: ["w237731428"], panels: {}, parts: [],
 };
 // Local dimensions are in metres. Each path uses station along its own map
 // way, offset to the left of its drawn road, and height above its surface.
@@ -159,9 +158,16 @@ function strip(name,size,colour,level,a,b,u,h,step=10) {
 function finish(a,b,half,east=false,lower=false) {
   for(const side of sides){
     const u=side*(half+0.2);
-    strip("parapet",[0.42,1.03],east?"#cbcac1":steel,3,a,b,u,0.48);
-    strip("rail",0.095,pale,1,a,b,u,1.025);
-    strip("curb",[0.33,0.16],"#91948e",2,a,b,side*(half-0.15),0.079);
+    // The island ramps overlap the right deck edge. Start the raised
+    // barrier only where the ramp axis clears it by a full half-road.
+    // Leave the supporting deck, its fascia and lane paint continuous.
+    const [lo,hi] = side > 0 ? [a,b]
+      : along === "east-westbound-island" ? [100,306]
+      : along === "east-eastbound" ? [a,176]
+      : [a,b];
+    strip("parapet",[0.42,1.03],east?"#cbcac1":steel,3,lo,hi,u,0.48);
+    strip("rail",0.095,pale,1,lo,hi,u,1.025);
+    strip("curb",[0.33,0.16],"#91948e",2,lo,hi,side*(half-0.15),0.079);
     strip(side>0?"yellow-line":"edge-line",[0.15,0.014],side>0?"#f0c24e":"#efeee4",1,a,b,side*(east?9.3:8.22),0.018,3);
   }
   const lane=east?3.64:3.42;
