@@ -56,7 +56,7 @@ def export(record,road,evidence):
         bpy.data.libraries.write(str(Path(sys.argv[1]).resolve()),{scene,*bpy.data.texts},fake_user=True,compress=True)
     print(record['id'],len(groups),'sections',sum(len(o.data.splines) for o in groups.values()),'members')
 
-cfg={'key': 'w167952618', 'digest': 'sha256:3ae8b75fd4045c2f28fe915f589aa70c', 'length': 230.281, 'name': 'presidio-west-westbound', 'lanes': 3, 'lane': 3.5, 'start': 2, 'end': 224, 'height': 5.2, 'outer': 6.65, 'replaces': {}}
+cfg={'key': 'w167952618', 'digest': 'sha256:3ae8b75fd4045c2f28fe915f589aa70c', 'length': 230.281, 'name': 'presidio-west-westbound', 'lanes': 3, 'lane': 3.5, 'start': 2, 'end': 224, 'height': 5.2, 'outer': 6.65, 'replaces': {'start': ['w-6675832233231']}}
 L=cfg['length']
 n=cfg['lanes']
 width=n*cfg['lane']
