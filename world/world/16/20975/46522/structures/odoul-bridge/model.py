@@ -63,7 +63,7 @@ L=site['length']
 road=site['road']
 third=site['id']=='odoul-bridge'
 file=dict(format='world-harness/structure',version=1,id=site['id'],
-    written=dict(model='GPT-6',date='2027-01-01',description='Movable span in the closed position. Walks and rail spacing inferred from September 2026 and April 2025 views along Mission Creek.'),
+    written=dict(model='GPT-6',date='2027-01-02',description='Movable span in the closed position. Walks and rail spacing inferred from September 2026 and April 2025 views along Mission Creek.'),
     roadways=[road],frame=dict(roadway='street',offset_m=0,ev='plain: follow the surveyed central lane'),
     crosses=[],panels={},parts=[])
 iron='#373235' if third else '#414a4e'
@@ -82,8 +82,10 @@ def link(name,size,paint,x,y,r,z,lod=2):
     bar(name,size,paint,lod,[(x,y,z),(x,r,z)])
 # The third street bascule has paired overhead trusses, the fourth street
 # bridge has low plate girders beside the pavement and carries the T line.
-left,right=(8.02,-11.48) if third else (4.74,-9.92)
-outboard=(10.05,-14.6) if third else (7.08,-12.08)
+# The parallel southbound road is 6.35 to 6.85 m left of the reference.
+# Its lane and the walk must pass inside the truss bearings and heel.
+left,right=(11.62,-11.48) if third else (4.74,-9.92)
+outboard=(13.65,-14.6) if third else (7.08,-12.08)
 if not third:
     span('west-deck',(5.62,.65),'#5c5b58',-7.22,-.344,lod=3)
     span('kerb-line',(.12,.015),'#d0cbbc',-8.94,.004)
