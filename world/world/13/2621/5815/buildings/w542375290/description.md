@@ -40,3 +40,16 @@ of this directory. Its generator describes that earlier study only.
   slot connects to both bus ramps. The center of the east plaza carries
   the stair bank, the lift and columns. Check the crossings in a joined
   build, including vertical clearances, before releasing the world.
+
+## Bus ramp joints
+
+The inbound w616216465 and outbound w377918797 end at the facade.
+The first elevated paving starts roughly 3 m inside it. Two paved
+landscape rectangles continue the floor through the openings. Their
+28.644 m local height puts them at 17.644 m in the world, between the
+bridge ends and the 17.663 m floor. Keep these two surfaces when
+regenerating the landmark. The Blender mesh, building volumes, ground
+streets, and bus access rules are unchanged.
+
+Check both turns at low speed. A vehicle can coast across a gap at
+higher speed. Updating this landscape requires a block rebuild.
