@@ -124,13 +124,25 @@ file = {'format': 'world-harness/structure',
 road = file['roadways'][0]
 tube = file['parts'][0]
 length=tube['s'][1]
+# The raised garage exit passes across the east wing at the south mouth.
+# Keep the full arch below it and finish the balustrade on the tunnel side.
+exit_edge=-4.06
+mouth=tube['ends']['start']['portal']
+mouth['outline']=[[-10,-1.5],[10,-1.5],[10,8.4],[exit_edge,8.4],[exit_edge,7.51],[-10,7.51]]
+# The eastern cap carries the garage traffic over the headwall.
+bar('exit-landing',(21.5,.48),'#a8a49c',4,[(0,-9.68,6.84),(0,-4.09,7.15)])
+mouth['ev']='inferred: step down the wing beneath the garage exit beside Bush Street'
 stone,light,trim,slate,bronze='#b8aa95','#dccdb3','#a09483','#60594e','#383631'
 def arc(x,rise,base=3.06,r=5.16,u=0,count=28):
     return [(x,u-r*cos(pi*i/count),base+rise*sin(pi*i/count)) for i in range(count+1)]
 def post(name,w,depth,tone,x,u,a,b,lod=2):
     bar(name,(depth,w),tone,lod,[(x,u,a),(x,u,b)])
 def cross(name,width,depth,h,tone,x,y,z,lod=2):
-    bar(name,(depth,h),tone,lod,[(x,y-width/2,z),(x,y+width/2,z)])
+    lo,hi=y-width/2,y+width/2
+    if x==0 and z>6.3:
+        lo=max(lo,exit_edge)
+        if hi<=lo:return
+    bar(name,(depth,h),tone,lod,[(x,lo,z),(x,hi,z)])
 for x in [0,length]:
     cross('attic',18.9,1.12,.82,stone,x,0,6.94)
     cross('frieze',18.8,1.24,.27,trim,x,0,6.52)
@@ -140,6 +152,7 @@ for x in [0,length]:
     cross('sill',19.4,1.47,.18,trim,x,0,7.68,1)
     cross('rail',19.6,1.27,.16,light,x,0,8.35)
     for i in range(-24,25):
+        if x==0 and i*.372<exit_edge:continue
         post('balusters',.135,1.08,light,x,i*.372,7.72,8.29,1)
     for side in [-1,1]:
         for u,w in [(4.23,.31),(5.15,.39),(7.61,.54),(9.09,.56)]:
@@ -150,7 +163,7 @@ for x in [0,length]:
             post('face',w*.66,1.26,light,x,y,.76,5.72,1)
             for z,width,h,depth,color in [(.73,.2,.11,1.57,light),(5.8,.14,.18,1.42,trim),(6,.27,.19,1.54,stone),(6.18,.33,.14,1.63,light)]:
                 cross('order-'+str(z).replace('.','-'),w+width,depth,h,color,x,y,z,1)
-            if u>7:post('parapet',w+.04,1.29,stone,x,y,7.6,8.49)
+            if u>7 and (x!=0 or side>0):post('parapet',w+.04,1.29,stone,x,y,7.6,8.49)
         y=side*4.69
         cross('tablet-back',1.56,1.12,2.42,stone,x,y,5.12)
         cross('tablet',1.12,1.25,1.61,trim,x,y,5.00,1)
