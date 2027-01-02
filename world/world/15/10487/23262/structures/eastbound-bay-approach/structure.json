@@ -1,0 +1,806 @@
+{
+  "format": "world-harness/structure",
+  "version": 1,
+  "id": "eastbound-bay-approach",
+  "note": "Carry the eastbound merge into the lower Bay Bridge roadway at the downstream span width.",
+  "written": {
+    "model": "GPT-6",
+    "date": "2027-01-02",
+    "description": "Local deck profiles and the adjacent bay-bridge-decks west span roadway dimensions."
+  },
+  "roadways": [
+    {
+      "id": "eastbound",
+      "ways": [
+        {
+          "key": "w661905443",
+          "line_digest": "sha256:223d26d10934187e8df0dafcfcb380bd"
+        },
+        {
+          "key": "w739661211",
+          "line_digest": "sha256:49a0e86fbb41780b53eba3418f649539"
+        }
+      ],
+      "width_m": 17.7,
+      "u_m": 0,
+      "thickness_m": 1,
+      "clearance_m": 4.88,
+      "colour": "#5c6070",
+      "ev": "inferred: continue the 17.7 m lower roadway on the west span, with its section and clearance, centred on the mapped approach."
+    },
+    {
+      "id": "ramp",
+      "ways": [
+        {
+          "key": "w179235237",
+          "line_digest": "sha256:e0a8c176da6927770ff475c29003eebf"
+        }
+      ],
+      "width_m": 6,
+      "u_m": 0,
+      "thickness_m": 1,
+      "clearance_m": 4.88,
+      "colour": "#5c6070",
+      "ev": "plain: keep the adjoining motorway link at its existing 6 m width and 1 m thickness with the same clearance as the lower road."
+    },
+    {
+      "id": "lower-0",
+      "ways": [
+        {
+          "key": "w50690291",
+          "line_digest": "sha256:0040d590bd16f9d9ce7a5526bd36ca5c",
+          "s": [
+            0,
+            2
+          ]
+        }
+      ],
+      "width_m": 17.7,
+      "u_m": 0.05,
+      "thickness_m": 1,
+      "clearance_m": 4.88,
+      "colour": "#5c6070",
+      "ev": "inferred: continue the 17.7 m lower roadway on the west span, with its section and clearance, centred on the mapped approach.",
+      "ev_by": {
+        "u_m": "inferred: shift the deck over 69.342 m from the merge centre to the 3.45 m left offset on bay-bridge-decks west-lower, sampled at the middle of this section."
+      }
+    },
+    {
+      "id": "lower-1",
+      "ways": [
+        {
+          "key": "w50690291",
+          "line_digest": "sha256:0040d590bd16f9d9ce7a5526bd36ca5c",
+          "s": [
+            2,
+            4
+          ]
+        }
+      ],
+      "width_m": 17.7,
+      "u_m": 0.149,
+      "thickness_m": 1,
+      "clearance_m": 4.88,
+      "colour": "#5c6070",
+      "ev": "inferred: continue the 17.7 m lower roadway on the west span, with its section and clearance, centred on the mapped approach.",
+      "ev_by": {
+        "u_m": "inferred: shift the deck over 69.342 m from the merge centre to the 3.45 m left offset on bay-bridge-decks west-lower, sampled at the middle of this section."
+      }
+    },
+    {
+      "id": "lower-2",
+      "ways": [
+        {
+          "key": "w50690291",
+          "line_digest": "sha256:0040d590bd16f9d9ce7a5526bd36ca5c",
+          "s": [
+            4,
+            6
+          ]
+        }
+      ],
+      "width_m": 17.7,
+      "u_m": 0.249,
+      "thickness_m": 1,
+      "clearance_m": 4.88,
+      "colour": "#5c6070",
+      "ev": "inferred: continue the 17.7 m lower roadway on the west span, with its section and clearance, centred on the mapped approach.",
+      "ev_by": {
+        "u_m": "inferred: shift the deck over 69.342 m from the merge centre to the 3.45 m left offset on bay-bridge-decks west-lower, sampled at the middle of this section."
+      }
+    },
+    {
+      "id": "lower-3",
+      "ways": [
+        {
+          "key": "w50690291",
+          "line_digest": "sha256:0040d590bd16f9d9ce7a5526bd36ca5c",
+          "s": [
+            6,
+            8
+          ]
+        }
+      ],
+      "width_m": 17.7,
+      "u_m": 0.348,
+      "thickness_m": 1,
+      "clearance_m": 4.88,
+      "colour": "#5c6070",
+      "ev": "inferred: continue the 17.7 m lower roadway on the west span, with its section and clearance, centred on the mapped approach.",
+      "ev_by": {
+        "u_m": "inferred: shift the deck over 69.342 m from the merge centre to the 3.45 m left offset on bay-bridge-decks west-lower, sampled at the middle of this section."
+      }
+    },
+    {
+      "id": "lower-4",
+      "ways": [
+        {
+          "key": "w50690291",
+          "line_digest": "sha256:0040d590bd16f9d9ce7a5526bd36ca5c",
+          "s": [
+            8,
+            10
+          ]
+        }
+      ],
+      "width_m": 17.7,
+      "u_m": 0.448,
+      "thickness_m": 1,
+      "clearance_m": 4.88,
+      "colour": "#5c6070",
+      "ev": "inferred: continue the 17.7 m lower roadway on the west span, with its section and clearance, centred on the mapped approach.",
+      "ev_by": {
+        "u_m": "inferred: shift the deck over 69.342 m from the merge centre to the 3.45 m left offset on bay-bridge-decks west-lower, sampled at the middle of this section."
+      }
+    },
+    {
+      "id": "lower-5",
+      "ways": [
+        {
+          "key": "w50690291",
+          "line_digest": "sha256:0040d590bd16f9d9ce7a5526bd36ca5c",
+          "s": [
+            10,
+            12
+          ]
+        }
+      ],
+      "width_m": 17.7,
+      "u_m": 0.547,
+      "thickness_m": 1,
+      "clearance_m": 4.88,
+      "colour": "#5c6070",
+      "ev": "inferred: continue the 17.7 m lower roadway on the west span, with its section and clearance, centred on the mapped approach.",
+      "ev_by": {
+        "u_m": "inferred: shift the deck over 69.342 m from the merge centre to the 3.45 m left offset on bay-bridge-decks west-lower, sampled at the middle of this section."
+      }
+    },
+    {
+      "id": "lower-6",
+      "ways": [
+        {
+          "key": "w50690291",
+          "line_digest": "sha256:0040d590bd16f9d9ce7a5526bd36ca5c",
+          "s": [
+            12,
+            14
+          ]
+        }
+      ],
+      "width_m": 17.7,
+      "u_m": 0.647,
+      "thickness_m": 1,
+      "clearance_m": 4.88,
+      "colour": "#5c6070",
+      "ev": "inferred: continue the 17.7 m lower roadway on the west span, with its section and clearance, centred on the mapped approach.",
+      "ev_by": {
+        "u_m": "inferred: shift the deck over 69.342 m from the merge centre to the 3.45 m left offset on bay-bridge-decks west-lower, sampled at the middle of this section."
+      }
+    },
+    {
+      "id": "lower-7",
+      "ways": [
+        {
+          "key": "w50690291",
+          "line_digest": "sha256:0040d590bd16f9d9ce7a5526bd36ca5c",
+          "s": [
+            14,
+            16
+          ]
+        }
+      ],
+      "width_m": 17.7,
+      "u_m": 0.746,
+      "thickness_m": 1,
+      "clearance_m": 4.88,
+      "colour": "#5c6070",
+      "ev": "inferred: continue the 17.7 m lower roadway on the west span, with its section and clearance, centred on the mapped approach.",
+      "ev_by": {
+        "u_m": "inferred: shift the deck over 69.342 m from the merge centre to the 3.45 m left offset on bay-bridge-decks west-lower, sampled at the middle of this section."
+      }
+    },
+    {
+      "id": "lower-8",
+      "ways": [
+        {
+          "key": "w50690291",
+          "line_digest": "sha256:0040d590bd16f9d9ce7a5526bd36ca5c",
+          "s": [
+            16,
+            18
+          ]
+        }
+      ],
+      "width_m": 17.7,
+      "u_m": 0.846,
+      "thickness_m": 1,
+      "clearance_m": 4.88,
+      "colour": "#5c6070",
+      "ev": "inferred: continue the 17.7 m lower roadway on the west span, with its section and clearance, centred on the mapped approach.",
+      "ev_by": {
+        "u_m": "inferred: shift the deck over 69.342 m from the merge centre to the 3.45 m left offset on bay-bridge-decks west-lower, sampled at the middle of this section."
+      }
+    },
+    {
+      "id": "lower-9",
+      "ways": [
+        {
+          "key": "w50690291",
+          "line_digest": "sha256:0040d590bd16f9d9ce7a5526bd36ca5c",
+          "s": [
+            18,
+            20
+          ]
+        }
+      ],
+      "width_m": 17.7,
+      "u_m": 0.945,
+      "thickness_m": 1,
+      "clearance_m": 4.88,
+      "colour": "#5c6070",
+      "ev": "inferred: continue the 17.7 m lower roadway on the west span, with its section and clearance, centred on the mapped approach.",
+      "ev_by": {
+        "u_m": "inferred: shift the deck over 69.342 m from the merge centre to the 3.45 m left offset on bay-bridge-decks west-lower, sampled at the middle of this section."
+      }
+    },
+    {
+      "id": "lower-10",
+      "ways": [
+        {
+          "key": "w50690291",
+          "line_digest": "sha256:0040d590bd16f9d9ce7a5526bd36ca5c",
+          "s": [
+            20,
+            22
+          ]
+        }
+      ],
+      "width_m": 17.7,
+      "u_m": 1.045,
+      "thickness_m": 1,
+      "clearance_m": 4.88,
+      "colour": "#5c6070",
+      "ev": "inferred: continue the 17.7 m lower roadway on the west span, with its section and clearance, centred on the mapped approach.",
+      "ev_by": {
+        "u_m": "inferred: shift the deck over 69.342 m from the merge centre to the 3.45 m left offset on bay-bridge-decks west-lower, sampled at the middle of this section."
+      }
+    },
+    {
+      "id": "lower-11",
+      "ways": [
+        {
+          "key": "w50690291",
+          "line_digest": "sha256:0040d590bd16f9d9ce7a5526bd36ca5c",
+          "s": [
+            22,
+            24
+          ]
+        }
+      ],
+      "width_m": 17.7,
+      "u_m": 1.144,
+      "thickness_m": 1,
+      "clearance_m": 4.88,
+      "colour": "#5c6070",
+      "ev": "inferred: continue the 17.7 m lower roadway on the west span, with its section and clearance, centred on the mapped approach.",
+      "ev_by": {
+        "u_m": "inferred: shift the deck over 69.342 m from the merge centre to the 3.45 m left offset on bay-bridge-decks west-lower, sampled at the middle of this section."
+      }
+    },
+    {
+      "id": "lower-12",
+      "ways": [
+        {
+          "key": "w50690291",
+          "line_digest": "sha256:0040d590bd16f9d9ce7a5526bd36ca5c",
+          "s": [
+            24,
+            26
+          ]
+        }
+      ],
+      "width_m": 17.7,
+      "u_m": 1.244,
+      "thickness_m": 1,
+      "clearance_m": 4.88,
+      "colour": "#5c6070",
+      "ev": "inferred: continue the 17.7 m lower roadway on the west span, with its section and clearance, centred on the mapped approach.",
+      "ev_by": {
+        "u_m": "inferred: shift the deck over 69.342 m from the merge centre to the 3.45 m left offset on bay-bridge-decks west-lower, sampled at the middle of this section."
+      }
+    },
+    {
+      "id": "lower-13",
+      "ways": [
+        {
+          "key": "w50690291",
+          "line_digest": "sha256:0040d590bd16f9d9ce7a5526bd36ca5c",
+          "s": [
+            26,
+            28
+          ]
+        }
+      ],
+      "width_m": 17.7,
+      "u_m": 1.343,
+      "thickness_m": 1,
+      "clearance_m": 4.88,
+      "colour": "#5c6070",
+      "ev": "inferred: continue the 17.7 m lower roadway on the west span, with its section and clearance, centred on the mapped approach.",
+      "ev_by": {
+        "u_m": "inferred: shift the deck over 69.342 m from the merge centre to the 3.45 m left offset on bay-bridge-decks west-lower, sampled at the middle of this section."
+      }
+    },
+    {
+      "id": "lower-14",
+      "ways": [
+        {
+          "key": "w50690291",
+          "line_digest": "sha256:0040d590bd16f9d9ce7a5526bd36ca5c",
+          "s": [
+            28,
+            30
+          ]
+        }
+      ],
+      "width_m": 17.7,
+      "u_m": 1.443,
+      "thickness_m": 1,
+      "clearance_m": 4.88,
+      "colour": "#5c6070",
+      "ev": "inferred: continue the 17.7 m lower roadway on the west span, with its section and clearance, centred on the mapped approach.",
+      "ev_by": {
+        "u_m": "inferred: shift the deck over 69.342 m from the merge centre to the 3.45 m left offset on bay-bridge-decks west-lower, sampled at the middle of this section."
+      }
+    },
+    {
+      "id": "lower-15",
+      "ways": [
+        {
+          "key": "w50690291",
+          "line_digest": "sha256:0040d590bd16f9d9ce7a5526bd36ca5c",
+          "s": [
+            30,
+            32
+          ]
+        }
+      ],
+      "width_m": 17.7,
+      "u_m": 1.542,
+      "thickness_m": 1,
+      "clearance_m": 4.88,
+      "colour": "#5c6070",
+      "ev": "inferred: continue the 17.7 m lower roadway on the west span, with its section and clearance, centred on the mapped approach.",
+      "ev_by": {
+        "u_m": "inferred: shift the deck over 69.342 m from the merge centre to the 3.45 m left offset on bay-bridge-decks west-lower, sampled at the middle of this section."
+      }
+    },
+    {
+      "id": "lower-16",
+      "ways": [
+        {
+          "key": "w50690291",
+          "line_digest": "sha256:0040d590bd16f9d9ce7a5526bd36ca5c",
+          "s": [
+            32,
+            34
+          ]
+        }
+      ],
+      "width_m": 17.7,
+      "u_m": 1.642,
+      "thickness_m": 1,
+      "clearance_m": 4.88,
+      "colour": "#5c6070",
+      "ev": "inferred: continue the 17.7 m lower roadway on the west span, with its section and clearance, centred on the mapped approach.",
+      "ev_by": {
+        "u_m": "inferred: shift the deck over 69.342 m from the merge centre to the 3.45 m left offset on bay-bridge-decks west-lower, sampled at the middle of this section."
+      }
+    },
+    {
+      "id": "lower-17",
+      "ways": [
+        {
+          "key": "w50690291",
+          "line_digest": "sha256:0040d590bd16f9d9ce7a5526bd36ca5c",
+          "s": [
+            34,
+            36
+          ]
+        }
+      ],
+      "width_m": 17.7,
+      "u_m": 1.741,
+      "thickness_m": 1,
+      "clearance_m": 4.88,
+      "colour": "#5c6070",
+      "ev": "inferred: continue the 17.7 m lower roadway on the west span, with its section and clearance, centred on the mapped approach.",
+      "ev_by": {
+        "u_m": "inferred: shift the deck over 69.342 m from the merge centre to the 3.45 m left offset on bay-bridge-decks west-lower, sampled at the middle of this section."
+      }
+    },
+    {
+      "id": "lower-18",
+      "ways": [
+        {
+          "key": "w50690291",
+          "line_digest": "sha256:0040d590bd16f9d9ce7a5526bd36ca5c",
+          "s": [
+            36,
+            38
+          ]
+        }
+      ],
+      "width_m": 17.7,
+      "u_m": 1.841,
+      "thickness_m": 1,
+      "clearance_m": 4.88,
+      "colour": "#5c6070",
+      "ev": "inferred: continue the 17.7 m lower roadway on the west span, with its section and clearance, centred on the mapped approach.",
+      "ev_by": {
+        "u_m": "inferred: shift the deck over 69.342 m from the merge centre to the 3.45 m left offset on bay-bridge-decks west-lower, sampled at the middle of this section."
+      }
+    },
+    {
+      "id": "lower-19",
+      "ways": [
+        {
+          "key": "w50690291",
+          "line_digest": "sha256:0040d590bd16f9d9ce7a5526bd36ca5c",
+          "s": [
+            38,
+            40
+          ]
+        }
+      ],
+      "width_m": 17.7,
+      "u_m": 1.94,
+      "thickness_m": 1,
+      "clearance_m": 4.88,
+      "colour": "#5c6070",
+      "ev": "inferred: continue the 17.7 m lower roadway on the west span, with its section and clearance, centred on the mapped approach.",
+      "ev_by": {
+        "u_m": "inferred: shift the deck over 69.342 m from the merge centre to the 3.45 m left offset on bay-bridge-decks west-lower, sampled at the middle of this section."
+      }
+    },
+    {
+      "id": "lower-20",
+      "ways": [
+        {
+          "key": "w50690291",
+          "line_digest": "sha256:0040d590bd16f9d9ce7a5526bd36ca5c",
+          "s": [
+            40,
+            42
+          ]
+        }
+      ],
+      "width_m": 17.7,
+      "u_m": 2.04,
+      "thickness_m": 1,
+      "clearance_m": 4.88,
+      "colour": "#5c6070",
+      "ev": "inferred: continue the 17.7 m lower roadway on the west span, with its section and clearance, centred on the mapped approach.",
+      "ev_by": {
+        "u_m": "inferred: shift the deck over 69.342 m from the merge centre to the 3.45 m left offset on bay-bridge-decks west-lower, sampled at the middle of this section."
+      }
+    },
+    {
+      "id": "lower-21",
+      "ways": [
+        {
+          "key": "w50690291",
+          "line_digest": "sha256:0040d590bd16f9d9ce7a5526bd36ca5c",
+          "s": [
+            42,
+            44
+          ]
+        }
+      ],
+      "width_m": 17.7,
+      "u_m": 2.139,
+      "thickness_m": 1,
+      "clearance_m": 4.88,
+      "colour": "#5c6070",
+      "ev": "inferred: continue the 17.7 m lower roadway on the west span, with its section and clearance, centred on the mapped approach.",
+      "ev_by": {
+        "u_m": "inferred: shift the deck over 69.342 m from the merge centre to the 3.45 m left offset on bay-bridge-decks west-lower, sampled at the middle of this section."
+      }
+    },
+    {
+      "id": "lower-22",
+      "ways": [
+        {
+          "key": "w50690291",
+          "line_digest": "sha256:0040d590bd16f9d9ce7a5526bd36ca5c",
+          "s": [
+            44,
+            46
+          ]
+        }
+      ],
+      "width_m": 17.7,
+      "u_m": 2.239,
+      "thickness_m": 1,
+      "clearance_m": 4.88,
+      "colour": "#5c6070",
+      "ev": "inferred: continue the 17.7 m lower roadway on the west span, with its section and clearance, centred on the mapped approach.",
+      "ev_by": {
+        "u_m": "inferred: shift the deck over 69.342 m from the merge centre to the 3.45 m left offset on bay-bridge-decks west-lower, sampled at the middle of this section."
+      }
+    },
+    {
+      "id": "lower-23",
+      "ways": [
+        {
+          "key": "w50690291",
+          "line_digest": "sha256:0040d590bd16f9d9ce7a5526bd36ca5c",
+          "s": [
+            46,
+            48
+          ]
+        }
+      ],
+      "width_m": 17.7,
+      "u_m": 2.338,
+      "thickness_m": 1,
+      "clearance_m": 4.88,
+      "colour": "#5c6070",
+      "ev": "inferred: continue the 17.7 m lower roadway on the west span, with its section and clearance, centred on the mapped approach.",
+      "ev_by": {
+        "u_m": "inferred: shift the deck over 69.342 m from the merge centre to the 3.45 m left offset on bay-bridge-decks west-lower, sampled at the middle of this section."
+      }
+    },
+    {
+      "id": "lower-24",
+      "ways": [
+        {
+          "key": "w50690291",
+          "line_digest": "sha256:0040d590bd16f9d9ce7a5526bd36ca5c",
+          "s": [
+            48,
+            50
+          ]
+        }
+      ],
+      "width_m": 17.7,
+      "u_m": 2.438,
+      "thickness_m": 1,
+      "clearance_m": 4.88,
+      "colour": "#5c6070",
+      "ev": "inferred: continue the 17.7 m lower roadway on the west span, with its section and clearance, centred on the mapped approach.",
+      "ev_by": {
+        "u_m": "inferred: shift the deck over 69.342 m from the merge centre to the 3.45 m left offset on bay-bridge-decks west-lower, sampled at the middle of this section."
+      }
+    },
+    {
+      "id": "lower-25",
+      "ways": [
+        {
+          "key": "w50690291",
+          "line_digest": "sha256:0040d590bd16f9d9ce7a5526bd36ca5c",
+          "s": [
+            50,
+            52
+          ]
+        }
+      ],
+      "width_m": 17.7,
+      "u_m": 2.537,
+      "thickness_m": 1,
+      "clearance_m": 4.88,
+      "colour": "#5c6070",
+      "ev": "inferred: continue the 17.7 m lower roadway on the west span, with its section and clearance, centred on the mapped approach.",
+      "ev_by": {
+        "u_m": "inferred: shift the deck over 69.342 m from the merge centre to the 3.45 m left offset on bay-bridge-decks west-lower, sampled at the middle of this section."
+      }
+    },
+    {
+      "id": "lower-26",
+      "ways": [
+        {
+          "key": "w50690291",
+          "line_digest": "sha256:0040d590bd16f9d9ce7a5526bd36ca5c",
+          "s": [
+            52,
+            54
+          ]
+        }
+      ],
+      "width_m": 17.7,
+      "u_m": 2.637,
+      "thickness_m": 1,
+      "clearance_m": 4.88,
+      "colour": "#5c6070",
+      "ev": "inferred: continue the 17.7 m lower roadway on the west span, with its section and clearance, centred on the mapped approach.",
+      "ev_by": {
+        "u_m": "inferred: shift the deck over 69.342 m from the merge centre to the 3.45 m left offset on bay-bridge-decks west-lower, sampled at the middle of this section."
+      }
+    },
+    {
+      "id": "lower-27",
+      "ways": [
+        {
+          "key": "w50690291",
+          "line_digest": "sha256:0040d590bd16f9d9ce7a5526bd36ca5c",
+          "s": [
+            54,
+            56
+          ]
+        }
+      ],
+      "width_m": 17.7,
+      "u_m": 2.736,
+      "thickness_m": 1,
+      "clearance_m": 4.88,
+      "colour": "#5c6070",
+      "ev": "inferred: continue the 17.7 m lower roadway on the west span, with its section and clearance, centred on the mapped approach.",
+      "ev_by": {
+        "u_m": "inferred: shift the deck over 69.342 m from the merge centre to the 3.45 m left offset on bay-bridge-decks west-lower, sampled at the middle of this section."
+      }
+    },
+    {
+      "id": "lower-28",
+      "ways": [
+        {
+          "key": "w50690291",
+          "line_digest": "sha256:0040d590bd16f9d9ce7a5526bd36ca5c",
+          "s": [
+            56,
+            58
+          ]
+        }
+      ],
+      "width_m": 17.7,
+      "u_m": 2.836,
+      "thickness_m": 1,
+      "clearance_m": 4.88,
+      "colour": "#5c6070",
+      "ev": "inferred: continue the 17.7 m lower roadway on the west span, with its section and clearance, centred on the mapped approach.",
+      "ev_by": {
+        "u_m": "inferred: shift the deck over 69.342 m from the merge centre to the 3.45 m left offset on bay-bridge-decks west-lower, sampled at the middle of this section."
+      }
+    },
+    {
+      "id": "lower-29",
+      "ways": [
+        {
+          "key": "w50690291",
+          "line_digest": "sha256:0040d590bd16f9d9ce7a5526bd36ca5c",
+          "s": [
+            58,
+            60
+          ]
+        }
+      ],
+      "width_m": 17.7,
+      "u_m": 2.935,
+      "thickness_m": 1,
+      "clearance_m": 4.88,
+      "colour": "#5c6070",
+      "ev": "inferred: continue the 17.7 m lower roadway on the west span, with its section and clearance, centred on the mapped approach.",
+      "ev_by": {
+        "u_m": "inferred: shift the deck over 69.342 m from the merge centre to the 3.45 m left offset on bay-bridge-decks west-lower, sampled at the middle of this section."
+      }
+    },
+    {
+      "id": "lower-30",
+      "ways": [
+        {
+          "key": "w50690291",
+          "line_digest": "sha256:0040d590bd16f9d9ce7a5526bd36ca5c",
+          "s": [
+            60,
+            62
+          ]
+        }
+      ],
+      "width_m": 17.7,
+      "u_m": 3.035,
+      "thickness_m": 1,
+      "clearance_m": 4.88,
+      "colour": "#5c6070",
+      "ev": "inferred: continue the 17.7 m lower roadway on the west span, with its section and clearance, centred on the mapped approach.",
+      "ev_by": {
+        "u_m": "inferred: shift the deck over 69.342 m from the merge centre to the 3.45 m left offset on bay-bridge-decks west-lower, sampled at the middle of this section."
+      }
+    },
+    {
+      "id": "lower-31",
+      "ways": [
+        {
+          "key": "w50690291",
+          "line_digest": "sha256:0040d590bd16f9d9ce7a5526bd36ca5c",
+          "s": [
+            62,
+            64
+          ]
+        }
+      ],
+      "width_m": 17.7,
+      "u_m": 3.134,
+      "thickness_m": 1,
+      "clearance_m": 4.88,
+      "colour": "#5c6070",
+      "ev": "inferred: continue the 17.7 m lower roadway on the west span, with its section and clearance, centred on the mapped approach.",
+      "ev_by": {
+        "u_m": "inferred: shift the deck over 69.342 m from the merge centre to the 3.45 m left offset on bay-bridge-decks west-lower, sampled at the middle of this section."
+      }
+    },
+    {
+      "id": "lower-32",
+      "ways": [
+        {
+          "key": "w50690291",
+          "line_digest": "sha256:0040d590bd16f9d9ce7a5526bd36ca5c",
+          "s": [
+            64,
+            66
+          ]
+        }
+      ],
+      "width_m": 17.7,
+      "u_m": 3.234,
+      "thickness_m": 1,
+      "clearance_m": 4.88,
+      "colour": "#5c6070",
+      "ev": "inferred: continue the 17.7 m lower roadway on the west span, with its section and clearance, centred on the mapped approach.",
+      "ev_by": {
+        "u_m": "inferred: shift the deck over 69.342 m from the merge centre to the 3.45 m left offset on bay-bridge-decks west-lower, sampled at the middle of this section."
+      }
+    },
+    {
+      "id": "lower-33",
+      "ways": [
+        {
+          "key": "w50690291",
+          "line_digest": "sha256:0040d590bd16f9d9ce7a5526bd36ca5c",
+          "s": [
+            66,
+            69.342
+          ]
+        }
+      ],
+      "width_m": 17.7,
+      "u_m": 3.367,
+      "thickness_m": 1,
+      "clearance_m": 4.88,
+      "colour": "#5c6070",
+      "ev": "inferred: continue the 17.7 m lower roadway on the west span, with its section and clearance, centred on the mapped approach.",
+      "ev_by": {
+        "u_m": "inferred: shift the deck over 69.342 m from the merge centre to the 3.45 m left offset on bay-bridge-decks west-lower, sampled at the middle of this section."
+      }
+    }
+  ],
+  "frame": {
+    "roadway": "eastbound",
+    "offset_m": 0,
+    "ev": "inferred: follow the mapped centre line."
+  },
+  "crosses": [
+    "w1343738800",
+    "w8921938"
+  ],
+  "panels": {},
+  "parts": []
+}
