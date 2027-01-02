@@ -1,0 +1,66 @@
+{
+  "format": "world-harness/piece",
+  "version": 2,
+  "id": "mariposa-ramp-junction",
+  "note": "Carry Mariposa Street across w544431982 to the southbound ramp w8915249, between w544431983 and w396965550.",
+  "footprint": [
+    [
+      -122.3931062311,
+      37.7641166446
+    ],
+    [
+      -122.393187896,
+      37.7641109025
+    ],
+    [
+      -122.3931787097,
+      37.7640286972
+    ],
+    [
+      -122.3930970448,
+      37.7640344393
+    ]
+  ],
+  "max_move_m": 0,
+  "ground": [],
+  "solids": [
+    {
+      "name": "Connecting pavement",
+      "colour": "#656364",
+      "prism": {
+        "ring": [
+          [
+            -122.3931062311,
+            37.7641166446
+          ],
+          [
+            -122.393187896,
+            37.7641109025
+          ],
+          [
+            -122.3931787097,
+            37.7640286972
+          ],
+          [
+            -122.3930970448,
+            37.7640344393
+          ]
+        ],
+        "bottom": 11.76,
+        "top": [
+          12.72,
+          12.814,
+          12.814,
+          12.72
+        ]
+      },
+      "evidence": {
+        "guess": "Continue the surveyed street alignment across the short link at the ramp. Interpolate between the deck profiles.",
+        "settle": "Check ramp edge, joint level and underside with field measurements."
+      }
+    }
+  ],
+  "touches": [
+    "bridge_end:w8915249"
+  ]
+}
